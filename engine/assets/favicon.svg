@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><!-- Nigel's palette avatar, cream version (redrawn from Nigel's pal_C.py colours) -->
+<defs><mask id="m"><rect width="32" height="32" fill="#fff"/><circle cx="1.2" cy="20.4" r="3.9" fill="#000"/><ellipse cx="7.9" cy="21" rx="2.5" ry="2" fill="#000"/></mask></defs>
+<circle cx="16" cy="16.6" r="15" fill="#c4b69c" mask="url(#m)"/>
+<circle cx="16" cy="15.6" r="14.5" fill="#eee6d6" stroke="#c4b69c" stroke-width="1" mask="url(#m)"/>
+<circle cx="15" cy="5.9" r="3" fill="#275ac8"/><circle cx="8.6" cy="10.8" r="3.1" fill="#e85034"/><circle cx="27.4" cy="16.4" r="2.6" fill="#349697"/><circle cx="22.8" cy="20.6" r="3.1" fill="#f6c428"/><circle cx="17.4" cy="24.9" r="2.6" fill="#ed8ca1"/>
+<g stroke="#3a2f24" stroke-width="2.6" stroke-linecap="round"><path d="M17.6 10.9l1.5 3"/><path d="M22.6 10.2l1.6 2.8"/></g>
+</svg>

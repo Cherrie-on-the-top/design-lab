@@ -120,6 +120,9 @@ def head(S, page, title, desc=''):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} · {esc(S.site['name'])}</title>{d}
+<link rel="icon" href="{css}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{css}favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{css}apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="{FONTS}" rel="stylesheet">
 <link rel="stylesheet" href="{css}tokens.css">

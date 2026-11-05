@@ -100,6 +100,10 @@
 ## 本地预览（可选）
 `python3 engine/build.py` 生成 `dist/`，直接打开 `dist/index.html` 即可看（file:// 可用）。`dist/` 不提交。
 
+## 网站图标
+- 图标是 Nigel 头像（调色板）的奶白版，按 `pal_C.py` 的原色（顶面 `#eee6d6`、侧面 `#c4b69c`）重绘成矢量，豪力 2026-11-04 选定。
+- 文件在 `engine/assets/`：`favicon.svg`（主文件）、`favicon-32.png`、`apple-touch-icon.png`（180，深色底）、`favicon.ico`（16/32/48）。换图标时 4 个一起换，`render.py` 的 `head()` 不用改。
+
 ## 权限与边界
 - Nigel 对本站有全部权限：内容、模板和样式（`engine/`）、部署配置（`.github/`、`wrangler.jsonc`）都可以改。
 - 推送到 `main` 就是上线。改了 `engine/` 先跑 `python3 engine/check.py` 和 `python3 engine/build.py`，再打开 `dist/` 看一眼；大改先推到别的分支（只有 `main` 会部署）。
