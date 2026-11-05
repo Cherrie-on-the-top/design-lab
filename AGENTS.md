@@ -12,7 +12,7 @@
 
 1. 新建当天的一期：`python3 engine/new.py 2026-11-05`。不写日期就默认取纽约时间的今天。
 2. 打开 `content/daily/2026-11-05/issue.json`，把示例换成今天的条目（字段见下一节）。
-3. 每条准备素材。先把原帖视频下载到任意位置：用 X 工具查帖子时带上 `expansions=attachments.media_keys` 和 `media.fields=variants`，从 `variants` 里挑码率最高的 mp4 地址，用 `curl -sSL -o 文件名.mp4 "<地址>"` 下载（拿不到时用 `yt-dlp <帖子链接>`）。不知道从第几秒剪，先出一张逐秒缩略图：`python3 engine/clip.py 下载的文件 --sheet`（第 N 格就是第 N 秒，从 0 数）。然后运行：
+3. 每条准备素材。先把原帖视频下载到任意位置：用 X 工具查帖子时带上 `expansions=attachments.media_keys` 和 `media.fields=variants`，从 `variants` 里挑码率最高的 mp4 地址，用 `curl -sSL -o 文件名.mp4 "<地址>"` 下载（拿不到时用 `yt-dlp <帖子链接>`）。不知道从第几秒剪，先出一张逐秒缩略图：`python3 engine/clip.py 下载的文件 --sheet`（第 N 格就是第 N 秒，从 0 数）。缩略图写在下载文件旁边（`<原文件名>_sheet.jpg`），不进 `content/`；下载的原片也不要放进仓库。然后运行：
    `python3 engine/clip.py 下载的文件 --day 2026-11-05 --id A1 --start 3 --dur 5`
    这一步会在同一文件夹里生成 `A1.mp4` 和 `A1.jpg`。原帖只有图片时，给图片路径即可，只生成 `A1.jpg`，页面显示静态图。
 4. 发布：`python3 engine/ship.py "日报 2026-11-05"`。这一步会先校验，有错误就停下并告诉你改哪里；通过后只提交 `content/`，然后推送。
@@ -22,7 +22,7 @@
 
 ## 发布后给豪力的汇报（固定格式）
 
-每次发布后只发下面这几行，不贴命令和日志。结论放第一行；没有的项写「无」，不要删行。
+每次发布后，直接在你和豪力的对话里发下面这几行（routine 跑完就发，不经别的 bot 转达），不贴命令和日志。结论放第一行；没有的项写「无」，不要删行。
 
 ```text
 【Design Lab · 11-05 周四】已上线
@@ -31,13 +31,14 @@
 本期：4 条，必看 1 条（A1 黑客帝国式的 404 页面概念）；首页放映 A1、A2、F2
 需要你决定：无
 出的问题：无
-核对：version.json 的 latest_daily = 2026-11-05，commit fe995a1
+核对：version.json 的 latest_daily = 2026-11-05，commit 5960ba7
 ```
 
+- 第一行的日期是这一期的日期（文件夹名），不是发布时刻。一期的日期 = 纽约时间跑日报的那一天。
 - 第一行只有三种结论：「已上线」「未上线」「已上线，有问题」。
 - 「需要你决定」：只写真正要豪力拍板的事，一件一行：是什么、你的推荐、不决定会怎样。
 - 「出的问题」：哪一步、原文报错的一行、你已经怎么处理。没解决的写清楚卡在哪。
-- 「核对」必须来自实际运行 `curl -s https://design-lab.haoli-agi.com/version.json` 的结果，不凭推断写。
+- 「核对」的日期和 commit 都从实际运行 `curl -s https://design-lab.haoli-agi.com/version.json` 的输出里抄，不凭推断写。
 - 豪力问细节时，再贴完整命令和输出。
 
 ## issue.json 字段
