@@ -31,6 +31,29 @@ BLOCK_KEYS = {
 }
 
 
+def _example_strings():
+    try:
+        from new import EXAMPLE
+    except ImportError:
+        return set()
+    out = set()
+
+    def walk(v):
+        if isinstance(v, str):
+            out.add(v)
+        elif isinstance(v, dict):
+            for x in v.values():
+                walk(x)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x)
+    walk(EXAMPLE)
+    return out - {'A1', 'B1'}
+
+
+EXAMPLE_TEXT = _example_strings()
+
+
 class Report:
     def __init__(self):
         self.errors, self.warnings = [], []
@@ -175,6 +198,9 @@ def load_issue(d, cats, rep):
         url = text(it, 'url', w, rep)
         if url and not url.startswith('https://'):
             rep.err(w, f'url 应以 https:// 开头：{url}')
+        left = [k for k, v in list(it.items()) + list(judge.items()) if isinstance(v, str) and v in EXAMPLE_TEXT]
+        if left:
+            rep.err(w, f'还是 new.py 的示例文字，没有换成真内容：{"、".join(left)}')
         size, has_video = poster(d / iid, w, rep)
         must = it.get('must', False)
         if not isinstance(must, bool):
@@ -182,7 +208,7 @@ def load_issue(d, cats, rep):
         items.append(dict(
             id=iid, cat=cat, must=must is True, title=text(it, 'title', w, rep), handle=text(it, 'handle', w, rep).lstrip('@'),
             url=url, look=text(it, 'look', w, rep), note=text(it, 'note', w, rep, required=False),
-            judge=tuple(text(judge, k, w + ' judge', rep) for k in ('learn', 'new', 'cliche')),
+            judge=tuple(text(judge, k, w + ' judge', rep) for k in ('learn', 'new', 'cliche')) if judge else ('', '', ''),
             size=size, shape=shape(*size), video=has_video))
     if not items:
         rep.err(where, '"items" 为空：至少要有一条')
@@ -195,6 +221,8 @@ def load_issue(d, cats, rep):
         if not isinstance(c, dict) or c.get('id') not in by_id or not str(c.get('text', '')).strip():
             rep.err(f'{where} line[{n}]', '每个短句写成 {"id": "A1", "text": "短句"}，id 必须是本期已有的条目')
             continue
+        if c['text'] in EXAMPLE_TEXT:
+            rep.err(f'{where} line[{n}]', '还是示例短句，换成今天的内容')
         line.append((c['id'], c['text'].strip()))
     if not line:
         rep.err(where, '"line" 为空：写 2–4 个短句，合起来就是今天的一句话，每个短句指向一条')

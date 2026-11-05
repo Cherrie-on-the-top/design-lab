@@ -107,6 +107,7 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 300; margin: 0; text-wr
 .cal-mv { display: flex; gap: 4px; margin-top: var(--s-2); }
 .cal-mv > * { display: grid; place-items: center; width: 26px; height: 26px; font: 14px/1 var(--f-mono); color: var(--mute); border: 1px solid var(--rule); text-decoration: none; }
 .cal-mv span { opacity: .3; }
+.cal-mv a::before, .cal-mv a::after { content: none; }
 .cal-mv a:hover, .cal-mv a:focus-visible { color: var(--accent); border-color: var(--accent); }
 
 /* 404 */
