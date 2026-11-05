@@ -1,0 +1,15 @@
+// Cloudflare Worker that only serves the static files in dist/ (no server code).
+// GitHub Actions runs `wrangler deploy` after engine/build.py; see .github/workflows/deploy.yml.
+{
+  "name": "design-lab",
+  "compatibility_date": "2026-05-22",
+  "account_id": "6eea0c0db7f7abff29599f723cf4c6c0",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "design-lab.haoli-agi.com", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

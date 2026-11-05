@@ -1,0 +1,598 @@
+{
+  "date": "2026-11-04",
+  "short": "混元 Hy4 发布片拆解",
+  "kick": "发布片",
+  "title": "混元 Hy4 不是输在模仿，是输在“没有东西可看”",
+  "headline": "混元 Hy4 不是输在*模仿*，|是输在“没有东西可看”",
+  "dek": "把 Claude Fable 5、Kimi K3、Kimi K3.1 Pro 预告和混元 Hy4 的两支片子并排拆开：剪辑频率用 ffmpeg 实测，口碑用原帖数据，镜头全部是原片截出的静音循环片段。",
+  "cover": "hy4_teaser_b",
+  "blocks": [
+    {
+      "type": "prose",
+      "paras": [
+        "先纠正一个前提。大家说的“Anthropic 风格”，在 Claude Fable 5（2026-06-09）的发布片里其实只有 20 秒：没有星空、没有 DNA、没有背对镜头的研究员，而是一个数字“5”在博物图鉴、古地图、便利贴、电路板、培养皿之间连续变形，每 0.43 秒换一次材质，最后落在 Claude 的赤陶色底和衬线字上。它的“高级”来自一个可被记住的形式母题，而不是素材的宏大。",
+        "被骂的混元 Hy4 预告“4 Real Productivity”（11-03）恰恰相反：涟漪、蝴蝶、地球、显微镜、星座连线、背对镜头看地图的人，全部是图库式意象，40 秒里 35 次切换，没有一帧产品界面，直到片尾才出现口号。真正被夸的 Meet Kimi K3（07-16）则一半时间在放产品真实产出：手绘草图→可玩的游戏世界→“Kimi is debugging”→FPS、体素游戏、研究可视化。结论：问题不是“像谁”，而是形式在为空内容做包装。"
+      ]
+    },
+    {
+      "type": "cuts",
+      "kicker": "节奏",
+      "title": "剪辑时间线",
+      "aside": "一道竖线 = 一次镜头切换",
+      "note": "横轴按秒对齐。Claude 是均匀的高频“节拍器”；Kimi K3 是长镜头放产品、只在开场与收尾提速；Hy4 预告是均匀中速的意象轮播；Hy4 正式介绍片反而最慢、最像产品片。K3.1 预告的 145 次主要来自闪烁/故障转场，算法会把一次频闪记成多次切换，数字偏高。"
+    },
+    {
+      "type": "film",
+      "id": "claude_fable5",
+      "title": "Claude Fable 5",
+      "short": "Claude Fable 5",
+      "meta": "2026-06-09 · Anthropic",
+      "url": "https://x.com/AnthropicAI/status/2064394146916229443",
+      "views": "5772万",
+      "likes": "10.3万",
+      "dur": 20.48,
+      "cuts": [
+        0.12,
+        1.5,
+        2.58,
+        3.58,
+        4.25,
+        4.75,
+        5.17,
+        5.58,
+        5.92,
+        6.17,
+        7.25,
+        7.42,
+        7.58,
+        7.67,
+        8.04,
+        8.17,
+        8.54,
+        8.79,
+        8.92,
+        9.17,
+        9.29,
+        9.42,
+        9.54,
+        10.04,
+        10.67,
+        10.92,
+        11.04,
+        11.17,
+        11.29,
+        11.42,
+        11.54,
+        11.67,
+        11.79,
+        11.92,
+        12.17,
+        12.29,
+        12.42,
+        12.54,
+        12.67,
+        12.83,
+        13.12,
+        13.88,
+        15.92,
+        16.0,
+        16.08,
+        16.17,
+        18.58
+      ],
+      "read": "20 秒、1:1 方形。数字“5”在蝴蝶图鉴、古地图、陶器、便利贴、电路板、星座、培养皿之间变形，最后赤陶色底上出现“Fable 5”，再切到网格纸上的“Claude”。没有一帧 UI，但也没有一帧“宏大宇宙”：母题始终是同一个字形。响度 −11.6 LUFS，全程无静音段，音乐推着节拍走。",
+      "side": "产品真相：0 帧界面。成立的原因是品牌已经强到不需要证明能力，片子只负责记忆点。",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "开场：博物档案素材，建立“纸质知识库”的材质语言"
+        },
+        {
+          "key": "b",
+          "caption": "核心：5 在不同材质间变形，平均 0.43 秒一切"
+        },
+        {
+          "key": "c",
+          "caption": "收尾：品牌赤陶色 + 衬线字，两张卡完成署名"
+        }
+      ],
+      "sheet": true,
+      "square": true
+    },
+    {
+      "type": "film",
+      "id": "kimi_k3",
+      "title": "Meet Kimi K3",
+      "short": "Meet Kimi K3",
+      "meta": "2026-07-16 · Moonshot",
+      "url": "https://x.com/Kimi_Moonshot/status/2077821890207547467",
+      "views": "1044万",
+      "likes": "3.0万",
+      "dur": 56.75,
+      "cuts": [
+        0.33,
+        2.14,
+        8.48,
+        12.45,
+        17.05,
+        18.82,
+        20.02,
+        20.82,
+        21.76,
+        26.99,
+        28.29,
+        29.76,
+        29.8,
+        32.17,
+        33.63,
+        34.6,
+        35.87,
+        36.84,
+        39.77,
+        50.72
+      ],
+      "read": "56.7 秒。手在纸上画马 → 输入框“Create new character” → 草图变成 3D 游戏里的骑手 → “Kimi is debugging” → 摆荡物理、FPS、体素竞技场、交互 3D 手表、研究可视化 → “K3 is the future, already”。平均镜头 2.7 秒，长镜头留给产出物。",
+      "side": "产品真相：按逐秒帧表目测，约七成画面是模型产出或 UI。纸感和衬线字与 Claude 同源，但证据密度完全不同。",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "草图→提示词：把“输入”拍成手作"
+        },
+        {
+          "key": "b",
+          "caption": "草图变成可玩世界，标出 Kimi is debugging"
+        },
+        {
+          "key": "c",
+          "caption": "连续展示可玩产出，每个都带标签"
+        },
+        {
+          "key": "d",
+          "caption": "研究可视化拼贴 → 口号"
+        }
+      ],
+      "sheet": true
+    },
+    {
+      "type": "film",
+      "id": "kimi_k31_teaser",
+      "title": "Kimi K3.1 Pro 预告",
+      "short": "K3.1 Pro 预告",
+      "meta": "2026-10-23 · Moonshot",
+      "url": "https://x.com/Kimi_Moonshot/status/2113445757185606062",
+      "views": "227万",
+      "likes": "2.0万",
+      "dur": 24.09,
+      "cuts": [
+        2.27,
+        2.33,
+        2.43,
+        2.47,
+        2.53,
+        2.73,
+        2.93,
+        3.07,
+        3.1,
+        3.2,
+        3.23,
+        3.3,
+        3.33,
+        3.43,
+        3.5,
+        3.57,
+        3.6,
+        3.67,
+        3.73,
+        3.8,
+        3.93,
+        4.03,
+        4.13,
+        4.2,
+        4.27,
+        4.33,
+        4.43,
+        4.5,
+        4.6,
+        4.67,
+        4.87,
+        4.97,
+        5.07,
+        5.17,
+        5.43,
+        5.53,
+        5.67,
+        5.83,
+        5.97,
+        6.13,
+        6.3,
+        6.5,
+        7.5,
+        7.57,
+        7.6,
+        7.7,
+        7.8,
+        7.93,
+        8.0,
+        8.1,
+        8.17,
+        8.23,
+        8.33,
+        8.4,
+        8.47,
+        8.53,
+        8.6,
+        8.67,
+        8.77,
+        8.83,
+        8.9,
+        9.0,
+        9.07,
+        9.17,
+        9.27,
+        9.37,
+        9.47,
+        9.57,
+        9.67,
+        9.8,
+        9.93,
+        10.07,
+        10.2,
+        10.33,
+        10.5,
+        10.87,
+        12.0,
+        12.03,
+        12.07,
+        12.1,
+        12.13,
+        12.2,
+        12.27,
+        12.3,
+        12.33,
+        12.37,
+        12.43,
+        12.47,
+        12.5,
+        12.53,
+        12.67,
+        12.7,
+        12.73,
+        12.77,
+        12.83,
+        12.9,
+        12.93,
+        12.97,
+        13.07,
+        13.2,
+        13.3,
+        13.33,
+        13.4,
+        13.5,
+        13.6,
+        13.7,
+        13.77,
+        13.83,
+        13.93,
+        14.0,
+        14.07,
+        14.13,
+        14.2,
+        14.27,
+        14.33,
+        14.4,
+        14.47,
+        14.57,
+        14.63,
+        14.73,
+        14.8,
+        14.9,
+        14.97,
+        15.07,
+        15.17,
+        15.27,
+        15.37,
+        15.47,
+        15.57,
+        15.7,
+        15.8,
+        15.93,
+        16.07,
+        16.2,
+        16.37,
+        16.5,
+        16.67,
+        16.83,
+        17.03,
+        17.23,
+        17.47,
+        17.7,
+        17.93,
+        18.53,
+        18.9
+      ],
+      "read": "24 秒纯意象：老式电脑、线描图纸、DNA、星系、月食，最后“KIMI”。频闪和故障转场让检测数到 145 次切换（偏高）。这支才是 Hy4 预告最像的对象，网友 @SahilPanhotra 和 @kqyno7 都直接点了 Kimi。",
+      "side": "产品真相：0 帧界面。但它是预告，8 小时后接 93 秒正片“Meet Kimi K3.1 Pro”。",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "老电脑开场：复古计算的符号"
+        },
+        {
+          "key": "b",
+          "caption": "科学线描与生物标本快闪"
+        },
+        {
+          "key": "c",
+          "caption": "月相 → KIMI 署名（呼应“月之暗面”）"
+        }
+      ],
+      "sheet": true,
+      "overcount": true
+    },
+    {
+      "type": "film",
+      "id": "hy4_teaser",
+      "title": "混元 Hy4 预告 · 4 Real Productivity",
+      "short": "混元 Hy4 预告",
+      "meta": "2026-11-03 · 腾讯混元",
+      "url": "https://x.com/TencentHunyuan/status/2117591591666016487",
+      "views": "39.9万",
+      "likes": "2301",
+      "dur": 40.04,
+      "cuts": [
+        0.47,
+        0.9,
+        1.17,
+        1.4,
+        1.6,
+        1.83,
+        2.13,
+        3.23,
+        3.47,
+        3.7,
+        3.97,
+        4.33,
+        4.47,
+        5.07,
+        5.83,
+        6.13,
+        6.97,
+        7.1,
+        7.6,
+        8.2,
+        8.47,
+        8.83,
+        9.5,
+        10.73,
+        12.6,
+        14.5,
+        18.4,
+        20.93,
+        22.37,
+        23.07,
+        24.5,
+        29.27,
+        30.97,
+        33.43,
+        36.23
+      ],
+      "read": "40 秒：涟漪、晶体、蝴蝶、闪电、地球、背对镜头看地图的人、放大镜、陀螺、时钟、K 线、显微镜、星云、星座连线、电路板、笔记本 → “To Search / To Research” → “4 Real Productivity”。平均镜头 1.1 秒，HUD 线框叠在实拍上。",
+      "side": "产品真相：0 帧界面。口号是“真正的生产力”，画面却是最抽象的一支。引用 177 次，能读到的中文引用多为吐槽（见口碑表）。",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "开场：纹理与自然意象 + HUD 线框"
+        },
+        {
+          "key": "b",
+          "caption": "地球与背对镜头的“研究者”"
+        },
+        {
+          "key": "c",
+          "caption": "陀螺 / 时钟：隐喻堆叠"
+        },
+        {
+          "key": "d",
+          "caption": "笔记本 → 口号淡入"
+        }
+      ],
+      "sheet": true,
+      "highlight": true
+    },
+    {
+      "type": "film",
+      "id": "hy4_intro",
+      "title": "Introducing Hy4（正式介绍片）",
+      "short": "Hy4 正式介绍片",
+      "meta": "2026-11-04 · 腾讯混元",
+      "url": "https://x.com/TencentHunyuan/status/2117887087815139440",
+      "views": "4.0万",
+      "likes": "1031",
+      "dur": 70.19,
+      "cuts": [
+        6.5,
+        9.3,
+        11.9,
+        16.2,
+        24.1,
+        29.0,
+        35.53,
+        38.0,
+        38.2,
+        52.4,
+        64.87,
+        65.6,
+        66.17,
+        66.47,
+        67.0,
+        67.2
+      ],
+      "read": "70 秒，四段“To See / To Create / To Work / To Research”。石膏像拼图、角色设定→3D 角色走进场景、Blender 建模渲染、协作工作流 UI、胚胎重建可视化，最后海浪、烟花、花环收尾。平均镜头 4.1 秒，是五支里最慢的。",
+      "side": "产品真相：按帧表目测，中段约一半是真实操作画面，比预告诚实得多；但开头石膏像、结尾烟花又回到泛化意象。曝光只有预告的十分之一。",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "To See：石膏像与拼图"
+        },
+        {
+          "key": "b",
+          "caption": "To Create：概念稿 → 3D 角色进入场景"
+        },
+        {
+          "key": "c",
+          "caption": "Blender 真实操作：建模、打光、渲染"
+        },
+        {
+          "key": "d",
+          "caption": "To Work：工作流界面"
+        },
+        {
+          "key": "e",
+          "caption": "结尾：花环 + For Real Productivity"
+        }
+      ],
+      "sheet": true,
+      "highlight": true
+    },
+    {
+      "type": "quotes",
+      "id": "reception",
+      "kicker": "观众席",
+      "title": "口碑：原帖与数据",
+      "aside": "数字为 2026-11-04 下午（纽约时间）通过 X API 读取",
+      "rows": [
+        {
+          "url": "https://x.com/vikingmute/status/2117807791985533267",
+          "who": "@vikingmute（引用 Hy4 预告）",
+          "quote": "“现在模型发布都是模仿最早 Anthropic 的这种风格……什么DNA啊 什么图表啊 什么显微镜啊 什么大自然星空啊 什么手绘草图啊……”",
+          "stats": "1.6万浏览 · 154赞 · 25回复"
+        },
+        {
+          "url": "https://x.com/xKaka1456/status/2117878179616735281",
+          "who": "@xKaka1456",
+          "quote": "“说真的，Hy4 的宣传片拉完了…甚至不如隔壁的 Kimi 预告片。有种照猫画虎的感觉…”",
+          "stats": "953浏览 · 10赞 · 12回复"
+        },
+        {
+          "url": "https://x.com/blueemi99/status/2117999335392817449",
+          "who": "@blueemi99（引用 Hy4 预告）",
+          "quote": "“Anthropic is like the Apple of AI, and chinese labs are well… like chinese companies..”",
+          "stats": "4314浏览 · 198赞"
+        },
+        {
+          "url": "https://x.com/spnichol/status/2117997579288076532",
+          "who": "@spnichol",
+          "quote": "“They're literally ripping off the Anthropic release videos.”",
+          "stats": "116浏览 · 2赞"
+        },
+        {
+          "url": "https://x.com/SahilPanhotra/status/2117599206852763689",
+          "who": "@SahilPanhotra",
+          "quote": "“a teaser with visuals that look very similar to what Kimi used before launching K3.1 Pro.”",
+          "stats": "2058浏览 · 57赞 · 22回复"
+        },
+        {
+          "url": "https://x.com/kqyno7/status/2117615430722597251",
+          "who": "@kqyno7",
+          "quote": "“hy4要来了…emmm 但这宣传片的风格怎么和 kimi 这么像”",
+          "stats": "634浏览 · 7赞"
+        },
+        {
+          "url": "https://x.com/laopai1990/status/2117605182125256714",
+          "who": "@laopai1990",
+          "quote": "“制作质量是真好啊！！但是这个风格，让我想起了 Kimi K3.1 Pro 的宣传片”",
+          "stats": "1890浏览 · 22赞 · 11回复"
+        },
+        {
+          "url": "https://x.com/WangChengzhwy/status/2117828555329745407",
+          "who": "@WangChengzhwy",
+          "quote": "“Claude Fable 5（2026.6.10）、Kimi K3（2026.7.16）、腾讯混元 4（2026.11.3），风格惊人地相似……Anthropic 的审美也确实不错。”",
+          "stats": "49浏览"
+        },
+        {
+          "url": "https://x.com/dingyi/status/2077578611507580979",
+          "who": "@dingyi（Kimi K3 时期）",
+          "quote": "“好奇 Kimi 是找谁做的视频，每次都是浓浓的硅谷复古风格”——回复里同时有“Claude同款”“Anthropic模仿大赛”和“审美真的很高级”",
+          "stats": "据 zamantika 镜像，数据未取"
+        },
+        {
+          "url": "https://m.huxiu.com/brief/293023.html",
+          "who": "虎嗅 / 赛博大福（2026-08-01）",
+          "quote": "《被大赞好审美的Kimi K3宣传片！Taste正在成为AI产品的“智商脸”》",
+          "stats": "媒体文章"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "id": "verdict",
+      "kicker": "散场",
+      "title": "判断",
+      "cards": [
+        {
+          "title": "Claude 为什么成立",
+          "text": "一个母题（“5”）＋一套材质库（博物学档案）＋品牌色收尾。快切不是炫技，是在演示“同一个东西可以是任何东西”，正好对应通用模型。这在 2026 年 6 月是新的：把档案拼贴做成数字变形的节拍片，此前模型发布片几乎都是 UI 录屏或科幻 CG。"
+        },
+        {
+          "title": "Kimi 为什么被夸",
+          "text": "Meet Kimi K3 借了同样的纸感、衬线和手作质感，但 56 秒里大部分画面是模型真实产出的游戏和可视化，叙事是“草图→世界”的一次完整演示。审美是外壳，证据是内容。K3.1 Pro 预告才是纯意象快剪，那一支也有人说像，但它只是 24 秒预告，后面紧跟 93 秒正片。"
+        },
+        {
+          "title": "Hy4 为什么翻车",
+          "text": "它复制的是表层符号（显微镜、星空、手绘线描、背影），而且是三家里最“图库”的一版；主张是“Real Productivity”，画面却全是非生产力的抽象意象，形式与内容直接打架。第二天的正式介绍片放了 Blender、工作流界面和胚胎重建，其实更好，但只有约 4 万次浏览，预告已经定了调。"
+        }
+      ],
+      "learn": [
+        "先找一个只属于你的母题（数字、字形、材质），快切才有意义。",
+        "抽象意象的比例要低于真实产出，口号说“生产力”就必须给生产力的画面。",
+        "预告与正片要分工，但预告不能和品牌主张相反。"
+      ],
+      "cliche": "纸质档案拼贴＋衬线字＋暖底色、显微镜/星空/DNA 蒙太奇、背对镜头的“研究员”、片尾一句英文口号淡入。"
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "kicker": "字幕",
+      "title": "来源",
+      "links": [
+        {
+          "url": "https://x.com/AnthropicAI/status/2064394146916229443",
+          "text": "Claude Fable 5 原帖（X）"
+        },
+        {
+          "url": "https://x.com/Kimi_Moonshot/status/2077821890207547467",
+          "text": "Meet Kimi K3 原帖（X）"
+        },
+        {
+          "url": "https://x.com/Kimi_Moonshot/status/2113445757185606062",
+          "text": "Kimi K3.1 Pro 预告 原帖（X）"
+        },
+        {
+          "url": "https://x.com/TencentHunyuan/status/2117591591666016487",
+          "text": "混元 Hy4 预告 · 4 Real Productivity 原帖（X）"
+        },
+        {
+          "url": "https://x.com/TencentHunyuan/status/2117887087815139440",
+          "text": "Introducing Hy4（正式介绍片） 原帖（X）"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FDNkDBNR7AM",
+          "text": "Anthropic “Keep thinking with Claude”（YouTube，2025-09）"
+        },
+        {
+          "url": "https://www.campaignlive.com/article/ad-week-anthropic-keep-thinking-claude-mother/1933114",
+          "text": "Campaign：Keep thinking 制作信息（Mother / Daniel Wolfe）"
+        },
+        {
+          "url": "https://airebao.com/item/53170",
+          "text": "AI热报：各家模型宣传片都在模仿 Anthropic"
+        },
+        {
+          "url": "https://blog.ccino.org/p/tencent-hy4-preview-open-source-2026/",
+          "text": "Hy4 preview 背景（8 月开源）"
+        }
+      ],
+      "gap": "音乐只测了响度（EBU R128）和静音段，没有逐段人工听辨曲风；Claude 方面只找到 Fable 5 的 20 秒发布片，Anthropic 2025 年“Keep thinking”品牌片（Mother 伦敦制作，90 秒）是更早的风格源头，但本页未下载拆解；虎嗅提到的 7/16“36 秒、K3 自剪”预告与官方 Meet Kimi K3（56.7 秒）时长不符，未能定位那一支。"
+    }
+  ]
+}

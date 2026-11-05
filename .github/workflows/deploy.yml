@@ -1,0 +1,38 @@
+# On every push to main: check content, build dist/, deploy to Cloudflare.
+# A failed check stops here and the live site stays as it was.
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Check content
+        run: python engine/check.py
+      - name: Build
+        run: python engine/build.py
+      - name: Deploy to Cloudflare
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          wranglerVersion: '4'
+          command: deploy
+      - name: Confirm the live site serves this build
+        run: |
+          want=$(python -c "import json;print(json.load(open('dist/version.json'))['commit'])")
+          for i in 1 2 3 4 5 6; do
+            got=$(curl -fsS "https://design-lab.haoli-agi.com/version.json?t=$(date +%s)" | python -c "import json,sys;print(json.load(sys.stdin)['commit'])" || true)
+            [ "$got" = "$want" ] && echo "live: $got" && exit 0
+            sleep 10
+          done
+          echo "live site still shows '$got', expected '$want'"; exit 1

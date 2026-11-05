@@ -1,0 +1,85 @@
+# Design Lab · 更新手册
+
+网站：https://design-lab.haoli-agi.com （Nigel Design Lab）
+仓库：https://github.com/Cherrie-on-the-top/design-lab （私有，`main` 分支就是线上）
+
+本仓库只放内容和生成网站的脚本。推送到 `main` 后，GitHub Actions 自动做三件事：校验、生成网页、部署到 Cloudflare。约 2 分钟后网站更新。你不需要 Cloudflare 账号或密钥。
+
+## 你每天要做的事（灵感日报）
+
+前提：本机有 `git`、`python3`（3.11 以上）、`ffmpeg`。第一次先 `git clone`，之后每次开始前先 `git pull`。
+
+1. 新建当天的一期：`python3 engine/new.py 2026-11-05`。不写日期就默认取纽约时间的今天。
+2. 打开 `content/daily/2026-11-05/issue.json`，把示例换成今天的条目（字段见下一节）。
+3. 每条准备素材。先把原帖视频或图片下载到任意位置，再运行：
+   `python3 engine/clip.py 下载的文件 --day 2026-11-05 --id A1 --start 3 --dur 5`
+   这一步会在同一文件夹里生成 `A1.mp4` 和 `A1.jpg`。原帖只有图片时，给图片路径即可，只生成 `A1.jpg`，页面显示静态图。
+4. 发布：`python3 engine/ship.py "日报 2026-11-05"`。这一步会先校验，有错误就停下并告诉你改哪里；通过后只提交 `content/`，然后推送。
+5. 确认：约 2 分钟后打开 https://design-lab.haoli-agi.com/version.json，看到 `latest_daily` 是今天就完成了。没变就看仓库 Actions 页的报错（`gh run list -R Cherrie-on-the-top/design-lab -L 3`）。
+
+首页、日期条、往期切换、上一期 / 下一期都会自动更新，不用改任何页面。
+
+## issue.json 字段
+
+```json
+{
+  "line": [{"id": "A1", "text": "交互先等用户点头"}, {"id": "B2", "text": "设计系统住进产品"}],
+  "reel": ["B2", "F2", "A2"],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "触屏点一下才进入交互",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2117955432438469085",
+      "look": "看下方点阵：手指一点，「Aa」立刻融化成迷宫纹样。",
+      "judge": {"learn": "可学……", "new": "新在哪……", "cliche": "套路……"},
+      "note": "可选：素材说明"
+    }
+  ]
+}
+```
+
+| 字段 | 必填 | 写什么 |
+|---|---|---|
+| `line` | 是 | 2–4 个短句，合起来是首页大标题“今天的一句话”。每个短句指向一条，点了跳过去。只写内容，不写“今天 N 条”这类计数。 |
+| `reel` | 否 | 首页放映的 3 条（必须有 mp4）。不写时自动取：先必看，再其他有视频的。 |
+| `id` | 是 | 分类字母 + 序号：`A1`、`B3`。字母必须在 `content/site.json` 的 `categories` 里。 |
+| `must` | 否 | 必看写 `true`，其余可省略。 |
+| `title` | 是 | 一句话标题，说清是什么。 |
+| `handle` | 是 | 原作者 X 用户名，不带 @。 |
+| `url` | 是 | 原帖链接，`https://` 开头。 |
+| `look` | 是 | 看哪里：读者该盯住画面里的哪个动作。 |
+| `judge` | 是 | Nigel 判断三栏：`learn` 可学、`new` 新、`cliche` 套路。不新就直说不新。 |
+| `note` | 否 | 素材说明，例如原帖无视频、片段来自引用帖。 |
+
+条目在页面上自动按分类排序，`issue.json` 里的顺序无所谓。素材文件名必须是“条目 id + .jpg / .mp4”，放在当天文件夹里。
+
+新分类：在 `content/site.json` 的 `categories` 里加一行 `"C": {"short": "短名", "long": "全名"}`。分类顺序就是页面上分组的顺序。
+
+## 素材规则
+- 每条都要有 `<id>.jpg`；有动态就再加 `<id>.mp4`。截取原片最关键的 4–6 秒，不放声音。
+- 单个文件不超过 20 MB（校验会拦）；超过 8 MB 会提醒，因为首页会变慢。
+- 自己剪好的 mp4 也可以直接放进去。封面 jpg 用视频第一帧，否则开始播放时画面会跳一下。
+
+## 专题小记（不定期）
+- 一个专题是一个文件夹：`content/topics/<英文短名>/topic.json` + `media/`。可参考 `content/topics/launch-video-teardown/`。
+- `topic.json` 顶层字段：`date`、`short`（目录里的短标题）、`kick`（类型，如“发布片”）、`title`、`headline`（可选，`*强调*`、`|` 换行）、`dek`（导语）、`cover`（`media/` 里的片段名，不带扩展名）、`blocks`。
+- `blocks` 按顺序排版。可用类型：
+  - `prose`：正文段落 `paras`。
+  - `film`：一支片子的拆解，字段为 `id`、`title`、`short`、`meta`、`url`、`read`、`side`、`clips`，以及可选的 `dur` + `cuts`（切换时刻秒数）、`views`、`likes`、`sheet`。片段文件名是 `<id>_<key>.mp4/.jpg`。
+  - `cuts`：所有带 `cuts` 的片子画成剪辑时间线。
+  - `quotes`：口碑表 `rows`，每行有 `url`、`who`、`quote`、`stats`。
+  - `verdict`：判断卡 `cards`，以及 `learn`、`cliche`。
+  - `sources`：来源 `links` 和 `gap`。
+- 专题片段：`python3 engine/clip.py 文件 --topic <短名> --name <id>_a --start 12 --dur 6`。
+- 发布同样用 `engine/ship.py`。最新的专题自动出现在首页和顶栏的“专题小记”里。
+
+## 本地预览（可选）
+`python3 engine/build.py` 生成 `dist/`，直接打开 `dist/index.html` 即可看（file:// 可用）。`dist/` 不提交。
+
+## 边界
+- 日常只改 `content/`。`engine/`（模板、样式、脚本）可以改，但改完先跑 `python3 engine/check.py` 和 `python3 engine/build.py`，并在提交说明里写清改了什么；`ship.py` 只提交 `content/`，改 `engine/` 要自己 `git add` 和 `git commit`。
+- 不改 `.github/` 和 `wrangler.jsonc`（部署配置），要改先问豪力。
+- 不删历史日报。要撤下某条，从 `issue.json` 删掉那一条和它的素材。
+- 素材只做评论研究引用，`url` 必须指向原帖，作者署名不能省。

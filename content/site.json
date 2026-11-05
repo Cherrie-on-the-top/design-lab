@@ -1,0 +1,18 @@
+{
+  "name": "Nigel Design Lab",
+  "url": "https://design-lab.haoli-agi.com",
+  "categories": {
+    "A": {
+      "short": "前端动效",
+      "long": "前端 UI 与动效"
+    },
+    "B": {
+      "short": "AI 工作流",
+      "long": "AI 设计工作流"
+    },
+    "F": {
+      "short": "插画3D",
+      "long": "插画与 3D"
+    }
+  }
+}
