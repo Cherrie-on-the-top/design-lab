@@ -25,6 +25,9 @@ def main():
     args = [a for a in sys.argv[1:] if a != '--all']
     everything = '--all' in sys.argv[1:]
     msg = args[0] if args else '更新内容'
+    branch = git('rev-parse', '--abbrev-ref', 'HEAD')
+    if branch != 'main':
+        sys.exit(f'当前在分支 {branch}，ship.py 只在 main 上发布（推 main 就是上线）。试验分支请用 git push origin {branch}。')
     py = sys.executable
     if subprocess.run([py, 'engine/check.py'], cwd=ROOT).returncode:
         sys.exit(1)
