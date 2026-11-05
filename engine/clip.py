@@ -2,6 +2,8 @@
 
   Daily item (writes content/daily/<date>/<id>.mp4 + .jpg):
     python3 engine/clip.py SOURCE --day 2026-11-05 --id A1 [--start 3.5] [--dur 5]
+  Pick a start time first (writes <source>_sheet.jpg, one tile per second, tile N = second N from 0):
+    python3 engine/clip.py SOURCE --sheet
   Topic clip (writes content/topics/<slug>/media/<name>.mp4 + .jpg):
     python3 engine/clip.py SOURCE --topic my-topic --name kimi_k3_a [--start 12] [--dur 6]
 
@@ -36,9 +38,18 @@ def main():
     ap.add_argument('--name')
     ap.add_argument('--start', type=float, default=0.0, help='起点秒数，默认 0')
     ap.add_argument('--dur', type=float, default=5.0, help='时长秒数，默认 5（建议 4–6）')
+    ap.add_argument('--sheet', action='store_true', help='只出逐秒缩略图，帮你挑 --start')
     a = ap.parse_args()
     if not shutil.which('ffmpeg'):
         sys.exit('找不到 ffmpeg。先安装它，或把已经剪好的 mp4 和 jpg 直接放进去。')
+    src = Path(a.source)
+    if a.sheet:
+        if not src.exists():
+            sys.exit(f'找不到素材文件：{src}')
+        sheet = src.with_name(src.stem + '_sheet.jpg')
+        run(['ffmpeg', '-y', '-v', 'error', '-i', str(src), '-vf', 'fps=1,scale=320:-2,tile=6x10', '-frames:v', '1', '-q:v', '4', str(sheet)])
+        print(f'已写入 {sheet}：每格 1 秒，从左到右、从上到下，第 N 格（从 0 数）是第 N 秒；只显示前 60 秒')
+        return
     if a.day and a.id:
         out = ROOT / 'content' / 'daily' / a.day / a.id
     elif a.topic and a.name:

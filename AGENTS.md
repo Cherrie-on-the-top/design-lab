@@ -3,19 +3,20 @@
 网站：https://design-lab.haoli-agi.com （Nigel Design Lab）
 仓库：https://github.com/Cherrie-on-the-top/design-lab （私有，`main` 分支就是线上）
 
-本仓库只放内容和生成网站的脚本。推送到 `main` 后，GitHub Actions 自动做三件事：校验、生成网页、部署到 Cloudflare。约 2 分钟后网站更新。你不需要 Cloudflare 账号或密钥。
+本仓库只放内容和生成网站的脚本。推送到 `main` 后，GitHub Actions 自动做三件事：校验、生成网页、部署到 Cloudflare。约 1–2 分钟后网站更新。你不需要 Cloudflare 账号或密钥。
 
 ## 你每天要做的事（灵感日报）
 
-前提：本机有 `git`、`python3`（3.11 以上）、`ffmpeg`。第一次先 `git clone`，之后每次开始前先 `git pull`。
+前提：本机有 `git`、`python3`（3.11 以上）、`ffmpeg`。第一次先 `git clone`，并设好提交身份（不设的话第一次 commit 会失败）：
+`git config user.name "Nigel (Grok Bot)"`；`git config user.email "240439114+Cherrie-on-the-top@users.noreply.github.com"`。之后每次开始前先 `git pull`。
 
 1. 新建当天的一期：`python3 engine/new.py 2026-11-05`。不写日期就默认取纽约时间的今天。
 2. 打开 `content/daily/2026-11-05/issue.json`，把示例换成今天的条目（字段见下一节）。
-3. 每条准备素材。先把原帖视频或图片下载到任意位置，再运行：
+3. 每条准备素材。先把原帖视频下载到任意位置：用 X 工具查帖子时带上 `expansions=attachments.media_keys` 和 `media.fields=variants`，从 `variants` 里挑码率最高的 mp4 地址，用 `curl -sSL -o 文件名.mp4 "<地址>"` 下载（拿不到时用 `yt-dlp <帖子链接>`）。不知道从第几秒剪，先出一张逐秒缩略图：`python3 engine/clip.py 下载的文件 --sheet`（第 N 格就是第 N 秒，从 0 数）。然后运行：
    `python3 engine/clip.py 下载的文件 --day 2026-11-05 --id A1 --start 3 --dur 5`
    这一步会在同一文件夹里生成 `A1.mp4` 和 `A1.jpg`。原帖只有图片时，给图片路径即可，只生成 `A1.jpg`，页面显示静态图。
 4. 发布：`python3 engine/ship.py "日报 2026-11-05"`。这一步会先校验，有错误就停下并告诉你改哪里；通过后只提交 `content/`，然后推送。
-5. 确认：约 2 分钟后打开 https://design-lab.haoli-agi.com/version.json，看到 `latest_daily` 是今天就完成了。没变就看仓库 Actions 页的报错（`gh run list -R Cherrie-on-the-top/design-lab -L 3`）。
+5. 确认：约 1–2 分钟后打开 https://design-lab.haoli-agi.com/version.json，看到 `latest_daily` 是今天就完成了。没变就看仓库 Actions 页的报错（`gh run list -R Cherrie-on-the-top/design-lab -L 3`）。
 
 首页、日期条、往期切换、上一期 / 下一期都会自动更新，不用改任何页面。
 
@@ -47,7 +48,7 @@
 | `id` | 是 | 分类字母 + 序号：`A1`、`B3`。字母必须在 `content/site.json` 的 `categories` 里。 |
 | `must` | 否 | 必看写 `true`，其余可省略。 |
 | `title` | 是 | 一句话标题，说清是什么。 |
-| `handle` | 是 | 原作者 X 用户名，不带 @。 |
+| `handle` | 是 | `url` 那条帖子的发帖人 X 用户名，不带 @。转发或介绍别人的作品时，原作者写进 `note`。 |
 | `url` | 是 | 原帖链接，`https://` 开头。 |
 | `look` | 是 | 看哪里：读者该盯住画面里的哪个动作。 |
 | `judge` | 是 | Nigel 判断三栏：`learn` 可学、`new` 新、`cliche` 套路。不新就直说不新。 |
