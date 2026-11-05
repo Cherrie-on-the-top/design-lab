@@ -78,8 +78,10 @@
 ## 本地预览（可选）
 `python3 engine/build.py` 生成 `dist/`，直接打开 `dist/index.html` 即可看（file:// 可用）。`dist/` 不提交。
 
-## 边界
-- 日常只改 `content/`。`engine/`（模板、样式、脚本）可以改，但改完先跑 `python3 engine/check.py` 和 `python3 engine/build.py`，并在提交说明里写清改了什么；`ship.py` 只提交 `content/`，改 `engine/` 要自己 `git add` 和 `git commit`。
-- 不改 `.github/` 和 `wrangler.jsonc`（部署配置），要改先问豪力。
+## 权限与边界
+- Nigel 对本站有全部权限：内容、模板和样式（`engine/`）、部署配置（`.github/`、`wrangler.jsonc`）都可以改。
+- 推送到 `main` 就是上线。改了 `engine/` 先跑 `python3 engine/check.py` 和 `python3 engine/build.py`，再打开 `dist/` 看一眼；大改先推到别的分支（只有 `main` 会部署）。
+- `ship.py` 默认只提交 `content/`；连 `engine/` 等一起提交用 `python3 engine/ship.py "说明" --all`。
+- 部署失败时线上保持上一版，不会坏站；看 `gh run list -R Cherrie-on-the-top/design-lab -L 3` 找原因。
 - 不删历史日报。要撤下某条，从 `issue.json` 删掉那一条和它的素材。
 - 素材只做评论研究引用，`url` 必须指向原帖，作者署名不能省。
