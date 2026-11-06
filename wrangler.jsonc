@@ -28,7 +28,7 @@
     // Same Zero Trust team as Atlas. ACCESS_AUD = the AUD tag of the Access application that covers
     // design-lab.haoli-agi.com/admin. Empty, or OWNER_EMAIL secret unset: /admin answers 503 (fails closed).
     "ACCESS_ISSUER": "https://orange-smoke-772b.cloudflareaccess.com",
-    "ACCESS_AUD": "",
+    "ACCESS_AUD": "94c08015bffa183aee04403fd91ab964ebfb89b5e17b4b46fff9e80acab79f19",
     "DAILY_BEACON_CAP": "10000",
     "DAILY_BYTE_CAP": "30000000",
     "RETENTION_DAYS": "730"
