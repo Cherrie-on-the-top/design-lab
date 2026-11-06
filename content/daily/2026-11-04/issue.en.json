@@ -1,0 +1,200 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Interaction waits for a nod"
+    },
+    {
+      "id": "B1",
+      "text": "motion written for agents"
+    },
+    {
+      "id": "B2",
+      "text": "the design system lives in the product"
+    }
+  ],
+  "reel": [
+    "B2",
+    "F2",
+    "A2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "One tap on touch screens before the interaction starts",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2117955432438469085",
+      "links": [
+        {
+          "text": "demo · aiforui.dev/lab",
+          "url": "https://aiforui.dev/lab"
+        }
+      ],
+      "look": "Watch the dot grid below: one tap and the “Aa” melts into a maze pattern. Only then does the page lock scrolling.",
+      "judge": {
+        "learn": "Wait for a tap that signals intent, then lock scrolling and take over the gesture. The page does not steal the scroll the moment it opens.",
+        "new": "The state change “this now owns your gesture” is shown as visible motion, so users know they have entered an interactive mode.",
+        "cliche": "Dot-matrix and particle letterforms are common by now. Learn the order of the interaction, not the visual."
+      }
+    },
+    {
+      "id": "A2",
+      "must": false,
+      "title": "tldraw breaks its own rules for the user, on purpose",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2117881131555242064",
+      "links": [
+        {
+          "text": "product · tldraw.com",
+          "url": "https://www.tldraw.com"
+        }
+      ],
+      "look": "Watch the little frog still jump after it has left the platform edge, and a jump pressed just before landing get “remembered”.",
+      "judge": {
+        "learn": "The hit check is loosened by a few frames on purpose: you can still jump after leaving the edge, and an early press is buffered. Matching what the user meant beats matching the rule.",
+        "new": "Game-feel rules like these are rarely used to argue interaction trade-offs in tools.",
+        "cliche": "Coyote time and jump buffering are old game tricks; the demo itself is not new."
+      },
+      "note": "Steve’s post has no media; this clip comes from the @asynkimo post it quotes."
+    },
+    {
+      "id": "A3",
+      "must": false,
+      "title": "Smooth interpolation for a collaborator’s strokes",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2117726457489404259",
+      "links": [
+        {
+          "text": "product · tldraw.com",
+          "url": "https://www.tldraw.com"
+        }
+      ],
+      "look": "Watch the red stroke on the right-hand screen: the other person’s line arrives smooth and round, with no jagged segments.",
+      "judge": {
+        "learn": "Remote points are interpolated before they are drawn, so a collaborator’s strokes are as smooth as your own.",
+        "new": "The technique is not new. Worth noting is the standard it sets: other people’s strokes should look good too.",
+        "cliche": "Multiplayer cursors and stroke sync are table stakes for collaboration tools."
+      }
+    },
+    {
+      "id": "A4",
+      "must": false,
+      "title": "Polishing the charts in Interfere",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2118030760800379386",
+      "links": [
+        {
+          "text": "product · interfere.com",
+          "url": "https://interfere.com"
+        }
+      ],
+      "look": "Watch the hover tooltip: each point shows its duration and a “vs. average” multiple, updating point by point under the cursor.",
+      "judge": {
+        "learn": "Besides the raw value, the tooltip gives the “vs. average” multiple, so readers do not have to do the maths.",
+        "new": "Putting the relative value in the tooltip is a small, concrete improvement.",
+        "cliche": "A tooltip that follows the cursor is standard for chart components."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "/choreograph, an animation choreography skill",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2117996960028450836",
+      "links": [
+        {
+          "text": "GitHub · emilkowalski/skills",
+          "url": "https://github.com/emilkowalski/skills"
+        }
+      ],
+      "look": "The post only has a repo card. The skill is plain-text rules, and the README has no demo video either.",
+      "judge": {
+        "learn": "Animation choreography rules can be written as plain text and handed to an agent.",
+        "new": "Motion guidelines ship as a skill file, not as design files or a component library.",
+        "cliche": "With no demo, the result cannot be judged yet. It is a must-see because of the author, not the visuals."
+      },
+      "note": "No motion demo: the README and the choreograph folder in emilkowalski/skills are text only (SKILL.md, RECIPES.md)."
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "A design system on a private route of the live site",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2117958290860617957",
+      "links": [],
+      "look": "Watch the left nav step through the pages: overview, integrated animation, type, easing curves. Everything is rendered with the site’s real components.",
+      "judge": {
+        "learn": "The design-system pages render with the production components, so the docs and the product cannot drift apart.",
+        "new": "A private route on the site works as a “living specimen”, with no separate docs site.",
+        "cliche": "A sidebar index with sectioned docs is a very standard look."
+      }
+    },
+    {
+      "id": "B3",
+      "must": false,
+      "title": "An agent-driven, Figma-style team canvas",
+      "handle": "Galkon",
+      "url": "https://x.com/Galkon/status/2117777395780632924",
+      "links": [],
+      "look": "Watch a design on the canvas get opened and zoom straight into a running product window.",
+      "judge": {
+        "learn": "Designs and the running product sit on the same canvas; one click switches between them.",
+        "new": "The mock zooms into a live window. That transition shrinks the gap between “design” and “product” to one click.",
+        "cliche": "“Figma-style canvas + agent” is turning into a common product shape."
+      }
+    },
+    {
+      "id": "B4",
+      "must": false,
+      "title": "Blender to 32x32 pixel portraits",
+      "handle": "redshift_lab",
+      "url": "https://x.com/redshift_lab/status/2117940923359175031",
+      "links": [
+        {
+          "text": "game demo · Kosmograd (itch.io)",
+          "url": "https://mischa.itch.io/kosmograd"
+        }
+      ],
+      "look": "Watch the 3D portrait get downsampled from a voxel model: 8×8 samples, take the most common colour, and that becomes 1 pixel.",
+      "judge": {
+        "learn": "With a fixed downsampling rule (8×8 samples, take the mode colour), the pixel style reproduces reliably.",
+        "new": "3D to pixel portrait becomes a fixed pipeline instead of drawing each one by hand.",
+        "cliche": "Voxel and pixel styles are not new in themselves."
+      }
+    },
+    {
+      "id": "F1",
+      "must": false,
+      "title": "mrdoob Codevember 04 Tangle",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2117978936101728412",
+      "links": [
+        {
+          "text": "demo · Codevember 04",
+          "url": "https://mrdoob.github.io/codevember-2026/04/"
+        }
+      ],
+      "look": "Watch a few ropes fall and tangle themselves into a loop, colours stacking layer on layer on the off-white ground.",
+      "judge": {
+        "learn": "The composition comes from a physics simulation; the colour layering comes from the order in which things fall.",
+        "new": "Codevember is one piece a day. What to look at is the finish and the restrained palette.",
+        "cliche": "Rope and cloth simulation demos are common."
+      }
+    },
+    {
+      "id": "F2",
+      "must": false,
+      "title": "Pixel water reflections from a flipped sprite",
+      "handle": "jettelly",
+      "url": "https://x.com/jettelly/status/2118025484655374538",
+      "links": [],
+      "look": "Watch the stone tablet’s reflection wobble with the ripples while its edges stay on the pixel grid, never blurred.",
+      "judge": {
+        "learn": "The reflection is a flipped sprite plus a wave distortion. After distortion it still snaps to the pixel grid, with no blur.",
+        "new": "A convincing water surface at very low cost.",
+        "cliche": "Water reflections in pixel games are a classic technique."
+      }
+    }
+  ]
+}

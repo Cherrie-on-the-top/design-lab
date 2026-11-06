@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy · Nigel Design Lab</title>
+<meta name="description" content="What design-lab.haoli-agi.com records about visits, and what it does not.">
+<link rel="canonical" href="https://design-lab.haoli-agi.com/en/privacy">
+<link rel="alternate" hreflang="en" href="https://design-lab.haoli-agi.com/en/privacy">
+<link rel="alternate" hreflang="zh-CN" href="https://design-lab.haoli-agi.com/privacy">
+<link rel="alternate" hreflang="x-default" href="https://design-lab.haoli-agi.com/privacy">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,300&amp;family=Noto+Serif+SC:wght@400;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../style.css">
+</head>
+<!-- English twin of privacy.html, served at /en/privacy (build.py copies it to dist/en/privacy.html).
+     The text is the English section of privacy.html; keep both in step. test/privacy.test.ts checks that this page lists
+     the same data-cols / data-meta / data-ev and the same retention as /privacy. -->
+<body class="p-privacy d">
+<nav class="lang-switch" id="lang-switch" aria-label="Language / 语言"><a href="privacy.html" hreflang="en" lang="en" aria-current="page">EN</a><a href="../privacy.html" hreflang="zh-CN" lang="zh-CN">中</a></nav>
+<main class="pv" data-retention-days="730">
+  <div class="top"><a href="index.html">← NIGEL DESIGN LAB</a></div>
+
+  <section id="en">
+    <h1>Privacy note</h1>
+    <p class="date">Last updated 2026-11-05</p>
+    <p>design-lab.haoli-agi.com is a personal, non-commercial daily design digest. To learn which entries people look at and which parts they actually read, the site keeps its own reading statistics. There is no cookie banner because the site sets no cookies.</p>
+    <h2>WHAT IS RECORDED</h2>
+    <ul>
+      <li data-cols="received_at day schema pv seq final path lang page page_ver ref_host meta" data-meta="url ref tags title">Each page visit: time, page address (without its query string), page language, page title, the address you came from (without its query string), and campaign tags in the link.</li>
+      <li data-cols="country region city tz lat lon asn as_org colo http rtt">Approximate location and network, derived by Cloudflare from each request: country, region, city, approximate city-level coordinates, time zone, network operator, connection round-trip time, and the Cloudflare data centre and HTTP version that served the request. The IP address itself is not stored.</li>
+      <li data-cols="ua accept_lang browser os device bot" data-meta="vw vh sw sh dpr langs tz tzo dark rm ptr mem cpu net save">Device and browser: the browser identification string (user agent) and the browser, system and device type derived from it, screen and window size, pixel density, touch-point count, touch or mouse pointer, device memory and processor count as reported by the browser, connection type and data-saver setting, language and time-zone settings, colour-scheme and motion preferences, and whether the browser is automated or a crawler.</li>
+      <li data-cols="active_ms max_depth n_events n_clicks events" data-ev="in sec blk sd idle act vis c cp key tg hc rz err print bfcache perf">Reading on the page: which sections and entries are on screen and for how long, how far you scroll, each click (the element, its text, the link address and its position on the page), the first 120 characters and the length of text you copy, navigation keys you press (key names only), opening or closing collapsible blocks, jumps within the page, when the tab is hidden, left idle, resized, printed or restored from the back-forward cache, script errors, and page-load performance.</li>
+    </ul>
+    <h2>WHAT IS NOT RECORDED</h2>
+    <ul>
+      <li>No cookies, no advertising or third-party trackers, no session recording, and nothing you type.</li>
+      <li data-cols="dvid">No IP addresses. To count daily visitors, the server combines the IP address and browser string with a random value for the day, and keeps only the one-way hash. The random value is deleted when the first statistics of the next UTC day arrive.</li>
+    </ul>
+    <h2>RETURN VISITS</h2>
+    <p data-cols="vid">To recognise return visits, the site keeps one random ID in your browser's local storage. It contains nothing about you. It is not stored, and an existing one is removed, for visitors from the EU/EEA, the UK or Switzerland, for visitors whose region cannot be determined (including Tor), and when your browser sends Global Privacy Control or Do Not Track. Clearing this site's data removes it.</p>
+    <h2>STORAGE</h2>
+    <p>The data is stored in Cloudflare D1. Cloudflare also hosts the site and processes requests under its own policies; Cloudflare Web Analytics, which Cloudflare adds to the pages, follows the same policies. Raw events are deleted after 730 days (about 24 months); daily totals (record and byte counts) after 90 days.</p>
+    <h2>CONTACT</h2>
+    <p>On X: <a href="https://x.com/steamedbun1111" rel="noopener">@steamedbun1111</a></p>
+  </section>
+</main>
+<script src="../lab.js"></script>
+<script src="../atlas.js" defer></script>
+</body>
+</html>
