@@ -30,8 +30,11 @@ describe('privacy page', () => {
     const zh = /<section id="zh">([\s\S]*?)<\/section>/.exec(page)?.[1] ?? '';
     const en = /<section id="en" lang="en">([\s\S]*?)<\/section>/.exec(page)?.[1] ?? '';
     const h2 = (s: string) => [...s.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]);
-    expect(h2(zh)).toEqual(['记录的内容', '不记录的内容', '回访识别', '存储']);
-    expect(h2(en)).toEqual(['WHAT IS RECORDED', 'WHAT IS NOT RECORDED', 'RETURN VISITS', 'STORAGE']);
+    expect(h2(zh)).toEqual(['记录的内容', '不记录的内容', '回访识别', '存储', '联系']);
+    expect(h2(en)).toEqual(['WHAT IS RECORDED', 'WHAT IS NOT RECORDED', 'RETURN VISITS', 'STORAGE', 'CONTACT']);
+    for (const s of [zh, en]) expect(s).toContain('href="https://x.com/steamedbun1111"');
+    // No promise without code behind it (decided 2026-11-05): the page does not claim the data is never sold or shared.
+    expect(page).not.toMatch(/不出售|不分享|not sold|not shared/);
   });
 
   it('names every stored beacons column', async () => {
