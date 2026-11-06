@@ -1,4 +1,5 @@
 import type { Env } from './env';
+import { prune } from './retention';
 import { dailySalt, parseUa, persistAllowed, utcDay, visitorHash } from './visitor';
 
 const MAX_BYTES = 32_768;
@@ -60,9 +61,23 @@ export function cleanMeta(meta: Record<string, unknown> | undefined): Record<str
 }
 
 let cappedDay = '';
+let prunedDay = '';
 
 export function resetCapCache(): void {
   cappedDay = '';
+  prunedDay = '';
+}
+
+/** Retention clean-up rides on ingest (no cron: the account's free cron slots are used up).
+ *  Runs on the first beacon each isolate sees per UTC day, so yesterday's salt goes with the next day's first visit,
+ *  and on PRUNE_RATE of the others as a backstop. */
+export const PRUNE_RATE = 0.01;
+export function shouldPrune(day: string, roll: number): boolean {
+  if (prunedDay !== day) {
+    prunedDay = day;
+    return true;
+  }
+  return roll < PRUNE_RATE;
 }
 
 function refHost(meta: Record<string, unknown> | undefined): string | null {
@@ -71,7 +86,8 @@ function refHost(meta: Record<string, unknown> | undefined): string | null {
   try { return new URL(ref).hostname || null; } catch { return null; }
 }
 
-export async function handleIngest(request: Request, env: Env, ctx: ExecutionContext, cf: Cf | undefined, now = Date.now()): Promise<Response> {
+export async function handleIngest(request: Request, env: Env, ctx: ExecutionContext, cf: Cf | undefined, now = Date.now(),
+  roll = Math.random()): Promise<Response> {
   if (request.method !== 'POST') return new Response(null, { status: 405, headers: { Allow: 'POST' } });
   const origin = request.headers.get('Origin');
   if (origin !== null && origin !== new URL(request.url).origin) return new Response(null, { status: 403 });
@@ -84,6 +100,9 @@ export async function handleIngest(request: Request, env: Env, ctx: ExecutionCon
   if (!beacon) return new Response(null, { status: 400 });
   const persist = persistAllowed(cf?.country, request.headers);
   ctx.waitUntil(store(env, request, cf, beacon, persist, now, body.length).catch((err) => console.error('ingest store failed', String(err))));
+  if (shouldPrune(utcDay(now), roll)) {
+    ctx.waitUntil(prune(env, now).catch((err) => console.error('retention prune failed', String(err))));
+  }
   return Response.json({ p: persist ? 1 : 0 }, { headers: { 'Cache-Control': 'no-store' } });
 }
 

@@ -3,7 +3,7 @@ import { utcDay } from './visitor';
 
 const DAY = 86_400_000;
 
-/** Daily cron: raw events past RETENTION_DAYS, salts from earlier days, counters older than 90 days. */
+/** Called from ingest (see shouldPrune): raw events past RETENTION_DAYS, salts from earlier days, counters older than 90 days. */
 export async function prune(env: Env, now = Date.now()): Promise<void> {
   const keepDays = Number(env.RETENTION_DAYS || '730');
   await env.DB.batch([

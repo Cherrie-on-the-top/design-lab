@@ -22,8 +22,8 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "design-lab", "database_id": "80fd837d-6908-46d3-a424-a61dd169b453", "migrations_dir": "migrations" }
   ],
-  // Daily prune: raw beacons past RETENTION_DAYS, yesterday's visitor salts, old counters.
-  "triggers": { "crons": ["23 9 * * *"] },
+  // No cron trigger: the account is at the Workers Free limit of 5 (deploy failed with code 10072).
+  // Retention clean-up runs from POST /api/e instead; see shouldPrune in src/worker/ingest.ts.
   "vars": {
     // Same Zero Trust team as Atlas. ACCESS_AUD = the AUD tag of the Access application that covers
     // design-lab.haoli-agi.com/admin. Empty, or OWNER_EMAIL secret unset: /admin answers 503 (fails closed).

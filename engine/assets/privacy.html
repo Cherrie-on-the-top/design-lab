@@ -35,7 +35,7 @@
     <h2>不记录的内容</h2>
     <ul>
       <li>不用 cookie，不用广告或第三方追踪，不录屏，不记录你输入的任何内容。</li>
-      <li data-cols="dvid">不保存 IP 地址。统计每日访客时，服务器把 IP 地址和浏览器标识与当天的一个随机值合并，只保留单向哈希结果；这个随机值次日删除。</li>
+      <li data-cols="dvid">不保存 IP 地址。统计每日访客时，服务器把 IP 地址和浏览器标识与当天的一个随机值合并，只保留单向哈希结果；这个随机值在次日（UTC）收到第一条统计时删除。</li>
     </ul>
     <h2>回访识别</h2>
     <p data-cols="vid">为了识别回访，本站在浏览器本地存储里保存一个随机 ID，其中不含任何个人信息。来自欧盟/欧洲经济区、英国、瑞士的访客，无法判断地区的访客（包括 Tor），以及浏览器发送“全球隐私控制（GPC）”或“请勿追踪（DNT）”信号的访客，不保存这个 ID，已有的会被删除。清除本站的网站数据即可删除它。</p>
@@ -59,7 +59,7 @@
     <h2>WHAT IS NOT RECORDED</h2>
     <ul>
       <li>No cookies, no advertising or third-party trackers, no session recording, and nothing you type.</li>
-      <li>No IP addresses. To count daily visitors, the server combines the IP address and browser string with a random value for the day, and keeps only the one-way hash. The random value is deleted the next day.</li>
+      <li>No IP addresses. To count daily visitors, the server combines the IP address and browser string with a random value for the day, and keeps only the one-way hash. The random value is deleted when the first statistics of the next UTC day arrive.</li>
     </ul>
     <h2>RETURN VISITS</h2>
     <p>To recognise return visits, the site keeps one random ID in your browser's local storage. It contains nothing about you. It is not stored, and an existing one is removed, for visitors from the EU/EEA, the UK or Switzerland, for visitors whose region cannot be determined (including Tor), and when your browser sends Global Privacy Control or Do Not Track. Clearing this site's data removes it.</p>

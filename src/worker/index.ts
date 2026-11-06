@@ -2,7 +2,6 @@ import { checkAccess } from './access';
 import { exportRows, renderDashboard } from './admin';
 import type { Env } from './env';
 import { handleIngest, type Cf } from './ingest';
-import { prune } from './retention';
 
 // Only /api/e and /admin* reach this code (wrangler.jsonc run_worker_first); everything else is static dist/.
 const isAdmin = (p: string) => p === '/admin' || p.startsWith('/admin/');
@@ -24,8 +23,5 @@ export default {
       return empty(404);
     }
     return env.ASSETS.fetch(request);
-  },
-  async scheduled(_controller, env, ctx): Promise<void> {
-    ctx.waitUntil(prune(env));
   },
 } satisfies ExportedHandler<Env>;
