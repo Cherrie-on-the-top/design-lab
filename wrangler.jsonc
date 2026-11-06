@@ -1,15 +1,36 @@
-// Cloudflare Worker that only serves the static files in dist/ (no server code).
-// GitHub Actions runs `wrangler deploy` after engine/build.py; see .github/workflows/deploy.yml.
+// Cloudflare Worker: static files in dist/, plus reading statistics (ported from Atlas).
+// The Worker code (src/worker/) only runs for /api/e (beacons -> D1) and /admin* (dashboard behind Cloudflare Access);
+// every other request is served straight from dist/.
+// GitHub Actions applies D1 migrations, then runs `wrangler deploy` after engine/build.py; see .github/workflows/deploy.yml.
 {
+  "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "design-lab",
+  "main": "src/worker/index.ts",
   "compatibility_date": "2026-05-22",
   "account_id": "6eea0c0db7f7abff29599f723cf4c6c0",
   "workers_dev": false,
   "preview_urls": false,
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
   "routes": [{ "pattern": "design-lab.haoli-agi.com", "custom_domain": true }],
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/e", "/admin", "/admin/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "design-lab", "database_id": "REPLACE_WITH_D1_ID", "migrations_dir": "migrations" }
+  ],
+  // Daily prune: raw beacons past RETENTION_DAYS, yesterday's visitor salts, old counters.
+  "triggers": { "crons": ["23 9 * * *"] },
+  "vars": {
+    // Same Zero Trust team as Atlas. ACCESS_AUD = the AUD tag of the Access application that covers
+    // design-lab.haoli-agi.com/admin. Empty, or OWNER_EMAIL secret unset: /admin answers 503 (fails closed).
+    "ACCESS_ISSUER": "https://orange-smoke-772b.cloudflareaccess.com",
+    "ACCESS_AUD": "",
+    "DAILY_BEACON_CAP": "10000",
+    "DAILY_BYTE_CAP": "30000000",
+    "RETENTION_DAYS": "730"
   }
 }

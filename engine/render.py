@@ -136,6 +136,7 @@ def head(S, page, title, desc=''):
 
 def foot(S, page):
     return f'''<script src="{S.up(page)}lab.js"></script>
+<script src="{S.up(page)}atlas.js" defer></script>
 </body>
 </html>
 '''
