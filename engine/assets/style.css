@@ -210,6 +210,7 @@ img.cell-m { object-fit: contain; }
 .judge dt { color: var(--accent); font-weight: 600; }
 .judge dd { margin: 0; }
 .src { font: 12px var(--f-mono); }
+p.src { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-1); margin: 0; }
 .note { font-size: 13px; color: var(--mute); }
 .must-t { color: var(--bg); background: var(--accent); padding: 0 6px; }
 .it:target { animation: landed 2.4s ease-out; }

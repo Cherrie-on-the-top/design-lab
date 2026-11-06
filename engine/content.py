@@ -17,7 +17,8 @@ SLUG_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 NAME_RE = re.compile(r'^[a-z0-9_]+$')
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
 
-ITEM_KEYS = {'id', 'must', 'title', 'handle', 'url', 'look', 'judge', 'note'}
+ITEM_KEYS = {'id', 'must', 'title', 'handle', 'url', 'links', 'look', 'judge', 'note'}
+X_POST_RE = re.compile(r'^https://(www\.)?(x|twitter)\.com/')
 ISSUE_KEYS = {'line', 'reel', 'items'}
 TOPIC_KEYS = {'date', 'short', 'kick', 'title', 'headline', 'dek', 'cover', 'blocks'}
 BLOCK_KEYS = {
@@ -163,6 +164,36 @@ def load_site(rep):
     return s
 
 
+def item_links(it, w, rep):
+    """Links to the finished thing itself (site, demo, product, app, repo).
+
+    The key is required so every item is a conscious choice: [] means "checked, nothing to link".
+    """
+    if 'links' not in it:
+        rep.err(w, '缺少 "links"：作品有能直接打开的成品（网站、demo、产品、app、仓库）就写 '
+                   '[{"text": "官网 agentcad.dev", "url": "https://agentcad.dev"}]；查过确实没有就写 []')
+        return []
+    raw = it['links']
+    if not isinstance(raw, list):
+        rep.err(w, '"links" 应该是列表：[{"text": "说明", "url": "https://..."}]，没有就写 []')
+        return []
+    out = []
+    for k, link in enumerate(raw):
+        lw = f'{w} links[{k}]'
+        if not isinstance(link, dict) or not str(link.get('text', '')).strip() or not str(link.get('url', '')).strip():
+            rep.err(lw, '每个链接写成 {"text": "说明", "url": "https://..."}')
+            continue
+        t, u = str(link['text']).strip(), str(link['url']).strip()
+        if t in EXAMPLE_TEXT or u in EXAMPLE_TEXT:
+            rep.err(lw, '还是 new.py 的示例链接：换成真的成品链接；没有成品就写 "links": []')
+        elif not u.startswith('https://'):
+            rep.err(lw, f'url 应以 https:// 开头：{u}')
+        elif X_POST_RE.match(u):
+            rep.err(lw, '这里放成品本身的链接，不放 X 帖子；原帖已经写在 "url" 里')
+        out.append((t, u))
+    return out
+
+
 def load_issue(d, cats, rep):
     p = d / 'issue.json'
     raw = read_json(p, rep)
@@ -198,6 +229,7 @@ def load_issue(d, cats, rep):
         url = text(it, 'url', w, rep)
         if url and not url.startswith('https://'):
             rep.err(w, f'url 应以 https:// 开头：{url}')
+        links = item_links(it, w, rep)
         left = [k for k, v in list(it.items()) + list(judge.items()) if isinstance(v, str) and v in EXAMPLE_TEXT]
         if left:
             rep.err(w, f'还是 new.py 的示例文字，没有换成真内容：{"、".join(left)}')
@@ -207,7 +239,7 @@ def load_issue(d, cats, rep):
             rep.err(w, '"must" 只能写 true 或 false（不带引号）')
         items.append(dict(
             id=iid, cat=cat, must=must is True, title=text(it, 'title', w, rep), handle=text(it, 'handle', w, rep).lstrip('@'),
-            url=url, look=text(it, 'look', w, rep), note=text(it, 'note', w, rep, required=False),
+            url=url, links=links, look=text(it, 'look', w, rep), note=text(it, 'note', w, rep, required=False),
             judge=tuple(text(judge, k, w + ' judge', rep) for k in ('learn', 'new', 'cliche')) if judge else ('', '', ''),
             size=size, shape=shape(*size), video=has_video))
     if not items:

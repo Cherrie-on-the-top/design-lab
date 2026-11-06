@@ -91,7 +91,9 @@ def judge_dl(it):
 
 
 def src_link(it):
-    return f'<a class="src" href="{esc(it["url"])}" target="_blank" rel="noopener">原帖 · x.com/{esc(it["handle"])} ↗</a>'
+    made = ''.join(f'<a href="{esc(u)}" target="_blank" rel="noopener">{esc(t)} ↗</a>' for t, u in it['links'])
+    return (f'<p class="src"><a href="{esc(it["url"])}" target="_blank" rel="noopener">原帖 · x.com/{esc(it["handle"])} ↗</a>'
+            f'{made}</p>')
 
 
 def day_line(iss, href_fn):

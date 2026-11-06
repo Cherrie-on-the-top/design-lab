@@ -11,7 +11,7 @@
 `git config user.name "Nigel (Grok Bot)"`；`git config user.email "240439114+Cherrie-on-the-top@users.noreply.github.com"`。之后每次开始前先 `git pull`。
 
 1. 新建当天的一期：`python3 engine/new.py 2026-11-05`。不写日期就默认取纽约时间的今天。
-2. 打开 `content/daily/2026-11-05/issue.json`，把示例换成今天的条目（字段见下一节）。
+2. 打开 `content/daily/2026-11-05/issue.json`，把示例换成今天的条目（字段见下一节）。每条都要查一次成品链接，填进 `links`（做法见「成品链接」一节）。
 3. 每条准备素材。先把原帖视频下载到任意位置：用 X 工具查帖子时带上 `expansions=attachments.media_keys` 和 `media.fields=variants`，从 `variants` 里挑码率最高的 mp4 地址，用 `curl -sSL -o 文件名.mp4 "<地址>"` 下载（拿不到时用 `yt-dlp <帖子链接>`）。不知道从第几秒剪，先出一张逐秒缩略图：`python3 engine/clip.py 下载的文件 --sheet`（第 N 格就是第 N 秒，从 0 数）。缩略图写在下载文件旁边（`<原文件名>_sheet.jpg`），不进 `content/`；下载的原片也不要放进仓库。然后运行：
    `python3 engine/clip.py 下载的文件 --day 2026-11-05 --id A1 --start 3 --dur 5`
    这一步会在同一文件夹里生成 `A1.mp4` 和 `A1.jpg`。原帖只有图片时，给图片路径即可，只生成 `A1.jpg`，页面显示静态图。
@@ -54,6 +54,7 @@
       "title": "触屏点一下才进入交互",
       "handle": "emilkowalski",
       "url": "https://x.com/emilkowalski/status/2117955432438469085",
+      "links": [{"text": "demo · aiforui.dev/lab", "url": "https://aiforui.dev/lab"}],
       "look": "看下方点阵：手指一点，「Aa」立刻融化成迷宫纹样。",
       "judge": {"learn": "可学……", "new": "新在哪……", "cliche": "套路……"},
       "note": "可选：素材说明"
@@ -71,11 +72,29 @@
 | `title` | 是 | 一句话标题，说清是什么。 |
 | `handle` | 是 | `url` 那条帖子的发帖人 X 用户名，不带 @。转发或介绍别人的作品时，原作者写进 `note`。 |
 | `url` | 是 | 原帖链接，`https://` 开头。 |
+| `links` | 是 | 这条帖子在聊的那个成品本身的链接，显示在「原帖」下面。查过确实没有就写 `[]`。见下面「成品链接」。 |
 | `look` | 是 | 看哪里：读者该盯住画面里的哪个动作。 |
 | `judge` | 是 | Nigel 判断三栏：`learn` 可学、`new` 新、`cliche` 套路。不新就直说不新。 |
 | `note` | 否 | 素材说明，例如原帖无视频、片段来自引用帖。 |
 
 条目在页面上自动按分类排序，`issue.json` 里的顺序无所谓。素材文件名必须是“条目 id + .jpg / .mp4”，放在当天文件夹里。
+
+### 成品链接（`links`）
+
+帖子在聊的东西如果有能直接打开的成品（网站、demo、产品、app、游戏页、开源仓库、完整演讲视频），就把它的链接写进 `links`。读者看完片段，能一键去看真东西。
+
+- 只放**这条帖子在聊的那个东西**。不放评论区里别人的链接、广告、教程课程、新闻报道，也不放 X 帖子（原帖已经在 `url` 里，校验会拦）。
+- 按这个顺序找，找到就停：① 帖子正文里的链接（X 工具返回的 `entities.urls` 用 `expanded_url`，不要 `t.co`）；② 帖子的链接卡片；③ 作者自己在帖子下的回复（常见「链接在评论区」「GitHub👇」），用 X 搜索 `conversation_id:<帖子id> from:<作者>`；④ 作者主页的网址栏（只在帖子明显在讲作者自己的那个项目时用）。
+- 概念稿、客户项目、内部工具、还没发布的作品，没有公开成品，写 `[]`。不确定是不是同一个东西，就不填，写进 `note`。
+- 填之前打开一次链接，确认能打开、确实是那个东西。
+- `text` 写「类型 · 名字或域名」，例如 `产品 · tldraw.com`、`demo · Codevember 04`、`GitHub · jdilla1277/agentcad`、`游戏试玩 · Kosmograd（itch.io）`、`完整演讲 · YouTube`。有多个就写多个，官网放前面。
+
+```json
+"links": [
+  {"text": "官网 · agentcad.dev", "url": "https://agentcad.dev"},
+  {"text": "GitHub · jdilla1277/agentcad", "url": "https://github.com/jdilla1277/agentcad"}
+]
+```
 
 新分类：在 `content/site.json` 的 `categories` 里加一行 `"C": {"short": "短名", "long": "全名"}`。分类顺序就是页面上分组的顺序。
 

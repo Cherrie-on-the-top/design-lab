@@ -23,6 +23,7 @@ EXAMPLE = {
             'title': '一句话标题，说清这是什么',
             'handle': '作者的X用户名',
             'url': 'https://x.com/作者/status/帖子id',
+            'links': [{'text': '官网 成品域名', 'url': 'https://成品的网址'}],
             'look': '看哪里：告诉读者盯住画面里的哪个动作或细节。',
             'judge': {
                 'learn': '可学：做法是什么，为什么好。',
@@ -35,6 +36,7 @@ EXAMPLE = {
             'title': '第二条',
             'handle': '作者',
             'url': 'https://x.com/作者/status/帖子id',
+            'links': [],
             'look': '看哪里。',
             'judge': {'learn': '可学。', 'new': '新。', 'cliche': '套路。'},
             'note': '可选：素材说明，例如“原帖无视频，这是仓库截图”。没有就删掉这一行。',

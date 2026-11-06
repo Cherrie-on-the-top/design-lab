@@ -25,6 +25,7 @@
       "title": "黑客帝国式的 404 页面概念",
       "handle": "jh3yy",
       "url": "https://x.com/jh3yy/status/2118061573441016256",
+      "links": [],
       "look": "看绿色字符雨组成的走廊向前推进，尽头的「404」从字符墙里浮出来。",
       "judge": {
         "learn": "把错误页做成一段有纵深的空间镜头，用户迷路时先被画面接住，而不是只看到一行报错。",
@@ -37,6 +38,7 @@
       "title": "点选服务标签，即时拼出定制 brief",
       "handle": "demogrgn_",
       "url": "https://x.com/demogrgn_/status/2118298898146205788",
+      "links": [],
       "look": "看上方「Your brief」框：点选下方服务标签后，彩色胶囊立刻浮进框里，计数从 0 变成已选数量。",
       "judge": {
         "learn": "把「选服务」做成可拖可点的彩色标签池，选中项直接进入 brief 区，状态变化一眼可见，少一层确认弹窗。",
@@ -49,6 +51,12 @@
       "title": "mrdoob Codevember 03 Melt",
       "handle": "mrdoob",
       "url": "https://x.com/mrdoob/status/2117878668123095041",
+      "links": [
+        {
+          "text": "demo · Codevember 03",
+          "url": "https://mrdoob.github.io/codevember-2026/03/"
+        }
+      ],
       "look": "看几何体在柔光下慢慢塌下去、摊成一滩，再换成下一个形状。",
       "judge": {
         "learn": "粉紫渐变底、单点光源和柔和阴影，让程序化形变看起来像实物。",
@@ -61,6 +69,7 @@
       "title": "Blender + Godot 做的等离子球",
       "handle": "jettelly",
       "url": "https://x.com/jettelly/status/2117995291022692463",
+      "links": [],
       "look": "看玻璃球里的电弧：粉紫色的光束在内外两颗球之间扭动，边缘更亮。",
       "judge": {
         "learn": "原帖说用的是“Fresnel-inspired trick”：越靠近边缘越亮，几笔就有了玻璃和发光感。",
@@ -75,6 +84,7 @@
       "title": "一套会自己演示用途的线性动效图标",
       "handle": "emilkowalski",
       "url": "https://x.com/emilkowalski/status/2118332860457197788",
+      "links": [],
       "look": "看「Animations」那张卡：光标一停，曲线先画出来，终点圆点再顺着缓动曲线落位；下一张的四个形状依次弹开。",
       "judge": {
         "learn": "每个图标只动一次、只讲一件事：动效就是它的释义，曲线图标演的正是「缓动」本身。线宽、圆角、蓝色描边全套统一，所以动起来不吵。",
@@ -88,6 +98,7 @@
       "title": "投资者关系页的金属几何体 hero",
       "handle": "helloAlexBender",
       "url": "https://x.com/helloAlexBender/status/2118243256668393848",
+      "links": [],
       "look": "看右侧那堆银色几何体：开场散落，随后叠成一座小塔，顶上的金色圆片最后落定，把视线引向左边的大标题。",
       "judge": {
         "learn": "把枯燥的「财报与材料」页做成一组有重量感的静物：银灰为主、只留一枚金色当焦点，克制的配色让 3D 不抢字。",
@@ -102,6 +113,12 @@
       "title": "别让 AI 替你设计，让它给你造工具",
       "handle": "alex_barashkov",
       "url": "https://x.com/alex_barashkov/status/2118369888901165529",
+      "links": [
+        {
+          "text": "完整演讲 · YouTube",
+          "url": "https://www.youtube.com/watch?v=yXkJ85hvC5k"
+        }
+      ],
       "look": "看那一串自制小工具的界面：每个都只为一个品牌视觉或一种 WebGL 效果而生，下面一行字说明它帮团队做出了什么。",
       "judge": {
         "learn": "把 AI 放在「造工具」的位置，而不是「出终稿」：先让它写一个能调参数的专用小应用，设计师再在工具里做判断，审美权留在人手里。",
@@ -115,6 +132,12 @@
       "title": "Shopify Editions 的 Figma Motion 交付管线",
       "handle": "jh3yy",
       "url": "https://x.com/jh3yy/status/2118400568121250037",
+      "links": [
+        {
+          "text": "成品 · Shopify Editions Fall '26",
+          "url": "https://www.shopify.com/editions/fall2026"
+        }
+      ],
       "look": "看左边 Figma Motion 时间轴和右边代码窗口：同一段手机界面动效，从设计稿直接变成可上线的代码预览。",
       "judge": {
         "learn": "作者点出真正难的不是设计动效，而是怎么把它交付上线；把 Figma Motion 时间轴当作源头，代码侧照着读，可以少一轮「手抄动效参数」。",
@@ -127,6 +150,12 @@
       "title": "Figma agent：一句话生成可编辑、可动画的矢量",
       "handle": "figma",
       "url": "https://x.com/figma/status/2118374824250884595",
+      "links": [
+        {
+          "text": "产品页 · figma.com/agent",
+          "url": "https://www.figma.com/agent/"
+        }
+      ],
       "look": "看水果摊插画：图层面板里是分好组的矢量，改完颜色后直接拉进 Figma Motion 的时间轴做动画。",
       "judge": {
         "learn": "关键卖点是输出结构：分组整齐的图层和可编辑描边，意味着 AI 出的图能进入正常设计流程，而不是一张拍扁的位图。",
@@ -139,6 +168,16 @@
       "title": "AgentCAD：让 Claude 和 Codex 通过 MCP 做 3D 建模",
       "handle": "glade1579857",
       "url": "https://x.com/glade1579857/status/2118194330208764154",
+      "links": [
+        {
+          "text": "官网 · agentcad.dev",
+          "url": "https://agentcad.dev"
+        },
+        {
+          "text": "GitHub · jdilla1277/agentcad",
+          "url": "https://github.com/jdilla1277/agentcad"
+        }
+      ],
       "look": "看终端里 agent 一段段改代码，右边浏览器里的花瓶跟着从粗坯变成带棱纹的成品，最后整只转一圈。",
       "judge": {
         "learn": "把「描述→建模→看渲染→再改」做成 agent 能自己跑的回路，跟 UI 设计里的截图自检是同一个思路：工具必须让 agent 看见结果。",
