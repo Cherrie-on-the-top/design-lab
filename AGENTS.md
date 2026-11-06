@@ -137,12 +137,12 @@
 - 只有 `/api/e`、`/admin`、`/admin/*` 经过 Worker 代码（`wrangler.jsonc` 的 `run_worker_first`），其他请求直接走 `dist/` 静态文件。
 - 本地试：先 `npm ci`、`python3 engine/build.py`、`npx wrangler d1 migrations apply DB --local`，再 `npm run dev`。要在本地看后台，建 `.dev.vars` 写 `DEV_ADMIN_OPEN=1`（只对 localhost 生效，已在 `.gitignore`）。
 - 豪力自己的浏览器：在 `/admin` 点「标记」，这个浏览器之后不计入统计。
-- 隐私说明在 https://design-lab.haoli-agi.com/privacy （`engine/assets/privacy.html`，每页页脚有链接）。做法与 Atlas 相同：不用 cookie，不存原始 IP，欧盟/英国/瑞士和开了 GPC、DNT 的访客不留浏览器 id；原始记录保留 730 天，由每日 cron 清理。改了 `atlas.js` 发送的字段、`beacons` 表或 `RETENTION_DAYS`，要同时改这一页；`test/privacy.test.ts` 会拦住没对上的情况。
+- 隐私说明在 https://design-lab.haoli-agi.com/privacy （`engine/assets/privacy.html`，每页页脚有链接）。做法与 Atlas 相同：不用 cookie，不存原始 IP，欧盟/英国/瑞士和开了 GPC、DNT 的访客不留浏览器 id；原始记录保留 730 天。清理不用 cron（账号的 5 个免费 cron 已用满，加了会让部署失败，错误码 10072），由 `POST /api/e` 顺带触发：每个 isolate 每个 UTC 日的第一条统计必触发，其余按 1% 概率触发。不要在 `wrangler.jsonc` 里加 `triggers`。改了 `atlas.js` 发送的字段、`beacons` 表或 `RETENTION_DAYS`，要同时改这一页；`test/privacy.test.ts` 会拦住没对上的情况。
 
 ## 权限与边界
 - Nigel 对本站有全部权限：内容、模板和样式（`engine/`）、部署配置（`.github/`、`wrangler.jsonc`）都可以改。
 - 推送到 `main` 就是上线。改了 `engine/` 先跑 `python3 engine/check.py` 和 `python3 engine/build.py`，再打开 `dist/` 看一眼；大改先推到别的分支（只有 `main` 会部署）。
 - `ship.py` 默认只提交 `content/`；连 `engine/` 等一起提交用 `python3 engine/ship.py "说明" --all`。
-- 部署失败时线上保持上一版，不会坏站；看 `gh run list -R Cherrie-on-the-top/design-lab -L 3` 找原因。
+- 部署失败时线上一般保持上一版，不会坏站；看 `gh run list -R Cherrie-on-the-top/design-lab -L 3` 找原因。例外：如果 `wrangler deploy` 在「Uploaded design-lab」之后才失败（例如 2026-11-05 设置 cron 时报 10072），新版其实已经上线。是否上线以 `version.json` 的 `commit` 为准。
 - 不删历史日报。要撤下某条，从 `issue.json` 删掉那一条和它的素材。
 - 素材只做评论研究引用，`url` 必须指向原帖，作者署名不能省。

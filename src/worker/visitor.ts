@@ -24,7 +24,7 @@ export function resetSaltCache(): void {
   saltCache = null;
 }
 
-/** One random salt per UTC day, shared by all isolates through D1 and deleted by the daily prune. */
+/** One random salt per UTC day, shared by all isolates through D1 and deleted by the prune that the next day's first beacon triggers. */
 export async function dailySalt(db: D1Database, day: string): Promise<string> {
   if (saltCache?.day === day) return saltCache.salt;
   await db.prepare('INSERT OR IGNORE INTO salts (day, salt) VALUES (?1, ?2)')

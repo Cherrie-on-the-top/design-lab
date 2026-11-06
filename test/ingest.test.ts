@@ -1,7 +1,7 @@
 import { createExecutionContext, waitOnExecutionContext } from 'cloudflare:test';
 import { env } from 'cloudflare:workers';
 import { beforeEach, describe, expect, it } from 'vitest';
-import { handleIngest, normalizePath, type Cf } from '../src/worker/ingest';
+import { handleIngest, normalizePath, PRUNE_RATE, type Cf } from '../src/worker/ingest';
 import { resetSaltCache } from '../src/worker/visitor';
 import { resetCapCache } from '../src/worker/ingest';
 
@@ -120,6 +120,61 @@ describe('handleIngest', () => {
     const [a, b, c] = (await rows()).map((r) => r.dvid);
     expect(a).toBe(b);
     expect(c).not.toBe(a);
+  });
+});
+
+describe('retention clean-up on ingest', () => {
+  const NO_ROLL = 0.99; // above PRUNE_RATE: only the first beacon of the day prunes
+  const oldRows = () => env.DB.batch([
+    env.DB.prepare("INSERT INTO salts (day, salt) VALUES ('2026-10-09', 'yesterday')"),
+    env.DB.prepare(`INSERT INTO beacons (received_at, day, schema, pv, seq, final, dvid, path, active_ms, n_events, n_clicks, bot, events)
+      VALUES (?1, '2024-10-09', 1, 'oooooooooooo', 0, 0, 'd', '/', 0, 0, 0, 0, '[]')`).bind(NOW - 731 * DAY),
+  ]);
+  const left = async () => ({
+    salt: (await env.DB.prepare("SELECT count(*) AS n FROM salts WHERE day = '2026-10-09'").first<{ n: number }>())?.n,
+    old: (await env.DB.prepare("SELECT count(*) AS n FROM beacons WHERE pv = 'oooooooooooo'").first<{ n: number }>())?.n,
+  });
+  async function sendRoll(roll: number, e: typeof env = env) {
+    const ctx = createExecutionContext();
+    const res = await handleIngest(request(beacon()), e, ctx, { country: 'US' }, NOW, roll);
+    await waitOnExecutionContext(ctx);
+    return res;
+  }
+
+  it('prunes on the first beacon of the UTC day: yesterday\'s salt and rows past retention go', async () => {
+    await oldRows();
+    expect((await sendRoll(NO_ROLL)).status).toBe(200);
+    expect(await left()).toEqual({ salt: 0, old: 0 });
+  });
+
+  it('after that prunes only when the roll is under PRUNE_RATE', async () => {
+    await sendRoll(NO_ROLL);
+    await oldRows();
+    await sendRoll(NO_ROLL);
+    expect(await left()).toEqual({ salt: 1, old: 1 });
+    await sendRoll(PRUNE_RATE / 2);
+    expect(await left()).toEqual({ salt: 0, old: 0 });
+  });
+
+  it('answers normally when the clean-up fails', async () => {
+    const broken = new Proxy(env.DB, {
+      get(t, k) {
+        if (k === 'batch') return () => Promise.reject(new Error('D1 down'));
+        const v = Reflect.get(t, k);
+        return typeof v === 'function' ? v.bind(t) : v;
+      },
+    });
+    const res = await sendRoll(0, { ...env, DB: broken });
+    expect(res.status).toBe(200);
+    expect(await res.json()).toEqual({ p: 1 });
+  });
+
+  it('does not prune for rejected requests', async () => {
+    await oldRows();
+    const ctx = createExecutionContext();
+    expect((await handleIngest(request('{not json'), env, ctx, { country: 'US' }, NOW, 0)).status).toBe(400);
+    await waitOnExecutionContext(ctx);
+    expect(await left()).toEqual({ salt: 1, old: 1 });
   });
 });
 

@@ -11,6 +11,10 @@ describe('scaffold', () => {
     expect(results.map((r) => r.name)).toEqual(['beacons', 'counters', 'salts']);
   });
 
+  it('has no scheduled handler (the account has no free cron slot left)', () => {
+    expect('scheduled' in worker).toBe(false);
+  });
+
   it('hands every other path to the static assets', async () => {
     const ctx = createExecutionContext();
     const res = await worker.fetch(new Request('https://design-lab.example.test/version.json'), env, ctx);
