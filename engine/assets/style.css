@@ -114,13 +114,17 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 300; margin: 0; text-wr
 .nf { min-height: 70vh; padding-top: calc(var(--gh-h) + 14vh); }
 .nf h1 { font: 300 clamp(32px, 5vw, 56px)/1.2 var(--f-display); margin: var(--s-3) 0 var(--s-6); }
 
-/* privacy page (engine/assets/privacy.html) and the footer link to it */
-.sec.pv > * { max-width: 46em; }
-.pv { line-height: 1.8; }
-.pv h1 { font: 300 clamp(28px, 4vw, 48px)/1.2 var(--f-display); margin-top: var(--s-3); margin-bottom: var(--s-5); }
-.pv h2 { font: var(--fs-kick)/1.5 var(--f-mono); letter-spacing: .2em; color: var(--accent); margin-top: var(--s-6); margin-bottom: var(--s-3); }
-.pv ul { padding-left: 1.2em; }
-.pv li + li { margin-top: var(--s-2); }
+/* privacy page (engine/assets/privacy.html, same layout as Atlas /privacy) and the footer link to it */
+.pv { max-width: 720px; margin: 0 auto; padding: var(--s-7) var(--s-4) 72px; line-height: 1.7; }
+.pv a { color: var(--ink); }
+.pv .top { font: 600 11px/1 var(--f-mono); letter-spacing: .16em; }
+.pv .top a { text-decoration: none; }
+.pv h1 { margin: 20px 0 6px; font: 300 clamp(28px, 6vw, 40px)/1.15 var(--f-display); }
+.pv h2 { margin: 28px 0 6px; font: 600 12px/1.4 var(--f-mono); letter-spacing: .12em; color: var(--mute); }
+.pv section + section { margin-top: var(--s-7); padding-top: var(--s-6); border-top: 1px solid var(--rule); }
+.pv ul { padding-left: 1.2em; margin: 6px 0; }
+.pv li { margin: 4px 0; }
+.pv .date { font: 12px/1.5 var(--f-mono); color: var(--mute); }
 .ft { padding-top: var(--s-5); padding-bottom: var(--s-6); }
 .ft a { color: var(--ink); }
 

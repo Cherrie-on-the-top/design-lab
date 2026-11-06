@@ -25,10 +25,13 @@ beforeAll(async () => {
 });
 
 describe('privacy page', () => {
-  it('is served at /privacy in both languages', async () => {
+  it('is served at /privacy with the Atlas sections in both languages', async () => {
     expect((await get('/privacy')).status).toBe(200);
-    expect(page).toContain('隐私说明');
-    expect(page).toContain('lang="en"');
+    const zh = /<section id="zh">([\s\S]*?)<\/section>/.exec(page)?.[1] ?? '';
+    const en = /<section id="en" lang="en">([\s\S]*?)<\/section>/.exec(page)?.[1] ?? '';
+    const h2 = (s: string) => [...s.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]);
+    expect(h2(zh)).toEqual(['记录的内容', '不记录的内容', '回访识别', '存储']);
+    expect(h2(en)).toEqual(['WHAT IS RECORDED', 'WHAT IS NOT RECORDED', 'RETURN VISITS', 'STORAGE']);
   });
 
   it('names every stored beacons column', async () => {
@@ -44,8 +47,14 @@ describe('privacy page', () => {
     expect(sorted(listed(page, 'data-meta'))).toEqual(sorted(new Set(keys)));
   });
 
-  it('names every event kind atlas.js sends', () => {
+  it('names every event kind atlas.js sends on this site', async () => {
     const kinds = new Set([...script.matchAll(/k: '([a-z]+)'/g)].map((m) => m[1]));
+    // 'sv' needs an in-page slide viewer (#sv). The site has none, so the page does not list it;
+    // if one is added, this check fails and the privacy page must name it.
+    const v = (await (await get('/version.json')).json()) as { latest_daily: string; latest_topic: string | null };
+    const pages = ['/', `/daily/${v.latest_daily}`, ...(v.latest_topic ? [`/topic/${v.latest_topic}`] : []), '/privacy'];
+    for (const p of pages) expect(await (await get(p)).text(), p).not.toMatch(/id="sv"/);
+    kinds.delete('sv');
     expect(sorted(listed(page, 'data-ev'))).toEqual(sorted(kinds));
   });
 
