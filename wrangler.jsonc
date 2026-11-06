@@ -20,7 +20,7 @@
     "run_worker_first": ["/api/e", "/admin", "/admin/*"]
   },
   "d1_databases": [
-    { "binding": "DB", "database_name": "design-lab", "database_id": "REPLACE_WITH_D1_ID", "migrations_dir": "migrations" }
+    { "binding": "DB", "database_name": "design-lab", "database_id": "80fd837d-6908-46d3-a424-a61dd169b453", "migrations_dir": "migrations" }
   ],
   // Daily prune: raw beacons past RETENTION_DAYS, yesterday's visitor salts, old counters.
   "triggers": { "crons": ["23 9 * * *"] },
