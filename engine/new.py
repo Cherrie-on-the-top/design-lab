@@ -56,6 +56,7 @@ def main():
     p.write_text(json.dumps(EXAMPLE, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f'已创建 {p.relative_to(ROOT)}。')
     print('下一步：把示例条目换成今天的内容；每条的素材用 engine/clip.py 放进同一个文件夹。')
+    print(f'写完后复制成 {p.with_name("issue.en.json").relative_to(ROOT)}，把文字字段译成英文（缺了它校验不通过，不能发布）。')
 
 
 if __name__ == '__main__':

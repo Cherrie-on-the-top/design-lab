@@ -1,0 +1,190 @@
+{
+  "line": [
+    {
+      "id": "A3",
+      "text": "Icons that act out what they do"
+    },
+    {
+      "id": "B1",
+      "text": "let AI build tools, not final art"
+    },
+    {
+      "id": "B2",
+      "text": "motion delivered all the way to code"
+    }
+  ],
+  "reel": [
+    "A3",
+    "B2",
+    "B3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "A Matrix-style 404 page concept",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2118061573441016256",
+      "links": [],
+      "look": "Watch a corridor of green falling characters push forward, and the “404” at the end surface out of the wall of glyphs.",
+      "judge": {
+        "learn": "The error page becomes a camera move through space with depth. A lost user is caught by the picture first, not by a single line of error text.",
+        "new": "The 404 is not pasted on top: it “grows” out of the same character rain, so scene and message are one thing.",
+        "cliche": "Matrix rain is an old gag. The post calls itself a concept; whether it can ship as a light live page is not clear."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Tap service tags to assemble a custom brief on the spot",
+      "handle": "demogrgn_",
+      "url": "https://x.com/demogrgn_/status/2118298898146205788",
+      "links": [],
+      "look": "Watch the “Your brief” box at the top: tap a service tag below and a coloured pill floats straight into the box, while the counter goes from 0 to the number selected.",
+      "judge": {
+        "learn": "Picking services becomes a pool of coloured tags you can tap or drag. Selected items go straight into the brief, the state change is visible at a glance, and a confirmation dialog disappears.",
+        "new": "Not new. A tag picker with micro-interactions is a common pattern; this one wins on the instant link between the selected state and the brief.",
+        "cliche": "Coloured pill tags and soft-shadow cards have been the standard skin of UI concept clips for two years."
+      }
+    },
+    {
+      "id": "F1",
+      "title": "mrdoob Codevember 03 Melt",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2117878668123095041",
+      "links": [
+        {
+          "text": "demo · Codevember 03",
+          "url": "https://mrdoob.github.io/codevember-2026/03/"
+        }
+      ],
+      "look": "Watch a solid slowly sag under soft light, spread into a puddle, then turn into the next shape.",
+      "judge": {
+        "learn": "A pink-to-purple gradient ground, a single light and soft shadows make procedural deformation look like a real object.",
+        "new": "Codevember is one piece a day, so what counts is the finish; the deformation itself has no new trick.",
+        "cliche": "Melting and soft-body three.js demos are common."
+      }
+    },
+    {
+      "id": "F2",
+      "title": "A plasma ball made in Blender + Godot",
+      "handle": "jettelly",
+      "url": "https://x.com/jettelly/status/2117995291022692463",
+      "links": [],
+      "look": "Watch the arcs inside the glass: pink-purple beams twist between the inner and outer spheres, brighter at the edges.",
+      "judge": {
+        "learn": "The post calls it a “Fresnel-inspired trick”: the closer to the edge, the brighter. A few strokes give you glass and glow.",
+        "new": "Not new. It is a mature shader technique, done cleanly.",
+        "cliche": "Sci-fi lab props and glowing arcs are a common subject."
+      },
+      "note": "The piece is by emitc2h; jettelly is resharing it. The link points to the jettelly post."
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "A set of line icons that demonstrate their own purpose",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2118332860457197788",
+      "links": [],
+      "look": "Watch the “Animations” card: when the cursor rests, the curve draws first, then the end dot settles along the easing curve. On the next card, four shapes pop open one after another.",
+      "judge": {
+        "learn": "Each icon moves once and says one thing: the motion is its definition, and the curve icon acts out “easing” itself. Stroke width, corner radius and the blue outline are consistent across the set, so the motion stays quiet.",
+        "new": "The author says it was made with theo’s council skill plus his own design and animation agent skills. Icon motion iterated by an agent, with a human only choosing: that workflow is worth watching.",
+        "cliche": "Dark cards with blue outline icons have been a common skin since Linear. As a still frame it is not new; the rhythm is what works."
+      },
+      "note": "The post says it combines @theo’s council skill with the author’s own design and animation agent skills."
+    },
+    {
+      "id": "A4",
+      "title": "A metallic geometry hero for an investor relations page",
+      "handle": "helloAlexBender",
+      "url": "https://x.com/helloAlexBender/status/2118243256668393848",
+      "links": [],
+      "look": "Watch the pile of silver solids on the right: scattered at first, then stacked into a small tower. The gold disc on top lands last and leads the eye to the large headline on the left.",
+      "judge": {
+        "learn": "A dull “reports and filings” page becomes a still life with weight: mostly silver-grey, with a single gold piece as the focal point. The restrained palette keeps the 3D from fighting the type.",
+        "new": "Not new. Metallic geometry still-life heroes have been everywhere for two years; this one wins on restraint and where the final beat lands.",
+        "cliche": "Stacked 3D geometry is a template move. The post is only 6 seconds, so the interaction details and what happens on scroll are not visible."
+      },
+      "note": "The corner badge says “Design by Fancy”; the actual studio is not verified."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Don’t let AI design for you; have it build you tools",
+      "handle": "alex_barashkov",
+      "url": "https://x.com/alex_barashkov/status/2118369888901165529",
+      "links": [
+        {
+          "text": "full talk · YouTube",
+          "url": "https://www.youtube.com/watch?v=yXkJ85hvC5k"
+        }
+      ],
+      "look": "Watch the run of home-made tool UIs: each exists for one brand visual or one WebGL effect, with a line underneath saying what it helped the team make.",
+      "judge": {
+        "learn": "Put AI in the tool-building seat, not the final-art seat: first have it write a small purpose-built app with tunable parameters, then the designer makes the calls inside the tool. Taste stays with people.",
+        "new": "In a talk at Granola’s Design Engineering Night, the author splits brand signature visuals, WebGL effects and marketing assets into single-purpose tools. That is a more mature split of labour than “one prompt, one image”.",
+        "cliche": "The talk edit leans promotional, and the tools are neither open source nor shown in detail. What you can learn is the idea, not the method."
+      },
+      "note": "The source is a talk recording, about 85 seconds; the clip is from the tool demo section."
+    },
+    {
+      "id": "B2",
+      "title": "The Figma Motion delivery pipeline behind Shopify Editions",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2118400568121250037",
+      "links": [
+        {
+          "text": "shipped · Shopify Editions Fall '26",
+          "url": "https://www.shopify.com/editions/fall2026"
+        }
+      ],
+      "look": "Watch the Figma Motion timeline on the left and the code window on the right: the same phone UI animation goes straight from the design file to a shippable code preview.",
+      "judge": {
+        "learn": "The author points out that the hard part is not designing the motion but shipping it. With the Figma Motion timeline as the source and the code reading from it, one round of “copying motion values by hand” goes away.",
+        "new": "A launch the size of Shopify Editions publicly showing a pipeline from Figma Motion to code is rare.",
+        "cliche": "It is a 10-second overview; the actual conversion rules are not explained. The link in the post was not opened and verified this time."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Figma agent: one sentence to editable, animatable vectors",
+      "handle": "figma",
+      "url": "https://x.com/figma/status/2118374824250884595",
+      "links": [
+        {
+          "text": "product page · figma.com/agent",
+          "url": "https://www.figma.com/agent/"
+        }
+      ],
+      "look": "Watch the fruit-stall illustration: the layers panel holds neatly grouped vectors, and after a colour change they go straight into a Figma Motion timeline to be animated.",
+      "judge": {
+        "learn": "The key selling point is the output structure: tidy grouped layers and editable strokes mean AI output can enter a normal design workflow instead of being a flattened bitmap.",
+        "new": "Generate, edit and animate joined on one canvas: the first time Figma has shown them chained like this.",
+        "cliche": "It is an official promo, so it picks the smoothest example. Layer quality on complex illustrations is something to test yourself."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "AgentCAD: Claude and Codex doing 3D modelling over MCP",
+      "handle": "glade1579857",
+      "url": "https://x.com/glade1579857/status/2118194330208764154",
+      "links": [
+        {
+          "text": "site · agentcad.dev",
+          "url": "https://agentcad.dev"
+        },
+        {
+          "text": "GitHub · jdilla1277/agentcad",
+          "url": "https://github.com/jdilla1277/agentcad"
+        }
+      ],
+      "look": "Watch the agent edit code step by step in the terminal while the vase in the browser on the right goes from rough blank to a finished ribbed piece, then turns a full circle.",
+      "judge": {
+        "learn": "“Describe → model → look at the render → revise” becomes a loop the agent runs by itself. It is the same idea as screenshot self-checks in UI work: the tool has to let the agent see the result.",
+        "new": "Open-source tools that give agents real CAD ability (not generated meshes and textures) are still rare.",
+        "cliche": "The post reads like marketing, and the only example is one vase. Whether it can make complex parts is not clear."
+      },
+      "note": "Whether the poster is the AgentCAD author is not verified; the end of the clip shows agentcad.dev."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 """Check, commit and push content in one step.  Usage:  python3 engine/ship.py "日报 2026-11-05" [--all]
 
-1. Runs the same check as engine/check.py; stops on any error.
+1. Runs the same check as engine/check.py; stops on any error (including a missing English twin, issue.en.json / topic.en.json).
 2. Builds once locally to catch template errors.
 3. Commits content/ (with --all: every change in the repo), pulls with rebase, pushes.
 GitHub then rebuilds and deploys; the site updates in about 2 minutes.

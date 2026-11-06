@@ -2,6 +2,11 @@
 
 Every problem message says which file and which field is wrong, in Chinese,
 so a bot can fix it without reading this code.
+
+Chinese is the default language. Every published file has an English twin next to it:
+site.en.json, daily/<date>/issue.en.json, topics/<slug>/topic.en.json. The twin has the same
+structure; only the wording changes (ids, urls, handles, numbers and flags must be identical).
+A missing or mismatched twin is an error, so nothing ships in Chinese only.
 """
 import json
 import re
@@ -16,6 +21,11 @@ ID_RE = re.compile(r'^([A-Z])([0-9]{1,2})$')
 SLUG_RE = re.compile(r'^[a-z0-9]+(-[a-z0-9]+)*$')
 NAME_RE = re.compile(r'^[a-z0-9_]+$')
 DATE_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+LANGS = ('zh', 'en')
+HAN_RE = re.compile(r'[㐀-䶿一-鿿]')
+# Fields an English twin must copy unchanged; every other string is wording to translate.
+SAME_KEYS = {'id', 'url', 'handle', 'must', 'reel', 'type', 'cover', 'date', 'dur', 'cuts', 'key',
+             'sheet', 'square', 'highlight', 'overcount'}
 
 ITEM_KEYS = {'id', 'must', 'title', 'handle', 'url', 'links', 'look', 'judge', 'note'}
 X_POST_RE = re.compile(r'^https://(www\.)?(x|twitter)\.com/')
@@ -152,9 +162,56 @@ def shape(w, h):
     return 'tall' if h > w * 1.1 else ('sq' if h > w * 0.9 else 'wide')
 
 
-def load_site(rep):
+def en_name(name):
+    """issue.json -> issue.en.json"""
+    stem, ext = name.rsplit('.', 1)
+    return f'{stem}.en.{ext}'
+
+
+def twin(zh_path, zh_raw, rep):
+    """Read the English twin of zh_path and check it has the same shape. Returns the raw English data or None."""
+    p = zh_path.with_name(en_name(zh_path.name))
+    if not p.exists():
+        rep.err(rel(p), f'缺少英文对照文件。每份中文内容都要同时写英文版：复制 {zh_path.name} 为 {p.name}，'
+                        '只翻译文字字段（title、look、judge、line 的 text、links 的 text、note 等），id、url、handle、must、reel 不变')
+        return None
+    en_raw = read_json(p, rep)
+    if en_raw is not None and zh_raw is not None:
+        same_shape(zh_raw, en_raw, rel(p), rep)
+    return en_raw
+
+
+def same_shape(zh, en, where, rep, path=''):
+    at = f'{where} {path}'.rstrip()
+    if isinstance(zh, dict) and isinstance(en, dict):
+        for k in zh.keys() - en.keys():
+            rep.err(at, f'缺少字段 "{k}"（中文版有它）')
+        for k in en.keys() - zh.keys():
+            rep.err(at, f'多了字段 "{k}"（中文版没有它）')
+        for k in zh.keys() & en.keys():
+            sub = f'{path}.{k}' if path else k
+            if k in SAME_KEYS and zh[k] != en[k]:
+                rep.err(f'{where} {sub}', f'应与中文版完全相同（{json.dumps(zh[k], ensure_ascii=False)[:80]}），只翻译文字字段')
+            else:
+                same_shape(zh[k], en[k], where, rep, sub)
+    elif isinstance(zh, list) and isinstance(en, list):
+        if len(zh) != len(en):
+            rep.err(at, f'有 {len(en)} 项，中文版有 {len(zh)} 项；两版要一一对应')
+        for n, (a, b) in enumerate(zip(zh, en)):
+            same_shape(a, b, where, rep, f'{path}[{n}]')
+    elif isinstance(zh, str) and isinstance(en, str):
+        if HAN_RE.search(en):
+            rep.err(at, f'英文版里还有中文，没有翻译：{en[:60]}')
+    elif type(zh) is not type(en) or zh != en:
+        rep.err(at, f'应与中文版相同：{json.dumps(zh, ensure_ascii=False)[:80]}')
+
+
+def load_site(rep, lang='zh'):
     p = CONTENT / 'site.json'
     s = read_json(p, rep) or {}
+    if lang == 'en':
+        s = twin(p, s, rep) or {}
+        p = p.with_name(en_name(p.name))
     cats = s.get('categories') or {}
     for c, v in cats.items():
         if not re.fullmatch(r'[A-Z]', c) or not isinstance(v, dict) or not v.get('short') or not v.get('long'):
@@ -194,9 +251,12 @@ def item_links(it, w, rep):
     return out
 
 
-def load_issue(d, cats, rep):
+def load_issue(d, cats, rep, lang='zh'):
     p = d / 'issue.json'
     raw = read_json(p, rep)
+    if lang == 'en':
+        raw = twin(p, raw, rep)
+        p = p.with_name(en_name(p.name))
     if raw is None:
         return None
     where = rel(p)
@@ -273,15 +333,15 @@ def load_issue(d, cats, rep):
 
     for f in sorted(d.iterdir()):
         stem = f.stem
-        if f.name == 'issue.json' or f.name.startswith('.'):
+        if f.name in ('issue.json', 'issue.en.json') or f.name.startswith('.'):
             continue
         if f.suffix not in ('.jpg', '.mp4') or stem not in by_id:
             rep.warn(rel(f), '没有被任何条目用到（文件名应为 条目id.jpg / 条目id.mp4）')
     return dict(date=d.name, items=items, by_id=by_id, line=line, reel=reel,
-                line_text='，'.join(t for _, t in line) + '。')
+                line_text=', '.join(t for _, t in line) + '.' if lang == 'en' else '，'.join(t for _, t in line) + '。')
 
 
-def load_issues(cats, rep):
+def load_issues(cats, rep, lang='zh'):
     issues = []
     base = CONTENT / 'daily'
     for d in sorted(base.iterdir()) if base.exists() else []:
@@ -295,7 +355,7 @@ def load_issues(cats, rep):
         except ValueError:
             rep.err(rel(d), '不是有效日期')
             continue
-        iss = load_issue(d, cats, rep)
+        iss = load_issue(d, cats, rep, lang)
         if iss:
             issues.append(iss)
     for n, iss in enumerate(issues):
@@ -347,7 +407,7 @@ def check_block(b, n, where, media, rep):
     return b
 
 
-def load_topics(rep):
+def load_topics(rep, lang='zh'):
     topics = []
     base = CONTENT / 'topics'
     for d in sorted(base.iterdir()) if base.exists() else []:
@@ -358,6 +418,9 @@ def load_topics(rep):
             continue
         p = d / 'topic.json'
         raw = read_json(p, rep)
+        if lang == 'en':
+            raw = twin(p, raw, rep)
+            p = p.with_name(en_name(p.name))
         if not isinstance(raw, dict):
             continue
         where = rel(p)
@@ -382,11 +445,23 @@ def load_topics(rep):
     return topics
 
 
-def load():
+def load(lang='zh'):
+    """One language. lang='en' reads the English twins and checks them against the Chinese files."""
     rep = Report()
-    site = load_site(rep)
-    issues = load_issues(site['categories'], rep)
-    topics = load_topics(rep)
+    site = load_site(rep, lang)
+    issues = load_issues(site['categories'], rep, lang)
+    topics = load_topics(rep, lang)
     if not issues:
         rep.err('content/daily', '还没有任何一期日报')
     return site, issues, topics, rep
+
+
+def load_all():
+    """Both languages: ({'zh': (site, issues, topics), 'en': (...)}, rep). rep holds the problems of both, once each."""
+    out, rep = {}, Report()
+    for lang in LANGS:
+        site, issues, topics, r = load(lang)
+        out[lang] = (site, issues, topics)
+        rep.errors += [e for e in r.errors if e not in rep.errors]
+        rep.warnings += [w for w in r.warnings if w not in rep.warnings]
+    return out, rep

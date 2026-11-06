@@ -1,0 +1,598 @@
+{
+  "date": "2026-11-04",
+  "short": "Hunyuan Hy4 launch film teardown",
+  "kick": "Launch film",
+  "title": "Hunyuan Hy4 did not fail by imitating. It failed because there was “nothing to look at”",
+  "headline": "Hunyuan Hy4 did not fail by *imitating*.|It failed because there was “nothing to look at”",
+  "dek": "Claude Fable 5, Kimi K3, the Kimi K3.1 Pro teaser and both Hunyuan Hy4 films, taken apart side by side: cut rates measured with ffmpeg, reception from the original posts, and every shot a silent loop cut from the source film.",
+  "cover": "hy4_teaser_b",
+  "blocks": [
+    {
+      "type": "prose",
+      "paras": [
+        "First, a correction to the premise. The “Anthropic style” people talk about lasts only 20 seconds in the Claude Fable 5 launch film (2026-06-09). There is no starfield, no DNA, no researcher with their back to the camera. Instead a numeral “5” keeps morphing between natural-history plates, old maps, sticky notes, circuit boards and petri dishes, changing material every 0.43 seconds, and finally lands on Claude’s terracotta ground and serif type. Its “premium” feel comes from one memorable formal motif, not from grand footage.",
+        "The Hunyuan Hy4 teaser that drew the criticism, “4 Real Productivity” (11-03), does the opposite: ripples, butterflies, the Earth, a microscope, joined-up constellations, a person looking at a map with their back to us. All stock-library imagery, 35 cuts in 40 seconds, not one frame of product UI, and the slogan only at the very end. The film that was actually praised, Meet Kimi K3 (07-16), spends half its time on real product output: hand sketch → playable game world → “Kimi is debugging” → FPS, voxel games, research visualisations. Conclusion: the problem is not “who it looks like”. It is form being used to wrap empty content."
+      ]
+    },
+    {
+      "type": "cuts",
+      "kicker": "Rhythm",
+      "title": "Cut timeline",
+      "aside": "One vertical line = one cut",
+      "note": "The horizontal axis is aligned in seconds. Claude is an even, high-frequency “metronome”; Kimi K3 holds long shots on the product and only speeds up at the open and close; the Hy4 teaser is an even, mid-tempo carousel of images; the official Hy4 introduction is actually the slowest and the most like a product film. Most of the 145 cuts in the K3.1 teaser come from flicker and glitch transitions; the detector counts one strobe as several cuts, so the number is high."
+    },
+    {
+      "type": "film",
+      "id": "claude_fable5",
+      "title": "Claude Fable 5",
+      "short": "Claude Fable 5",
+      "meta": "2026-06-09 · Anthropic",
+      "url": "https://x.com/AnthropicAI/status/2064394146916229443",
+      "views": "57.7M",
+      "likes": "103K",
+      "dur": 20.48,
+      "cuts": [
+        0.12,
+        1.5,
+        2.58,
+        3.58,
+        4.25,
+        4.75,
+        5.17,
+        5.58,
+        5.92,
+        6.17,
+        7.25,
+        7.42,
+        7.58,
+        7.67,
+        8.04,
+        8.17,
+        8.54,
+        8.79,
+        8.92,
+        9.17,
+        9.29,
+        9.42,
+        9.54,
+        10.04,
+        10.67,
+        10.92,
+        11.04,
+        11.17,
+        11.29,
+        11.42,
+        11.54,
+        11.67,
+        11.79,
+        11.92,
+        12.17,
+        12.29,
+        12.42,
+        12.54,
+        12.67,
+        12.83,
+        13.12,
+        13.88,
+        15.92,
+        16.0,
+        16.08,
+        16.17,
+        18.58
+      ],
+      "read": "20 seconds, 1:1 square. The numeral “5” morphs between butterfly plates, old maps, pottery, sticky notes, circuit boards, constellations and petri dishes, then “Fable 5” appears on a terracotta ground and cuts to “Claude” on grid paper. Not one frame of UI, but not one frame of “grand cosmos” either: the motif is always the same glyph. Loudness −11.6 LUFS, no silent passages, the music drives the beat.",
+      "side": "Product truth: 0 frames of UI. It works because the brand is already strong enough not to prove capability; the film only has to be memorable.",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "Open: natural-history archive footage sets up a “paper knowledge base” material language"
+        },
+        {
+          "key": "b",
+          "caption": "Core: the 5 morphs across materials, one cut every 0.43 s on average"
+        },
+        {
+          "key": "c",
+          "caption": "Close: brand terracotta + serif type, two cards to sign off"
+        }
+      ],
+      "sheet": true,
+      "square": true
+    },
+    {
+      "type": "film",
+      "id": "kimi_k3",
+      "title": "Meet Kimi K3",
+      "short": "Meet Kimi K3",
+      "meta": "2026-07-16 · Moonshot",
+      "url": "https://x.com/Kimi_Moonshot/status/2077821890207547467",
+      "views": "10.4M",
+      "likes": "30K",
+      "dur": 56.75,
+      "cuts": [
+        0.33,
+        2.14,
+        8.48,
+        12.45,
+        17.05,
+        18.82,
+        20.02,
+        20.82,
+        21.76,
+        26.99,
+        28.29,
+        29.76,
+        29.8,
+        32.17,
+        33.63,
+        34.6,
+        35.87,
+        36.84,
+        39.77,
+        50.72
+      ],
+      "read": "56.7 seconds. A hand draws a horse on paper → an input box, “Create new character” → the sketch becomes a rider in a 3D game → “Kimi is debugging” → swing physics, FPS, a voxel arena, an interactive 3D watch, research visualisations → “K3 is the future, already”. Average shot 2.7 seconds; the long shots go to the output.",
+      "side": "Product truth: judging by the frame-per-second sheet, about 70% of the screen time is model output or UI. The paper feel and serif type share Claude’s roots, but the density of evidence is entirely different.",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "Sketch → prompt: the “input” shot as handcraft"
+        },
+        {
+          "key": "b",
+          "caption": "The sketch turns into a playable world, labelled Kimi is debugging"
+        },
+        {
+          "key": "c",
+          "caption": "Playable output back to back, each one labelled"
+        },
+        {
+          "key": "d",
+          "caption": "Research visualisation collage → slogan"
+        }
+      ],
+      "sheet": true
+    },
+    {
+      "type": "film",
+      "id": "kimi_k31_teaser",
+      "title": "Kimi K3.1 Pro teaser",
+      "short": "K3.1 Pro teaser",
+      "meta": "2026-10-23 · Moonshot",
+      "url": "https://x.com/Kimi_Moonshot/status/2113445757185606062",
+      "views": "2.27M",
+      "likes": "20K",
+      "dur": 24.09,
+      "cuts": [
+        2.27,
+        2.33,
+        2.43,
+        2.47,
+        2.53,
+        2.73,
+        2.93,
+        3.07,
+        3.1,
+        3.2,
+        3.23,
+        3.3,
+        3.33,
+        3.43,
+        3.5,
+        3.57,
+        3.6,
+        3.67,
+        3.73,
+        3.8,
+        3.93,
+        4.03,
+        4.13,
+        4.2,
+        4.27,
+        4.33,
+        4.43,
+        4.5,
+        4.6,
+        4.67,
+        4.87,
+        4.97,
+        5.07,
+        5.17,
+        5.43,
+        5.53,
+        5.67,
+        5.83,
+        5.97,
+        6.13,
+        6.3,
+        6.5,
+        7.5,
+        7.57,
+        7.6,
+        7.7,
+        7.8,
+        7.93,
+        8.0,
+        8.1,
+        8.17,
+        8.23,
+        8.33,
+        8.4,
+        8.47,
+        8.53,
+        8.6,
+        8.67,
+        8.77,
+        8.83,
+        8.9,
+        9.0,
+        9.07,
+        9.17,
+        9.27,
+        9.37,
+        9.47,
+        9.57,
+        9.67,
+        9.8,
+        9.93,
+        10.07,
+        10.2,
+        10.33,
+        10.5,
+        10.87,
+        12.0,
+        12.03,
+        12.07,
+        12.1,
+        12.13,
+        12.2,
+        12.27,
+        12.3,
+        12.33,
+        12.37,
+        12.43,
+        12.47,
+        12.5,
+        12.53,
+        12.67,
+        12.7,
+        12.73,
+        12.77,
+        12.83,
+        12.9,
+        12.93,
+        12.97,
+        13.07,
+        13.2,
+        13.3,
+        13.33,
+        13.4,
+        13.5,
+        13.6,
+        13.7,
+        13.77,
+        13.83,
+        13.93,
+        14.0,
+        14.07,
+        14.13,
+        14.2,
+        14.27,
+        14.33,
+        14.4,
+        14.47,
+        14.57,
+        14.63,
+        14.73,
+        14.8,
+        14.9,
+        14.97,
+        15.07,
+        15.17,
+        15.27,
+        15.37,
+        15.47,
+        15.57,
+        15.7,
+        15.8,
+        15.93,
+        16.07,
+        16.2,
+        16.37,
+        16.5,
+        16.67,
+        16.83,
+        17.03,
+        17.23,
+        17.47,
+        17.7,
+        17.93,
+        18.53,
+        18.9
+      ],
+      "read": "24 seconds of pure imagery: an old computer, line-drawn plans, DNA, galaxies, a lunar eclipse, and finally “KIMI”. Strobe and glitch transitions push the detector to 145 cuts (too high). This is the film the Hy4 teaser most resembles; commenters @SahilPanhotra and @kqyno7 both named Kimi directly.",
+      "side": "Product truth: 0 frames of UI. But it is a teaser, followed 8 hours later by the 93-second main film “Meet Kimi K3.1 Pro”.",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "Old-computer open: a symbol of retro computing"
+        },
+        {
+          "key": "b",
+          "caption": "Quick flashes of scientific line drawings and biological specimens"
+        },
+        {
+          "key": "c",
+          "caption": "Moon phases → KIMI sign-off (a nod to “Moonshot”, literally “the dark side of the moon”)"
+        }
+      ],
+      "sheet": true,
+      "overcount": true
+    },
+    {
+      "type": "film",
+      "id": "hy4_teaser",
+      "title": "Hunyuan Hy4 teaser · 4 Real Productivity",
+      "short": "Hy4 teaser",
+      "meta": "2026-11-03 · Tencent Hunyuan",
+      "url": "https://x.com/TencentHunyuan/status/2117591591666016487",
+      "views": "399K",
+      "likes": "2301",
+      "dur": 40.04,
+      "cuts": [
+        0.47,
+        0.9,
+        1.17,
+        1.4,
+        1.6,
+        1.83,
+        2.13,
+        3.23,
+        3.47,
+        3.7,
+        3.97,
+        4.33,
+        4.47,
+        5.07,
+        5.83,
+        6.13,
+        6.97,
+        7.1,
+        7.6,
+        8.2,
+        8.47,
+        8.83,
+        9.5,
+        10.73,
+        12.6,
+        14.5,
+        18.4,
+        20.93,
+        22.37,
+        23.07,
+        24.5,
+        29.27,
+        30.97,
+        33.43,
+        36.23
+      ],
+      "read": "40 seconds: ripples, crystals, butterflies, lightning, the Earth, a person looking at a map with their back to us, a magnifying glass, a spinning top, a clock, a candlestick chart, a microscope, a nebula, joined-up constellations, a circuit board, a laptop → “To Search / To Research” → “4 Real Productivity”. Average shot 1.1 seconds, HUD wireframes over live footage.",
+      "side": "Product truth: 0 frames of UI. The slogan says “real productivity”, yet it is the most abstract film of the five. Quoted 177 times; the Chinese quote posts we could read are mostly complaints (see the reception table).",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "Open: textures and nature imagery + HUD wireframes"
+        },
+        {
+          "key": "b",
+          "caption": "The Earth and a “researcher” with their back to the camera"
+        },
+        {
+          "key": "c",
+          "caption": "Spinning top / clock: stacked metaphors"
+        },
+        {
+          "key": "d",
+          "caption": "Laptop → slogan fades in"
+        }
+      ],
+      "sheet": true,
+      "highlight": true
+    },
+    {
+      "type": "film",
+      "id": "hy4_intro",
+      "title": "Introducing Hy4 (official introduction film)",
+      "short": "Hy4 intro",
+      "meta": "2026-11-04 · Tencent Hunyuan",
+      "url": "https://x.com/TencentHunyuan/status/2117887087815139440",
+      "views": "40K",
+      "likes": "1031",
+      "dur": 70.19,
+      "cuts": [
+        6.5,
+        9.3,
+        11.9,
+        16.2,
+        24.1,
+        29.0,
+        35.53,
+        38.0,
+        38.2,
+        52.4,
+        64.87,
+        65.6,
+        66.17,
+        66.47,
+        67.0,
+        67.2
+      ],
+      "read": "70 seconds in four parts, “To See / To Create / To Work / To Research”. A plaster-bust jigsaw, character design → a 3D character walking into a scene, Blender modelling and rendering, a collaborative workflow UI, an embryo reconstruction visualisation, then waves, fireworks and a wreath to close. Average shot 4.1 seconds, the slowest of the five.",
+      "side": "Product truth: judging by the frame sheet, about half of the middle section is real on-screen work, far more honest than the teaser. But the plaster bust at the start and the fireworks at the end fall back on generic imagery. It got a tenth of the teaser’s views.",
+      "clips": [
+        {
+          "key": "a",
+          "caption": "To See: plaster bust and jigsaw"
+        },
+        {
+          "key": "b",
+          "caption": "To Create: concept art → 3D character enters the scene"
+        },
+        {
+          "key": "c",
+          "caption": "Real work in Blender: modelling, lighting, rendering"
+        },
+        {
+          "key": "d",
+          "caption": "To Work: the workflow interface"
+        },
+        {
+          "key": "e",
+          "caption": "Close: wreath + For Real Productivity"
+        }
+      ],
+      "sheet": true,
+      "highlight": true
+    },
+    {
+      "type": "quotes",
+      "id": "reception",
+      "kicker": "Audience",
+      "title": "Reception: original posts and numbers",
+      "aside": "Numbers read through the X API on the afternoon of 2026-11-04 (New York time)",
+      "rows": [
+        {
+          "url": "https://x.com/vikingmute/status/2117807791985533267",
+          "who": "@vikingmute (quoting the Hy4 teaser)",
+          "quote": "“Every model launch now imitates that early Anthropic style… DNA, charts, microscopes, nature and starry skies, hand-drawn sketches…”",
+          "stats": "16K views · 154 likes · 25 replies"
+        },
+        {
+          "url": "https://x.com/xKaka1456/status/2117878179616735281",
+          "who": "@xKaka1456",
+          "quote": "“Honestly, the Hy4 promo is terrible… not even as good as Kimi’s teaser next door. Feels like tracing a tiger from a cat…”",
+          "stats": "953 views · 10 likes · 12 replies"
+        },
+        {
+          "url": "https://x.com/blueemi99/status/2117999335392817449",
+          "who": "@blueemi99 (quoting the Hy4 teaser)",
+          "quote": "“Anthropic is like the Apple of AI, and chinese labs are well… like chinese companies..”",
+          "stats": "4,314 views · 198 likes"
+        },
+        {
+          "url": "https://x.com/spnichol/status/2117997579288076532",
+          "who": "@spnichol",
+          "quote": "“They're literally ripping off the Anthropic release videos.”",
+          "stats": "116 views · 2 likes"
+        },
+        {
+          "url": "https://x.com/SahilPanhotra/status/2117599206852763689",
+          "who": "@SahilPanhotra",
+          "quote": "“a teaser with visuals that look very similar to what Kimi used before launching K3.1 Pro.”",
+          "stats": "2,058 views · 57 likes · 22 replies"
+        },
+        {
+          "url": "https://x.com/kqyno7/status/2117615430722597251",
+          "who": "@kqyno7",
+          "quote": "“Hy4 is coming… emmm, but why does this promo look so much like Kimi’s”",
+          "stats": "634 views · 7 likes"
+        },
+        {
+          "url": "https://x.com/laopai1990/status/2117605182125256714",
+          "who": "@laopai1990",
+          "quote": "“The production quality is really good!! But this style reminds me of the Kimi K3.1 Pro promo”",
+          "stats": "1,890 views · 22 likes · 11 replies"
+        },
+        {
+          "url": "https://x.com/WangChengzhwy/status/2117828555329745407",
+          "who": "@WangChengzhwy",
+          "quote": "“Claude Fable 5 (2026.6.10), Kimi K3 (2026.7.16), Tencent Hunyuan 4 (2026.11.3): strikingly similar styles… Anthropic’s taste really is good.”",
+          "stats": "49 views"
+        },
+        {
+          "url": "https://x.com/dingyi/status/2077578611507580979",
+          "who": "@dingyi (Kimi K3 period)",
+          "quote": "“Curious who makes Kimi’s videos, every time it’s thick Silicon Valley retro” — the replies include “same as Claude”, “Anthropic imitation contest” and “the taste really is premium”",
+          "stats": "Via the zamantika mirror; numbers not fetched"
+        },
+        {
+          "url": "https://m.huxiu.com/brief/293023.html",
+          "who": "Huxiu / Saibo Dafu (2026-08-01)",
+          "quote": "“The Kimi K3 promo praised for its taste! Taste is becoming the ‘smart face’ of AI products”",
+          "stats": "Media article"
+        }
+      ]
+    },
+    {
+      "type": "verdict",
+      "id": "verdict",
+      "kicker": "Exit",
+      "title": "Verdict",
+      "cards": [
+        {
+          "title": "Why Claude works",
+          "text": "One motif (the “5”) + one material library (natural-history archives) + a brand-colour close. The fast cutting is not showing off; it demonstrates “the same thing can be anything”, which is exactly what a general model is. In June 2026 this was new: turning archive collage into a beat film of a morphing numeral, when nearly every model launch film before it was a UI screen recording or sci-fi CG."
+        },
+        {
+          "title": "Why Kimi was praised",
+          "text": "Meet Kimi K3 borrows the same paper feel, serifs and handmade texture, but most of its 56 seconds are real games and visualisations made by the model, and the story is one complete demo of “sketch → world”. The taste is the shell; the evidence is the content. The K3.1 Pro teaser is the pure-imagery fast cut, and people said that one looked alike too, but it is only a 24-second teaser followed closely by a 93-second main film."
+        },
+        {
+          "title": "Why Hy4 flopped",
+          "text": "It copies the surface symbols (microscopes, starry skies, hand-drawn line art, figures seen from behind), and it is the most “stock library” version of the three. Its claim is “Real Productivity”, yet every image is abstract and unproductive, so form and content collide head-on. The official introduction the next day showed Blender, a workflow UI and embryo reconstruction and is actually better, but it got only about 40K views; the teaser had already set the tone."
+        }
+      ],
+      "learn": [
+        "First find a motif that is yours alone (a numeral, a glyph, a material); only then does fast cutting mean anything.",
+        "Keep abstract imagery below real output. If the slogan says “productivity”, show productivity on screen.",
+        "Teaser and main film can split the job, but the teaser must not contradict the brand’s claim."
+      ],
+      "cliche": "paper archive collage + serif type + warm ground, microscope / starfield / DNA montage, the “researcher” seen from behind, and one English slogan fading in at the end."
+    },
+    {
+      "type": "sources",
+      "id": "sources",
+      "kicker": "Credits",
+      "title": "Sources",
+      "links": [
+        {
+          "url": "https://x.com/AnthropicAI/status/2064394146916229443",
+          "text": "Claude Fable 5 original post (X)"
+        },
+        {
+          "url": "https://x.com/Kimi_Moonshot/status/2077821890207547467",
+          "text": "Meet Kimi K3 original post (X)"
+        },
+        {
+          "url": "https://x.com/Kimi_Moonshot/status/2113445757185606062",
+          "text": "Kimi K3.1 Pro teaser original post (X)"
+        },
+        {
+          "url": "https://x.com/TencentHunyuan/status/2117591591666016487",
+          "text": "Hunyuan Hy4 teaser · 4 Real Productivity original post (X)"
+        },
+        {
+          "url": "https://x.com/TencentHunyuan/status/2117887087815139440",
+          "text": "Introducing Hy4 (official introduction film) original post (X)"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FDNkDBNR7AM",
+          "text": "Anthropic “Keep thinking with Claude” (YouTube, 2025-09)"
+        },
+        {
+          "url": "https://www.campaignlive.com/article/ad-week-anthropic-keep-thinking-claude-mother/1933114",
+          "text": "Campaign: Keep thinking production credits (Mother / Daniel Wolfe)"
+        },
+        {
+          "url": "https://airebao.com/item/53170",
+          "text": "AI Rebao: every model promo is imitating Anthropic"
+        },
+        {
+          "url": "https://blog.ccino.org/p/tencent-hy4-preview-open-source-2026/",
+          "text": "Hy4 preview background (open-sourced in August)"
+        }
+      ],
+      "gap": "For the music we only measured loudness (EBU R128) and silent passages; nobody listened through section by section for genre. On the Claude side we only found the 20-second Fable 5 launch film. Anthropic’s 2025 “Keep thinking” brand film (made by Mother London, 90 seconds) is the earlier source of the style, but it was not downloaded and taken apart here. The 7/16 “36-second, cut by K3 itself” teaser that Huxiu mentions does not match the length of the official Meet Kimi K3 (56.7 seconds), and we could not locate that film."
+    }
+  ]
+}

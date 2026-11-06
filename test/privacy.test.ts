@@ -70,5 +70,22 @@ describe('privacy page', () => {
   it('is linked from the footer of the generated pages', async () => {
     const home = await (await get('/')).text();
     expect(home).toMatch(/<footer class="sec ft">[\s\S]*href="privacy\.html"/);
+    const enHome = await (await get('/en/')).text();
+    expect(enHome).toMatch(/<footer class="sec ft">[\s\S]*href="privacy\.html"/); // -> /en/privacy
+  });
+
+  it('has an English twin at /en/privacy that lists the same data and retention', async () => {
+    const res = await get('/en/privacy');
+    expect(res.status).toBe(200);
+    const en = await res.text();
+    expect(en).toContain('<html lang="en">');
+    expect(en).toContain('id="lang-switch"');
+    for (const attr of ['data-cols', 'data-meta', 'data-ev']) expect(sorted(listed(en, attr)), attr).toEqual(sorted(listed(page, attr)));
+    expect(/data-retention-days="(\d+)"/.exec(en)?.[1]).toBe(env.RETENTION_DAYS);
+    expect(en).toContain(`${env.RETENTION_DAYS} days`);
+    const enSection = /<section id="en" lang="en">([\s\S]*?)<\/section>/.exec(page)?.[1] ?? '';
+    const h2 = (s: string) => [...s.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]);
+    expect(h2(en)).toEqual(h2(enSection));
+    expect(en).not.toMatch(/not sold|not shared/);
   });
 });

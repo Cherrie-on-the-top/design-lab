@@ -12,11 +12,12 @@
 
 1. 新建当天的一期：`python3 engine/new.py 2026-11-05`。不写日期就默认取纽约时间的今天。
 2. 打开 `content/daily/2026-11-05/issue.json`，把示例换成今天的条目（字段见下一节）。每条都要查一次成品链接，填进 `links`（做法见「成品链接」一节）。
+   **同时写英文版 `content/daily/2026-11-05/issue.en.json`**（见下面「英文版」一节）。没有它，校验不通过，`ship.py` 不会发布，中文也上不了线。
 3. 每条准备素材。先把原帖视频下载到任意位置：用 X 工具查帖子时带上 `expansions=attachments.media_keys` 和 `media.fields=variants`，从 `variants` 里挑码率最高的 mp4 地址，用 `curl -sSL -o 文件名.mp4 "<地址>"` 下载（拿不到时用 `yt-dlp <帖子链接>`）。不知道从第几秒剪，先出一张逐秒缩略图：`python3 engine/clip.py 下载的文件 --sheet`（第 N 格就是第 N 秒，从 0 数）。缩略图写在下载文件旁边（`<原文件名>_sheet.jpg`），不进 `content/`；下载的原片也不要放进仓库。然后运行：
    `python3 engine/clip.py 下载的文件 --day 2026-11-05 --id A1 --start 3 --dur 5`
    这一步会在同一文件夹里生成 `A1.mp4` 和 `A1.jpg`。原帖只有图片时，给图片路径即可，只生成 `A1.jpg`，页面显示静态图。
 4. 发布：`python3 engine/ship.py "日报 2026-11-05"`。这一步会先校验，有错误就停下并告诉你改哪里；通过后只提交 `content/`，然后推送。
-5. 确认：约 1–2 分钟后打开 https://design-lab.haoli-agi.com/version.json，看到 `latest_daily` 是今天就完成了。没变就看仓库 Actions 页的报错（`gh run list -R Cherrie-on-the-top/design-lab -L 3`）。
+5. 确认：约 1–2 分钟后打开 https://design-lab.haoli-agi.com/version.json，看到 `latest_daily` 是今天就完成了。英文版同时上线：https://design-lab.haoli-agi.com/en/daily/2026-11-05 。没变就看仓库 Actions 页的报错（`gh run list -R Cherrie-on-the-top/design-lab -L 3`）。
 
 首页、日期条、往期切换、上一期 / 下一期都会自动更新，不用改任何页面。
 
@@ -96,7 +97,18 @@
 ]
 ```
 
-新分类：在 `content/site.json` 的 `categories` 里加一行 `"C": {"short": "短名", "long": "全名"}`。分类顺序就是页面上分组的顺序。
+新分类：在 `content/site.json` 的 `categories` 里加一行 `"C": {"short": "短名", "long": "全名"}`，`content/site.en.json` 里加同一个字母的英文名。分类顺序就是页面上分组的顺序。
+
+### 英文版（`issue.en.json`）
+
+中文是默认版本，网址不变（`/daily/2026-11-05`）。英文版是平行页面，网址前加 `/en/`（`/en/daily/2026-11-05`），页面右上角的「EN / 中」可以来回切换。`build.py` 每次同时生成两套页面。
+
+- 每份中文内容旁边都要有英文对照文件：`content/site.en.json`、`content/daily/<日期>/issue.en.json`、`content/topics/<短名>/topic.en.json`。
+- 做法：中文 `issue.json` 写完后，复制一份改名为 `issue.en.json`，只翻译文字：`line` 的 `text`、`title`、`look`、`judge` 三栏、`note`、`links` 的 `text`。
+- 不改的字段：`id`、`url`、`handle`、`must`、`reel`、`links` 的 `url`。条目数和顺序与中文版一致。
+- 语气：短句、有判断的设计评论，不写营销腔。专有名词和 handle 原样保留（Figma、Claude、Codevember、Blender、mrdoob 等）。
+- 校验会拦住这些情况：缺英文文件、两版条目或字段对不上、不该改的字段被改了、英文版里还有汉字。报错会写明文件和字段。
+- 素材不用复制，两种语言共用同一份 `<id>.jpg / .mp4`。
 
 ## 素材规则
 - 每条都要有 `<id>.jpg`；有动态就再加 `<id>.mp4`。截取原片最关键的 4–6 秒，不放声音。
@@ -114,6 +126,7 @@
   - `verdict`：判断卡 `cards`，以及 `learn`、`cliche`。
   - `sources`：来源 `links` 和 `gap`。
 - 专题片段：`python3 engine/clip.py 文件 --topic <短名> --name <id>_a --start 12 --dur 6`。
+- 英文版写在同一文件夹的 `topic.en.json`：复制 `topic.json`，只翻译文字（`short`、`kick`、`title`、`headline`、`dek`、各 block 的标题和正文、`caption`、`views`/`likes` 的写法）；`id`、`url`、`cover`、`date`、`dur`、`cuts`、`key` 等不改。缺了它校验不通过。
 - 发布同样用 `engine/ship.py`。最新的专题自动出现在首页和顶栏的“专题小记”里。
 
 ## 本地预览（可选）
@@ -137,7 +150,8 @@
 - 只有 `/api/e`、`/admin`、`/admin/*` 经过 Worker 代码（`wrangler.jsonc` 的 `run_worker_first`），其他请求直接走 `dist/` 静态文件。
 - 本地试：先 `npm ci`、`python3 engine/build.py`、`npx wrangler d1 migrations apply DB --local`，再 `npm run dev`。要在本地看后台，建 `.dev.vars` 写 `DEV_ADMIN_OPEN=1`（只对 localhost 生效，已在 `.gitignore`）。
 - 豪力自己的浏览器：在 `/admin` 点「标记」，这个浏览器之后不计入统计。
-- 隐私说明在 https://design-lab.haoli-agi.com/privacy （`engine/assets/privacy.html`，每页页脚有链接）。做法与 Atlas 相同：不用 cookie，不存原始 IP，欧盟/英国/瑞士和开了 GPC、DNT 的访客不留浏览器 id；原始记录保留 730 天。清理不用 cron（账号的 5 个免费 cron 已用满，加了会让部署失败，错误码 10072），由 `POST /api/e` 顺带触发：每个 isolate 每个 UTC 日的第一条统计必触发，其余按 1% 概率触发。不要在 `wrangler.jsonc` 里加 `triggers`。改了 `atlas.js` 发送的字段、`beacons` 表或 `RETENTION_DAYS`，要同时改这一页；`test/privacy.test.ts` 会拦住没对上的情况。
+- 英文页面在 `/en/...`，统计照常记录真实路径，所以 `/en/daily/...` 和中文 `/daily/...` 在后台分开计数；`lang` 字段分别是 `en` 和 `zh-Hans`。
+- 隐私说明在 https://design-lab.haoli-agi.com/privacy （`engine/assets/privacy.html`，每页页脚有链接）；英文版 https://design-lab.haoli-agi.com/en/privacy （`engine/assets/privacy.en.html`，`build.py` 把它放到 `dist/en/privacy.html`）。两页要一起改，`test/privacy.test.ts` 会对照两页列出的字段。做法与 Atlas 相同：不用 cookie，不存原始 IP，欧盟/英国/瑞士和开了 GPC、DNT 的访客不留浏览器 id；原始记录保留 730 天。清理不用 cron（账号的 5 个免费 cron 已用满，加了会让部署失败，错误码 10072），由 `POST /api/e` 顺带触发：每个 isolate 每个 UTC 日的第一条统计必触发，其余按 1% 概率触发。不要在 `wrangler.jsonc` 里加 `triggers`。改了 `atlas.js` 发送的字段、`beacons` 表或 `RETENTION_DAYS`，要同时改这一页；`test/privacy.test.ts` 会拦住没对上的情况。
 
 ## 权限与边界
 - Nigel 对本站有全部权限：内容、模板和样式（`engine/`）、部署配置（`.github/`、`wrangler.jsonc`）都可以改。
