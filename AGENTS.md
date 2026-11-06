@@ -137,7 +137,7 @@
 - 只有 `/api/e`、`/admin`、`/admin/*` 经过 Worker 代码（`wrangler.jsonc` 的 `run_worker_first`），其他请求直接走 `dist/` 静态文件。
 - 本地试：先 `npm ci`、`python3 engine/build.py`、`npx wrangler d1 migrations apply DB --local`，再 `npm run dev`。要在本地看后台，建 `.dev.vars` 写 `DEV_ADMIN_OPEN=1`（只对 localhost 生效，已在 `.gitignore`）。
 - 豪力自己的浏览器：在 `/admin` 点「标记」，这个浏览器之后不计入统计。
-- 隐私做法与 Atlas 相同（atlas.haoli-agi.com/privacy）：不用 cookie，不存原始 IP，欧盟/英国/瑞士和开了 GPC、DNT 的访客不留浏览器 id；原始记录保留 730 天，由每日 cron 清理。
+- 隐私说明在 https://design-lab.haoli-agi.com/privacy （`engine/assets/privacy.html`，每页页脚有链接）。做法与 Atlas 相同：不用 cookie，不存原始 IP，欧盟/英国/瑞士和开了 GPC、DNT 的访客不留浏览器 id；原始记录保留 730 天，由每日 cron 清理。改了 `atlas.js` 发送的字段、`beacons` 表或 `RETENTION_DAYS`，要同时改这一页；`test/privacy.test.ts` 会拦住没对上的情况。
 
 ## 权限与边界
 - Nigel 对本站有全部权限：内容、模板和样式（`engine/`）、部署配置（`.github/`、`wrangler.jsonc`）都可以改。

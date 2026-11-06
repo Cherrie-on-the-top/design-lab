@@ -8,7 +8,7 @@ const TEST_VARS = {
   OWNER_EMAIL: 'owner@example.test',
   DAILY_BEACON_CAP: '5',
   DAILY_BYTE_CAP: '30000000',
-  RETENTION_DAYS: '730',
+  // RETENTION_DAYS comes from wrangler.jsonc, so test/privacy.test.ts checks the deployed value.
 };
 
 export default defineConfig(async () => {

@@ -1,4 +1,4 @@
-// Privacy-relevant helpers, same as Atlas (atlas.haoli-agi.com/privacy describes what they do). Change both sites together.
+// Privacy-relevant helpers, same as Atlas. Keep engine/assets/privacy.html in sync with what these do.
 
 const NO_PERSIST = new Set([
   'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL',
