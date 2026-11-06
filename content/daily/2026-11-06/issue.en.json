@@ -1,0 +1,147 @@
+{
+  "line": [
+    {"id": "A4", "text": "vague headline, product demos itself"},
+    {"id": "B1", "text": "anti-AI-slop must be rerunnable"},
+    {"id": "A2", "text": "don't hang :has() on landmarks"},
+    {"id": "F2", "text": "coastlines live in the corners"}
+  ],
+  "reel": ["B1", "A1", "A4"],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Stickers swap, gems refract: for people who look",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2118801440256975114",
+      "links": [],
+      "look": "Watch the gem: the scene behind bends through its facets. Then the corner stickers — refresh and they swap to another set.",
+      "judge": {
+        "learn": "Save the reward for careful eyes: gem refraction and sticker rotation never block the main path, yet the site feels touched by a person.",
+        "new": "Not new. Hidden eggs and refractive materials are familiar; rare is stacking both on one screen without stealing the show.",
+        "cliche": "\"For those who notice\" is creator self-comfort. Without a third layer, the slogan rings hollow."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Don't hang CSS :has() on landmarks: the pit agents love",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2118769965260210494",
+      "links": [],
+      "look": "Watch the contrast: when a broad :has() hangs on main/landmark, any unrelated node change restyles the whole tree.",
+      "judge": {
+        "learn": "When writing CSS for an agent, tighten the :has() anchor. Hang it on body/main and seemingly unrelated rules drag the whole page into recalculation.",
+        "new": "Not new as selector-performance common sense; new as a hard rule for coding agents, not something you only catch after a profiler.",
+        "cliche": "\"agents love …\" is already a tech-post template; the core is still the old problem: selectors that are too wide."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Pull-to-refresh as a slingshot",
+      "handle": "demogrgn_",
+      "url": "https://x.com/demogrgn_/status/2118735875383435694",
+      "links": [],
+      "look": "Watch the top of the list: pull down like drawing a slingshot; release and the rubber band snaps back to trigger refresh.",
+      "judge": {
+        "learn": "A familiar gesture can wear a new physics metaphor — the slingshot's charge says \"almost at the trigger\" better than a spinning wait.",
+        "new": "Not new. Elastic pull-to-refresh is common; this one wins on a clean release trajectory.",
+        "cliche": "iOS-style rubber-band bounce is an old routine; without a cancel gesture, play becomes accidental triggers."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Vizcom hero: vague title, product demos itself",
+      "handle": "unrootdesign",
+      "url": "https://x.com/unrootdesign/status/2118691655607861471",
+      "links": [{"text": "Product · vizcom.ai", "url": "https://www.vizcom.ai"}],
+      "look": "Hover the car: the title flips from \"Make it real\" to \"make this car real\", then click into sketch variants in the scroll.",
+      "judge": {
+        "learn": "A hero can skip explaining the product: let hover and click show sketch→render right away — harder than a paragraph of copy.",
+        "new": "\"Show don't tell\" is not new; new is using a fuzzy title as a hook and letting hover complete the meaning instead of forcing clear copy.",
+        "cliche": "Hover variants on product demo sites are table stakes; a deliberately vague title will bounce visitors who don't like to explore."
+      },
+      "note": "This comments on Vizcom's homepage hero, not unroot's own work."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "/unslop-code before/after: the same UI washed clean",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2118797912557621402",
+      "links": [{"text": "Course · aiforui.dev", "url": "https://aiforui.dev"}],
+      "look": "Side-by-side: left is typical AI-flavored UI; right after /unslop-code, weight, spacing, and component hierarchy snap clean.",
+      "judge": {
+        "learn": "Anti-AI-slop is not saying \"use fewer gradients\" — ship it as a rerunnable skill and prove which layer changed with a before/after.",
+        "new": "Unslop-style skills already exist in several forms; value here is the author's own paired frames with a clear scale.",
+        "cliche": "Left/right before/after is marketing's universal layout; the skill itself has no public repo yet, so treat it as a teaser."
+      },
+      "note": "Author reply says the skill belongs to aiforui.dev; no repo was given in the post."
+    },
+    {
+      "id": "B2",
+      "title": "compress-video skill that overnight-crushes site video",
+      "handle": "alex_barashkov",
+      "url": "https://x.com/alex_barashkov/status/2118737706842755445",
+      "links": [{"text": "GitHub · pixel-point/skills", "url": "https://github.com/pixel-point/skills"}],
+      "look": "Watch the command flow: audit → compare → batch compress; file size drops hard while the picture barely shows loss.",
+      "judge": {
+        "learn": "Package personal FFmpeg know-how as a skill: the agent can audit, compare, and overnight-crush a whole project so designers skip memorizing flags.",
+        "new": "Video compression scripts are not new; new is chaining audit + compare table + autonomous overnight into one workflow.",
+        "cliche": "\"Reduce 80–90%\" is compression-post stock math — don't treat it as a universal promise; run compare on your own project."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Screenshot in, site out: design-to-code skill",
+      "handle": "zyonbuilds",
+      "url": "https://x.com/zyonbuilds/status/2118615838429151364",
+      "links": [{"text": "GitHub · Atharvsinh-codez/skills", "url": "https://github.com/Atharvsinh-codez/skills"}],
+      "look": "Flow: drop in a screenshot/Figma frame → read layout, type, and color from pixels → self-screenshot the build and fix the delta.",
+      "judge": {
+        "learn": "With no handoff doc, let the agent read spacing and type from pixels, then close the loop with self-screenshots — more reliable than one-shot generation.",
+        "new": "Screenshot-to-code tools are many; this one stresses a self-screenshot feedback loop, closer to usable than pure generation.",
+        "cliche": "Demo pacing is classic skill sales; the post gives no quantified fidelity."
+      },
+      "note": "Covers @athrix_codes' repo; the reposting account is zyonbuilds."
+    },
+    {
+      "id": "B4",
+      "title": "Local small model writes Three.js, exports editable GLB",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2118689870474306019",
+      "links": [{"text": "Hugging Face · CCORE GLB-3D-Coder", "url": "https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder"}],
+      "look": "Watch the export button: the model writes a full Three.js scene, you preview in-browser, then one-click export .glb into Blender/Godot.",
+      "judge": {
+        "learn": "Text-to-3D need not be a black-box mesh: let a small model write executable Three.js — the product is editable code plus GLB.",
+        "new": "\"Generate code, then export assets\" fits indie workflows better than pure diffusion mesh; weights are already open.",
+        "cliche": "AI news-account tone; complex models still need hand topology fixes — the post admits that too."
+      }
+    },
+    {
+      "id": "F1",
+      "title": "Geometry Nodes procedural fly swarm",
+      "handle": "jettelly",
+      "url": "https://x.com/jettelly/status/2118750262873710956",
+      "links": [{"text": "Original post & nodes · Reddit", "url": "https://www.reddit.com/r/blender/comments/1wwz723/swarm_of_flies/"}],
+      "look": "Watch a single fly: each point chases a target; the whole swarm coils into a black noise cloud under the light.",
+      "judge": {
+        "learn": "The key to a procedural swarm is the local rule \"each point chases a target\"; with the node graph public, you can reproduce it.",
+        "new": "Not new — classic particle/swarm demo; value is that the node setup was posted.",
+        "cliche": "Fly swarms and bug swarms are Blender show-off regulars."
+      },
+      "note": "jettelly is the intro repost; the node graph is on the Reddit original."
+    },
+    {
+      "id": "F2",
+      "title": "4-neighbor vs 2-corner Wang: two coasts, one grid",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2118765830032826423",
+      "links": [{"text": "GitHub · tsoding/wang-tiles", "url": "https://github.com/tsoding/wang-tiles"}],
+      "look": "Screen splits left/right: left 4-neighbor autotile makes hard stair corners; right 2-corner Wang softens every diagonal into a curved shore.",
+      "judge": {
+        "learn": "Move the data from cells to corners: four corners × two states = 16 tiles, so diagonal transitions need no special cases.",
+        "new": "Wang tiles are textbook; this one explains \"why stair corners\" once with a same-grid left/right compare.",
+        "cliche": "Teaching split-screen compares are common; pixel coastlines are not rare either."
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "line": [
+    {"id": "A4", "text": "标题含糊，产品自己演示"},
+    {"id": "B1", "text": "反 AI 味要可复跑"},
+    {"id": "A2", "text": ":has() 别挂在地标上"},
+    {"id": "F2", "text": "海岸线藏在角点里"}
+  ],
+  "reel": ["B1", "A1", "A4"],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "贴纸会换、宝石会折射：给会看的人",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2118801440256975114",
+      "links": [],
+      "look": "盯宝石：背后的画面透过切面弯折；再看角落贴纸——刷新页面会换成另一套。",
+      "judge": {
+        "learn": "把奖励留给仔细看的人：宝石折射、贴纸轮换，都不挡主流程，却让站点有「被人摸过」的体温。",
+        "new": "不新。隐藏彩蛋和折射材质都见过；难得的是两条细节叠在同一屏，而且不抢戏。",
+        "cliche": "「给会发现的人」是创作者自我安慰的口头禅；若没有第三层隐藏，口号会空。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "CSS :has() 别挂在地标上：agents 最爱踩的坑",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2118769965260210494",
+      "links": [],
+      "look": "看对比：宽泛的 :has() 挂在 main/landmark 时，无关节点一改就整树重算样式。",
+      "judge": {
+        "learn": "给 agent 写 CSS 时要收紧 :has() 的锚点；挂在 body/main 上会把看似无关的规则拖进整页重算。",
+        "new": "不新是选择器性能常识；新在把它写成给 coding agent 的硬规矩，而不是事后 profiler 才发现。",
+        "cliche": "「agents love …」句式已成科技帖模板；核心仍是老问题：过宽的选择器。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "下拉刷新做成弹弓",
+      "handle": "demogrgn_",
+      "url": "https://x.com/demogrgn_/status/2118735875383435694",
+      "links": [],
+      "look": "盯列表顶部：往下拉像拉弹弓，松手后橡皮筋回弹并触发刷新。",
+      "judge": {
+        "learn": "熟悉手势可以换一套物理隐喻——弹弓的蓄力感比「转圈等」更能说明「快到触发点了」。",
+        "new": "不新。弹性下拉刷新常见；这条胜在松手瞬间的弹道很干净。",
+        "cliche": "iOS 风橡皮筋回弹是老套路；没有取消手势的话，玩着玩着容易误触发。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Vizcom 首屏：标题含糊，产品自己演示",
+      "handle": "unrootdesign",
+      "url": "https://x.com/unrootdesign/status/2118691655607861471",
+      "links": [{"text": "产品 · vizcom.ai", "url": "https://www.vizcom.ai"}],
+      "look": "悬停汽车：标题从「Make it real」变成「make this car real」，再点进滚动里的草图变体。",
+      "judge": {
+        "learn": "首屏可以不解释产品：让用户悬停、点击，立刻看到「草图→渲染」发生，比一段文案更狠。",
+        "new": "「Show don't tell」不新；新在把模糊标题当成钩子，靠悬停补全语义，而不是死磕清晰文案。",
+        "cliche": "产品演示站点的悬停变体已是标配；标题故意含糊会劝退不爱探索的访客。"
+      },
+      "note": "评论的是 Vizcom 官网首屏，不是 unroot 自己的作品。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "/unslop-code 前后对比：同一段 UI 被洗干净",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2118797912557621402",
+      "links": [{"text": "课程 · aiforui.dev", "url": "https://aiforui.dev"}],
+      "look": "左右对照：左边是常见 AI 味界面，右边经 /unslop-code 后字重、间距、组件层级立刻收干净。",
+      "judge": {
+        "learn": "反 AI 味不是嘴上说「少用渐变」，而是做成可复跑的 skill，用前后对比证明改了哪一层。",
+        "new": "unslop 类 skill 已出现多款；这条价值在作者本人的前后对照片，尺度清楚。",
+        "cliche": "左右 before/after 是营销万能版式；skill 本体还没公开仓库，只能当预告看。"
+      },
+      "note": "作者回复称 skill 属于 aiforui.dev；仓库本身未在帖中给出。"
+    },
+    {
+      "id": "B2",
+      "title": "一夜压完站内视频的 compress-video skill",
+      "handle": "alex_barashkov",
+      "url": "https://x.com/alex_barashkov/status/2118737706842755445",
+      "links": [{"text": "GitHub · pixel-point/skills", "url": "https://github.com/pixel-point/skills"}],
+      "look": "看命令流：audit → compare → 批量压缩，文件体积掉一大截而画面几乎看不出损。",
+      "judge": {
+        "learn": "把个人 FFmpeg 经验封成 skill：agent 可审计、对比、过夜压完整个项目，设计师不用自己记参数。",
+        "new": "视频压缩脚本不新；新在「审计+对比表+自主 overnight」三条命令串成工作流。",
+        "cliche": "「Reduce 80–90%」是压缩帖常用数字，别当成万能承诺；真项目要自己跑 compare。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "截图进、网站出：design-to-code skill",
+      "handle": "zyonbuilds",
+      "url": "https://x.com/zyonbuilds/status/2118615838429151364",
+      "links": [{"text": "GitHub · Atharvsinh-codez/skills", "url": "https://github.com/Atharvsinh-codez/skills"}],
+      "look": "流程：丢进截图/Figma 帧 → 读像素里的布局字色 → 自截自己的构建再改差异。",
+      "judge": {
+        "learn": "没有交接文档时，让 agent 从像素读间距字色，再用自截对比闭环修，比「一次生成」靠谱。",
+        "new": "截图转代码工具很多；这条强调「自截自修」的反馈环，比纯生成更接近可用。",
+        "cliche": "demo 视频节奏是典型 skill 推销；实际还原率帖里没给量化。"
+      },
+      "note": "介绍的是 @athrix_codes 的仓库，转帖账号是 zyonbuilds。"
+    },
+    {
+      "id": "B4",
+      "title": "本地小模型写 Three.js，导出可编辑 GLB",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2118689870474306019",
+      "links": [{"text": "Hugging Face · CCORE GLB-3D-Coder", "url": "https://huggingface.co/ccore/Qwen3.5-4B-GLB-3D-Coder"}],
+      "look": "看导出按钮：模型写出完整 Three.js 场景，浏览器预览后一键导出 .glb 进 Blender/Godot。",
+      "judge": {
+        "learn": "文生 3D 可以不走黑盒 mesh：让小模型写可执行 Three.js，产物是能改的代码和 GLB。",
+        "new": "「代码生成再导出资产」这条路比纯 diffusion mesh 更贴 indie 工作流；权重已开源。",
+        "cliche": "AI 资讯号口吻；复杂模型仍要手修拓扑，帖里自己也承认。"
+      }
+    },
+    {
+      "id": "F1",
+      "title": "Geometry Nodes 程序化苍蝇群",
+      "handle": "jettelly",
+      "url": "https://x.com/jettelly/status/2118750262873710956",
+      "links": [{"text": "原帖与节点 · Reddit", "url": "https://www.reddit.com/r/blender/comments/1wwz723/swarm_of_flies/"}],
+      "look": "盯单只苍蝇：每个点追着目标飞，整群在光源下绕成一团黑噪。",
+      "judge": {
+        "learn": "程序化群集的关键是「每点追目标」的局部规则，节点图公开就能复现。",
+        "new": "不新，是经典粒子/群集演示；价值在节点设置被贴出来。",
+        "cliche": "苍蝇群、虫子群是 Blender 秀技常客。"
+      },
+      "note": "jettelly 转介绍；节点图在 Reddit 原帖。"
+    },
+    {
+      "id": "F2",
+      "title": "四邻 vs 二角 Wang：同一网格两种海岸",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2118765830032826423",
+      "links": [{"text": "GitHub · tsoding/wang-tiles", "url": "https://github.com/tsoding/wang-tiles"}],
+      "look": "画面左右劈开：左边四邻 autotile 出硬楼梯角，右边二角 Wang 把每个对角都收成弯岸。",
+      "judge": {
+        "learn": "把数据从格子挪到角点：四角两态 = 16 张瓦片，对角线过渡不用特判。",
+        "new": "Wang tile 是老教材；这条用同网格左右对照，把「为什么楼梯角」一次讲透。",
+        "cliche": "教学向分屏对比是常见形式；像素海岸题材也不稀奇。"
+      }
+    }
+  ]
+}
