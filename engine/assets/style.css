@@ -114,6 +114,16 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 300; margin: 0; text-wr
 .nf { min-height: 70vh; padding-top: calc(var(--gh-h) + 14vh); }
 .nf h1 { font: 300 clamp(32px, 5vw, 56px)/1.2 var(--f-display); margin: var(--s-3) 0 var(--s-6); }
 
+/* privacy page (engine/assets/privacy.html) and the footer link to it */
+.sec.pv > * { max-width: 46em; }
+.pv { line-height: 1.8; }
+.pv h1 { font: 300 clamp(28px, 4vw, 48px)/1.2 var(--f-display); margin-top: var(--s-3); margin-bottom: var(--s-5); }
+.pv h2 { font: var(--fs-kick)/1.5 var(--f-mono); letter-spacing: .2em; color: var(--accent); margin-top: var(--s-6); margin-bottom: var(--s-3); }
+.pv ul { padding-left: 1.2em; }
+.pv li + li { margin-top: var(--s-2); }
+.ft { padding-top: var(--s-5); padding-bottom: var(--s-6); }
+.ft a { color: var(--ink); }
+
 @media (prefers-reduced-motion: reduce) {
   .hero-reel .hero-v, .now { transition: none; }
   .now-ticks .run span::after { animation: none; transform: scaleX(1); }

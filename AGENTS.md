@@ -123,6 +123,22 @@
 - 图标是 Nigel 头像（调色板）的奶白版，按 `pal_C.py` 的原色（顶面 `#eee6d6`、侧面 `#c4b69c`）重绘成矢量，豪力 2026-11-04 选定。
 - 文件在 `engine/assets/`：`favicon.svg`（主文件）、`favicon-32.png`、`apple-touch-icon.png`（180，深色底）、`favicon.ico`（16/32/48）。换图标时 4 个一起换，`render.py` 的 `head()` 不用改。
 
+## 阅读统计（去哪看）
+
+本站有两套统计，都不用你在日报里做任何事：
+
+- **阅读统计后台**：https://design-lab.haoli-agi.com/admin 。从 Atlas 移植：每页浏览、访客、阅读时长、读到多深、各分区停留、点击、外链、复制的文字、来源、地区和设备，以及 NDJSON 导出（`/admin/export.ndjson`）。由 Cloudflare Access 保护，只有豪力的邮箱能进；其他人看到 302 登录页或 401/403。没配好 Access 时一律返回 503，不会漏数据。
+- **Cloudflare Web Analytics**：Cloudflare 后台 → Web Analytics → `design-lab.haoli-agi.com`。zone 自动注入，页面里不要再手动加它的 beacon。
+
+**发日报不需要额外步骤。** 照旧 `python3 engine/ship.py "日报 …"`。每次部署，GitHub Actions 会先检查 Worker（`npm run typecheck`、`npm test`），再跑 D1 migrations（`wrangler d1 migrations apply DB --remote`），然后 `wrangler deploy`。
+
+改统计相关代码时才需要知道的事：
+- 页面统计脚本 `engine/assets/atlas.js`，`render.py` 的 `foot()` 在 `lab.js` 后面加载它。服务端在 `src/worker/`：`ingest.ts` 收 `POST /api/e` 写 D1 表 `beacons`，`admin.ts` 渲染后台，`access.ts` 校验 `Cf-Access-Jwt-Assertion`。表结构在 `migrations/`，改表只能加新的 migration 文件，不改旧的。
+- 只有 `/api/e`、`/admin`、`/admin/*` 经过 Worker 代码（`wrangler.jsonc` 的 `run_worker_first`），其他请求直接走 `dist/` 静态文件。
+- 本地试：先 `npm ci`、`python3 engine/build.py`、`npx wrangler d1 migrations apply DB --local`，再 `npm run dev`。要在本地看后台，建 `.dev.vars` 写 `DEV_ADMIN_OPEN=1`（只对 localhost 生效，已在 `.gitignore`）。
+- 豪力自己的浏览器：在 `/admin` 点「标记」，这个浏览器之后不计入统计。
+- 隐私说明在 https://design-lab.haoli-agi.com/privacy （`engine/assets/privacy.html`，每页页脚有链接）。做法与 Atlas 相同：不用 cookie，不存原始 IP，欧盟/英国/瑞士和开了 GPC、DNT 的访客不留浏览器 id；原始记录保留 730 天，由每日 cron 清理。改了 `atlas.js` 发送的字段、`beacons` 表或 `RETENTION_DAYS`，要同时改这一页；`test/privacy.test.ts` 会拦住没对上的情况。
+
 ## 权限与边界
 - Nigel 对本站有全部权限：内容、模板和样式（`engine/`）、部署配置（`.github/`、`wrangler.jsonc`）都可以改。
 - 推送到 `main` 就是上线。改了 `engine/` 先跑 `python3 engine/check.py` 和 `python3 engine/build.py`，再打开 `dist/` 看一眼；大改先推到别的分支（只有 `main` 会部署）。

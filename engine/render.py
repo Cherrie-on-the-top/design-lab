@@ -135,7 +135,9 @@ def head(S, page, title, desc=''):
 
 
 def foot(S, page):
-    return f'''<script src="{S.up(page)}lab.js"></script>
+    return f'''<footer class="sec ft"><p class="fine">本站记录阅读统计，不用 cookie，不保存原始 IP。<a href="{S.up(page)}privacy.html">隐私说明 · Privacy</a></p></footer>
+<script src="{S.up(page)}lab.js"></script>
+<script src="{S.up(page)}atlas.js" defer></script>
 </body>
 </html>
 '''

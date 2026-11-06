@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私说明 · Privacy · Nigel Design Lab</title>
+<meta name="description" content="Nigel Design Lab 的阅读统计记录什么、不记录什么、保存多久。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,300&amp;family=Noto+Serif+SC:wght@400;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<!-- Static page, copied into dist/ by build.py with the other engine/assets/ files; served at /privacy.
+     Must match what engine/assets/atlas.js sends and src/worker/ingest.ts stores. test/privacy.test.ts checks the
+     data-cols / data-meta / data-ev lists below against the D1 schema and atlas.js, and data-retention-days against RETENTION_DAYS. -->
+<body class="p-privacy d" id="top">
+<header class="gh">
+<a class="gh-brand" href="index.html">Nigel Design Lab</a>
+<span class="gh-date"><a class="ghost" href="#en">English</a></span>
+</header>
+<main class="sec nf pv" data-retention-days="730">
+<p class="kick">隐私说明 · 更新于 2026-11-05</p>
+<h1>本站记录阅读统计</h1>
+<p>design-lab.haoli-agi.com 是个人、非商业的设计灵感日报。为了知道哪些条目有人看、看了多久，本站自建了阅读统计。本站不使用 cookie。</p>
+
+<h2>记录的内容</h2>
+<ul>
+<li data-cols="received_at day schema pv seq final path lang page page_ver ref_host meta" data-meta="url ref tags title">每次打开页面：时间、页面地址（不含查询参数）、页面语言、来源地址（不含查询参数）、链接里的推广标记（如 utm_source，每项最多 100 字）、页面标题，以及这次打开页面的随机编号。</li>
+<li data-cols="country region city tz lat lon asn as_org colo http rtt">大致位置和网络：Cloudflare 根据请求得出的国家、地区、城市、城市级大致坐标、时区、网络运营商（ASN 及名称）、网络往返时间，以及处理请求的 Cloudflare 数据中心和 HTTP 版本。</li>
+<li data-cols="ua accept_lang browser os device bot" data-meta="vw vh sw sh dpr langs tz tzo dark rm ptr mem cpu net save">设备和浏览器：浏览器标识字符串（User-Agent）及由此得出的浏览器、系统、设备类型和是否像机器人；浏览器语言设置；屏幕和窗口尺寸、像素密度、触点数、是否自动化浏览器；触屏或鼠标；浏览器报告的设备内存和处理器核数；网络类型和省流量设置；时区和时差；深浅色和减少动效偏好。</li>
+<li data-cols="active_ms max_depth n_events n_clicks events" data-ev="in sec blk sd idle act vis c cp key sv tg hc rz err print bfcache perf">页面上的阅读行为：标签页可见且没有闲置时，正在读的分区和条目（经过屏幕 40% 高度那条线的）各停留多久、滚动到多深、何时闲置或切走标签页；每次点击（点了哪个元素、上面最多 60 字的文字、链接地址、在页面上的位置和窗口宽度）；复制文字的前 120 个字符和长度；按下的导航键（只记键名，如方向键）；幻灯片查看器的打开和翻页（页面有时）、展开或收起的折叠块、页内跳转、窗口缩放、打印、从返回缓存恢复；脚本错误（错误信息、文件名、行号）；页面加载性能（导航类型、首字节、DOM 就绪、加载完成、最大内容绘制、布局偏移、交互延迟、传输大小）。</li>
+</ul>
+
+<h2>不记录的内容</h2>
+<ul>
+<li>不用 cookie，不用广告或第三方追踪，不录屏，不记录你输入的文字。</li>
+<li data-cols="dvid">不保存 IP 地址。统计每日访客时，服务器把 IP 地址和浏览器标识字符串与当天的随机值合并，只保留单向哈希的前 16 位；这个随机值在当天（UTC）结束后的下一次每日清理时删除。</li>
+</ul>
+
+<h2>回访识别</h2>
+<ul>
+<li data-cols="vid">为了识别回访，本站在浏览器本地存储（localStorage）里保存一个随机 ID，不含任何个人信息。以下情况不保存，已有的也会删除：来自欧盟/欧洲经济区、英国、瑞士的访客；无法判断地区的访客（包括 Tor）；浏览器发送“全球隐私控制（GPC）”或“请勿追踪（DNT）”信号。清除本站的网站数据即可删除它。</li>
+</ul>
+
+<h2>存储和保留</h2>
+<ul>
+<li>数据存放在 Cloudflare D1，只有站长能通过受 Cloudflare Access 保护的后台查看。原始记录保存 730 天（约 24 个月），之后由每日清理自动删除。每日计数（条数和字节数）保存 90 天。</li>
+<li>网站由 Cloudflare 托管，Cloudflare 按其自身政策处理请求。Cloudflare Web Analytics 由 Cloudflare 在页面上自动加入，也按其自身政策处理。</li>
+</ul>
+</main>
+
+<section class="sec pv" id="en" lang="en">
+<p class="kick">Privacy note · Last updated 2026-11-05</p>
+<h1>This site records reading statistics</h1>
+<p>design-lab.haoli-agi.com is a personal, non-commercial daily design digest. To learn which entries people look at and for how long, the site keeps its own reading statistics. It sets no cookies.</p>
+
+<h2>What is recorded</h2>
+<ul>
+<li>Each page visit: time, page address (without its query string), page language, the address you came from (without its query string), campaign tags in the link (such as utm_source, up to 100 characters each), page title, and a random ID for this page load.</li>
+<li>Approximate location and network, derived by Cloudflare from each request: country, region, city, approximate city-level coordinates, time zone, network operator (ASN and name), connection round-trip time, and the Cloudflare data centre and HTTP version that served the request.</li>
+<li>Device and browser: the browser identification string (user agent) and the browser, system, device type and bot flag derived from it; browser language settings; screen and window size, pixel density, touch-point count, whether the browser is automated; touch or mouse pointer; device memory and processor count as reported by the browser; connection type and data-saver setting; time zone and offset; colour-scheme and reduced-motion preferences.</li>
+<li>Reading on the page: while the tab is visible and not idle, how long each section and each entry you are reading (the one crossing a line 40% down the screen) stays there, how far you scroll, when the tab is idle or hidden; each click (the element, up to 60 characters of its text, the link address, its position on the page and the window width); the first 120 characters and the length of text you copy; navigation keys you press (key names only, such as arrow keys); opening and paging a slide viewer (where a page has one), opening or closing collapsible blocks, jumps within the page, window resizes, printing, restores from the back-forward cache; script errors (message, file name, line); page-load performance (navigation type, time to first byte, DOM ready, load time, largest contentful paint, layout shift, interaction delay, transfer size).</li>
+</ul>
+
+<h2>What is not recorded</h2>
+<ul>
+<li>No cookies, no advertising or third-party trackers, no session recording, nothing you type.</li>
+<li>No IP addresses. To count daily visitors, the server combines the IP address and browser string with a random value for the day and keeps only the first 16 hex characters of a one-way hash. The random value is deleted at the first daily clean-up after its UTC day ends.</li>
+</ul>
+
+<h2>Return visits</h2>
+<ul>
+<li>To recognise return visits, the site keeps one random ID in your browser's local storage. It contains nothing about you. It is not kept, and an existing one is deleted, for visitors from the EU/EEA, the UK or Switzerland, for visitors whose region cannot be determined (including Tor), and when your browser sends Global Privacy Control or Do Not Track. Clearing this site's data removes it.</li>
+</ul>
+
+<h2>Storage and retention</h2>
+<ul>
+<li>The data is stored in Cloudflare D1. Only the site owner can view it, through an admin page protected by Cloudflare Access. Raw records are kept for 730 days (about 24 months) and then deleted by the daily clean-up. Daily totals (record and byte counts) are kept for 90 days.</li>
+<li>Cloudflare hosts the site and processes requests under its own policies. Cloudflare Web Analytics is added to pages by Cloudflare and also follows Cloudflare's policies.</li>
+</ul>
+<p class="sec-a"><a class="btn" href="index.html">首页 · Home →</a></p>
+</section>
+<script src="lab.js"></script>
+<script src="atlas.js" defer></script>
+</body>
+</html>
