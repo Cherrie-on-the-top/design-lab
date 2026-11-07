@@ -1,0 +1,150 @@
+{
+  "line": [
+    {"id": "A1", "text": "one scroll value drives the whole tower"},
+    {"id": "F1", "text": "1,490 rooms, none of them geometry"},
+    {"id": "B1", "text": "anti-slop needs a real browser check"},
+    {"id": "A4", "text": "pages switch like interlocking shutters"}
+  ],
+  "reel": ["A1", "F1", "A4"],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Elevator-floor scroll: one 0–1 drives image and number",
+      "handle": "awp_Akira",
+      "url": "https://x.com/awp_Akira/status/2119158613797220682",
+      "links": [],
+      "look": "Watch the floor counter: 02 rolls to 65 while the tower photo lifts from street to roof — the same scroll progress feeds object-position and the odometer.",
+      "judge": {
+        "learn": "Collapse a complex scroll story into one 0–1 first: image shift, floor digits, and the final fade all read the same value; tabular nums plus a masked digit strip keep it from wobbling.",
+        "new": "Scroll linkage itself is not new; what is new is treating \"floor\" as an explicit map (1+progress×64) and padding digits as part of the interaction spec.",
+        "cliche": "The Lovable one-shot marketing shell; the portable bit is a single progress source, not the tool name."
+      },
+      "note": "The post says the full prompt lands tomorrow; no live product URL given."
+    },
+    {
+      "id": "A2",
+      "title": "Blueprint pricing: price cards inside a drawing",
+      "handle": "demogrgn_",
+      "url": "https://x.com/demogrgn_/status/2119127706990178682",
+      "links": [],
+      "look": "Scan the pricing block: grid, dimension marks, and cards sit on one blueprint, prices reading like parts on a construction sheet.",
+      "judge": {
+        "learn": "Pricing can borrow drafting language: grid and callouts push a \"scheme\" feel into the layout harder than gradient cards.",
+        "new": "Not new — classic blueprint UI; this one wins on restrained annotation density that keeps it readable.",
+        "cliche": "Blueprint paper texture turns template-shop fast; without real product info it is only mood."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Hover lighting with Three.js + shaders",
+      "handle": "Niyi_dev",
+      "url": "https://x.com/Niyi_dev/status/2119053018461069442",
+      "links": [],
+      "look": "Hover the bust: light travels along skin and hair edges; shadow noise follows the pointer.",
+      "judge": {
+        "learn": "Turn look-dev lighting experiments into hover feedback: material params track the pointer, which feels more tactile than a plain scale.",
+        "new": "Not new; shader hovers are common. Value is making light the main interaction on a grayscale bust, not a garnish layer.",
+        "cliche": "Portrait + mouse light is creative-site default; without parameters it is hard to reproduce."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Interlocking page transition: shutter-style assemble",
+      "handle": "srbh_here",
+      "url": "https://x.com/srbh_here/status/2119156181218324781",
+      "links": [
+        {"text": "demo · Great UI interlocking", "url": "https://www.great-ui.com/components/interlocking-page-transition"},
+        {"text": "GitHub · Saurabh-2607/GreatUI", "url": "https://github.com/Saurabh-2607/GreatUI"}
+      ],
+      "look": "Watch the magenta strips: columns or rows bite in from opposite sides, cover the old page, then exit along the same path.",
+      "judge": {
+        "learn": "Full-screen transitions need not fade: opposing interlocking strips give direction, and swapping content at the mask peak stays clean.",
+        "new": "Panel-slide transitions are not new; this one ships interlocking as a copy-paste Framer Motion component, open source.",
+        "cliche": "High-sat color blocks covering the screen are marketing-site shock; a11y and reduced-motion still need your own pass."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Hallmark: 50 themes + catch AI tells in a real browser",
+      "handle": "stepeee_en",
+      "url": "https://x.com/stepeee_en/status/2119079928461418706",
+      "links": [{"text": "GitHub · Nutlope/hallmark", "url": "https://github.com/Nutlope/hallmark"}],
+      "look": "Follow the loop: pick 3 of 50 themes to build the page, then scan a real browser for eyebrows, numbered sections, and arrowed buttons.",
+      "judge": {
+        "learn": "Anti-slop cannot be a ban-list alone: it needs a generate → real-browser self-check loop to catch the model's default voice.",
+        "new": "Unslop-style skills already exist; Hallmark ties a theme library to browser checks, harder than only tweaking CSS variables.",
+        "cliche": "The \"anti-AI-slop\" label is itself a new slogan; whether themes escape sameness you have to run yourself."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "28 Blender Agent Skills: executable, not empty prompts",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2119106605329555817",
+      "links": [{"text": "GitHub · EL4CTEO/blender-skills", "url": "https://github.com/EL4CTEO/blender-skills"}],
+      "look": "Scan the skill list: modeling, geometry nodes, PBR, rigging, retarget, LOD export — each stage ships scripts and validation.",
+      "judge": {
+        "learn": "3D agent capability should be \"scripts + checks,\" not \"you are a 3D artist\"; split skills by production stage so they can relay.",
+        "new": "Blender script packs are not new; new is packaging them as agent skills through game-engine export.",
+        "cliche": "Open-source skill dumps often overclaim; real hit rate depends on Blender version and local GPU."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Diorama: a pixel-scene playbook for coding agents",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2119037150305862030",
+      "links": [{"text": "GitHub · sloemo01/diorama", "url": "https://github.com/sloemo01/diorama"}],
+      "look": "See the locked three-quarter camera: 64-color dither, inked contour, toy-scale people — subjects change, slab language stays.",
+      "judge": {
+        "learn": "Visual rules for agents should lock camera, palette, and animation; scenes as pure functions of time make frame diffs possible.",
+        "new": "Pixel three.js tutorials abound; this packs the whole workflow into one SKILL.md aimed at agents, not human lessons.",
+        "cliche": "\"Playbook for agents\" is becoming a template phrase; without QA scripts it collapses into mood boards."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Magazine headings are the new AI tell: paste into CLAUDE.md",
+      "handle": "brookejlacey",
+      "url": "https://x.com/brookejlacey/status/2119097239272657279",
+      "links": [],
+      "look": "Compare the screenshots: tiny label over the headline, one italicized word, 01 02 03 sections — once seen, unseeable.",
+      "judge": {
+        "learn": "Write \"eyebrow / fake numbering / arrow buttons\" as pasteable hard rules; that changes model output more than taste ranting after the fact.",
+        "new": "Not new as a taste rant; value is a ban paragraph you can drop into project rules.",
+        "cliche": "\"Once you see it\" is itself a tweet template; rules only work with automated checks."
+      },
+      "note": "Author notes Anthropic's design skill already flags many of these as AI tells."
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "1,490 rooms: windows are flat quads, rays enter imaginary boxes",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2119127962926657964",
+      "links": [{"text": "GitHub · Gaxil/Unity-InteriorMapping", "url": "https://github.com/Gaxil/Unity-InteriorMapping"}],
+      "look": "Split screen: left, flat-texture rooms ignore the camera; right, walls inside each window parallax as the camera moves.",
+      "judge": {
+        "learn": "Do not build real rooms for background towers: treat each window cell as a box front, ray floors/ceilings/side walls in tangent space, atlas sample, hash blinds and room style.",
+        "new": "Interior mapping is old game craft; this ports it to three.js and explains flat varyings against sparkle and gradient sampling against mip cracks.",
+        "cliche": "Night city showcases are common; up close the box reads, and rooms you can enter still need real geometry."
+      },
+      "note": "Technique source Gaxil Unity-InteriorMapping (MIT); author ported to three.js without copying files unchanged."
+    },
+    {
+      "id": "F2",
+      "title": "Codevember 07 Hollow: color cores inside hollow metal",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2118980617757204550",
+      "links": [{"text": "demo · Codevember 2026/07 Hollow", "url": "https://mrdoob.github.io/codevember-2026/07/"}],
+      "look": "Watch the split metal body: matte silver shell, then a high-sat color core — like a capsule cracking open.",
+      "judge": {
+        "learn": "Abstract 3D can narrate with \"cold shell / hot core\": the split moment sticks harder than endless spinning balls.",
+        "new": "Material contrast is not new; as a Codevember daily, a clickable demo teaches more than a pure render show.",
+        "cliche": "Metal capsule + neon core is tech-trailer stock; without interaction notes it stays atmosphere."
+      }
+    }
+  ]
+}
