@@ -1,0 +1,174 @@
+{
+  "line": [
+    {
+      "id": "A2",
+      "text": "Drags should coast home with momentum"
+    },
+    {
+      "id": "A1",
+      "text": "Transitions as callable parts"
+    },
+    {
+      "id": "B3",
+      "text": "AI slop has four fixed tells"
+    },
+    {
+      "id": "B1",
+      "text": "A whole icon animated in code"
+    }
+  ],
+  "reel": [
+    "A2",
+    "A1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "transitions.dev: 44+ transitions and 30+ interactive components, usable as a library, skill or MCP",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2119464965551931531",
+      "links": [
+        {
+          "text": "product · transitions.dev",
+          "url": "https://transitions.dev"
+        }
+      ],
+      "look": "Watch the moment a card swaps: weather, candlestick chart, transfer and calendar each get a different transition. The old content is wiped off to one side and the new one follows. None of them is a plain fade.",
+      "judge": {
+        "learn": "Treat transitions as a named, reusable parts library and ship it as a skill/MCP the agent can call, so agents stop defaulting to an ease-out fade.",
+        "new": "The idea of a transition catalogue is not new; shipping it for agents like Claude Code and Cursor from day one is.",
+        "cliche": "White cards with soft shadows is the usual showcase. The real difference is only the motion curves, so don't copy the shell."
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "Emil Kowalski's /gestures skill: rubber banding, velocity, drags that carry momentum",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2119406396160540738",
+      "links": [
+        {
+          "text": "GitHub · emilkowalski/skills",
+          "url": "https://github.com/emilkowalski/skills"
+        }
+      ],
+      "look": "Watch the bottom sheet in the side-by-side: on the same drag, one side keeps its speed after release and slides home or away, the other stops dead.",
+      "judge": {
+        "learn": "Gesture feel comes from three things: damping when you drag past the edge (rubber band), reading velocity on release, and carrying momentum afterwards. He turned what he learned building Sonner and Vaul into a skill, which beats generic animation rules.",
+        "new": "Writing gesture rules as an agent skill is new. Momentum and rubber banding themselves are old tricks.",
+        "cliche": "The demo uses grey placeholder cards, so real product trade-offs are invisible. You have to install it and try."
+      },
+      "note": "No product link in the post. The author's own reply says the skills are below; the repo is filled in from his skills repo and I did not verify the exact link in that reply."
+    },
+    {
+      "id": "A3",
+      "title": "Two app screens built entirely by Claude Code: about 40 lines of physics, everything springs home on release",
+      "handle": "masamunecode",
+      "url": "https://x.com/masamunecode/status/2119490418907713613",
+      "links": [],
+      "look": "Watch the 3D objects: the one under the finger shoves its neighbours aside, and on release everything springs back into place.",
+      "judge": {
+        "learn": "The whole interaction is one rule: everything springs home, the thing under your finger pushes the rest. Few rules keep the feel consistent. In replies he says early rounds fixed text covered by the camera and clouds peeking between cards, and only round three made the suitcase fling work. The lesson is looking at the screen and fixing, repeatedly.",
+        "new": "Not new; spring physics is old. The new part is using MIT-licensed Fluent 3D emoji as cheap assets.",
+        "cliche": "\"No designer\" is marketing talk. The result still has the iPhone frame and gradient background formula."
+      },
+      "note": "The link in the post was shortened and not retrievable; product link left empty."
+    },
+    {
+      "id": "B1",
+      "title": "A whole icon animation made 100% in code: Figma storyboard to SVG to script",
+      "handle": "marcelkargul",
+      "url": "https://x.com/marcelkargul/status/2119406341206724799",
+      "links": [],
+      "look": "Watch from second 11: guide lines and dimensions draw the outline first, then fill and highlights arrive, and finally it shrinks into an app icon.",
+      "judge": {
+        "learn": "Draw six storyboard frames in Figma (guides, dimensions, outline, fill, details, final), then use Figma MCP plus Claude Code to export each frame as SVG and a script to split layers and animate. The storyboard carries the design judgement; code only executes.",
+        "new": "Animating the construction process itself is fresh, since people usually show only the result.",
+        "cliche": "\"100% code\" and \"motion designers are done\" are marketing. The six-frame storyboard workflow is the valuable part."
+      },
+      "note": "This is a quote post explaining the author's earlier icon video; the later steps in the text are truncated and I could not get them in full."
+    },
+    {
+      "id": "B2",
+      "title": "Antidraw: a Figma-style canvas where every frame is React code",
+      "handle": "Khaled865412521",
+      "url": "https://x.com/Khaled865412521/status/2119410951535399350",
+      "links": [],
+      "look": "Look at the right-hand properties panel and \"See Code\": a selected app frame is backed by real components, not an image.",
+      "judge": {
+        "learn": "Design file and code are the same thing: auto layout, fill and shadow panels read and write real shadcn and Radix components, so there is no design-to-code handoff.",
+        "new": "Figma-style canvas plus agent already has several players. This one is open source and runs locally on your own Claude account.",
+        "cliche": "\"Figma is dead\" is a common story. It is still Alpha and the post shows no real project."
+      },
+      "note": "The original post has only a site screenshot, no video. The product link sits inside a shortened t.co I could not resolve, so it is left empty. Engagement is very low (0 likes); included because the idea is concrete."
+    },
+    {
+      "id": "B3",
+      "title": "Four fixed tells of AI-made pages: tiny all-caps label, one italic word, grey sentence restating the headline, 01 02 03",
+      "handle": "brookejlacey",
+      "url": "https://x.com/brookejlacey/status/2119097239272657279",
+      "links": [],
+      "look": "Look at the yellow annotations: one imagined SaaS hero screen, with all four tells circled on the same screen.",
+      "judge": {
+        "learn": "Anti-slop becomes a concrete checklist: no tiny all-caps label above the headline, no single italic word, no grey line restating the headline, no 01 02 03 on things that are not steps. It can go straight into a design skill as a self-check.",
+        "new": "Not new, but naming \"magazine-style headings\" as the new slop shows that anti-AI looks get copied into a template too.",
+        "cliche": "Her own example is also a beige magazine layout, so the target of the critique looks a lot like the demo."
+      },
+      "note": "The post has two images; the first is used here."
+    },
+    {
+      "id": "D1",
+      "title": "Pantograph: a browser type design tool that starts from existing letterforms",
+      "handle": "pantograph_type",
+      "url": "https://x.com/pantograph_type/status/2119326320219856939",
+      "links": [
+        {
+          "text": "product · pantograph.tools",
+          "url": "https://pantograph.tools"
+        }
+      ],
+      "look": "Watch the word \"Hello\": change shape parameters in the left panel and the whole word on the right goes from serif to heavy to wide, every letter changing together.",
+      "judge": {
+        "learn": "Type design does not start from a blank page: pick a starting point, adjust shapes, see the effect on a whole word immediately. The feedback loop is short. Worth studying how it turns curve parameters into sliders a designer understands.",
+        "new": "Parametric type tools are not new; running in the browser as a free beta is.",
+        "cliche": "The demo only uses \"Hello\" on a pale purple gradient, so it is unclear whether controls are enough for complex letterforms."
+      },
+      "note": "The original post has 0 likes; included to cover the type category."
+    },
+    {
+      "id": "F1",
+      "title": "Codevember 08 · Tesseract: a neon four-dimensional hypercube tumbling over a black floor",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2119322290219622502",
+      "links": [
+        {
+          "text": "demo · Codevember 2026 / 08",
+          "url": "https://mrdoob.github.io/codevember-2026/08/"
+        }
+      ],
+      "look": "Look at the two glowing edge colours, green and blue-violet: as the camera moves close the lines burst out of the frame, and when it pulls back the cube leaves a reflection on the floor.",
+      "judge": {
+        "learn": "Two glow colours and one reflective floor turn a wireframe into a space. The camera's near-and-far rhythm grabs the eye more than the rotation.",
+        "new": "A hypercube projection is not new; the daily cadence, built with Codex and three.js, plus a \"Making of\" post, is.",
+        "cliche": "Neon wireframes on black look good but look alike."
+      },
+      "note": "Only 6 seconds from the middle of a 70-second video."
+    },
+    {
+      "id": "F2",
+      "title": "State machine vs motion matching: same 5 minutes of mocap, how much do the feet slide",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2119090137040609625",
+      "links": [],
+      "look": "Watch the red dots: on the left the orange state machine slides its feet on stops and draws red lines, on the right the teal motion matching barely slides.",
+      "judge": {
+        "learn": "Same input on both sides, then one number: over 14.5 s of input the state machine slid 7.53 m and motion matching 3.72 m (last image of the post). The comparison method is worth more than the conclusion.",
+        "new": "Motion matching is an old game-industry technique; the new part is how this comparison is shown so it reads at a glance.",
+        "cliche": "Stick figures on a dark background are common, and it does not show how it behaves on a real character."
+      },
+      "note": "Same author was already featured twice in the last few days; this is a different topic, so kept."
+    }
+  ]
+}
