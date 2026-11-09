@@ -1,0 +1,215 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "The vinyl crackle is computed"
+    },
+    {
+      "id": "B3",
+      "text": "Fraunces became the signature of AI slop"
+    },
+    {
+      "id": "B1",
+      "text": "Click a button, then the next page is generated"
+    },
+    {
+      "id": "F1",
+      "text": "Code rain falls on Gaussian splats"
+    }
+  ],
+  "reel": [
+    "A1",
+    "F1",
+    "A3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "vinyl-gl: a record player physically simulated in WebGL2 + Web Audio, with sound from a stylus riding the groove",
+      "handle": "rauchg",
+      "url": "https://x.com/rauchg/status/2119536313712230802",
+      "links": [
+        {
+          "text": "demo · vinyl-gl.vercel.app",
+          "url": "https://vinyl-gl.vercel.app"
+        }
+      ],
+      "look": "Watch the close-up after the tonearm drops: the camera glides over the platter in the dark, one top light sweeps across the grooves, and the material speaks almost entirely through highlights.",
+      "judge": {
+        "learn": "Sound is handed to physics: the song becomes groove geometry, the stylus samples it 384,000 times a second, and crackle, wow and flutter, and dull inner grooves fall out as byproducts rather than added effects. Realism comes from the mechanism, not a filter.",
+        "new": "Web turntable skins are everywhere; making the audio pipeline itself a groove-and-stylus simulation that you can also scratch is the first public demo of this I have seen.",
+        "cliche": "Dark grey ground, single top light, slow push-in is standard product-render lighting. Learn the simulation, not the lights."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Fix contrast in place: hover a failing pair to see where it is used, drag the color darker and watch every button reach AA",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2119710113615561050",
+      "links": [],
+      "look": "Watch the swatch strip on the right: dragging the slider darkens the color, the buttons and links in the billing panel update in sync, and the contrast ratio climbs until it passes AA.",
+      "judge": {
+        "learn": "Checking and fixing become one gesture: the error points at the real usage on the page, and a color edit previews every affected component live. That loop is what a design-system tool should be.",
+        "new": "Contrast checkers are not new; putting failing pairs back on the real page and previewing a site-wide change from one edit is.",
+        "cliche": "Dark console with a blue accent is the default dress of dev tools. It is client work for a startup, with no public product."
+      },
+      "note": "Client project (a design-system tool for a dev tools startup); no public link."
+    },
+    {
+      "id": "A3",
+      "title": "The Mantras page on Devouring Details: dozens of cards laid in a diagonal paper strip, lifting one as the cursor passes",
+      "handle": "raunofreiberg",
+      "url": "https://x.com/raunofreiberg/status/2119856840003797178",
+      "links": [
+        {
+          "text": "page · devouringdetails.com/mantras",
+          "url": "https://devouringdetails.com/mantras"
+        }
+      ],
+      "look": "Watch the cursor sweep the strip: the cards it passes bulge as if flicked by a finger, the ones behind settle back in turn, and the chosen card rises to reveal the full line Output over process.",
+      "judge": {
+        "learn": "A stacked-card metaphor replaces the list: each line shows only its initials until hover pulls one out, so reading becomes flipping cards. Hierarchy comes from height and shadow, not type size.",
+        "new": "A tilted deck with a rippling make-way motion is rare on the web, and a page of almost only white, grey and one orange dot is rarer still.",
+        "cliche": "There is no hover on phones, so this needs another answer there; the tilt also hurts long sentences, so it only suits short lines."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Rive GPU Canvas: shaders and real-time 3D inside every Rive file",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2119825670415024281",
+      "links": [
+        {
+          "text": "site · rive.app",
+          "url": "https://rive.app"
+        }
+      ],
+      "look": "Watch the demo in the top half: a magenta sphere grid spins and glows in real time inside Rive, then cuts to a green wireframe sphere, all shaders running from a Rive file.",
+      "judge": {
+        "learn": "Interface motion tools are absorbing real-time graphics: buttons, icons, shaders and 3D ship in one file, so designers no longer hand the flashy part to a WebGL engineer.",
+        "new": "Rive used to be 2D vector state machines; adding GPU shaders and 3D to the same format is its real expansion here.",
+        "cliche": "An official promo of talking head plus demos, low density; glowing spheres are old faces in shader demos."
+      },
+      "note": "The post is a vertical promo; the clip takes the demo in the top half, the bottom half is a talking head."
+    },
+    {
+      "id": "B1",
+      "title": "Intent UI: buttons carry only an intent, the next page is generated on click, and coming back is instant",
+      "handle": "BraydenWilmoth",
+      "url": "https://x.com/BraydenWilmoth/status/2119813513006993813",
+      "links": [
+        {
+          "text": "RFC · intent-ui.com",
+          "url": "https://intent-ui.com"
+        }
+      ],
+      "look": "Watch after the prompt What do you want to build?: one click and a whole My Statuspulse dashboard is generated on a blank page, table and status tags filled in at once.",
+      "judge": {
+        "learn": "It shrinks the unit of generative UI from the whole app to one click: buttons carry intents, pages are generated on demand and cached for replay. The designer's job becomes defining intents and caching rules.",
+        "new": "Generate the page on click, then replay it: the first generative UI RFC I have seen that makes navigation clear.",
+        "cliche": "The generated dashboard is a stock white admin table; it proves the mechanism, not the taste."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Interfaces update: a built-in agent for building interfaces, plus copy, quote or ask about any passage",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2119831760087175177",
+      "links": [
+        {
+          "text": "product · interfaces.dev",
+          "url": "https://interfaces.dev/"
+        }
+      ],
+      "look": "Watch the moment text is selected: a short passage highlights, and Ask, Copy link and Quote pop up above it; Ask carries that passage into the chat.",
+      "judge": {
+        "learn": "AI questions hang off the smallest gesture, selecting text, instead of a separate chat box. Readers ask exactly where they get stuck, and the context is that passage.",
+        "new": "Selection menus are not new; what is new is that it serves a publication on interface craft, so questions land back on the specific issue.",
+        "cliche": "Light surfaces, hairline borders and rounded pill buttons are the shared accent of this design-engineer circle."
+      }
+    },
+    {
+      "id": "B3",
+      "must": true,
+      "title": "Fraunces has become the default font of AI-generated sites and slides, and its author made a type specimen to mock it",
+      "handle": "skyler_fs",
+      "url": "https://x.com/skyler_fs/status/2119852593870737633",
+      "links": [],
+      "look": "Watch the Slopmaxxing page: the same word repeats seven times on red, shrinking line by line, before the next page reads Thoughtfully crafted by nobody in particular.",
+      "judge": {
+        "learn": "The font is innocent; the problem is using it as a default. Once a typeface shows up in every AI output it stops signalling character and starts signalling no choice was made. This matters to us directly, since our own default paper type stack uses Fraunces and deserves a review of where to swap it.",
+        "new": "Pinning AI slop to one specific typeface, and arguing it with a specimen film, is far more concrete than saying all AI output looks the same.",
+        "cliche": "Red, black and white with huge type is the classic specimen layout, and the author admits falling in love with the font in the end."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "8 free product design skills, from animated demos and side-by-side directions to Apple-style spec drawings",
+      "handle": "rpnickson",
+      "url": "https://x.com/rpnickson/status/2119827982692819177",
+      "links": [
+        {
+          "text": "GitHub · enesozturk/dimensional-drawing",
+          "url": "https://github.com/enesozturk/dimensional-drawing"
+        },
+        {
+          "text": "GitHub · oil-oil/oil-ui",
+          "url": "https://github.com/oil-oil/oil-ui"
+        },
+        {
+          "text": "GitHub · pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "text": "GitHub · emilkowalski/skills",
+          "url": "https://github.com/emilkowalski/skills"
+        },
+        {
+          "text": "product · benji.org/stageshow",
+          "url": "https://benji.org/stageshow"
+        }
+      ],
+      "look": "Watch the Dimensional Drawing seconds: a plain input component is drawn as a dimensioned line drawing, like the diagrams in an Apple accessory manual.",
+      "judge": {
+        "learn": "Two ideas are worth taking: Dimensional Drawing turns components into spec drawings for explanation, and Oil UI has the agent lay out several directions side by side to choose from, which matches the give-three-directions habit.",
+        "new": "The list is not new; a component spec drawing as a skill output is something I had not seen before.",
+        "cliche": "Best 8 of something is a bookmark-bait title, and the talking head plus screen recording rhythm is a template; we already looked at Taste Skill."
+      },
+      "note": "The list has 8 entries; only the 5 links closest to design craft are listed. The clip is the Dimensional Drawing segment."
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "A new PlayCanvas shader: Matrix-style digital rain over a 3D Gaussian splat scene",
+      "handle": "ValigurskyM",
+      "url": "https://x.com/ValigurskyM/status/2119779525361840545",
+      "links": [
+        {
+          "text": "demo · PlayCanvas glyph-rain",
+          "url": "https://playcanvas.vercel.app/#/gaussian-splatting-fx/glyph-rain"
+        }
+      ],
+      "look": "Watch the room turn teal within a second: some splats become camera-facing glyphs lit one by one by falling drops, the rest shrink and dim until only the outline of the room remains.",
+      "judge": {
+        "learn": "The model is untouched; only each splat's fate changes, some become glyphs, others shrink and tint. Stylization comes from choosing who plays the lead, not a global filter, so the space stays readable.",
+        "new": "Gaussian splats mostly stop at reproducing reality; treating them as a stylization canvas, open source in one script on WebGL2 and WebGPU, is a new direction.",
+        "cliche": "Green code rain is a 1999 meme, and the orange, red and blue versions are the same trick recolored."
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Volumetric fog vs height fog: the same ruin, with fog stored in 1.8 million cells each lit on its own, so light shafts appear",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2119853152438555021",
+      "links": [],
+      "look": "Watch the split line in the middle: on the left an even grey layer, on the right the same sunbeam passes the pillars and cuts crisp light shafts through the fog.",
+      "judge": {
+        "learn": "Fog looks good only when it knows where the light is: each cell checks the shadow map and multiplies by density, so shafts are a result, not a texture. A left-right wipe is also the most honest way to show a technical effect.",
+        "new": "Volumetric fog is mature in game engines and not new; what is new is the author breaking the pipeline into five clear steps and porting it to three.js.",
+        "cliche": "A ruin with slanted sunlight is the standard volumetric light demo scene."
+      },
+      "note": "Technique source: Vapor by Arthur Brussee (Unity, MIT license), ported by the author to three.js and GLSL, per the author's reply. The port has no public link."
+    }
+  ]
+}

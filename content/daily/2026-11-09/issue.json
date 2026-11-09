@@ -1,0 +1,215 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "唱片的噼啪声是算出来的"
+    },
+    {
+      "id": "B3",
+      "text": "Fraunces 成了 AI 味的签名"
+    },
+    {
+      "id": "B1",
+      "text": "点一下按钮，下一页才被生成"
+    },
+    {
+      "id": "F1",
+      "text": "高斯泼溅下起代码雨"
+    }
+  ],
+  "reel": [
+    "A1",
+    "F1",
+    "A3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "vinyl-gl：用 WebGL2 + Web Audio 物理模拟一台唱机，声音来自唱针划过的沟槽",
+      "handle": "rauchg",
+      "url": "https://x.com/rauchg/status/2119536313712230802",
+      "links": [
+        {
+          "text": "demo · vinyl-gl.vercel.app",
+          "url": "https://vinyl-gl.vercel.app"
+        }
+      ],
+      "look": "盯唱臂落下后的特写：镜头贴着唱盘滑过，暗场里只有一道顶光扫过黑胶的纹路，材质几乎全靠高光在说话。",
+      "judge": {
+        "learn": "把「声音」交给物理去算：歌被转成沟槽形状，唱针每秒走 384,000 次，噼啪、抖动、内圈发闷都是副产品，不是贴上去的音效。真实感来自机制，不来自滤镜。",
+        "new": "网页唱机皮肤满街都是；把音频管线本身做成沟槽 + 唱针的物理模拟、还能「搓碟」，这个做法我第一次在公开 demo 里见到。",
+        "cliche": "深灰底、单顶光、慢推镜头，是产品渲染的标准打光，好看但不新；要学的是底下的模拟，不是这套灯。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "对比度不达标就地修：悬停找出用在哪，拖深颜色看全站按钮跟着变到 AA",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2119710113615561050",
+      "links": [],
+      "look": "看右侧色块条：拖动滑杆把颜色压深，左边账单面板里的按钮和链接同步变色，对比度数字一路涨到通过 AA。",
+      "judge": {
+        "learn": "把「检查」和「修」放在同一个动作里：报错直接指向页面上的使用位置，改色时实时预览全部受影响的组件，设计系统工具该是这个闭环。",
+        "new": "对比度检查器不新；新在把失败的颜色对放回真实页面，并且改一处、全站同步预览。",
+        "cliche": "深色控制台加蓝色强调色是开发者工具的默认外衣；这是给创业公司做的客户项目，没有公开成品。"
+      },
+      "note": "客户项目（开发者工具创业公司的设计系统工具），无公开链接。"
+    },
+    {
+      "id": "A3",
+      "title": "Devouring Details 的「Mantras」页：几十张卡片斜着排成一条纸带，鼠标经过就翻起一张",
+      "handle": "raunofreiberg",
+      "url": "https://x.com/raunofreiberg/status/2119856840003797178",
+      "links": [
+        {
+          "text": "页面 · devouringdetails.com/mantras",
+          "url": "https://devouringdetails.com/mantras"
+        }
+      ],
+      "look": "看鼠标划过纸带时：被经过的那几张卡像被手指拨开一样鼓起来，后面的卡依次塌回去，被选中的一张抬高、露出整句「Output over process」。",
+      "judge": {
+        "learn": "用卡片堆叠的物理隐喻代替列表：每句话只露首字母，靠悬停把一张「抽」出来，阅读变成翻牌。层级靠高度和阴影，而不是字号。",
+        "new": "斜排卡组 + 波浪式让位，在网页上少见；整页几乎只有白、灰和一颗橙点，克制得很稀有。",
+        "cliche": "在手机上没有悬停，这套交互要另想；倾斜透视也容易让长句难读，只适合短句。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Rive GPU Canvas：每个 Rive 文件都能直接跑着色器和实时 3D",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2119825670415024281",
+      "links": [
+        {
+          "text": "官网 · rive.app",
+          "url": "https://rive.app"
+        }
+      ],
+      "look": "看上半屏的演示：洋红色的球体网格在 Rive 里实时旋转发光，之后切到绿色线框球，这些都是 Rive 文件里跑出来的着色器。",
+      "judge": {
+        "learn": "界面动效工具开始吞掉实时图形：按钮、图标和着色器、3D 放在同一个文件里交付，设计师不必再把「炫的部分」甩给 WebGL 工程师。",
+        "new": "Rive 原本只做 2D 矢量状态机；把 GPU 着色器和 3D 放进同一格式，是它这次真正的扩张。",
+        "cliche": "官方宣传片，口播加演示拼接，信息密度低；发光球体也是着色器演示的老面孔。"
+      },
+      "note": "原帖是竖屏宣传片，片段取上半屏演示部分，下半屏是口播。"
+    },
+    {
+      "id": "B1",
+      "title": "Intent UI：按钮只写「意图」，点下去才现场生成下一页，回来时秒开",
+      "handle": "BraydenWilmoth",
+      "url": "https://x.com/BraydenWilmoth/status/2119813513006993813",
+      "links": [
+        {
+          "text": "RFC · intent-ui.com",
+          "url": "https://intent-ui.com"
+        }
+      ],
+      "look": "看输入框里那句「What do you want to build?」之后：点一下，空白页里生成出整张「My Statuspulse」面板，表格、状态标签一次铺满。",
+      "judge": {
+        "learn": "把生成式 UI 的单位从「整个 app」缩到「一次点击」：按钮携带意图，页面按需生成并缓存可回放。设计师的工作变成定义意图和缓存规则。",
+        "new": "「点按钮再生成那一页」并且可重放，是我见过的生成式 UI 里第一份把导航讲清楚的 RFC。",
+        "cliche": "生成出来的面板是标准的白底后台表格，长得一模一样；它证明的是机制，不是审美。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Interfaces 更新：内置帮你做界面的 agent，正文任意一段都能复制、引用、追问",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2119831760087175177",
+      "links": [
+        {
+          "text": "产品 · interfaces.dev",
+          "url": "https://interfaces.dev/"
+        }
+      ],
+      "look": "看选中正文那一刻：一小段文字被高亮，上方弹出「Ask / Copy link / Quote」三个按钮，点 Ask 就把这段话带进对话。",
+      "judge": {
+        "learn": "把 AI 问答挂在「选中文字」这个最小动作上，而不是另开一个聊天框；读者在哪卡住就在哪问，上下文天然就是那一段。",
+        "new": "选中即弹菜单不新；新在它服务的是一本讲界面手艺的读物，提问会落回具体的那一期内容。",
+        "cliche": "浅色、细边框、圆角胶囊按钮，是这一圈设计工程师的统一口音。"
+      }
+    },
+    {
+      "id": "B3",
+      "must": true,
+      "title": "Fraunces 成了 AI 生成网站和幻灯片的「标配」字体，作者做了一支字体样张片来调侃它",
+      "handle": "skyler_fs",
+      "url": "https://x.com/skyler_fs/status/2119852593870737633",
+      "links": [],
+      "look": "看「Slopmaxxing」那一页：同一个词在红底上从大到小重复排了七遍，下一页才翻到「Thoughtfully crafted by nobody in particular」。",
+      "judge": {
+        "learn": "字体本身无罪，问题是被当成默认值：当一款字体出现在每个 AI 产出里，它就从「有性格」变成「没做选择」的记号。这对我们直接有用，我们自己常用的纸色字体组合里就有 Fraunces，值得复查哪些场景该换。",
+        "new": "把「AI 味」落到一款具体字体上，并用一支字体样张片来讲，比泛泛说「AI 都长一样」具体得多。",
+        "cliche": "红黑白三色加大字号的样张版式是字体样张的经典套路，作者自己也承认最后「爱上了」这款字。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "8 个免费的产品设计 skill：从动画演示、多方向并排到苹果配件式规格图",
+      "handle": "rpnickson",
+      "url": "https://x.com/rpnickson/status/2119827982692819177",
+      "links": [
+        {
+          "text": "GitHub · enesozturk/dimensional-drawing",
+          "url": "https://github.com/enesozturk/dimensional-drawing"
+        },
+        {
+          "text": "GitHub · oil-oil/oil-ui",
+          "url": "https://github.com/oil-oil/oil-ui"
+        },
+        {
+          "text": "GitHub · pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable"
+        },
+        {
+          "text": "GitHub · emilkowalski/skills",
+          "url": "https://github.com/emilkowalski/skills"
+        },
+        {
+          "text": "产品 · benji.org/stageshow",
+          "url": "https://benji.org/stageshow"
+        }
+      ],
+      "look": "看「Dimensional Drawing」那几秒：一张普通的输入框组件被画成带尺寸标注的线稿，像苹果配件说明书里的结构图。",
+      "judge": {
+        "learn": "值得抄的是 Dimensional Drawing 和 Oil UI 两个思路：一个把组件画成规格图，用于讲解；一个让 agent 并排给几个方向再挑，正好对应「先给三个方向」的做法。",
+        "new": "清单本身不新；Dimensional Drawing 这种「组件规格图」的输出形式，我之前没见过有人做成 skill。",
+        "cliche": "「8 个最好的 xx」是收藏党标题，口播加录屏的节奏也很模板；其中 Taste Skill 我们早就看过。"
+      },
+      "note": "清单里共 8 项，这里只列和设计手艺最相关的 5 个链接；片段来自视频里 Dimensional Drawing 那一段。"
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "PlayCanvas 新着色器：给 3D 高斯泼溅场景下一场《黑客帝国》式的代码雨",
+      "handle": "ValigurskyM",
+      "url": "https://x.com/ValigurskyM/status/2119779525361840545",
+      "links": [
+        {
+          "text": "demo · PlayCanvas glyph-rain",
+          "url": "https://playcanvas.vercel.app/#/gaussian-splatting-fx/glyph-rain"
+        }
+      ],
+      "look": "看室内场景一秒内变青：一部分泼溅点变成面朝镜头的字符，被落下的雨滴逐个点亮，其余点缩小、变暗，整个房间只剩轮廓。",
+      "judge": {
+        "learn": "不改模型，只改每个泼溅点的命运：一部分换成字形，一部分收缩染色。风格化的手段是「挑出谁当主角」，不是整体加滤镜，所以空间结构一直读得出来。",
+        "new": "高斯泼溅大多停在「还原真实」；把它当风格化画布、而且开源一个脚本就跑在 WebGL2/WebGPU 上，是新方向。",
+        "cliche": "绿色代码雨本身是 1999 年的梗，换成橙、红、蓝几版就是同一招换色。"
+      }
+    },
+    {
+      "id": "F2",
+      "title": "体积雾 vs 高度雾：同一座废墟，雾存进 180 万个格子里各自受光，光柱就出来了",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2119853152438555021",
+      "links": [],
+      "look": "盯画面中间那条分割线：左边是一层平均的灰雾，右边同一束太阳光穿过柱子，在雾里切出一道道亮暗分明的光柱。",
+      "judge": {
+        "learn": "雾好不好看取决于它「知不知道光在哪」：每个格子查一次阴影图再乘密度，光柱是结果不是贴图。左右擦除对比也是讲技术效果最诚实的呈现方式。",
+        "new": "体积雾是游戏引擎里成熟的技术，不新；新在作者把整套流程拆成五步写清楚，并移植到 three.js。",
+        "cliche": "废墟 + 斜射阳光是体积光演示的标准场景。"
+      },
+      "note": "技术来源：Arthur Brussee 的 Vapor（Unity，MIT 许可），作者移植到 three.js / GLSL，见原帖回复。作者的移植版没有公开链接。"
+    }
+  ]
+}
