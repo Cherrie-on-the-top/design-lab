@@ -1,0 +1,184 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "过渡先蓄力再炸开"
+    },
+    {
+      "id": "A2",
+      "text": "排行榜讲清为什么"
+    },
+    {
+      "id": "B2",
+      "text": "AI 写的文档也要留手印"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A4",
+    "B3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Distortion Waves：从触点炸开的屏幕过渡波纹",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2120204589131870610",
+      "links": [
+        {
+          "text": "组件库 · libraries.dev/waves",
+          "url": "https://libraries.dev/waves"
+        }
+      ],
+      "look": "盯手指按下的那一瞬：波纹先往回收一下（预备动作），再从触点向外推，边缘带一圈彩色粒子，新界面跟着波前铺开。",
+      "judge": {
+        "learn": "可学的是「预备动作 + 方向感」：波从触点出发、朝手指方向偏，过渡就有了因果，用户知道是自己按出来的。",
+        "new": "屏幕级波纹过渡在 WebGL 圈里不新，新的是把它做成 SwiftUI 现成库、两种波型可直接调用，原生 App 里很少见到。",
+        "cliche": "彩色粒子在支付成功这类严肃场景里偏闹，用之前先问这一下值不值得庆祝。"
+      },
+      "note": "原帖链接指向 SwiftUI 组件页。"
+    },
+    {
+      "id": "A2",
+      "title": "排行榜加一条可拖动的时间轴：看领先在哪一秒易手",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2120147491383603471",
+      "links": [],
+      "look": "看底部的爬升图：拖动游标，地图上两条轨迹跟着走，中间的秒差数字实时变色，换人领先的那一刻一目了然。",
+      "judge": {
+        "learn": "可学的是把「结果」改写成「过程」：同一份数据，名次只说谁赢，可拖的时间轴说清为什么赢。数字 + 地图 + 曲线三处联动，只用一个游标驱动。",
+        "new": "常见的排行榜只给名次和总时间；逐秒对比回放把「何时反超」变成可看的东西。这是概念探索，不是已上线功能。",
+        "cliche": "深底蓝橙双色是运动 App 的老配方，配色本身不新。"
+      },
+      "note": "概念稿，作者说是 exploration，没有公开成品。"
+    },
+    {
+      "id": "A3",
+      "title": "滚动驱动的动态字：一个词一个词读出来，最后字母被甩上天",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2120089205338423328",
+      "links": [
+        {
+          "text": "教程 · Codrops（Kinetic Typography on Scroll）",
+          "url": "https://tympanus.net/codrops/2026/11/10/kinetic-typography-gsap/"
+        }
+      ],
+      "look": "看词与词的节奏：每个词停留的时长接近念出来的语速，入场带一条暖色拖尾；结尾每滚一下，就有一个字母被抛起。",
+      "judge": {
+        "learn": "可学的是用「朗读速度」给滚动定节拍，而不是平均分配滚动距离。文字动效最常见的毛病是快慢随机，这里节奏有依据。",
+        "new": "GSAP 滚动文字不新；按语速给每个词分配时长，这个思路少见。",
+        "cliche": "「Do not scroll」反向文案、彩色拖尾都是 Codrops 常见套路，看方法别抄外观。"
+      },
+      "note": "教程作者是 @AntoineW，由 Codrops 发布。"
+    },
+    {
+      "id": "A4",
+      "title": "Last to Leave：画面从最暗处沉没、从最后的亮处展开",
+      "handle": "TONASY99",
+      "url": "https://x.com/TONASY99/status/2120105505905692747",
+      "links": [
+        {
+          "text": "demo · Motion Pieces 046",
+          "url": "https://motion-pieces.pages.dev/last-to-leave/"
+        }
+      ],
+      "look": "看场景切换：上一幕先从最暗的区域沉进黑里，只剩最亮的窗光，下一幕从那块光里长出来。",
+      "judge": {
+        "learn": "可学的是用亮度当转场遮罩：切换顺序由画面自己的明暗决定，所以每一次过渡都不一样，又都顺。黑白 + 胶片颗粒把注意力全留给光。",
+        "new": "亮度遮罩转场在影视后期里常见，做成网页实时 WebGL2 并配排版的少。",
+        "cliche": "黑白胶片颗粒是「高级感」捷径，换成彩色素材效果会打折，别当万能滤镜用。"
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Figma Motion 更新：物理弹簧、样式预览、Lottie 导出预览",
+      "handle": "figma",
+      "url": "https://x.com/figma/status/2120200083992105008",
+      "links": [],
+      "look": "看右侧的曲线面板：切到物理弹簧后，参数一动，曲线形状和画布上的元素回弹同时更新。",
+      "judge": {
+        "learn": "可学的是「参数和结果在同一屏」：曲线、时间轴、画布三处同步，调弹簧不用来回播放。设计工具该把反馈环缩到最短。",
+        "new": "弹簧曲线在 Framer 这类工具里早已是标配，对 Figma 是补课，不是首创。",
+        "cliche": "官方发布片照例用最简单的色块演示，看不出复杂组件里好不好用，得自己试。"
+      },
+      "note": "原帖未附成品链接。"
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Emil Kowalski 的 AI 设计 skill 文档：每条规则配前后对比",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2120149755967770819",
+      "links": [
+        {
+          "text": "文档 · aiforui.dev/skills",
+          "url": "https://aiforui.dev/skills"
+        }
+      ],
+      "look": "看中段的 Before / After 并排：同一个上传提示、同一个弹窗，左边是默认动效，右边是按规则改过的，差别只在几帧。",
+      "judge": {
+        "learn": "可学的是文档写法：每条动效规则都配一个可对比的小样，而不是形容词。他明说 AI 参与了制作，但每条他自己审，作品才有个人味。",
+        "new": "把设计 skill 做成带交互对比的文档站，比一份 SKILL.md 文本更好学，这种形态还不多见。",
+        "cliche": "灰白占位块 + 极简深色侧栏是开发者文档的通用皮肤，视觉本身不新。"
+      },
+      "note": "链接来自作者在原帖下的回复。"
+    },
+    {
+      "id": "B3",
+      "title": "Blender + three.js + Opus 搭一整个浏览器 3D 场景的 8 步流程",
+      "handle": "rewind02",
+      "url": "https://x.com/rewind02/status/2120120672890274039",
+      "links": [],
+      "look": "看光照预设切换：同一个码头从白天到蓝调到夜晚，太阳角度、雾和灯笼光一起变，水面高光跟着走。",
+      "judge": {
+        "learn": "可学的是分工和顺序：先用一张概念图锁定氛围，每个道具三视角检查再往下走，「先定布局，最后打光」。人只负责方向和审稿。",
+        "new": "AI 写 Blender Python 不新；把流程拆成可复核的 8 步、每步有检查点，是今天最清楚的一份 3D 工作流。",
+        "cliche": "樱花树 + 海边小屋是 AI 3D 演示的常客，题材讨巧，换成复杂场景未必这么顺。"
+      },
+      "note": "原帖注明开发者为 Chetan Ankola；场景无公开链接。"
+    },
+    {
+      "id": "B4",
+      "title": "Rive CLI 批量种植物：2D 资产随镜头变出 3D 透视",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2120231829324300673",
+      "links": [],
+      "look": "看镜头移动时的植物：它们是 2D 矢量，靠混合两段动画模拟透视，CLI 把它们批量铺进场景并绑定 View Model。",
+      "judge": {
+        "learn": "可学的是「用动画混合假装 3D」：一个视角属性驱动两段动画的混合状态，再交给 CLI 批量实例化，手工摆放的活全省了。",
+        "new": "Rive CLI 让 agent 直接操作 Rive 文件，这是新工具链；2.5D 伪透视技法本身是老办法。",
+        "cliche": "演示场景偏小、偏暗，规模一大性能如何，原帖没说。"
+      },
+      "note": "原帖未附 CLI 文档链接。"
+    },
+    {
+      "id": "D1",
+      "title": "Phrasso 品牌镜头：暖光模糊 + 米白版面，一套视觉两种温度",
+      "handle": "alex_barashkov",
+      "url": "https://x.com/alex_barashkov/status/2120155846776934611",
+      "links": [],
+      "look": "看镜头之间的切换：深色暖光的大标语、米白底的数据页、标志特写，每一张都只留一个主角。",
+      "judge": {
+        "learn": "可学的是克制：一个圆环标志 + 琥珀色光晕 + 一套无衬线，从网站到海报都用同样三件东西，换底色也认得出是同一个品牌。",
+        "new": "暖光模糊背景在 SaaS 官网里正流行，不新；新的是米白版面里用橙色高亮短语当唯一强调。",
+        "cliche": "大数字「$4T」「<30%」开场是 SaaS 套路，信息量低。"
+      },
+      "note": "作者为客户 Phrasso 做的品牌镜头，原帖未附网站链接。"
+    },
+    {
+      "id": "F1",
+      "title": "Mirages：湖面上的玻璃球，每一颗装着一个作品",
+      "handle": "mesh3d_gallery",
+      "url": "https://x.com/mesh3d_gallery/status/2120170562773303794",
+      "links": [],
+      "look": "看球被打开的那一下：玻璃折射里的小场景放大到全屏，其余的球沉入淡蓝湖面，水面起涟漪。",
+      "judge": {
+        "learn": "可学的是作品集的隐喻：每件作品被装进同一种材质的容器，统一而不呆板，点开即全屏，导航和展示是同一个动作。",
+        "new": "Three.js 跑在 WebGPU 上做实时玻璃折射，这在作品集网站里还算前沿。",
+        "cliche": "淡蓝湖面 + 玻璃球的梦核审美最近很多，换掉内容就容易变成通用模板。"
+      },
+      "note": "转介作品：Nathan Riley 在 Unseen Studio 的实验，由 @mesh3d_gallery 转介；原帖未附作品链接。"
+    }
+  ]
+}

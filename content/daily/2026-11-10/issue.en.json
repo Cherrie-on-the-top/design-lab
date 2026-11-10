@@ -1,0 +1,184 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "The transition winds up before it bursts"
+    },
+    {
+      "id": "A2",
+      "text": "A leaderboard that explains why"
+    },
+    {
+      "id": "B2",
+      "text": "AI-made docs still need a human hand"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A4",
+    "B3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Distortion Waves: a screen transition that ripples out from the touch point",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2120204589131870610",
+      "links": [
+        {
+          "text": "Library · libraries.dev/waves",
+          "url": "https://libraries.dev/waves"
+        }
+      ],
+      "look": "Watch the instant the finger presses: the wave pulls back first (anticipation), then pushes out from the touch point with a ring of colored particles, and the new screen spreads behind the wavefront.",
+      "judge": {
+        "learn": "Learn the anticipation plus direction: the wave starts at the touch and leans toward the finger, so the transition has cause and effect. The user knows they made it happen.",
+        "new": "Screen-wide ripple transitions are old news in WebGL. What is new is a ready SwiftUI library with two wave types; you rarely see this in native apps.",
+        "cliche": "Colored particles feel loud on a serious screen like a payment confirmation. Ask whether the moment deserves a celebration first."
+      },
+      "note": "The post links to the SwiftUI component page."
+    },
+    {
+      "id": "A2",
+      "title": "A scrubbable timeline for a leaderboard: see the second the lead changed hands",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2120147491383603471",
+      "links": [],
+      "look": "Watch the elevation chart at the bottom: drag the playhead, both tracks move on the map, and the gap counter changes color live. The moment the lead flips is obvious.",
+      "judge": {
+        "learn": "Learn to rewrite a result as a process. Same data: a rank says who won, a scrubbable timeline says why. Numbers, map and chart all move off one playhead.",
+        "new": "Most leaderboards show only rank and total time; a second-by-second head-to-head replay makes the overtake visible. This is an exploration, not a shipped feature.",
+        "cliche": "Dark background with blue and orange is the standard sports-app palette. The color itself is not new."
+      },
+      "note": "Concept; the author calls it an exploration. No public product."
+    },
+    {
+      "id": "A3",
+      "title": "Scroll-driven kinetic type: read word by word, then letters get thrown into the air",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2120089205338423328",
+      "links": [
+        {
+          "text": "Tutorial · Codrops (Kinetic Typography on Scroll)",
+          "url": "https://tympanus.net/codrops/2026/11/10/kinetic-typography-gsap/"
+        }
+      ],
+      "look": "Watch the rhythm between words: each one stays roughly as long as it takes to say it, enters with a warm trail, and at the end every scroll tosses a letter up.",
+      "judge": {
+        "learn": "Learn to pace scrolling by reading speed instead of splitting scroll distance evenly. The usual flaw in kinetic type is random timing; here the timing has a reason.",
+        "new": "GSAP scroll text is not new; timing each word by spoken pace is a rarer idea.",
+        "cliche": "The reverse-psychology 'Do not scroll' line and colored trails are Codrops staples. Take the method, not the look."
+      },
+      "note": "Tutorial by @AntoineW, published by Codrops."
+    },
+    {
+      "id": "A4",
+      "title": "Last to Leave: scenes sink from their darkest areas and unfold from the last light",
+      "handle": "TONASY99",
+      "url": "https://x.com/TONASY99/status/2120105505905692747",
+      "links": [
+        {
+          "text": "Demo · Motion Pieces 046",
+          "url": "https://motion-pieces.pages.dev/last-to-leave/"
+        }
+      ],
+      "look": "Watch the scene changes: the previous shot sinks into black from its darkest areas until only the brightest window light remains, and the next scene grows out of that light.",
+      "judge": {
+        "learn": "Learn to use luminance as the transition mask. The order of the wipe comes from the image itself, so every transition differs yet all feel smooth. Black and white with film grain leaves all attention on the light.",
+        "new": "Luminance-keyed transitions are common in film post-production; doing it live in WebGL2 on a web page, with typography, is rare.",
+        "cliche": "Black and white plus grain is a shortcut to 'premium'. With color footage the effect weakens, so it is not a universal filter."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Figma Motion update: physics springs, style previews, Lottie export previews",
+      "handle": "figma",
+      "url": "https://x.com/figma/status/2120200083992105008",
+      "links": [],
+      "look": "Watch the curve panel on the right: switch to a physics spring, and as you change a parameter the curve shape and the bounce on the canvas update together.",
+      "judge": {
+        "learn": "Learn to keep parameter and result on one screen: curve, timeline and canvas stay in sync, so tuning a spring needs no replay. Design tools should make the feedback loop as short as possible.",
+        "new": "Spring curves have long been standard in tools like Framer. For Figma this is catching up, not a first.",
+        "cliche": "The official clip uses the simplest color blocks as usual; it does not show how this works on complex components. Try it yourself."
+      },
+      "note": "The post has no product link."
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Emil Kowalski's AI design skill docs: every rule comes with a before and after",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2120149755967770819",
+      "links": [
+        {
+          "text": "Docs · aiforui.dev/skills",
+          "url": "https://aiforui.dev/skills"
+        }
+      ],
+      "look": "Watch the Before / After pairs in the middle: the same upload toast, the same dialog; left is the default motion, right follows the rule. The difference is a few frames.",
+      "judge": {
+        "learn": "Learn the doc format: every motion rule gets a small comparable demo instead of adjectives. He says AI helped build it but he reviewed every part himself, which is why it still feels like his.",
+        "new": "Turning a design skill into a docs site with interactive comparisons is easier to learn from than a SKILL.md file, and still rare.",
+        "cliche": "Gray placeholder blocks and a minimal dark sidebar are the generic developer-docs skin. The visuals are not new."
+      },
+      "note": "Link from the author's reply under the post."
+    },
+    {
+      "id": "B3",
+      "title": "An 8-step workflow for a full browser 3D scene with Blender, three.js and Opus",
+      "handle": "rewind02",
+      "url": "https://x.com/rewind02/status/2120120672890274039",
+      "links": [],
+      "look": "Watch the light presets: the same quay goes from day to blue hour to night; sun angle, fog and lantern glow change together and the water highlights follow.",
+      "judge": {
+        "learn": "Learn the split of work and the order: lock the mood with one concept image, check each prop from three angles before moving on, 'lock the layout first, light it last'. The human only sets direction and reviews.",
+        "new": "AI writing Blender Python is not new; breaking the process into 8 checkable steps is the clearest 3D workflow of the day.",
+        "cliche": "A cherry tree by a seaside hut is a regular in AI 3D demos. The subject is easy; a complex scene may not go this smoothly."
+      },
+      "note": "The post credits the developer as Chetan Ankola; no public link to the scene."
+    },
+    {
+      "id": "B4",
+      "title": "Rive CLI plants in bulk: 2D assets that gain 3D perspective as the camera moves",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2120231829324300673",
+      "links": [],
+      "look": "Watch the plants as the camera moves: they are 2D vectors faking perspective by blending two animations, and the CLI places them in the scene in bulk and binds the View Model.",
+      "judge": {
+        "learn": "Learn to fake 3D with animation blending: one view property drives a blend state between two animations, then the CLI instantiates them in bulk, with no manual placement.",
+        "new": "Rive CLI letting an agent edit Rive files directly is a new toolchain; the 2.5D fake-perspective trick itself is old.",
+        "cliche": "The demo scene is small and dark; the post says nothing about performance at scale."
+      },
+      "note": "The post has no link to CLI docs."
+    },
+    {
+      "id": "D1",
+      "title": "Phrasso brand shots: warm blurred light and off-white layouts, one system in two temperatures",
+      "handle": "alex_barashkov",
+      "url": "https://x.com/alex_barashkov/status/2120155846776934611",
+      "links": [],
+      "look": "Watch the cuts between shots: a big slogan on dark warm light, a data page on off-white, a logo close-up. Each frame keeps one hero.",
+      "judge": {
+        "learn": "Learn restraint: one ring logo, one amber glow, one sans-serif, used from website to poster. Change the background and it is still clearly the same brand.",
+        "new": "Warm blurred backgrounds are trending on SaaS sites, so not new; the new part is an orange highlighted phrase as the only accent on the off-white layout.",
+        "cliche": "Opening with big numbers like '$4T' and '<30%' is a SaaS habit with little information."
+      },
+      "note": "Brand shots the author made for client Phrasso; the post has no website link."
+    },
+    {
+      "id": "F1",
+      "title": "Mirages: glass orbs over a lake, each holding one piece of work",
+      "handle": "mesh3d_gallery",
+      "url": "https://x.com/mesh3d_gallery/status/2120170562773303794",
+      "links": [],
+      "look": "Watch the moment an orb opens: the small scene inside the glass refraction grows to full screen, the other orbs sink into the pale blue lake and the water ripples.",
+      "judge": {
+        "learn": "Learn the portfolio metaphor: every piece sits in the same kind of container, unified but not stiff, and opening one goes full screen, so navigating and showing are the same action.",
+        "new": "Real-time glass refraction with Three.js on WebGPU is still near the edge for portfolio sites.",
+        "cliche": "Pale blue lakes and glass orbs are a common dreamcore look lately; swap the content and it easily becomes a generic template."
+      },
+      "note": "Shared work: an experiment by Nathan Riley at Unseen Studio, posted by @mesh3d_gallery; the post has no link to the piece."
+    }
+  ]
+}
