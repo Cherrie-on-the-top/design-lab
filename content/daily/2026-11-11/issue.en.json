@@ -1,0 +1,152 @@
+{
+  "line": [
+    {"id": "A1", "text": "The button grows into the panel"},
+    {"id": "B1", "text": "One person, a whole brand"},
+    {"id": "D1", "text": "Black is the outage, yellow is the light"}
+  ],
+  "reel": ["A1", "B1", "D2"],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "No dropdown: the button you tap grows into the content panel",
+      "handle": "armondme",
+      "url": "https://x.com/armondme/status/2120516948912193568",
+      "links": [{"text": "demo · interactionkit.org/view-transition", "url": "https://interactionkit.org/view-transition"}],
+      "look": "Watch the Location button: tapping it does not open a separate layer below. Its own frame stretches on a spring into the option list. Tap Filter and the same surface shrinks back and grows out of the neighbouring button.",
+      "judge": {
+        "learn": "The trigger and the content are one surface. The eye never jumps from button to popover, so cause and effect read instantly. The spring only animates size and the content fades in; less motion, more calm.",
+        "new": "Buttons morphing into panels are familiar from iOS and the Dynamic Island. What is fresh is using it to switch between two sibling filters without the surface ever breaking. Rarely this clean on the web.",
+        "cliche": "Grey skeleton content hides real data volume. With long option lists the whole-surface morph will feel slow; test that before shipping."
+      },
+      "note": "Built with React + Framer Motion, springs drive the panel size, per the author."
+    },
+    {
+      "id": "A2",
+      "title": "A Toss a coin button where the coin actually flips out of the button",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2120547873406533692",
+      "links": [],
+      "look": "Watch the small coin on the left: on click it leaves the button and flips upward, leaving an empty slot, then lands back in place. Mid-flight the silver reverse side turns over.",
+      "judge": {
+        "learn": "The icon inside the button becomes the action itself. The coin leaves and returns, so tipping is acted out and needs no text feedback.",
+        "new": "Not new. Animated tip buttons are common; jhey's craft is the physical detail (the flip, two-tone faces, landing back home), as usual.",
+        "cliche": "Dark brown with gold lettering is the old boutique recipe and would feel overdone in an ordinary product."
+      },
+      "note": "No code or demo link in the post."
+    },
+    {
+      "id": "A3",
+      "title": "New timeline components: a card for copying a prompt to your coding agent",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2120574303687073874",
+      "links": [],
+      "look": "Watch the card with the gradient border mid-timeline: an incident note, a Copy prompt button, then a metric chart and a two-choice question, all hanging off one vertical line.",
+      "judge": {
+        "learn": "The rhythm of the timeline: most entries are a single small line, only the important one gets a card and a gradient border. Hierarchy comes from who gets a frame, not from piling on colour.",
+        "new": "Copy prompt for your coding agent has become a first-class UI component, on par with charts and questions. A sign that tools are now designing for AI collaboration.",
+        "cliche": "Gradient-border highlights are overused in AI products; here only one card gets it, which is restrained."
+      },
+      "note": "The author calls it a sneak peek of new components in their timeline; the product is not named in the post, so no product link."
+    },
+    {
+      "id": "A4",
+      "title": "Do not add a fixed value per frame: 60fps and 120fps run at different speeds",
+      "handle": "mattgperry",
+      "url": "https://x.com/mattgperry/status/2120522305424302136",
+      "links": [],
+      "look": "Compare the two yellow squares: both use rotate += 10 per frame, and the 120fps one spins twice as fast as the 60fps one.",
+      "judge": {
+        "learn": "Define speed per second, then multiply by the time this frame actually took. Devices drop frame rate in low power mode, so per-frame animation speeds up and slows down.",
+        "new": "Not new; it is old game-dev wisdom. The value is the Framer Motion author making it obvious in a two-panel clip you can use to teach.",
+        "cliche": "None."
+      },
+      "note": "In a reply the author recommends Glenn Fiedler's classic article Fix Your Timestep! (gafferongames.com) as further reading; it is a tutorial, so not listed as a product."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "One designer, an AI tool chain, a full brand: naming, characters, logo, brandbook, website",
+      "handle": "genue",
+      "url": "https://x.com/genue/status/2120446395031155055",
+      "links": [],
+      "look": "Watch the character page in the brandbook: a row of fuzzy little monsters. Toggling Clean / With Tools gives the same character props while colour and line stay consistent.",
+      "judge": {
+        "learn": "The division of labour: each step goes to the best tool (Figma MCP on the meeting transcript, an image model for 3x3 sketch grids, QuiverAI for vectors, Claude for character consistency, Rive for blinking). The human sets direction and picks.",
+        "new": "The last deliverable is a design skill: besides the brandbook, a set of generation rules for AI, so the client can produce on-brand material themselves.",
+        "cliche": "A pixel-style logo plus round fuzzy mascots is a common pairing for AI product brands lately; visually not unique."
+      },
+      "note": "The brand shown in the video is quod; the post gives no website link. The author says they used to run a 40-person studio."
+    },
+    {
+      "id": "B2",
+      "title": "Rebuilding a payouts design system in code in 17 days, Figma pushed to the side",
+      "handle": "ebinajith_",
+      "url": "https://x.com/ebinajith_/status/2120256810632556961",
+      "links": [],
+      "look": "Watch the Fund and track step: the amount in the card rolls to its new value while the rest of the modal stays still.",
+      "judge": {
+        "learn": "The author's key line: telling Claude this feels off gets you nowhere, you have to work out why, and that is the design work. Translating instinct into an actionable description is the core skill here.",
+        "new": "Design systems living directly in frontend code, with Figma only for odd visual tweaks, are getting common. This case matters because payouts is about as functional as software gets.",
+        "cliche": "White, blue accent, light modals: a standard fintech look. The visuals are not new; the motion details are the point."
+      },
+      "note": "The author says phase one ships next week; no product link given."
+    },
+    {
+      "id": "B3",
+      "title": "Refero Styles + Claude Code: pick a real product's DESIGN.md, then let the agent build from it",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2120489538388959276",
+      "links": [{"text": "Product · styles.refero.design", "url": "https://styles.refero.design"}],
+      "look": "Watch the style grid: every card starts with Aa and colour chips, a whole site's type, colour and radius compressed into a business card. Hover to compare.",
+      "judge": {
+        "learn": "Give the AI a style spec, not an adjective. Type, colour, spacing, radius and components go into DESIGN.md, and Claude Code follows it via MCP, with far less guessing.",
+        "new": "Styles are extracted from real products as DESIGN.md files, turning them into ready material you can pick and plug into a coding agent.",
+        "cliche": "Style libraries easily become wearing someone else's skin; the author adds a step of swapping in your own accent and font."
+      },
+      "note": "The thread also shows the same brief with no reference vs with Refero Styles, side by side. Whether the author is on the Refero team is not stated in the post."
+    },
+    {
+      "id": "B4",
+      "title": "A full design-system component page generated in one go with Fable 5.2",
+      "handle": "csaba_kissi",
+      "url": "https://x.com/csaba_kissi/status/2120412786799050933",
+      "links": [],
+      "look": "Watch the blue boarding-pass card top left and the number cards next to it: dozens of cards on one screen, numbers and charts cycling.",
+      "judge": {
+        "learn": "Only one thing: putting every component in one bento grid lets you check quickly whether spacing and type sizes are consistent.",
+        "new": "Not new. One-screen component bento grids flooded X this week; standard muscle-flexing after a model release.",
+        "cliche": "Heavy on formula: blue and white, identical radius on every card, density out of control. When every card is the hero, nothing is. Included as a counter-example."
+      },
+      "note": "Included for contrast: AI-generated design system vs B2's component-by-component polish."
+    },
+    {
+      "id": "D1",
+      "title": "Ìmọ́lẹ̀ solar brand: the tone mark on a letter lights up as a bulb",
+      "handle": "creativeblaq",
+      "url": "https://x.com/creativeblaq/status/2120583448700100640",
+      "links": [],
+      "look": "Watch the lone ọ́ on black: dark at first, then glowing yellow like a filament switching on, before it expands into the phrase Ìmọ́lẹ̀ dey.",
+      "judge": {
+        "learn": "Find the graphic inside the name. The Yoruba tone mark and underdot are already on the letter; the designer reads them as bulb and filament, so no extra icon is needed.",
+        "new": "Using non-Latin diacritics as the core brand graphic is a rare angle. Black is the outage, yellow is the light turns a colour rule into a story.",
+        "cliche": "Black and yellow is common in energy branding; the concept carries it, not the colours."
+      },
+      "note": "Concept work (labelled Conceptual by the author), no public product. It quotes the author's own mood-board post."
+    },
+    {
+      "id": "D2",
+      "title": "AstraOS collab: brand, website UI and motion as one, a dot grid bursting from the centre",
+      "handle": "AdelineAstraOS",
+      "url": "https://x.com/AdelineAstraOS/status/2120542024432766989",
+      "links": [],
+      "look": "Watch the dark dot grid: an orange point in the centre, and the green-white cells around it light up radially as if pushed by the light, then settle back into the grid.",
+      "judge": {
+        "learn": "The brand graphic is the website's interactive background. One dot grid serves as identity and as motion; the brand is more than a logo pasted on the page.",
+        "new": "Radial dot-grid light is not new; what is new is how steadily the hard pair of green and orange is balanced (the author says as much in a reply).",
+        "cliche": "Dark background plus glowing grid is a stock tech-brand mood and slides into pure decoration when content is thin."
+      },
+      "note": "A collaboration with @ElzigAstraOS; no project website link in the post."
+    }
+  ]
+}
