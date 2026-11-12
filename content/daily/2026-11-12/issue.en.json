@@ -1,0 +1,184 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A web page that feels a magnet"
+    },
+    {
+      "id": "B1",
+      "text": "Figma gets depth"
+    },
+    {
+      "id": "F1",
+      "text": "Six flat drawings swim as one koi"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "A personal page that 'feels' a nearby phone: bring another phone close and the text scrambles and bleeds purple, like radiation interference",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2120922067113558172",
+      "links": [
+        {
+          "text": "Product · Magnetic UI (libraries.dev)",
+          "url": "https://libraries.dev/magnetic"
+        }
+      ],
+      "look": "Watch the top-left of the screen: a second black phone reaches in from off frame. The closer it gets, the more the nearest text scrambles and the stronger the purple bleed. Pull it away and the text snaps back.",
+      "judge": {
+        "learn": "The lesson is interference with direction and distance: the scramble only shows on the side nearest the magnet, and its strength tracks distance, so the user knows without any explanation that the object in their hand is doing it. Only the text reacts; layout and navigation stay still, so it reads as playful, not broken.",
+        "new": "New. A web page reading the phone's magnetometer and treating a real object as input is almost unheard of on the web; in a reply the author says it runs on his own Magnetic on-device model.",
+        "cliche": "Glitch and chromatic aberration are an old recipe. Without the 'something is really there' reason, this is just a stock glitch effect."
+      },
+      "note": "In a reply the author says it uses his Magnetic on-device model; the product page says the web demo currently works on Android only, with a bridge app."
+    },
+    {
+      "id": "A2",
+      "title": "'Spoke highlight reveal': 12 hairlines shoot from a card's bullet to its border to pull your eye to that surface",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2120924249913442423",
+      "links": [],
+      "look": "Watch the small square bullet at the card's top left: 12 hairlines fire from it to the border; where each lands, a tiny node pops, then that slice of the border lights up. The second half shows the author's handwritten parameter notes.",
+      "judge": {
+        "learn": "The lesson is turning 'look here' into tunable numbers: 1px lines, 460ms quad out, alpha 35% settling to 10%, nodes scaling 1.6x over 320ms, each impact lighting 1/12 of the perimeter at 420ms expo out. The motion is set by numbers, not by feel.",
+        "new": "Not really new. There are many ways to highlight a region; what is fresh is that spokes plus impacts explain where the light comes from and where it lands, and a packet runs from the active nav item along a wire to the card's bullet, so cause and effect connect.",
+        "cliche": "Hairlines on deep blue is the old blueprint look. On a real, dense page, 12 lines will fight the body copy and need to be much fainter."
+      },
+      "note": "Part of the editions scrapbook series; the post has no demo or code link."
+    },
+    {
+      "id": "A3",
+      "title": "Product card carousel: a round 'DRAG' cursor appears only on hover",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2120889800509251763",
+      "links": [],
+      "look": "Watch the moment the pointer enters a card: the arrow becomes a white ring labelled DRAG; dragging slides the whole row, and on the globe card the ring follows the gesture.",
+      "judge": {
+        "learn": "The lesson is letting the cursor explain the interaction: no arrows, no 'swipe' label; the cursor changes and the user knows it can be dragged. Every card shares a warm gradient background with white frosted widgets, so the four read as one series.",
+        "new": "Not new. DRAG cursors have been on portfolio sites for years; this one wins on finish, with a fade and scale on entry instead of a hard swap.",
+        "cliche": "Custom cursors do not exist on touch screens, so mobile needs its own hint; the blurred warm-orange gradient is also standard on fintech sites these days."
+      },
+      "note": "The product shown is Grain (cross-border payments); the post does not say whether this is a live page or a concept, so no product link."
+    },
+    {
+      "id": "A4",
+      "title": "When a file name is too long, cut the middle and keep the end, or every version looks the same",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2120837761326547341",
+      "links": [],
+      "look": "Compare the two columns: on the left, the usual approach shows all four files as 'Q4-board-update-presentation-fin...' and you cannot tell them apart; on the right, the middle is cut and v1, v2, v3, v4 stay visible.",
+      "judge": {
+        "learn": "The lesson is to ask which characters users rely on to tell things apart. Version numbers, dates and extensions live at the end, so truncation belongs in the middle. The fix is just two spans: the front can truncate, the last 6 characters never shrink.",
+        "new": "Not new. macOS Finder has truncated like this for ages, but most web lists still use a trailing ellipsis; it deserves to be a default rule in the component.",
+        "cliche": "Keeping a fixed 6 characters is a lazy approximation: when endings vary in length (say _final_v12.pdf) you need to split on the extension or a separator."
+      },
+      "note": "The left column is labelled 'what an AI writes'; the right is the fix."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Figma ships 3D transforms: rotate layers on x, y and z for real perspective, then hand it to a coding agent",
+      "handle": "figma",
+      "url": "https://x.com/figma/status/2120926665790681354",
+      "links": [
+        {
+          "text": "Official blog · behind the 3D Transforms launch video (figma.com)",
+          "url": "https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life/"
+        }
+      ],
+      "look": "Watch the 'MAKE SPACE' section: a type plate folds into a 3D box on the canvas, then the film cuts to the Figma editor, where the same plate is rotated right next to the properties panel.",
+      "judge": {
+        "learn": "The lesson is the launch film's structure: a dozen finished styles prove what is possible, and only the last seconds cut back to the editor to prove it happens in Figma. For us, perspective on posters and cards can now be locked in the design file instead of left for the front end to guess.",
+        "new": "New. Figma's native canvas gets true 3D rotation for the first time; Figma also says its agent can help animate, and Figma MCP passes it to a coding agent, so design-to-code is the real headline.",
+        "cliche": "Neon yellow on black and warped display type are standard launch-film moves; 3D perspective is easy to abuse as cheap 'flip cards', so use it sparingly."
+      },
+      "note": "Open beta, rolling out gradually."
+    },
+    {
+      "id": "B2",
+      "title": "Vercel releases the UI SDK: components split into 50+ 'behaviors' so coding agents can assemble interfaces",
+      "handle": "vercel",
+      "url": "https://x.com/vercel/status/2120950020249895314",
+      "links": [
+        {
+          "text": "GitHub · vercel-labs/ui",
+          "url": "https://github.com/vercel-labs/ui"
+        }
+      ],
+      "look": "Watch the select being taken apart: arrow keys move through the list, typing a letter jumps ahead, the choice is remembered, and each step pops a blue tag: createPopup, createListbox, createTypeahead, createSelection.",
+      "judge": {
+        "learn": "The lesson is the grain of the breakdown: split by behavior, not by component. A select is a popup plus a listbox plus typeahead plus selection memory. Once that is explicit, an agent can compose it instead of rewriting a half-broken dropdown every time.",
+        "new": "New in its audience: these atomic behaviors are written for agents, and the film shows accessibility and 'Agentic Browsing' test scores; earlier headless libraries were written for humans.",
+        "cliche": "One white line per black screen is Vercel's house style; clear, but slow. The 100-second film makes its point in the first 20."
+      },
+      "note": "The product link comes from Vercel's reply under the post."
+    },
+    {
+      "id": "B3",
+      "title": "Framer's Agent now generates images and shaders, and can feed a generated image into a shader",
+      "handle": "framer",
+      "url": "https://x.com/framer/status/2120910234550145337",
+      "links": [
+        {
+          "text": "Release notes · framer.com/updates",
+          "url": "https://www.framer.com/updates/image-shader-generation"
+        }
+      ],
+      "look": "Watch the square at the top right: a generated mountain image is first pixelated, then turned into glass bubbles, soft focus and dunes, with different shaders applied to the same image in turn.",
+      "judge": {
+        "learn": "The lesson is keeping image and effect as two layers: the image carries content, the shader carries texture, and each can be swapped alone. For a site hero, settle one base image and then try halftone, CRT or pencil textures; it is cheaper than regenerating and keeps the style consistent.",
+        "new": "New in turning shaders from 'find a plugin, tweak parameters' into one sentence to an agent, and in wiring a generated image straight into a shader input; this is the first time a site builder chains them like this.",
+        "cliche": "The teal soft-focus mountains are the most common look in AI imagery; the tool will not choose a texture for you, and used badly this is one more blurry gradient hero."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "A work log for an AI agent: fix only the step it got wrong, and the steps after it re-run",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2120797258585403830",
+      "links": [],
+      "look": "Look at step four in the work log, 'Counted paused as customers': it is tagged 'Changed by you' and expands so 'Counted as' can be switched to 'Still customers'; the header reads '1 change · 3 steps re-run · 14s'.",
+      "judge": {
+        "learn": "The lesson is making the agent's reasoning an editable timeline: one row per step with its result on the right, the step you changed highlighted and expanded with its reasoning and a dropdown, and the header saying how many steps re-ran and how long it took. It is one of the clearest shapes for correction in agent products.",
+        "new": "New. Most agent products make you re-ask from the top when something is wrong; pinpointing one decision and re-running only what follows is still rare.",
+        "cliche": "A dark timeline with teal checkmarks is the default skin of AI products right now; visually not new, but the information hierarchy is right."
+      },
+      "note": "The author calls it an exploration (a concept) with no public product, so no product link. The post has two still images; this uses the first."
+    },
+    {
+      "id": "D1",
+      "title": "Meridian visual identity: one name in four typefaces, black ink on green like an old wine label",
+      "handle": "DeweySaunders",
+      "url": "https://x.com/DeweySaunders/status/2120642736865030532",
+      "links": [],
+      "look": "Read the green label top to bottom: a heavy serif, a roman inside an oval, a scrawled hand-drawn version at the bottom, with three woodcut-style marks between them: a globe with a star, a face drinking from a cup beside grapes, a black sun.",
+      "judge": {
+        "learn": "The lesson is building a system out of inconsistency: the same name set in several typefaces on purpose, held together by one ink color on green, woodcut line work and a centered vertical stack. It suits brands that need lots of collateral without every piece looking identical.",
+        "new": "Not new. This is the path of vintage wine labels and folk print, common among indie brands lately; the drawings here are good enough to survive enlargement.",
+        "cliche": "Done badly, 'one name, many typefaces' is a type specimen sheet; outside this tall label format, banners and web pages need a separate answer."
+      },
+      "note": "Client: @DesertBeachInc. The post has four images; this uses the first."
+    },
+    {
+      "id": "F1",
+      "title": "A koi pond in Rive: each fish is six flat drawings, swimming on a bone mesh with a shader for the water",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2120950150914797582",
+      "links": [],
+      "look": "Watch the top half: a triangle mesh covers the koi, a bone line bends along its spine and the body follows; then the fish is split into a stack of translucent layers, each one a vector shape.",
+      "judge": {
+        "learn": "The lesson is getting volume from very few assets: body, pattern and fins are stacked like a multi-color print; the mesh only handles bending, while refraction, caustics and ripples are left to the shader, all in 2D math. A strong approach for lightweight interactive illustration.",
+        "new": "New in Rive's mesh-on-components feature, which lets vector illustration deform like skeletal animation and run live on the web, no video needed.",
+        "cliche": "A koi pond is an old subject for interactive illustration; layered fish would break from a side angle, so this only works top-down."
+      },
+      "note": "Original artist: @PhilippeRoyArt, original post: https://x.com/PhilippeRoyArt/status/2113484182336995335 . Rive's post is an explainer video; the top half of the clip is the work, the bottom half the presenter."
+    }
+  ]
+}
