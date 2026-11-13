@@ -1,0 +1,183 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Letters swapped for objects under the cursor"
+    },
+    {
+      "id": "B1",
+      "text": "Spoken numbers checked against the design system"
+    },
+    {
+      "id": "F1",
+      "text": "A volcano inside a glass marble"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Hover a headline and its letters turn into retro objects: the internal tool Wabi uses to tune a hover effect",
+      "handle": "joonasvirtanen",
+      "url": "https://x.com/joonasvirtanen/status/2121314246105485379",
+      "links": [
+        {
+          "text": "Site · wabi.ai",
+          "url": "https://wabi.ai/"
+        }
+      ],
+      "look": "Watch the letters under the cursor: in the serif headline \"Personal OS for your life\", the ones it touches become a game console, a crystal ball, an emoji, and snap back once the cursor leaves. The right panel changes font, tracking, interaction type and object set.",
+      "judge": {
+        "learn": "Turn a motion idea into a tuning desk before you commit: font, size, tracking, interaction type (lens, bubble, burst and more) and the object library are all controls, so the team tests on one page instead of trading screen recordings. Only two or three letters near the cursor change, so the line always stays readable.",
+        "new": "The effect itself is not new; letters warping near the cursor has been done. What is fresh is the contrast between objects and a classic serif, and treating it as an ongoing brand experiment. The author says they make these small experiments almost every day.",
+        "cliche": "Pile on emoji and 3D trinkets and it turns into a toy. On a brand homepage the objects should belong to the brand, not a generic emoji set."
+      },
+      "note": "The author replied that you can play with the effect on the Wabi website; the exact version there was not checked item by item."
+    },
+    {
+      "id": "A2",
+      "title": "An \"unlimited tokens\" money gun: hold to fire bills and ticket stubs, then add stickers and swap finishes on the gun",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2121034261356810750",
+      "links": [],
+      "look": "First watch the hold: bills and gold tickets flip as they fly and fall with depth-of-field blur. Then the customization panel in the second half: theme, finish (cream / shiny / gold / smoky), colour and stickers switch in one tap, and stickers drag straight onto the 3D gun.",
+      "judge": {
+        "learn": "The weight of the hold gesture: a click fires one, holding keeps firing, so feedback tracks effort. The flying bills vary in size and sharpness, and that alone gives a flat page real depth.",
+        "new": "Not really new. Money guns and cash rain are an old joke; the fresh part is packing a 3D object, sticker editing and inline hints (click to stick, drag to turn) into one small toy that reads like a full product demo.",
+        "cliche": "Screen-filling cash works as an easter egg, not in a real flow, and token jokes expire in a few months."
+      },
+      "note": "No demo or code link in the post."
+    },
+    {
+      "id": "A3",
+      "title": "An air-conditioner dial: each step pushes a copper gradient arc forward while the number rolls",
+      "handle": "k_bachanek",
+      "url": "https://x.com/k_bachanek/status/2121122638345241001",
+      "links": [],
+      "look": "Watch the ring and the centre number move together: as the temperature climbs from 17 to 23, the copper-brown arc travels around the circle, darkest at its tip, and the big number rolls up. At the end the camera pulls back to reveal the mode cards below.",
+      "judge": {
+        "learn": "One colour tells hot and cold: no red-blue split, just a single copper going from light to dark, longer and deeper as it gets warmer. The number, the arc and the 16° / 28° end labels all state the current value at once.",
+        "new": "Not new. The round thermostat has been the classic form since Nest; this one wins on restrained colour that sits well on the pale grey background.",
+        "cliche": "Ring controls need dragging, and on a small screen the thumb covers the number. The author replied that it was made in After Effects and Jitter, so it is a motion concept, not a working component."
+      },
+      "note": "Concept made with @madebymicrodose; the author replied it was composited in After Effects and Jitter."
+    },
+    {
+      "id": "A4",
+      "title": "Use tabular numbers for timers: with proportional digits the whole string changes width on every tick",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2121241082339950947",
+      "links": [],
+      "look": "Watch the width readout in the top right and the red caret after the digits: in proportional mode the width wobbles around 230px with every second and the caret shakes; switch to tabular-nums and the width locks and the caret holds still.",
+      "judge": {
+        "learn": "One line of CSS: font-variant-numeric: tabular-nums. Any number that ticks (timers, countdowns, prices, progress percentages) should use tabular digits, or everything next to it jitters. Showing the width as a live number makes the problem obvious at a glance.",
+        "new": "Not new; it is an old typesetting rule. Worth making a component default, because plenty of web timers still jitter.",
+        "cliche": "Not every typeface ships tabular figures; check for the tnum feature before you pick one."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Edit a design by voice: values outside the design system are flagged as you say them, with the right token offered",
+      "handle": "jmsbaduor",
+      "url": "https://x.com/jmsbaduor/status/2121252047454458185",
+      "links": [],
+      "look": "Watch the transcribed sentence: numbers like \"padding 13.5\" and \"radius 14\" get a dashed underline, then a small menu pops up with the closest tokens from the design system. Pick one, then the agent makes the change.",
+      "judge": {
+        "learn": "Run the design-system check at the moment of speaking, not after the agent has built it: spacing, radius, type size and colour are flagged as soon as an off-system value appears. The mistake is caught when it is cheapest, and the agent never builds from a wrong number.",
+        "new": "New. Voice editing of UI exists, but checking against design tokens while listening is rare. The author replied that Claude listens in the background and filters filler words.",
+        "cliche": "Every sentence in the demo is packed with values, and people rarely talk like that. It suits tweaking parameters, not discussing direction."
+      },
+      "note": "The author replied that Claude samples the conversation and filters filler words in the background; no product or code has been released."
+    },
+    {
+      "id": "B2",
+      "title": "Instead of a long Markdown plan: tldraw's founder breaks a complex plan into cards linked as questions and answers",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2121276417635959007",
+      "links": [],
+      "look": "Watch the contrast between the current card and its neighbours: the one being read is sharp, the question cards around it fade. Arrow keys step through the cards, and a question like \"How would a timer work?\" opens a card with a flow diagram.",
+      "judge": {
+        "learn": "Rewrite the wall of text as a web of question-and-answer cards: each card answers one question with just enough detail for that level, and you drill down only if you want more. Highlighting the current card and dimming the rest means the reader always knows where they are.",
+        "new": "Fairly new. Everyone complains that AI-written plans are too long; this is a rare attempt at a new way to read them, and it is fully keyboard driven.",
+        "cliche": "Someone, person or agent, has to split the plan well first; split badly, it is just a long doc cut into pieces. The author himself calls it trying something new."
+      },
+      "note": "Experimental prototype; no link in the post."
+    },
+    {
+      "id": "B3",
+      "title": "Before choosing a logo, have an LLM stress test it: avatar crops, menu bar and social cards, one by one",
+      "handle": "Ibelick",
+      "url": "https://x.com/Ibelick/status/2121162309011734726",
+      "links": [],
+      "look": "Watch the \"Avatar crop\" panel: the same mark in a circular avatar, a 40px comment and a 20px mention, with a 70% safe zone marked and a cross at 90% for too big. Further down are a 16pt macOS menu bar and a 1200×630 social card.",
+      "judge": {
+        "learn": "Turn \"does this logo work\" into a checklist: each context states its rule (the mark may fill only 70% when cropped to a circle) and shows a real-size sample, with blur and small-size tests included. The call rests on evidence, not on staring at the big version.",
+        "new": "The process is not new; brand studios have always run application tests. What is new is a model generating the whole test sheet in one go, cheap enough for every small project.",
+        "cliche": "A test proves a logo works, not that it is good. The contexts the model picked lean digital; print and signage you have to add yourself."
+      },
+      "note": "The author replied that simply asking a model like Opus 5.5 to stress test the logo works, and that a skill may follow; no public link yet."
+    },
+    {
+      "id": "B4",
+      "title": "onioncut: every scene is a web page, every move a CSS transition, captured frame by frame into 4K video",
+      "handle": "homoky",
+      "url": "https://x.com/homoky/status/2121195749358678148",
+      "links": [
+        {
+          "text": "GitHub · onioncut/onioncut",
+          "url": "https://github.com/onioncut/onioncut"
+        }
+      ],
+      "look": "Watch the row of labels at the bottom: \"A new chat arrives\", \"Its menu opens\", \"Edit opens the window beside it\". Each label is one step; wherever the playhead lands, the interface above performs that step.",
+      "judge": {
+        "learn": "Write a product video as a list of short lines saying what happens, instead of dragging keyframes on a timeline. The motion is the product's own CSS, so the footage matches the real product exactly, and changing copy or colour only means editing the page.",
+        "new": "The idea is not new (Remotion and HyperFrames also render video from the web); what is new is one line per shot, a storyboard that non-designers can read.",
+        "cliche": "It only suits interface demos, not live action. As moves get complex, the list of lines becomes another kind of timeline."
+      },
+      "note": "The author posted the GitHub link in a reply and says it is also on npm."
+    },
+    {
+      "id": "F1",
+      "title": "Codevember day 13, \"Glass worlds\": small glass marbles holding magma, honey or smoke that slosh when moved",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2121181715993604332",
+      "links": [
+        {
+          "text": "demo · Glass worlds (karimbeyrouti.github.io)",
+          "url": "https://karimbeyrouti.github.io/rainforest/codevember.html#/glass"
+        }
+      ],
+      "look": "Watch the green marble: the liquid rocks at the bottom, throws up a wave and falls back. The pool of matching light on the floor shifts as the liquid moves.",
+      "judge": {
+        "learn": "A clear split between container and content: the glass only handles reflection and refraction, while colour and motion belong to what is inside. The light cast on the floor makes the object sit on a surface. Each marble changes just one colour and one substance, so the series hangs together.",
+        "new": "Not really new; glass spheres and fluids are common WebGL topics. It works because each marble's contents feel different, red churning and green sloshing, not just a colour swap.",
+        "cliche": "Glowing objects on a dark background is standard Codevember dress, and without opening the demo it is hard to tell it is interactive."
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Codevember \"Feather\": the strands of a feather grow out bit by bit, interactive in the browser",
+      "handle": "akirodic",
+      "url": "https://x.com/akirodic/status/2120988857390797030",
+      "links": [
+        {
+          "text": "demo · Feather (akirodic.com)",
+          "url": "https://akirodic.com/p/codevember2026/#codevember=Feather"
+        }
+      ],
+      "look": "Watch the strands: at first only a few drift at the bottom, then they grow upward and thicken until a shaft appears in the middle and the whole feather takes shape. Every strand curves its own way.",
+      "judge": {
+        "learn": "Restrained colour: just a blue-grey gradient and white strands, with volume built entirely from line density and opacity. The growth itself is the story, from a few lines to a whole feather.",
+        "new": "Not new. Procedural hair and feathers are an old graphics problem; on the same day mrdoob's Codevember piece was also called Feather.",
+        "cliche": "The original runs two minutes and is slow outside the growth section; in a product it can only be a background."
+      },
+      "note": "Clip taken from 0:26 to 0:32 of the original."
+    }
+  ]
+}
