@@ -1,0 +1,180 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A bear that switches it back"
+    },
+    {
+      "id": "B2",
+      "text": "AI learns motion timing frame by frame"
+    },
+    {
+      "id": "D1",
+      "text": "Type as the image"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "B2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "\"The impossible toggle\": switch it on and a bear pops up to switch it off, angrier each time",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2121374199709052991",
+      "links": [],
+      "look": "Watch the bear's mood: the first time it lazily leans out and flips the switch back; flip it again and it turns red and frowns; by the third or fourth try it throws its arms up and swears in symbols. The toggle itself is a plain green iOS switch.",
+      "judge": {
+        "learn": "The lesson is repeat action, escalating feedback: the same gesture gets a stronger reaction each time (brown to red, shrug to rage, then dialogue), so people keep clicking. The feedback is not a one-off animation but a mood curve with memory.",
+        "new": "Not new. It is the old useless machine (the box that turns itself off) moved into a web toggle; the win is the restraint of the pixel bear's acting, each step adds only a little.",
+        "cliche": "This is an easter egg, not a control: a real switch must never fight the user. What transfers is state with memory and stepped feedback, for empty states, error messages, like streaks."
+      },
+      "note": "No demo or code link in the post."
+    },
+    {
+      "id": "A2",
+      "title": "A page transition that burns through like paper: the old page catches fire and the next one shows underneath",
+      "handle": "neebarp_tech",
+      "url": "https://x.com/neebarp_tech/status/2121353834496991446",
+      "links": [],
+      "look": "Watch the scorched edge: a small hole opens in the beige editorial page, its rim orange and black, and it spreads until the purple data page below is revealed; on the way back the purple page burns and the beige one returns. Both sides are live HTML, not screenshots.",
+      "judge": {
+        "learn": "The lesson is to make a transition a material, not a direction. Most transitions slide, fade or scale; here the old page gets a physical property (paper burns), and the bigger the contrast between the two pages (warm serif beige vs neon purple dashboard), the more dramatic the burn. The author stresses both pages are real HTML rendered live in WebGL, so the content is not frozen while it burns.",
+        "new": "Burn dissolves are common in games and video; on the web, with live HTML on both sides, it is rare.",
+        "cliche": "One use per site: burn on every navigation and it is tiring by the third time. Good for an entrance or a campaign page, not daily navigation; full-page WebGL also needs a plan for low-end devices and accessibility."
+      },
+      "note": "No demo link in the post; whether the author's site neebarp.com has a playable version was not checked."
+    },
+    {
+      "id": "A3",
+      "title": "An \"Explore neighborhoods\" scroll: one card swaps photos while the background is a blurred blow-up of the same photo",
+      "handle": "adamhmwn",
+      "url": "https://x.com/adamhmwn/status/2121443838862758050",
+      "links": [],
+      "look": "Watch the card and what is behind it: each scroll step wipes the photo upward to the next neighborhood, the full-screen background switches to a heavy blur of that photo, and the list on the left highlights the current row.",
+      "judge": {
+        "learn": "The lesson is to use one image twice: sharp in the card for detail, blurred across the screen for mood, so the palette always matches without picking a background color. The list on the left is both table of contents and progress bar: you know where you are and how many are left.",
+        "new": "Not new; blurred background plus foreground card is an Apple Music and real-estate staple. The win is restraint: one card, one column of text, one button.",
+        "cliche": "The blur only works if the photos are good; a busy image turns into grey mush. The wipe direction must match the scroll direction or it feels dizzy."
+      },
+      "note": "The post only says \"scroll animation\" and does not name a site or project."
+    },
+    {
+      "id": "A4",
+      "title": "Fabric VC site: an orange mesh sphere that dents under the cursor like a fingertip pressing in",
+      "handle": "AdelineAstraOS",
+      "url": "https://x.com/AdelineAstraOS/status/2121601656815030751",
+      "links": [
+        {
+          "text": "Site · fabric.vc",
+          "url": "https://www.fabric.vc/"
+        }
+      ],
+      "look": "Watch the surface: thin orange lines form a sphere, the spot under the cursor sinks in with ripples while four small labels stay put; at the end the camera pushes in and the mesh turns out to be fine triangles.",
+      "judge": {
+        "learn": "The lesson is to let one material object carry the whole hero: the page has only a logo, one headline and this sphere, and the brand comes from its texture (wireframe, single orange, soft shadow). There is one interaction, press to deform, with no extra spinning or particles.",
+        "new": "Not new; 3D wireframe spheres have been common on AI and tech sites for two years. This one is cleaner thanks to a single orange on light grey instead of the usual blue-purple glow.",
+        "cliche": "The mesh sphere is close to an AI-company default, so the next brand to use it will be hard to remember; on mobile there is no cursor, so pressing needs to become scroll or gyroscope."
+      },
+      "note": "Landing page the author designed for Fabric; the link was opened and is Fabric.vc (title: Venture Capital for the Machine Economy). Whether the live effect matches the video was not checked in detail."
+    },
+    {
+      "id": "B1",
+      "title": "Devin Apps can now be edited on the page: click an element to resize type, swap design tokens, circle things and leave notes for the agent",
+      "handle": "DarraghBurke_",
+      "url": "https://x.com/DarraghBurke_/status/2121368079674359904",
+      "links": [
+        {
+          "text": "Product · devin.ai",
+          "url": "https://devin.ai/"
+        }
+      ],
+      "look": "Watch the panel on the right: first the headline size changes, then a color comes from \"Document colors\", then the \"CSS variables\" list offers tokens (cherry, forest and more), and finally a pen circles a button, adds a note and sends it to Devin.",
+      "judge": {
+        "learn": "The lesson is putting editing the design and instructing the agent in one interface: small changes (size, color) you make yourself, bigger ones you circle and hand to the agent. The color panel leads with CSS variables instead of a picker, which nudges people to use system values instead of inventing new colors.",
+        "new": "Visual editing is not new (Webflow and Framer have it); what is new is that annotations become agent tasks, and the token-first color choice.",
+        "cliche": "The video only shows a simple landing page; whether edits hold up on complex components and responsive breakpoints is not shown."
+      },
+      "note": "The author says these design tools are coming to local apps in the Devin desktop app."
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Having AI study 1,200 frames of an ad to extract its motion timing: nothing, snap, nothing",
+      "handle": "MitchelDumlao",
+      "url": "https://x.com/MitchelDumlao/status/2121378341588541573",
+      "links": [
+        {
+          "text": "Full video · YouTube",
+          "url": "https://youtu.be/UVj58lguV3Y"
+        }
+      ],
+      "look": "Watch the S-curve: time on the x-axis, the line flat most of the way, then a sudden vertical jump, labelled \"NOTHING → SNAP → NOTHING\"; then \"60% of the video is a hold… but the text keeps slowly growing\".",
+      "judge": {
+        "learn": "The lesson is the workflow: export a good ad as 1,200 frames, have the AI study them like a motion designer, write up the rules, then put those rules into code as a skill. The finding is usable as is: most of the time is a hold, the motion lands in one instant, and during the hold the text keeps scaling very slowly so the frame never feels dead.",
+        "new": "Hold and snap is an old animation rule; what is new is having an agent derive it from footage and lock it into reusable code, instead of a person describing a feeling in a prompt.",
+        "cliche": "One ad yields one style of timing; the agent learns whatever you feed it, so choose the samples carefully."
+      },
+      "note": "The post credits Claude with finding the pattern; a Codex window also appears in the video, so check the full video for who did what. The clip is the curve explanation from the middle of the video."
+    },
+    {
+      "id": "B3",
+      "title": "Meng To had AI rebuild his three.js game trailer in Blender, finished in a few hours",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2121614786245104107",
+      "links": [],
+      "look": "Watch the camera push from the pop-up book on the desk into the scene: candlelight, a red die, a stone dungeon, figures in a shaft of light; materials and lighting are clearly richer than the three.js web version.",
+      "judge": {
+        "learn": "The lesson is lock composition in a light tool, then have an agent move it to a heavy tool for detail: the three.js version fixed scenes and camera, the agent rebuilt them in Blender, and rendering ran on cloud GPUs (the author says Runpod) so the laptop stays free. In replies the author says the scenes moved over almost 1:1, lighting was a problem at first, and then he pushed the detail harder.",
+        "new": "AI driving Blender has been done; using a whole existing trailer as the spec for an agent to rebuild is the more practical use.",
+        "cliche": "The author says Fable 5.2 (medium) orchestrated Opus 5.5 agents (high); time is only given as \"a few hours\" and cost is not given, so do not treat it as a typical budget."
+      },
+      "note": "The post quotes the author's earlier three.js trailer post."
+    },
+    {
+      "id": "B4",
+      "title": "Claude building motion in Figma through Figma MCP: questions appear one by one, then a huge \"Neither.\" lands",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2121344224096321780",
+      "links": [],
+      "look": "Watch the type rhythm on dark green: \"Hiring? Agencies? Freelancers? AI tools only?\" light up one line at a time, then an italic serif \"Neither.\" in neon yellow fills the frame; Figma's timeline panel sits below.",
+      "judge": {
+        "learn": "The lesson is the copy rhythm: four small questions stacked in a column, then one oversized answer in a different face and color that overturns them all; the hierarchy contrast is the emotion. Also, the motion lives on Figma's timeline, so a designer can keep tuning it by hand instead of getting a video that cannot be brought back.",
+        "new": "Questions then one big answer is an old ad trick; what is new is an agent building it directly in the design file through Figma MCP.",
+        "cliche": "The post only says \"looks good\", with no prompt, number of rounds or how much was hand-tuned, so it says nothing about how much the agent did alone."
+      },
+      "note": "No file or tutorial link in the post."
+    },
+    {
+      "id": "D1",
+      "title": "Oleg Coada's poster recap: dot-matrix display type, repeated lines, words wound into clock faces",
+      "handle": "olegcoada",
+      "url": "https://x.com/olegcoada/status/2121602939022180665",
+      "links": [],
+      "look": "Watch three moves: the North Face set repeats one sentence across the sheet over snowy mountain photos; \"AI vs Craft\" uses dot-matrix numerals as the main image; the last four set \"The time is now\" as a ring, a wedge and a clock whose hands are lines of text.",
+      "judge": {
+        "learn": "The lesson is letting type be the image: no illustration, no 3D, just size, repetition, circular setting and one accent (orange-red) carrying each sheet. The clock set is the one to study: one idea (time), four ways of setting words, and the series holds together through consistent rules, not a template.",
+        "new": "Swiss style and repeated type are classics, not new; the win is how steady the color and grid are across the set. In a reply the author says the distorted type came from a small interactive tool he built with Claude.",
+        "cliche": "Distortion and ghosting effects are everywhere now and easily become a poster filter; the post does not say whether the North Face pieces were commissioned, so read them as studies."
+      },
+      "note": "Image combines the 9 posters from the post, uncropped and color-unchanged."
+    },
+    {
+      "id": "D2",
+      "title": "Calligraphy that writes itself stroke by stroke, following the author's own recorded order, with slight wobble and random pacing",
+      "handle": "brinjalmafia",
+      "url": "https://x.com/brinjalmafia/status/2121477964680527940",
+      "links": [],
+      "look": "Watch each stroke start and end: the canvas clears, strokes grow in real writing order, each with its own speed and easing and a little sideways wobble; pink guides and anchor points stay in the background.",
+      "judge": {
+        "learn": "The lesson is the author's four rules for feeling human: 1) record your own stroke order; 2) smooth each stroke and give it natural easing; 3) add slight lateral jitter to keep a hand's imperfection; 4) randomize each stroke's duration and the gap between strokes within a range. Every page load is different.",
+        "new": "SVG stroke animation is common; building in real stroke order and controlled randomness so no two loads match is rare.",
+        "cliche": "Keep the wobble and randomness subtle or it reads as a shaky hand; do not put long lettering animations where people are waiting."
+      },
+      "note": "The post quotes the author's previous post (not read)."
+    }
+  ]
+}
