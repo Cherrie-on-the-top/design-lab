@@ -1,0 +1,187 @@
+{
+  "line": [
+    {
+      "id": "B2",
+      "text": "Four drawings grow into a dancing street"
+    },
+    {
+      "id": "A4",
+      "text": "Glass that boils and frosts"
+    },
+    {
+      "id": "D1",
+      "text": "One box tells a whole company"
+    }
+  ],
+  "reel": [
+    "B2",
+    "A4",
+    "A2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "React Native payment card: drag it and the card squeezes into a glass pill, two lights merge into the payment mark",
+      "handle": "TrninhHuy1",
+      "url": "https://x.com/TrninhHuy1/status/2121994131710824611",
+      "links": [],
+      "look": "Watch the yellow and red glows behind the card: as it shrinks into a pill they slide in from the corners and overlap into the twin-circle payment mark; release and the card opens back up.",
+      "judge": {
+        "learn": "Worth learning: the background decoration carries state. The two glows are just ambience until payment starts, then they merge into the brand mark, so you read the state change without reading text. Drag to shape, release to snap; the feel is left to physics.",
+        "new": "Frosted-glass cards are not new; the glows merging into the payment mark is a small invention I have not seen done this way. The author says it is built with Expo + Skia + Reanimated, preview recorded in SwiftUI.",
+        "cliche": "Frosted glass over colored blobs is worn out; swap the palette to blue-purple and it is one of a hundred wallet concepts. A real product also has to handle NFC timing and accidental touches."
+      },
+      "note": "No demo or code link in the post."
+    },
+    {
+      "id": "A2",
+      "title": "A carousel turned into a record crate: the sleeve tips forward, the next record slides out and spins",
+      "handle": "neebarp_tech",
+      "url": "https://x.com/neebarp_tech/status/2122014701018350053",
+      "links": [
+        {
+          "text": "demo · kit.neebarp.com/crate-dig",
+          "url": "https://kit.neebarp.com/signature/crate-dig"
+        }
+      ],
+      "look": "Watch the wooden crate bottom left: the current sleeve tilts forward and the next one pulls out; the vinyl top right swaps its label and spins, and the big serif title on the right changes to the track name.",
+      "judge": {
+        "learn": "Worth learning: give the carousel a real container. Flipping through a crate is already one-by-one browsing, so the gesture matches the data structure and needs no teaching. Only three layers on screen: crate (navigation), record (current item), title (information).",
+        "new": "Not new; skeuomorphic record carousels have been done. This one wins on restraint: one cobalt background, a serif title, nothing extra. The author replied that it is one React component drawn in code, no 3D models.",
+        "cliche": "Only fits content that is naturally one-by-one: albums, playlists, portfolios. Using it to flip product listings is posing."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Scroll-driven timeline: a comet travels along a curve, stops where you stop, and lights up each milestone it passes",
+      "handle": "UxMamba",
+      "url": "https://x.com/UxMamba/status/2121866485455069278",
+      "links": [],
+      "look": "Watch the blue comet: it moves along a thin S-curve with the scrollbar and never runs ahead on its own; each milestone label lights up only once the comet passes its node.",
+      "judge": {
+        "learn": "Worth learning: progress is locked to position. The comet's place is computed straight from scroll distance (the author says just an SVG path, getPointAtLength and a little CSS, no animation library), so scrolling back runs it backwards and the reader feels in control of time.",
+        "new": "Not new; scroll-driven SVG path animation is an old technique. It wins on a light build: one line and one point of light on a dark background.",
+        "cliche": "Comet trail on deep purple is standard SaaS landing fare; the milestone text is small and dim and will be hard to read on a phone."
+      },
+      "note": "Ezra is the name of the project the author built this for; no site link in the post."
+    },
+    {
+      "id": "A4",
+      "title": "A glass button that reacts to temperature: boils at 100°, frosts at −30°, and your cursor melts the frost",
+      "handle": "endisaliaj",
+      "url": "https://x.com/endisaliaj/status/2121933809407127759",
+      "links": [],
+      "look": "Watch the lower half of the tile: at 98° the orange liquid is still churning; dial down and the color drains to blue, frost forms at −24°, then wherever the cursor passes over the frost it turns clear.",
+      "judge": {
+        "learn": "Worth learning: a number turned into a material state. Temperature is not shown by a colored digit but by three states of matter: liquid, steam, frost. The state changes have thresholds (boiling, freezing) with continuous gradients in between, so you can tell the band at a glance.",
+        "new": "Packing physical material into a tiny control is rare on the web. The author says it is built in Three.js + WebGL and credits @saifcreative_ as inspiration.",
+        "cliche": "A whole WebGL scene for one temperature knob costs far more than the information it carries; good as a portfolio piece, not for a dashboard."
+      },
+      "note": "No demo link in the post; the original work by @saifcreative_ was not checked."
+    },
+    {
+      "id": "B1",
+      "title": "Nate Parrott, the designer behind Claude Design, shows how he designs Claude features, builds live dashboards and motion, and avoids AI slop",
+      "handle": "petergyang",
+      "url": "https://x.com/petergyang/status/2121985397551239366",
+      "links": [
+        {
+          "text": "Article · creatoreconomy.so",
+          "url": "https://creatoreconomy.so/p/how-to-fix-ai-slop-with-claude-design-nate-parrott"
+        },
+        {
+          "text": "Podcast · Spotify",
+          "url": "https://open.spotify.com/episode/4c1kV7rcS7jKQNyF90hd5e"
+        }
+      ],
+      "look": "Watch the middle stretch: the same yellow counter panel jumps from 1,770,644 to 4.5 million, the background turns into map cards with rainbow lines, like a set of moving data posters.",
+      "judge": {
+        "learn": "Worth learning is the headline quote: Claude has no idea what its design biases are. The implication is that AI's default taste has to be pointed out, written down and corrected by a person; it will not notice on its own. Everything shown is animated data visualization, not static screenshots.",
+        "new": "New in its source: the designer who builds Claude Design talking about his own workflow. The specific methods need the full episode to verify; only the trailer is seen here.",
+        "cliche": "The trailer is cut like a promo and is light on information; read the article version before deciding whether to sit through 40 minutes."
+      },
+      "note": "Clip from the Peter Yang episode trailer; the full episode was not checked section by section."
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Four hand-drawn character sheets → a rigged 3D model → a street painted in 21,769 brush strokes → a procedural 16-beat dance, all in code",
+      "handle": "zyonbuilds",
+      "url": "https://x.com/zyonbuilds/status/2121929930531389622",
+      "links": [],
+      "look": "Watch the first part: four front and side character drawings are laid out, then become a grey 3D model, get a skeleton and switch back to colored textures; later, every patch of color on the street is a single brush stroke.",
+      "judge": {
+        "learn": "Worth learning is how the breakdown is told: the video is numbered into sections (character, painting, dance, effects), each on the same beige paper, like a production manual. You come away knowing how each layer was made, not just that the result looks cool.",
+        "new": "Hand-painted-look 3D (the Spider-Verse approach) is not new; what is new is that the whole pipeline is code, down to a street of 21,769 procedural strokes, per the post.",
+        "cliche": "The fisheye lens and speed lines in the final shot are a bit much, like AI video that adds everything it can; learn the breakdown structure, skip the effects pile-up at the end."
+      },
+      "note": "The post credits @mxvdl as the builder; zyonbuilds is sharing it. No public demo link found."
+    },
+    {
+      "id": "B3",
+      "title": "Two hours of AI in Blender, Python only: a DeLorean from scratch, a camera solved from 7 real photos, the photos projected onto its own mesh",
+      "handle": "masamunecode",
+      "url": "https://x.com/masamunecode/status/2122016984632058068",
+      "links": [],
+      "look": "Watch the two seconds in the middle: the car in the real photos gets a cyan wireframe overlay that sits exactly on the photo, meaning both model and camera line up; only then does it cut back to the clean studio render and the gull-wing doors opening.",
+      "judge": {
+        "learn": "Worth learning is the author's own post-mortem: a first car from a blueprint alone looked like a GTA car and was scrapped; the second try added the 1986 design patent and 7 photos. He says the photos did more work than the model. Reference quality sets the ceiling.",
+        "new": "Agents driving Blender are not new; handing a photogrammetry-style job (solve the camera from real photos, then project textures) to AI end to end is rare.",
+        "cliche": "The author admits it only holds up from 3 meters: flat headlights, plain wheels, soft close-ups. Do not treat it as a deliverable asset."
+      },
+      "note": "The post-mortem comes from the author's reply under the post."
+    },
+    {
+      "id": "B4",
+      "title": "Claude researches isometric illustration, writes what it learned into a skill, then draws a washing machine on its own",
+      "handle": "arnab_design",
+      "url": "https://x.com/arnab_design/status/2121947791757128010",
+      "links": [],
+      "look": "Watch the drawing order: a flat line drawing first, then it stands up on an isometric grid as a pale blue block, gains thickness and a door opening, and only then gets detail and color.",
+      "judge": {
+        "learn": "Worth learning is the process: instead of asking AI for an image directly, research first, distill it into a reusable skill, then execute. The frames also move flat → volume → detail, the same order a person draws isometric work.",
+        "new": "Using the research → skill → use loop for illustration is fairly new; the result itself is a common flat isometric style.",
+        "cliche": "One washing machine does not show whether the skill can produce a consistent set of icons; it needs several more pieces to prove itself."
+      },
+      "note": "The skill file was not published in the post."
+    },
+    {
+      "id": "D1",
+      "title": "New brand for Waabi (an AI company for autonomous trucking) by Manual: one pink gradient box runs through every frame",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2122057284142473692",
+      "links": [
+        {
+          "text": "Case study · manual.studio/work/waabi",
+          "url": "https://manual.studio/work/waabi"
+        }
+      ],
+      "look": "Watch the box: it opens as a pink tunnel seen head-on with \"Intelligence in motion.\", then turns into a side-view block, like a cargo box rotating and stretching on black, and finally returns to the front view.",
+      "judge": {
+        "learn": "Worth learning: one shape stands for three things at once: a tunnel (moving forward), a cargo box (the truck), a viewfinder (AI watching the road). The whole system runs on one solid and one gradient, and every new angle makes a new image.",
+        "new": "Gradient geometry as a brand hero is not new; abstracting the truck into a moving box instead of drawing a truck is smart restraint.",
+        "cliche": "Pink gradients in hard-nosed logistics are bold and may read as yet another soft tech company; in static print the box loses most of its depth."
+      },
+      "note": "rebrandgallery is sharing it; the designer is Manual (see the case study page)."
+    },
+    {
+      "id": "D2",
+      "title": "HOW+HOW's own rebrand: \"Turn up your truth\" and a set of marks that look like heraldry and calligraphy",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2121928941002752311",
+      "links": [
+        {
+          "text": "Article · how.studio",
+          "url": "https://how.studio/news/too-much-truth-in-circulation"
+        }
+      ],
+      "look": "Watch the second part: after the big serif line on dark grey, four pale cards each show a black mark (a flourish, a feather, a stretched ring) with a small caption, like a set of badges.",
+      "judge": {
+        "learn": "Worth learning: the line and the graphics share a source. \"Turn up your truth\" maps onto marks that are stretched, thickened and enlarged; a narrow serif with acid yellow-green feels serious with a bit of provocation.",
+        "new": "Not new; studios rebranding themselves often go attitude plus odd symbols. It wins on how well the marks are drawn: each one can work alone as a stamp.",
+        "cliche": "As the number of marks grows the system can scatter; acid yellow-green is the indie studio color of the moment and will date in three years."
+      },
+      "note": "rebrandgallery is sharing it; the link is the article on the HOW+HOW site tagged \"HOW+HOW Rebrand\"."
+    }
+  ]
+}
