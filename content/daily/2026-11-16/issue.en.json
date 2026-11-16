@@ -1,0 +1,183 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Thinking becomes one coloured bar"
+    },
+    {
+      "id": "B1",
+      "text": "A quick start is now just a prompt"
+    },
+    {
+      "id": "D1",
+      "text": "A whole Riviera in one champagne can"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Reasoning summary component: what an agent did while thinking, compressed into one segmented bar and three model timings",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2122312688063947070",
+      "links": [],
+      "look": "Watch the bar at the top: each colour is one kind of action (search red, analyse yellow, code green, test blue) and segment length is time spent. Hover a segment and its row lights up while the rest go grey. Tap the small icon bottom right and it expands into a per-source list.",
+      "judge": {
+        "learn": "The lesson is three layers of progressive disclosure: total time and mix at a glance (the bar), hover for how long each kind of action took, click for the 24 sources. One colour code runs through bar, icons and rows, so nobody needs a legend.",
+        "new": "Replacing a 'thinking...' spinner with a readable time breakdown is something I have not seen done this cleanly in AI products. Grey-white card plus four muted colours: restrained.",
+        "cliche": "It is a component concept and says nothing about where the data comes from. In a real product models run in parallel and steps overlap, and a single linear bar will lie unless overlap is designed for."
+      },
+      "note": "No demo or code link in the post or the author's replies."
+    },
+    {
+      "id": "A2",
+      "title": "Bulk selection in a nested table: tick the parent, all children follow, and a vertical line marks the group",
+      "handle": "parjonicegood",
+      "url": "https://x.com/parjonicegood/status/2122220640501682221",
+      "links": [],
+      "look": "Watch the blue line on the left: ticking a product row draws it down to the last lot, tying the group together. The header checkbox turns into a '−' partial state and an 'N selected' bulk bar floats up at the bottom.",
+      "judge": {
+        "learn": "The lesson is drawing the group with a line instead of relying on indentation: in a long list the eye follows the line to the end of the group without counting indents. Partial state and an on-demand bulk bar are the details a mature table needs.",
+        "new": "Not new; cascading selection in tree tables is an old problem. This version wins by drawing the group, and the author says in a reply the line helps most in long lists.",
+        "cliche": "Dark dashboard with rounded cards is a familiar look. With many children the line gets very long and needs collapsing to go with it."
+      },
+      "note": "Concept work; no public link in the post."
+    },
+    {
+      "id": "A3",
+      "title": "Liquid Glass tab bar for the web: press a tab, the selection becomes a glass droplet that magnifies icons as you drag",
+      "handle": "neebarp_tech",
+      "url": "https://x.com/neebarp_tech/status/2122318577877520388",
+      "links": [
+        {
+          "text": "demo · kit.neebarp.com/glass-tab-bar",
+          "url": "https://kit.neebarp.com/glass/glass-tab-bar"
+        }
+      ],
+      "look": "Watch the middle of the bar: on press the red selection swells into a clear droplet; whichever icon it is dragged over is magnified inside it. The red silk behind keeps moving and the refraction follows.",
+      "judge": {
+        "learn": "The lesson is giving drag-to-switch a magnifier: the droplet is both the selection indicator and a lens, so you can see where you will land. The constantly moving silk background proves the glass refracts live and is not a static texture.",
+        "new": "Not new: it ports the iOS 26 Liquid Glass tab bar to the web as one React component. What is rare is getting the whole press, drag and magnify feel right in a browser.",
+        "cliche": "Frosted glass is overused. On a real site, performance and low-end devices matter, and over a plain background the effect gets much weaker."
+      },
+      "note": "Link taken from the author's reply under the post; it is the page for the same glass component set."
+    },
+    {
+      "id": "A4",
+      "title": "Serotoninn fashion store: you enter like the opening of a film, and every menu category has its own video",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2122323878059872510",
+      "links": [],
+      "look": "Watch the first screen: the model steps out of a grey full-bleed shot with 'NEW DROP' in red over the skirt. Scroll on: product cards carry a brush-stroke 'BEST SELLER' tag and the cursor is a pair of red lips reading 'CLICK'.",
+      "judge": {
+        "learn": "The lesson is putting the brand attitude ('glam meets grunge') into small parts: brush tags, lips cursor, heavy condensed sans are all dirty, while the product grid, prices and white space stay clean. The grit lives in decoration; the shopping path stays tidy.",
+        "new": "Not new; fashion sites opening with video and big imagery are common. Codrops notes every category has its own video and even checkout keeps the mood, which goes further than most stores.",
+        "cliche": "A lips cursor is charming once and noise on the second visit. Full-screen video is a cost on loading and on mobile."
+      },
+      "note": "Store built by @blackleadStudio, featured by codrops. The post text is truncated and no store link was retrieved."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "A library quick start that skips npm install and gives you a prompt to paste into your agent",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2122332884421718409",
+      "links": [
+        {
+          "text": "GitHub · vercel-labs/ui",
+          "url": "https://github.com/vercel-labs/ui"
+        }
+      ],
+      "look": "Watch the first box: framework dropdown (React) top left, a single 'Copy Prompt' top right. The body is three steps written for an agent, including 'if a release-age policy blocks the install, stop and ask me' and 'add a note to AGENTS.md'. The second box gives a sample component for the agent to build.",
+      "judge": {
+        "learn": "The lesson is that the reader of docs changed: the first reader is an agent, so the text becomes instructions with a stop condition (ask when blocked) and a memory write (AGENTS.md); the human only copies. The second box checks the install with one small, complete task (a Clear button that only shows when there is text).",
+        "new": "New. Turning the quick start from commands into a copyable prompt is a clear shift in 2026 docs design. Emil credits vercel-labs/ui.",
+        "cliche": "A long prompt becomes yet another document people must read, and teams risk copying without understanding their dependencies."
+      },
+      "note": "The image is a screenshot of the vercel-labs/ui docs; Emil credits it in a reply."
+    },
+    {
+      "id": "B2",
+      "title": "lot-map: Claude Code's work drawn as a station map, with tool calls as pulses travelling between stations",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2122419181941301632",
+      "links": [],
+      "look": "Watch the CLAUDE ring in the centre and the nine stations around it (Model, Files, Memory, Hooks, Shell...): each call sends a pulse down a line to its station and the count goes up. Actions blocked by Hooks get a red cross in the log below.",
+      "judge": {
+        "learn": "The lesson is turning an invisible process into a map with fixed positions: stations never move, so one glance tells you whether the agent is reading files or running commands. Map on top, log below lets you go from 'where it is hot' to 'which exact step'. This is exactly the kind of diagram that explains a flow.",
+        "new": "New in using stations and pulses for agent activity monitoring, far easier to read than a text log. Warm orange throughout, red only for blocks and errors: good colour discipline.",
+        "cliche": "Radial layouts tangle once there are many stations. The pulses look good but distract if you stare at them for long."
+      },
+      "note": "lot-map is by alexeyw (as the post says); this post is an introduction by @cutetoxicguy. The post text is truncated and no project link was retrieved."
+    },
+    {
+      "id": "B3",
+      "title": "Framer uses one 'theme switch' skill to have the Agent build a light version of its dark site in minutes",
+      "handle": "framer",
+      "url": "https://x.com/framer/status/2122067743956459529",
+      "links": [
+        {
+          "text": "Skills list · framer.com/skills",
+          "url": "https://www.framer.com/skills/index"
+        }
+      ],
+      "look": "Watch the two thumbnails on the left: the original dark page on top, the Agent's light page below. In the middle section the Agent swaps colours and uses image generation to redo artwork that was made for a dark background.",
+      "judge": {
+        "learn": "The lesson is that switching theme is more than swapping colour values: artwork, shadows and glows on a dark site are drawn for dark, and inverting them looks dirty. This skill counts redrawing images as part of the switch, and Framer says in a reply the dark original stays untouched while a separate light version is created, so you can compare.",
+        "new": "Packaging a theme switch as a reusable skill for an agent is a new workflow; 'Theme switch' is listed on the Skills page.",
+        "cliche": "The video does not show enough detail to judge whether regenerated images match the original style. Official demos always pick the smoothest run."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Esqia: edit MDX right on the page, with a format bar on selection, '/' to insert blocks, and drag to reorder",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2122365865694011436",
+      "links": [
+        {
+          "text": "Product · esqia.jakub.kr",
+          "url": "https://esqia.jakub.kr/"
+        }
+      ],
+      "look": "Watch the 'How It Works' lines: click into a line to edit it; select 'markdown' and a small bar with bold, italic, code and link pops up; press Enter and a new line appears as you type.",
+      "judge": {
+        "learn": "The lesson is hiding the editor inside the finished page: the writer sees exactly the layout the reader sees, with no hopping between IDE and localhost. The floating bar only appears on selection, so the page stays clean otherwise.",
+        "new": "A Notion-style selection bar and slash menu are not new. What is new is that it works on an existing MDX site and supports its existing MDX components, as the author states.",
+        "cliche": "The pill toolbar at the top (undo, redo, colour dot) looks like every AI editor's default. The clip does not show how edits get written back to the repo."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Cannes Royale canned champagne: retro French crests plus 1970s holiday photos, the whole Riviera in a can",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2122359275972399474",
+      "links": [],
+      "look": "Watch the row of cans top right: each has its own base colour (orange, green, red) with a crossed-sabre cross crest in the middle. Then the vertical strip 'PRODUIT DE FRANCE / LA BOISSON DE CANNES' top left and the faded palm-and-sea photo bottom right, all set on red.",
+      "judge": {
+        "learn": "The lesson is unifying every asset with one era: chunky retro serif, faded film photos, crests, stripes all point to 1970s Cannes. Cans change colour but keep crest and letterforms, so the series holds together through structure, not colour.",
+        "new": "Not new; retro holiday is a popular route for drinks brands. What works is that every piece looks cut from an old magazine; not one is a modern flat icon.",
+        "cliche": "A retro filter easily turns into a nostalgia template, and on the shelf full-bleed patterns will clash with equally retro competitors."
+      },
+      "note": "Brand by @tavern_agency, shared by @rebrandgallery."
+    },
+    {
+      "id": "D2",
+      "title": "Likeweiß Chardonnay: a handwritten wordmark and single-colour line figures turn a Pfalz wine into a picture book",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2122291291237015576",
+      "links": [],
+      "look": "Watch the wordmark 'like weiß' in the centre: joined script with loose spacing. Then the black line figures around it and the one yellow-green colour; the card bottom left sets out like / wise / weiß as dictionary entries.",
+      "judge": {
+        "learn": "The lesson is spelling out the pun in the name: like + weiß (German for white) + wise, stated plainly on a dictionary card, so it sticks. Only black line plus one yellow-green, so many illustrations never feel busy.",
+        "new": "Not new; line figures plus one bright colour have been a common route for small wine brands for years. The strength here is that copy and drawings tell the same story ('The French make some of the best Chardonnay. We do likeweiß in Pfalz').",
+        "cliche": "Line-drawn figures are everywhere; swap the name and this could sit on any craft beer or coffee. The wordmark carries most of the distinctiveness."
+      },
+      "note": "Brand by OlssønBarbieri (as the post says), shared by @rebrandgallery."
+    }
+  ]
+}
