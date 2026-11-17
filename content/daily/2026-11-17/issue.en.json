@@ -1,0 +1,195 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A colour wave carries one screen into the next"
+    },
+    {
+      "id": "B1",
+      "text": "Packaging your work becomes a skill"
+    },
+    {
+      "id": "A2",
+      "text": "Hold Option, collapse everything"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A3",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Distortion Waves: a wave with coloured edges swells out of a button and carries one view into the next, now free for desktop React",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2122738787667349562",
+      "links": [
+        {
+          "text": "Library · libraries.dev/waves",
+          "url": "https://libraries.dev/waves"
+        }
+      ],
+      "look": "Watch the transfer card turn into the small \"Sent 11.054 USDC\" pill: the wave pulls back slightly first (anticipation), then surges out with a coloured glow and chromatic aberration on its edge and blur in the middle, settling into a clean dark pill.",
+      "judge": {
+        "learn": "The lesson is turning a state change into a directional move through space: anticipation gives it weight, colour stays on the edges while the content stays neutral, so even this much effect never fights the text. A textbook case of the anticipation principle applied to a UI transition.",
+        "new": "The library page lists both React and SwiftUI versions; what is new is the free desktop React release. It stacks chromatic aberration, progressive blur and particles without getting muddy, which is rare among transition libraries.",
+        "cliche": "Chromatic aberration plus glow is easy to copy into generic \"AI sparkle\". It earns its place on a moment worth celebrating, like a completed payment; on ordinary page changes it is noise."
+      },
+      "note": "The clip is an iOS-style payment flow demo; the library page lists vertical, horizontal and center waves under the MIT licence."
+    },
+    {
+      "id": "A2",
+      "title": "Option-click one collapsible group and every group in the sidebar opens or closes together (Linear as the example)",
+      "handle": "petekp",
+      "url": "https://x.com/petekp/status/2122574869552627908",
+      "links": [
+        {
+          "text": "Product · linear.app",
+          "url": "https://linear.app"
+        }
+      ],
+      "look": "Watch the left sidebar: a normal click collapses one group; Option-clicking \"Workspace\" collapses Favorites, Your teams and the rest at once, and a second click opens them all.",
+      "judge": {
+        "learn": "The lesson is giving power users a batch version of the same gesture: no new button, no extra UI, just a modifier key with added meaning. The author notes in a reply that the convention comes from Apple software, so the muscle memory already exists.",
+        "new": "Not new; macOS Finder has done this for years. Worth keeping because most web products skip it, and you miss it once you have used it.",
+        "cliche": "Modifier-key interactions are invisible; nobody finds them unless told. Mention it in a tooltip or the shortcuts panel, or it serves only a handful of people."
+      },
+      "note": "The clip is the author's recording of the Linear sidebar."
+    },
+    {
+      "id": "A3",
+      "title": "An Apple Liquid Glass style brightness slider on the web: a glass capsule with real refraction",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2122735154921865557",
+      "links": [],
+      "look": "Watch the vertical capsule slide over the wavy pattern behind it: its rim bends the background stripes, the white fill rises and falls as you drag, and the sun icon moves with it.",
+      "judge": {
+        "learn": "The glass reads as glass because it refracts what is behind it, not because of translucency and blur. The high-contrast wavy backdrop is chosen so the bending is visible at a glance; picking the background is part of the demo design.",
+        "new": "Near-native real-time refraction on the web is new. In an earlier post the author says it runs at 120fps where possible and is being packaged as a library; it is not public yet.",
+        "cliche": "The control itself is the iOS Control Center brightness bar, with no new interaction. On a plain white page the refraction would disappear; the effect depends heavily on the background."
+      },
+      "note": "The author says a library is coming but it has not been released, so there is no product link yet."
+    },
+    {
+      "id": "A4",
+      "title": "Rive turns a login into a launch: the visor of a helmet is the login screen's HUD",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2122726287051457007",
+      "links": [],
+      "look": "Watch the text on the visor: as you type and submit, the HUD text and colour change with the state, ending on \"READY TO LAUNCH\". The second half shows the process from sketch to wireframe to model.",
+      "judge": {
+        "learn": "The lesson is mapping form states (typing, submitting, success, error) onto a character's state machine, so waiting and errors get an expression. Rive's state machine suits this: one input driving several animations.",
+        "new": "The new part is the division of labour: per the post, designer @SloppyJ44 sketched and directed it, an agent built the model through the Rive CLI, GPU Canvas rendered it, and the HUD was finished in the Rive Editor.",
+        "cliche": "A character on a login page is not new. For a tool people log into daily, this much drama is a burden; it fits brand showcases or games."
+      },
+      "note": "Design and direction: @SloppyJ44 (per the Rive post). No openable demo file was found."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Emil Kowalski's /package-my-work skill: an agent records your interface work as a video ready to share",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2122704498334339368",
+      "links": [
+        {
+          "text": "Course · aiforui.dev",
+          "url": "https://aiforui.dev/"
+        }
+      ],
+      "look": "Compare left and right: the left is the raw screen recording, the right is the skill's output, with the right resolution, a proper cursor that moves along a path, and zooms on key details.",
+      "judge": {
+        "learn": "The lesson is writing down how you present work as a reusable process: recording resolution, cursor and touch indicators, zooming into details. These are the things most often skipped when sharing work and the ones that most change how it lands. The author says in a reply that it distils years of sharing work on X.",
+        "new": "Turning presentation into an agent skill is new; this used to be manual editing work.",
+        "cliche": "The post frames it as an update for AI for UI students, and the skill itself is not public. Lean on zooms and cursor polish too often and every work video starts to look the same."
+      },
+      "note": "The skill belongs to Emil's AI for UI course; the link is the course page, not the skill file."
+    },
+    {
+      "id": "B2",
+      "title": "A home-built \"adaptive canvas\" on tldraw: menus and actions are generated live for what you are making (ad, UI, video concept)",
+      "handle": "ImadTaieb",
+      "url": "https://x.com/ImadTaieb/status/2122509820033188345",
+      "links": [],
+      "look": "Watch the inline menu next to a card: selecting an ad card and selecting a UI card offer different actions, and the results land on the canvas side by side.",
+      "judge": {
+        "learn": "The lesson is a toolbar that follows the object: instead of a fixed row of buttons, the available actions are generated from the type of what is selected. It is also agent-agnostic, stores everything locally, and any agent can read it.",
+        "new": "Treating the canvas as an \"open artifact\" with context-generated actions is a fresher direction than a fixed AI button. The author says he built it because he did not want to pay for a @paper subscription.",
+        "cliche": "It is a personal prototype; the author replied he will ship it only if enough people want it. Generated menus differ every time, so expert users lose muscle memory, a cost to think through."
+      },
+      "note": "The canvas is built on the tldraw SDK (per the post). Not released, so no product link."
+    },
+    {
+      "id": "B3",
+      "title": "OFFSHORE: brand and layout set in Figma first, then Claude Code builds the whole site in Three.js, 3D packaging included",
+      "handle": "jonasarleth",
+      "url": "https://x.com/jonasarleth/status/2122697538486632482",
+      "links": [
+        {
+          "text": "Full process video · YouTube",
+          "url": "https://youtu.be/6ocx_GgOONQ"
+        }
+      ],
+      "look": "Watch the jar in the hero: it turns in front of the big \"SLICK SHARP\" headline, and switching products swaps the jar colour and the headline together; the label wraps the curved surface.",
+      "judge": {
+        "learn": "The lesson is the order of work: a human sets the brand, the big type and a 12-column grid, and Claude reads exact sizes and spacing through the Figma MCP. The label starts as one flat strip in Figma and Claude wraps it around the 3D jar. The author reports the whole hero at about 440 KB, less than half of an MP4 of one rotating product.",
+        "new": "Using real-time 3D instead of a product video, backed by a file-size comparison, is a convincing new argument.",
+        "cliche": "Heavy bold type plus a rotating product is the standard landing page template of the last two years, and this is a fictional brand exercise with no real business constraints."
+      },
+      "note": "The author linked the full process video in a reply; OFFSHORE is a fictional brand with no live site."
+    },
+    {
+      "id": "B4",
+      "title": "Codex, through a SketchUp MCP, frames an L-shaped timber house with 262 members in 64 seconds",
+      "handle": "glade1579857",
+      "url": "https://x.com/glade1579857/status/2122785472770605137",
+      "links": [],
+      "look": "Watch the members appear one by one: foundation and floor first, then wall studs with door and window openings, then two gable roofs, the valley and rafters; it ends on a section with level markers.",
+      "judge": {
+        "learn": "The lesson is that the agent's input is dimensions and structural rules (15 by 10 metres, two wings, a roof turning 90 degrees), and the output is an editable native model with framing plans, not a rendering.",
+        "new": "Using MCP for 3D modelling with clear construction rules, like building frames, is rare on X; the post lists foundation depth and member counts per part.",
+        "cliche": "The tone is heavy on marketing. Whether the framing meets local codes or is buildable is not shown in the post, and I cannot verify it."
+      },
+      "note": "Member counts and timing are as stated in the post."
+    },
+    {
+      "id": "D1",
+      "title": "Mamma Tiramisù identity (Brindo Studio): a handwritten M monogram, cropped giant type and four dessert colours",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2122721627343405349",
+      "links": [
+        {
+          "text": "Case study · brindostudio.com",
+          "url": "https://brindostudio.com/mamma-tiramisu"
+        }
+      ],
+      "look": "Watch the top row change: the background cycles through cream, deep blue, yellow, coral and sage, and the half-cropped Italian words change with it; the wordmark, packaging and collateral collage below stay put.",
+      "judge": {
+        "learn": "The lesson is splitting a system into what changes and what stays: colour and giant type rotate, while the handwritten M, the serif wordmark and the primary blue stay fixed, so every variation still reads as the same shop. The M on a cocoa-dusted surface puts the mark into the product itself.",
+        "new": "Not really new; the retro Italian dessert shop look is common. It wins on clean execution and restrained colour.",
+        "cliche": "Signature-style monogram plus cropped giant type is a standard recipe for small food brands lately."
+      },
+      "note": "Shared by rebrandgallery; the original work is by Brindo Studio."
+    },
+    {
+      "id": "D2",
+      "title": "Waymo identity (Manual, 2016): two capsules folding into a W",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2122782048234471692",
+      "links": [
+        {
+          "text": "Case study · manual.studio/work/waymo",
+          "url": "https://manual.studio/work/waymo"
+        }
+      ],
+      "look": "Watch the blue and green capsules: they fold and cross like physical objects and end up forming the Waymo W, their shadows always landing on the floor.",
+      "judge": {
+        "learn": "The lesson is a mark built from the simplest shapes, so every step of its motion makes sense: the fold of two capsules is the path and the turn, and the motion and the mark are one idea.",
+        "new": "Not new; this is 2016 work. Worth a second look because its 3D motion has not aged.",
+        "cliche": "Blue-green is common in mobility and tech brands, and the static mark alone is only moderately distinctive; it leans on motion."
+      },
+      "note": "An older project shared by rebrandgallery; the original work is by Manual."
+    }
+  ]
+}
