@@ -99,6 +99,8 @@
 
 新分类：在 `content/site.json` 的 `categories` 里加一行 `"C": {"short": "短名", "long": "全名"}`，`content/site.en.json` 里加同一个字母的英文名。分类顺序就是页面上分组的顺序。
 
+写 Notion 备份时：分类一律填库里的选项名。D 类在网站 site.json 显示为「品牌视觉与字体」，写 Notion 时分类一律填「品牌视觉」。不要把网站长名填进 Notion。
+
 ### 英文版（`issue.en.json`）
 
 中文是默认版本，网址不变（`/daily/2026-11-05`）。英文版是平行页面，网址前加 `/en/`（`/en/daily/2026-11-05`），页面右上角的「EN / 中」可以来回切换。`build.py` 每次同时生成两套页面。
