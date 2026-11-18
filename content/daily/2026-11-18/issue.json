@@ -1,0 +1,206 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "菜单要从按钮里长出来"
+    },
+    {
+      "id": "A2",
+      "text": "列表变成一条隧道"
+    },
+    {
+      "id": "D2",
+      "text": "品牌留住墨水那一滴"
+    }
+  ],
+  "reel": [
+    "A2",
+    "A3",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Emil Kowalski 的头号 UI 雷区：下拉菜单、弹层不该从中心放大，要从触发它的按钮处长出来",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2123029498694410401",
+      "links": [
+        {
+          "text": "技能 · aiforui.dev/skills/review-animations",
+          "url": "https://aiforui.dev/skills/review-animations"
+        }
+      ],
+      "look": "左右两个「Options」菜单对比：左边 transform-origin: center，菜单从半空中心胀开；右边 top left，菜单像从按钮里拉出来。同一个动画，只差一个属性。",
+      "judge": {
+        "learn": "可学的是动画要回答「这个东西从哪来」：从触发点展开，眼睛不用找，空间关系一眼就懂。一行 CSS 的代价，换来整个界面的因果感。作者还给了一句可以直接发给 agent 的提示词，规则写成提示词就能批量修。",
+        "new": "原则本身不新（Radix、Base UI 等组件库都支持按触发点设置原点）；新的是把它压成一句给 agent 的指令，并在回复里配了能自动查这类问题的 /review-animations 技能。",
+        "cliche": "从中心放大是大多数默认动画的写法，正因为是默认值才到处都是；改原点之外，缩放幅度也要小（从 0.95 左右起），否则仍然显得飘。"
+      },
+      "note": "片段是作者自制的对比演示；技能链接来自作者在原帖下的回复。"
+    },
+    {
+      "id": "A2",
+      "title": "把滚动列表做成透视隧道：图片卡片沿一条纵深通道迎面而来",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2123056344466919896",
+      "links": [],
+      "look": "看左侧那面「墙」：一张张显微照片贴在透视面上，滚动时从远处小点一路推到眼前变大，右上「MICRO」和右下标语始终不动。",
+      "judge": {
+        "learn": "可学的是把纵向滚动换成纵深运动，但只动内容、文字锚死不动，所以再强的透视也不晕。素材全是同一色系的显微图，统一的绿让隧道读成一个整体而不是杂乱的图墙。",
+        "new": "作者在回复里说见过类似做法、没找到原出处，所以不算首创；这一版的完成度在于透视墙与平面排版的分区很干净。",
+        "cliche": "透视隧道是作品集站常见的炫技，信息密度很低，只适合「逛」而不适合「找」；放到需要比较、筛选的列表里就是阻碍。"
+      },
+      "note": "作者称灵感来自他见过但找不到出处的类似作品，已公开请原作者联系补署名。暂无公开成品链接。"
+    },
+    {
+      "id": "A3",
+      "title": "Agent 路由组件：一个路由 agent 把客服请求分发给账单、技术、销售三个 agent，置信度实时可见",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2123067599344783507",
+      "links": [],
+      "look": "看中间「Router」卡：新请求落下来，进度条走到「94% sure」，再沿连线落进 Billing 的任务队列；点开请求能看到它对每个部门的打分。",
+      "judge": {
+        "learn": "可学的是把 agent 的判断过程做成看得见的状态：谁在处理、有多确定、排了几个，全部用一张卡片的同一套结构表达。旁边还留了一条通往「Human」的分支，承认机器会不确定。",
+        "new": "多 agent 编排的界面现在还少有成熟范式，这种「组织架构图 + 队列」的写法把抽象流程落成了可操作的看板，值得当参照。",
+        "cliche": "深色卡片、细连线、彩色小点是当下 AI 产品的标配皮肤；真正要学的是信息结构，不是这层皮。"
+      },
+      "note": "作者 Flo 的系列 UI 组件概念稿，暂无公开成品链接。"
+    },
+    {
+      "id": "A4",
+      "title": "James McDonald 新作：一组「文化原则」轮播，每条原则配一幅会动的线描图",
+      "handle": "jamesm",
+      "url": "https://x.com/jamesm/status/2123049150266925067",
+      "links": [],
+      "look": "看三栏线描插图：点右上箭头翻页时，网格里的折线一格格爬升、虚线圆一点点画出来，每张图都在讲它下面那句原则。",
+      "judge": {
+        "learn": "可学的是插图只用一种白色细线、一种蓝底，动效就是「把线画出来」，所以每幅图都像同一个人画的。图和文字一一对应（「每天进步 1%」配一条爬升的阶梯线），抽象价值观有了具体形状。",
+        "new": "形式不新，是「价值观页」的老题目；难得在克制，全片没有一处多余的颜色或装饰。",
+        "cliche": "满版品牌蓝 + 白色线描是 SaaS 官网的安全牌，很容易千篇一律；离开精心匹配的隐喻，就只剩装饰线条。"
+      },
+      "note": "作者未说明客户或项目，暂无公开成品链接。"
+    },
+    {
+      "id": "B1",
+      "title": "SeeCode：让 coding agent 把系统讲成一张能点、能逐步走的交互流程图（开源）",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2123121561360056716",
+      "links": [
+        {
+          "text": "GitHub · Aryanutkarsh/SeeCode",
+          "url": "https://github.com/Aryanutkarsh/SeeCode"
+        }
+      ],
+      "look": "看「Checkout in production」这张图：节点一个个出现，从浏览器到 API、支付、数据库，连线依次亮起，像有人在一步步讲解。",
+      "judge": {
+        "learn": "可学的是分工：agent 只写一份描述组件和连线的 JSON，布局、箭头、动画交给渲染器，所以图不会因为模型画歪而难看。输出是单个 HTML，可以悬停追线、聚焦某个节点。这正是「把流程讲清楚」该有的形态。",
+        "new": "帖子介绍它能导入 Mermaid、导出 SVG/PNG/GIF/MP4，有 Claude Code 插件和通用 Agent Skill；「可逐步播放的架构图」比静态 Mermaid 往前走了一步。",
+        "cliche": "米白底加衬线标题已经是 AI 生成文档的流行皮肤；图一复杂，逐步动画就会拖慢阅读，要能一键看全图。"
+      },
+      "note": "cutetoxicguy 介绍他人的开源项目，作者为 GitHub 用户 Aryanutkarsh。"
+    },
+    {
+      "id": "B2",
+      "title": "Moki：给 AI agent 用的类 Figma 画布，规格 agent 写定义、设计 agent 画界面，改一边另一边跟着更新",
+      "handle": "ManuEspesoJbs",
+      "url": "https://x.com/ManuEspesoJbs/status/2123076483283394753",
+      "links": [],
+      "look": "看画布从全景推近到一排深色手机界面：每屏上方标着它对应的规格状态（如「Dos variantes」「Pocos idiomas」），右侧是整套颜色 token 面板。",
+      "judge": {
+        "learn": "可学的是把「规格」和「画面」拆给两个 agent，互相通知更新，设计不再是一次性生成，而是可以来回迭代的两份文件。这对应真实团队里 PM 和设计师的分工。",
+        "new": "「spec 与 design 双向同步」在 AI 设计工具里少见；多数工具只做单向的提示词到画面。",
+        "cliche": "画出来的界面本身很普通（深色卡片、紫色强调）；目前有新意的是流程，不是画面。作者暂未给公开链接，能否用还不确定。"
+      },
+      "note": "原帖未附链接，作者在帖子下也未回复链接，暂无公开成品。"
+    },
+    {
+      "id": "B3",
+      "title": "Google 发布 Stitch Loop 实验：上线后的产品由 agent 盯着数据持续改，默认带安全、性能、无障碍三条循环",
+      "handle": "stitchbygoogle",
+      "url": "https://x.com/stitchbygoogle/status/2123100817863663686",
+      "links": [
+        {
+          "text": "候补名单 · stitch.google.com/loop/waitlist",
+          "url": "https://stitch.google.com/loop/waitlist"
+        }
+      ],
+      "look": "看「Security」页：几张磨砂玻璃卡片带着蓝绿渐变升起，接着一条漏洞（/api/orders 未登录可读所有订单）被展开成证据卡。",
+      "judge": {
+        "learn": "可学的是发布片的节奏：每个概念只用一个大词（Loop、Security、Critical Vulnerabilities）加一张卡，背景的柔光渐变统一全片，信息一次只给一件。产品层面，它把「设计工具」延伸到上线后的指标循环，设计和运营接上了。",
+        "new": "线程里写明：默认安全循环会扫描代码、带证据开 PR；无障碍循环查 WCAG 问题并附修复截图和视频；可通过 Stitch CLI 和 MCP 给 coding agent 用。今天开放全球候补。",
+        "cliche": "磨砂玻璃加极光渐变是这两年 AI 发布片的通用语言，换个 logo 几乎分不出是谁家的。"
+      },
+      "note": "功能描述来自官方帖子线程，未实际试用。"
+    },
+    {
+      "id": "B4",
+      "title": "Meng To 的「让 agent 有品味」UI 技能清单：Impeccable、Emil 的动效技能、Open Design 等 6 个",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2122984275566076395",
+      "links": [
+        {
+          "text": "官网 · impeccable.style",
+          "url": "https://impeccable.style"
+        },
+        {
+          "text": "技能 · aiforui.dev/skills",
+          "url": "https://aiforui.dev/skills"
+        },
+        {
+          "text": "GitHub · MengTo/skills",
+          "url": "https://github.com/MengTo/skills"
+        },
+        {
+          "text": "GitHub · nexu-io/open-design",
+          "url": "https://github.com/nexu-io/open-design"
+        },
+        {
+          "text": "GitHub · deeplethe/solid-glass",
+          "url": "https://github.com/deeplethe/solid-glass"
+        }
+      ],
+      "look": "看他滚过的几个页面：Impeccable 的「反 slop」页、Emil 的技能目录、各个仓库的 README，一份清单就是一张工具地图。",
+      "judge": {
+        "learn": "可学的是清单的分工：审查打磨（Impeccable）、动效交互（Emil）、静帧和便当格（Stageshow）、本地设计工作室（Open Design）、设计系统（Solid Glass），各管一段，而不是一个万能技能。给 agent 配技能也要像配团队。",
+        "new": "单个技能多数之前就有；这份清单约 2500 收藏，说明「给 agent 装品味」已成了设计圈的共识需求。",
+        "cliche": "视频只是滚网页，没有展示装上后效果差多少；清单类帖子要自己装上试，不能只看收藏数。"
+      },
+      "note": "清单第 4 项 Stageshow 链接指向 X 帖子，按规则未放进成品链接。"
+    },
+    {
+      "id": "D1",
+      "title": "Gaidelis 饼干品牌重塑（Sons & Daughters ID）：粗衬线大字、橙与酒红、公鸡标志",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2123053816660533753",
+      "links": [],
+      "look": "看九宫格右下和左下的文字格：「CLASSIC & CLASSY」「SEASONAL HITS」等字样在同一格里换字体、换排法，「ONE SINGLE COOKIE」主图和公鸡标志保持不动。",
+      "judge": {
+        "learn": "可学的是一套系统里只让一处在动：网格、橙与酒红两色固定，变化交给字体，粗衬线、细线衬线、圆体轮流出场，像老包装的现代重排。公鸡标志压在饼干纹样上，又做成了玩偶，一个符号贯穿包装、产品和角色。",
+        "new": "怀旧烘焙品牌回潮不是新方向；新鲜在于把排版本身当作主要视觉资产，而不是靠插画。",
+        "cliche": "橙、棕、复古衬线是近几年「新怀旧」食品品牌的标准配方，同类很多，辨识度主要靠那只公鸡撑。"
+      },
+      "note": "rebrandgallery 转介作品，原作者为 Sons & Daughters ID。未找到可核实的项目页，暂不放链接。"
+    },
+    {
+      "id": "D2",
+      "must": true,
+      "title": "Darius Dan 拆解 BLOT 墨水品牌：从笔记本上的一滴墨，到标签、图案和瓶子（在 Paper 里完成）",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2123109653328335182",
+      "links": [
+        {
+          "text": "完整拆解 · Codrops",
+          "url": "https://tympanus.net/codrops/?p=126435"
+        }
+      ],
+      "look": "看满屏的蓝底白点：墨滴图案逐渐收拢、消失，只剩一层颗粒噪点的「墨水渗进纸」质感，BLOT 标志浮在中间。",
+      "judge": {
+        "learn": "可学的是保留手的痕迹：标志从手描扫描矢量化，只让 AI 减点平滑、停在「还有墨水抖动」的程度；故意留下 B 旁边那颗小墨滴；色板从扫描件里取（纸白、铅笔灰、桌面棕、墨蓝）。作者原话大意：品牌的性格在我们通常会清理掉的地方。",
+        "new": "新在分工写得清楚：重复劳动（清理曲线、取色、排九宫格）交给 agent，决定（留哪滴、何时停）留给人，每一步还附了原始提示词，是一份可复用的 AI 辅助品牌流程。",
+        "cliche": "软体展示字 + 等宽字做「工业标签感」是近年独立品牌常用的搭配；噪点着色器用多了也会变成滤镜。"
+      },
+      "note": "Codrops 发布的 Darius Dan 文章，BLOT 是作者自拟的概念品牌。"
+    }
+  ]
+}

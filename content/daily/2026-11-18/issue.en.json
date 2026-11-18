@@ -1,0 +1,206 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Menus should grow out of their button"
+    },
+    {
+      "id": "A2",
+      "text": "A list becomes a tunnel"
+    },
+    {
+      "id": "D2",
+      "text": "A brand that keeps the ink drop"
+    }
+  ],
+  "reel": [
+    "A2",
+    "A3",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Emil Kowalski's top UI pet peeve: dropdowns and popovers should not scale from the centre but grow out of the button that triggered them",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2123029498694410401",
+      "links": [
+        {
+          "text": "Skill · aiforui.dev/skills/review-animations",
+          "url": "https://aiforui.dev/skills/review-animations"
+        }
+      ],
+      "look": "Compare the two \"Options\" menus: on the left, transform-origin: center, the menu swells out of thin air; on the right, top left, it pulls out of the button. Same animation, one property apart.",
+      "judge": {
+        "learn": "The lesson: an animation should answer \"where did this come from?\" Opening from the trigger means the eye never hunts, and the spatial relationship reads instantly. One line of CSS buys causality across the whole interface. He also gives a one-line prompt to send to your agent, so the rule can be fixed in bulk.",
+        "new": "The principle is not new (Radix, Base UI and other libraries already support trigger-based origins). What is new is compressing it into one agent instruction, plus the /review-animations skill he links in the replies to audit this automatically.",
+        "cliche": "Scaling from the centre is the default in most animation setups, which is exactly why it is everywhere. Beyond the origin, keep the scale change small (start around 0.95) or it still feels floaty."
+      },
+      "note": "The clip is the author's own comparison demo; the skill link comes from his reply under the post."
+    },
+    {
+      "id": "A2",
+      "title": "A scrolling list turned into a perspective tunnel: image cards rush toward you down a deep corridor",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2123056344466919896",
+      "links": [],
+      "look": "Watch the left \"wall\": microscope photos sit on a perspective plane and travel from a distant dot to full size as you scroll, while \"MICRO\" top right and the tagline bottom right never move.",
+      "judge": {
+        "learn": "The lesson: swap vertical scroll for depth, but move only the content and pin the type, so even strong perspective does not cause vertigo. Every image shares the same greens, so the tunnel reads as one object rather than a messy image wall.",
+        "new": "The author says in a reply that he had seen something similar and could not find the source, so this is not a first; the craft here is the clean split between the perspective wall and the flat typography.",
+        "cliche": "Perspective tunnels are a portfolio-site flex with very low information density. They suit browsing, not finding; in a list where people compare or filter, they get in the way."
+      },
+      "note": "The author says it was inspired by similar work whose source he could not find, and has publicly invited the original creator to reach out for credit. No public build yet."
+    },
+    {
+      "id": "A3",
+      "title": "Agent router component: a router agent sends support requests to billing, tech and sales agents, with confidence shown live",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2123067599344783507",
+      "links": [],
+      "look": "Watch the middle \"Router\" card: a new request drops in, the bar fills to \"94% sure\", then it follows the line into Billing's task queue; opening the request shows its score for each team.",
+      "judge": {
+        "learn": "The lesson: make the agent's judgement a visible state. Who is handling it, how sure it is, how many are queued, all in one consistent card structure. A side branch to \"Human\" admits the machine can be unsure.",
+        "new": "Multi-agent orchestration UIs have few mature patterns yet. This org-chart-plus-queue approach turns an abstract flow into an operable board and is worth keeping as a reference.",
+        "cliche": "Dark cards, thin connectors and coloured dots are the standard skin of AI products right now. Learn the information structure, not the skin."
+      },
+      "note": "Part of Flo's series of UI component concepts; no public build."
+    },
+    {
+      "id": "A4",
+      "title": "New work from James McDonald: a \"cultural principles\" carousel where every principle gets an animated line drawing",
+      "handle": "jamesm",
+      "url": "https://x.com/jamesm/status/2123049150266925067",
+      "links": [],
+      "look": "Watch the three line illustrations: as the arrow top right is clicked, the line in the grid climbs step by step and the dotted circle draws itself, each drawing telling the principle beneath it.",
+      "judge": {
+        "learn": "The lesson: one thin white line, one blue ground, and the only motion is the line being drawn, so every drawing looks like the same hand. Each picture maps to its sentence (\"1% better every day\" gets a climbing staircase line), giving abstract values a concrete shape.",
+        "new": "The format is not new; the values page is an old brief. What is rare is the restraint: not one extra colour or ornament in the whole piece.",
+        "cliche": "Full-bleed brand blue with white line art is a safe SaaS default and easily generic. Without carefully matched metaphors it is just decorative lines."
+      },
+      "note": "The author does not name the client or project; no public build."
+    },
+    {
+      "id": "B1",
+      "title": "SeeCode: a coding agent explains a system as an interactive flow diagram you can click and step through (open source)",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2123121561360056716",
+      "links": [
+        {
+          "text": "GitHub · Aryanutkarsh/SeeCode",
+          "url": "https://github.com/Aryanutkarsh/SeeCode"
+        }
+      ],
+      "look": "Watch the \"Checkout in production\" diagram: nodes appear one by one, from browser to API, payments and database, with connections lighting up in order as if someone were walking you through it.",
+      "judge": {
+        "learn": "The lesson is the split of labour: the agent writes only a JSON spec of components and connections, and the renderer handles layout, arrows and animation, so the diagram never looks bad because a model drew it crooked. The output is a single HTML file where you can hover to trace lines and focus a node. This is what explaining a flow should look like.",
+        "new": "The post says it imports Mermaid, exports SVG/PNG/GIF/MP4, and ships a Claude Code plugin and a general Agent Skill. A step-through architecture diagram is a step beyond static Mermaid.",
+        "cliche": "Off-white ground with a serif title is already the fashionable skin of AI-generated docs. On a complex diagram, step animation slows reading; there should be a one-click full view."
+      },
+      "note": "cutetoxicguy is introducing someone else's open-source project; the author is GitHub user Aryanutkarsh."
+    },
+    {
+      "id": "B2",
+      "title": "Moki: a Figma-like canvas for AI agents where a spec agent writes the definition, a design agent draws the UI, and changing one updates the other",
+      "handle": "ManuEspesoJbs",
+      "url": "https://x.com/ManuEspesoJbs/status/2123076483283394753",
+      "links": [],
+      "look": "Watch the canvas zoom from overview into a row of dark phone screens: each screen is labelled with the spec state it covers (e.g. \"Dos variantes\", \"Pocos idiomas\"), with the full colour token panel on the right.",
+      "judge": {
+        "learn": "The lesson: split \"spec\" and \"picture\" between two agents that notify each other, so design stops being a one-shot generation and becomes two files you can iterate back and forth. It mirrors the PM and designer split on real teams.",
+        "new": "Two-way sync between spec and design is rare in AI design tools; most only go one way, from prompt to picture.",
+        "cliche": "The screens themselves are ordinary (dark cards, purple accent); the novelty is the process, not the visuals. No public link yet, so it is unclear whether it is usable."
+      },
+      "note": "The post has no link and the author has not replied with one; no public build."
+    },
+    {
+      "id": "B3",
+      "title": "Google launches the Stitch Loop experiment: an agent keeps improving a live product against its data, with default security, latency and accessibility loops",
+      "handle": "stitchbygoogle",
+      "url": "https://x.com/stitchbygoogle/status/2123100817863663686",
+      "links": [
+        {
+          "text": "Waitlist · stitch.google.com/loop/waitlist",
+          "url": "https://stitch.google.com/loop/waitlist"
+        }
+      ],
+      "look": "Watch the \"Security\" section: frosted-glass cards rise on a blue-green gradient, then one vulnerability (/api/orders returns every customer's orders without login) expands into an evidence card.",
+      "judge": {
+        "learn": "The lesson is the launch film's pacing: each concept gets one big word (Loop, Security, Critical Vulnerabilities) and one card, a soft glow gradient ties it together, and only one thing is shown at a time. On the product side, it stretches the design tool into post-launch metric loops, joining design to operations.",
+        "new": "The thread says the default security loop scans code and opens PRs with evidence, the accessibility loop checks WCAG issues and attaches screenshots and videos of the fix, and coding agents can use it through the Stitch CLI and MCP. A global waitlist opened today.",
+        "cliche": "Frosted glass plus aurora gradients has been the shared language of AI launch films for two years; swap the logo and you could not tell whose it is."
+      },
+      "note": "Feature descriptions come from the official thread; not tried hands-on."
+    },
+    {
+      "id": "B4",
+      "title": "Meng To's list of UI skills that give agents taste: Impeccable, Emil's motion skills, Open Design and three more",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2122984275566076395",
+      "links": [
+        {
+          "text": "Site · impeccable.style",
+          "url": "https://impeccable.style"
+        },
+        {
+          "text": "Skills · aiforui.dev/skills",
+          "url": "https://aiforui.dev/skills"
+        },
+        {
+          "text": "GitHub · MengTo/skills",
+          "url": "https://github.com/MengTo/skills"
+        },
+        {
+          "text": "GitHub · nexu-io/open-design",
+          "url": "https://github.com/nexu-io/open-design"
+        },
+        {
+          "text": "GitHub · deeplethe/solid-glass",
+          "url": "https://github.com/deeplethe/solid-glass"
+        }
+      ],
+      "look": "Watch the pages he scrolls through: Impeccable's anti-slop page, Emil's skill index, each repo's README. The list doubles as a map of the tools.",
+      "judge": {
+        "learn": "The lesson is the division of labour: critique and polish (Impeccable), motion and interaction (Emil), stills and bento grids (Stageshow), a local design studio (Open Design), a design system (Solid Glass). Each owns one stage instead of one do-everything skill. Equip an agent the way you would staff a team.",
+        "new": "Most of these skills existed before; about 2,500 bookmarks on the list show that giving agents taste is now a shared need among designers.",
+        "cliche": "The video just scrolls web pages and never shows how much better the output gets. With list posts, install and test yourself; bookmark counts prove nothing."
+      },
+      "note": "Item 4, Stageshow, links to an X post, so per the rules it is not listed as a build link."
+    },
+    {
+      "id": "D1",
+      "title": "Gaidelis cookie rebrand (Sons & Daughters ID): heavy serif headlines, orange and oxblood, a rooster mark",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2123053816660533753",
+      "links": [],
+      "look": "Watch the text tiles bottom left and bottom right: \"CLASSIC & CLASSY\", \"SEASONAL HITS\" and others swap typefaces and layouts in the same cell, while the \"ONE SINGLE COOKIE\" hero and the rooster mark stay put.",
+      "judge": {
+        "learn": "The lesson: let only one thing move in the system. Grid and the two colours stay fixed, and the change is handed to type, with heavy serifs, fine serifs and rounded faces taking turns, like an old pack re-set for today. The rooster is pressed into the cookie and also made into a puppet, so one symbol runs through pack, product and character.",
+        "new": "Nostalgic bakery branding is not a new direction; what feels fresh is treating typography itself as the main visual asset rather than illustration.",
+        "cliche": "Orange, brown and retro serifs are the standard recipe of recent \"new nostalgia\" food brands. There are many of them, and recognition rests mostly on the rooster."
+      },
+      "note": "Shared by rebrandgallery; original work by Sons & Daughters ID. No verifiable project page found, so no link."
+    },
+    {
+      "id": "D2",
+      "must": true,
+      "title": "Darius Dan breaks down the BLOT ink brand: from one blot in a notebook to a label, a pattern and a bottle (made in Paper)",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2123109653328335182",
+      "links": [
+        {
+          "text": "Full breakdown · Codrops",
+          "url": "https://tympanus.net/codrops/?p=126435"
+        }
+      ],
+      "look": "Watch the full-screen blue with white dots: the blot pattern draws in and disappears, leaving a grainy noise texture like ink soaked into paper, with the BLOT mark floating in the middle.",
+      "judge": {
+        "learn": "The lesson: keep the hand. The mark was traced from a scan, and AI was used only to reduce points and smooth curves, stopping while the ink wobble remained. The small drop beside the B was kept on purpose, and the palette was pulled from the scans (paper white, pencil grey, desk brown, ink blue). His point, roughly: a brand's character lives in the parts we usually clean up.",
+        "new": "What is new is how clearly the work is split: repetitive tasks (cleaning curves, extracting colours, laying out a nine-frame grid) go to the agent, decisions (which blot to keep, when to stop) stay human, and each step comes with the actual prompt. It is a reusable AI-assisted branding workflow.",
+        "cliche": "A soft display face plus a monospace for an \"industrial label\" feel is a common pairing for indie brands lately, and noise shaders used too often turn into a filter."
+      },
+      "note": "A Codrops article by Darius Dan; BLOT is his self-initiated concept brand."
+    }
+  ]
+}
