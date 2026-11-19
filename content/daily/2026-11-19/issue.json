@@ -1,0 +1,189 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "机器在听，只用一道光"
+    },
+    {
+      "id": "A3",
+      "text": "登录完回到那句话"
+    },
+    {
+      "id": "B1",
+      "text": "把 deck 的品味写成技能"
+    },
+    {
+      "id": "D1",
+      "text": "鲸鱼一步步减成标"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Jakub Antalik 的语音输入光晕库更新：5 种外观、内置小型情绪识别、处理中状态和 hover 细节",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2123457524070273426",
+      "links": [
+        {
+          "text": "组件库 · libraries.dev/voice",
+          "url": "https://libraries.dev/voice"
+        }
+      ],
+      "look": "盯住输入框底边那道彩光：说话时随音量涨落，状态从「Listening…」切到「Thinking…」时光晕跟着变；鼠标停上去，整张卡片跟着微微倾斜。",
+      "judge": {
+        "learn": "可学的是把「机器在听」这件看不见的事，压进输入框底边一条光里：不弹波形图、不加图标，状态切换只换光的节奏。反馈贴着输入发生的位置，眼睛不用离开文字。",
+        "new": "语音光晕本身不新（各家语音助手都有）；新的是把它做成免费可装的 React 组件，并把情绪识别、处理中状态做成同一套光的变体。",
+        "cliche": "彩虹渐变是 AI 产品的标配色，换个品牌也能用，等于没有品牌；放进自己产品时，应该把色带收成品牌色，只保留节奏。"
+      },
+      "note": "组件库链接来自原帖正文，已打开核对。"
+    },
+    {
+      "id": "A2",
+      "title": "切换深浅色时别让整页做过渡：各元素过渡速度不同，会出现一半黑一半白的中间态",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2123411597158691240",
+      "links": [],
+      "look": "左右两张同样的「Collections」面板，同时点右上月亮：左边背景、卡片、文字各按自己的速度变色，中途出现灰底白卡的脏帧；右边一帧翻完。",
+      "judge": {
+        "learn": "可学的是主题切换不是动画，是换皮：切换的那一瞬给根节点加 .theme-switching，把所有 transition 关掉，切完再恢复。真正的问题是各组件过渡时长不统一，这个开关一次绕过去。",
+        "new": "不新：next-themes 早有 disableTransitionOnChange，这条只是把原因演示得很清楚。左右对比加底下的代码卡，是很好的教学排版。",
+        "cliche": "很多站把「深色模式渐变过渡」当成精致感，其实拖慢的只是那一下，还暴露了组件过渡时长没有统一。"
+      },
+      "note": "原帖是作者自制的对比演示，没有对应成品。"
+    },
+    {
+      "id": "A3",
+      "title": "登录后不丢回仪表盘，而是直接回到你在手机上没写完的那句话",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2123483474753712207",
+      "links": [],
+      "look": "看指纹验证完成那一刻：弹窗没有跳去首页，背后虚化的文档直接清晰，光标停在手机上写到一半的那句末尾，接着就能打字。",
+      "judge": {
+        "learn": "可学的是把「登录成功」的落点从产品首页改成用户的上一个动作：登录弹窗叠在虚化的文档上，用户在登录前就看到自己要回到哪。转场的终点就是光标。",
+        "new": "跨设备续写（Handoff 这类）不新；新的是把它和登录流程合成一个转场，登录本身成了「回到原处」的过渡。只是概念演示，没讲清多份草稿时落到哪一处。",
+        "cliche": "登录后落到仪表盘是默认做法，大家照抄是因为它不用判断用户想干什么；这条恰好指出了这个偷懒。"
+      },
+      "note": "作者的概念探索，没有公开产品。"
+    },
+    {
+      "id": "A4",
+      "title": "jh3yy 的 Shopify Editions 剪贴簿：给字标「充能」，整页沉进一个 html-in-canvas 的地下世界",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2123244172778119490",
+      "links": [],
+      "look": "看左侧竖排的「Exponential」字标：充能后整页像方块一样碎开，镜头往下沉，原来的网页内容变成铺在蓝色地面上的一块块面板。",
+      "judge": {
+        "learn": "可学的是转场用的是页面自己的元素：字标碎成方块、内容面板原样掉进 3D 场景，所以进入新世界时不丢上下文。html-in-canvas 让真实 DOM 进了着色器，这是关键。",
+        "new": "html-in-canvas 还是较新的浏览器能力，拿它做品牌发布页的空间转场，目前少见；方块着色器本身是成熟手法。",
+        "cliche": "Y2K 蓝底、像素故障字是这一季发布页的流行皮肤，和内容关系不大；值得学的是转场逻辑，不是这身皮。"
+      },
+      "note": "原帖引用了作者更早的一条帖子；帖子没给可访问的成品地址，录屏地址栏显示的 a.world.below 不是可访问的网址，不填链接。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Mintlify 内部做「做 deck 的设计技能」，同事顺手把数据页做成能换图表形态的交互工具",
+      "handle": "jnrkay_x",
+      "url": "https://x.com/jnrkay_x/status/2123426620501643664",
+      "links": [],
+      "look": "看同一组数据换形态：一页黑底、一个大号百分比、一块方格阵，格子按比例逐个点亮；下一页同一个系统换成柱、环、热力图，标题、数字、图表的位置一页不乱。",
+      "judge": {
+        "learn": "可学的是把 deck 的品味写成技能后，约束的是「版式系统」而不是单页：大数字在左、图在右、一句话标题在上，换色不换骨架。片段里每页只让一个数字当主角。",
+        "new": "用 agent 技能统一团队的 deck 风格，这是这阵子才出现的做法；把数据页做成可切换图表的交互工具，是同事 @jmsbaduor 的延伸。",
+        "cliche": "黑底荧光绿、大号百分比是 dev tool 品牌的通用腔调；技能能保证一致，保证不了有个性。"
+      },
+      "note": "内部工具，没有公开成品；交互数据工具由 @jmsbaduor 制作。片段取自原帖第二段视频。"
+    },
+    {
+      "id": "B2",
+      "title": "shadcn 讲 UI SDK 如何「agent 优先」：每个组件在定义时写明 agent 能做什么，机密字段只许填不许读",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2123473765803888785",
+      "links": [
+        {
+          "text": "GitHub · vercel-labs/ui",
+          "url": "https://github.com/vercel-labs/ui"
+        }
+      ],
+      "look": "看左边 definePrimitive 里的 agent 一段：actions 只列 setValue 和 clear，secret: true；右边是 agent 实际看到的样子，value 被换成 [redacted]。",
+      "judge": {
+        "learn": "可学的是把「agent 能对这个控件做什么」当成组件的一部分来设计，跟 props 写在一起：能填、能清空、不能回读。设计系统从此要给两类用户写说明，人和 agent。",
+        "new": "vercel-labs/ui 在 11-16 那期出现过（当时是快速上手只给提示词）；这一条新的是权限模型，PIN 这类机密字段「可写不可读」的规则在常见组件库里少见。",
+        "cliche": "「agent-first」正在变成口号，大部分库只是多导出一份 JSON；这条至少给了一个具体的约束。"
+      },
+      "note": "这是系列第 2 篇，引用了第 1 篇。图片为原帖配图。GitHub 链接来自作者在原帖下的回复，已打开核对。"
+    },
+    {
+      "id": "B3",
+      "title": "用无限画布和 agent 一起发散：参考图、笔记、文件按空间摊开，agent 在画布上读写",
+      "handle": "daradoescode",
+      "url": "https://x.com/daradoescode/status/2123192463515091350",
+      "links": [],
+      "look": "看画布上一簇簇缩略图和紫色便签：几十张参考图按主题聚成团，连线把它们接到右侧的说明卡，说明卡里是长段文字。",
+      "judge": {
+        "learn": "可学的是把和 agent 的对话从一条长聊天改成一张地图：想法按空间排，丢掉的分支还留在原处，回头能看到每个方向是怎么来的。作者在回复里说 agent 能直接在画布上读便签、写回答。",
+        "new": "作者自己说点子借自 @trq212，并提到让 agent 参考了 tldraw 的仓库；画布做发散不新，新的是 agent 当画布上的一个协作者。",
+        "cliche": "作者自己也说「有时候很糙」：节点一多，画面就成了截图里那种密密麻麻的图墙，没有层级就只是另一种乱。"
+      },
+      "note": "作者的个人工具，没有公开成品；作者在回复里称修好一些问题后会公开。"
+    },
+    {
+      "id": "B4",
+      "title": "Gemini 4 Neon 写前端：加不加 frontend-design 技能，同一个产品落地页的左右对比",
+      "handle": "daradoescode",
+      "url": "https://x.com/daradoescode/status/2123265903722693065",
+      "links": [
+        {
+          "text": "网站 · whichai.dev",
+          "url": "https://whichai.dev"
+        }
+      ],
+      "look": "左边「without skill」是米色底、红色斜体衬线大标题；右边「with frontend-design skill」是蓝白分区、规整的卡片和产品截图。往下滚两边的信息结构几乎一样。",
+      "judge": {
+        "learn": "可学的是看清技能到底改了什么：结构、文案几乎不变，变的是版式纪律和层级，右边每一屏只讲一件事。拿同一提示词做左右对比，是检验设计技能最便宜的办法。",
+        "new": "新模型加设计技能的对比，这阵子很多；这条的价值是两版并排可滚动对照，而且作者说改进主要在「少堆文字」。",
+        "cliche": "以 Nigel 的眼光，左边其实更有性格，右边更规整也更像所有 SaaS；技能把下限抬高了，同时把上限也拉向平均。暖米色加红色斜体衬线，本身也是 AI 站的老套路。"
+      },
+      "note": "whichai.dev 来自作者在原帖下的回复，打开是作者的「Which AI Made This?」站。"
+    },
+    {
+      "id": "D1",
+      "title": "Docker 品牌重塑（Motto 操刀）：鲸鱼从插画世界里走出来，收成一个更简的标",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2123506823302881642",
+      "links": [
+        {
+          "text": "官方公告 · docker.com/blog",
+          "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/"
+        }
+      ],
+      "look": "看最后几秒：日落前的鲸鱼慢慢变扁、变成纯色块，背上的集装箱缩成一个缺口，最后落成新标，下方依次打出 TRUSTED RUNTIME、TRUSTED SUPPLY CHAIN，收在「Run on trust.」。",
+      "judge": {
+        "learn": "可学的是老 mascot 不扔，而是一步步「减」：插画鲸鱼→纯色剪影→带缺口的方形标，观众看着它被简化，就接受了新标。紫蓝到日落橙的渐变成了整套品牌的光线。",
+        "new": "大品牌在 AI agent 叙事下重做识别，这一波很多；Docker 把「信任」压成标语和产品层级（runtime、supply chain），比单换 logo 完整。",
+        "cliche": "柔焦渐变加剪影人群，是这两年科技品牌片的通用画风；新标的方块鲸也略像很多 app 图标，辨识度要靠时间建立。"
+      },
+      "note": "原帖是 Rebrand 画廊转介，作者是 Motto（@wearemotto）；官方公告链接来自 Rebrand 在原帖下的回复，已打开核对。"
+    },
+    {
+      "id": "D2",
+      "title": "The Cookies 品牌重塑（Reliquia Studio）：定制字体 Malun Display 撑起整套识别",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2123378455592960377",
+      "links": [],
+      "look": "看左上「Malun Display 1234567890」字样卡和右侧那枚由两个椭圆环叠成的标：同一套浅绿、深绿、黑三色，在名片、海报、包装上轮换。",
+      "judge": {
+        "learn": "可学的是把识别的重量放在字体上：圆胖的显示字体本身就像饼干，标只是两个圈，所以整套物料只靠字和两种绿就能认出来。",
+        "new": "不新：定制字体加单色系是成熟的品牌做法；完成度在于颜色克制，整套只有一组绿。",
+        "cliche": "圆润粗体加柔和单色是近年消费品牌的流行路线，换个名字也能套用；差异只剩那枚双环标。"
+      },
+      "note": "原帖是 Rebrand 画廊转介，作者是 Reliquia Studio。Rebrand 在回复里给了 Behance 案例页，但本机打开被拒（403），未核实，故不填链接。原片分辨率较低。"
+    }
+  ]
+}

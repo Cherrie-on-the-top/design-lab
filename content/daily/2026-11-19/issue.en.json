@@ -1,0 +1,189 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Listening, said with one strip of light"
+    },
+    {
+      "id": "A3",
+      "text": "Sign in, back to the sentence"
+    },
+    {
+      "id": "B1",
+      "text": "Deck taste written as a skill"
+    },
+    {
+      "id": "D1",
+      "text": "A whale subtracted into a mark"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Jakub Antalik's voice-input glow library update: 5 looks, a tiny built-in emotion model, a processing state and hover details",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2123457524070273426",
+      "links": [
+        {
+          "text": "Library · libraries.dev/voice",
+          "url": "https://libraries.dev/voice"
+        }
+      ],
+      "look": "Watch the colored glow along the input's bottom edge: it swells with the voice, and it changes as the state goes from \"Listening…\" to \"Thinking…\". Hover and the whole card tilts slightly.",
+      "judge": {
+        "learn": "The lesson is compressing an invisible state, the machine is listening, into one strip of light on the input's edge. No waveform, no icon; state changes only change the light's rhythm. Feedback sits where the input happens, so the eye never leaves the text.",
+        "new": "A voice glow is not new; every assistant has one. What is new is shipping it as a free React component, with emotion recognition and a processing state as variants of the same light.",
+        "cliche": "The rainbow gradient is the default AI palette and fits any brand, which means it fits none. In your own product, narrow the band to brand colors and keep only the rhythm."
+      },
+      "note": "Library link is from the post itself; opened and checked."
+    },
+    {
+      "id": "A2",
+      "title": "Don't animate the whole page on a theme switch: mismatched transition speeds leave a half-dark, half-light frame",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2123411597158691240",
+      "links": [],
+      "look": "Two identical \"Collections\" panels, moon icon clicked on both: on the left, background, cards and text each change at their own speed, leaving a muddy gray-and-white frame midway. On the right the theme flips in one frame.",
+      "judge": {
+        "learn": "The lesson is that a theme switch is a swap, not an animation. Add .theme-switching to the root for that instant, kill every transition, then restore. The real problem is mismatched transition durations across components; this switch sidesteps all of them at once.",
+        "new": "Not new: next-themes has had disableTransitionOnChange for a long time. This post just shows the cause very clearly, and the side-by-side with code cards below is good teaching layout.",
+        "cliche": "Many sites treat a fading dark-mode transition as polish. It only slows the moment down and exposes that component durations were never unified."
+      },
+      "note": "The post is the author's own comparison demo; no product behind it."
+    },
+    {
+      "id": "A3",
+      "title": "Sign in and land not on a dashboard but back in the sentence you left unfinished on your phone",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2123483474753712207",
+      "links": [],
+      "look": "Watch the moment the fingerprint check completes: the modal does not jump to a home page. The blurred document behind it sharpens, and the cursor sits at the end of the sentence left half-written on the phone, ready to type.",
+      "judge": {
+        "learn": "The lesson is moving the landing point of a successful sign-in from the product's home to the user's last action. The modal sits over the blurred document, so you see where you are going back to before you sign in. The transition ends at the cursor.",
+        "new": "Cross-device continuation (Handoff and the like) is not new. What is new is merging it with sign-in into one transition, so signing in becomes the way back. It is a concept only; it does not say where you land with several drafts open.",
+        "cliche": "Landing on a dashboard after sign-in is the default because it needs no judgment about what the user wants; this post names that shortcut."
+      },
+      "note": "A concept exploration by the author; no public product."
+    },
+    {
+      "id": "A4",
+      "title": "jh3yy's Shopify Editions scrapbook: charge the wordmark and the page sinks into an html-in-canvas world below",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2123244172778119490",
+      "links": [],
+      "look": "Watch the vertical \"Exponential\" wordmark on the left: once charged, the page shatters into blocks, the camera sinks, and the page content becomes panels laid on a blue floor.",
+      "judge": {
+        "learn": "The lesson is building the transition out of the page's own parts: the wordmark breaks into blocks and content panels drop into the 3D scene intact, so context survives the trip. html-in-canvas, putting real DOM into a shader, is what makes it work.",
+        "new": "html-in-canvas is still a fairly new browser capability, and using it for a spatial transition on a brand launch page is rare so far. The block shader itself is an established technique.",
+        "cliche": "Y2K blue and glitch type are this season's launch-page skin and have little to do with the content. Learn the transition logic, not the skin."
+      },
+      "note": "The post quotes an earlier one by the author. No reachable product URL is given; the address bar in the recording shows a.world.below, which is not a reachable URL, so no link."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Mintlify builds an internal deck design skill, and a colleague turns the data slides into a tool that switches chart forms",
+      "handle": "jnrkay_x",
+      "url": "https://x.com/jnrkay_x/status/2123426620501643664",
+      "links": [],
+      "look": "Watch one dataset change form: black ground, one large percentage, a grid of squares lighting up in proportion. Next slide, the same system becomes bars, rings, heatmaps, while title, number and chart keep their places.",
+      "judge": {
+        "learn": "The lesson is that once deck taste is written into a skill, it constrains the layout system, not single slides: big number left, chart right, one-line title on top, colors change but the skeleton does not. In the clip, each slide lets one number lead.",
+        "new": "Using an agent skill to unify a team's decks is a recent practice. Turning the data slides into a tool that switches chart forms is an extension by colleague @jmsbaduor.",
+        "cliche": "Black ground, neon green and huge percentages are the stock voice of dev-tool brands. A skill can guarantee consistency, not character."
+      },
+      "note": "Internal tool, no public product. The interactive data tool was built by @jmsbaduor. Clip is from the post's second video."
+    },
+    {
+      "id": "B2",
+      "title": "shadcn on making UI SDK agent-first: each component declares what agents may do, and secret fields are write-only",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2123473765803888785",
+      "links": [
+        {
+          "text": "GitHub · vercel-labs/ui",
+          "url": "https://github.com/vercel-labs/ui"
+        }
+      ],
+      "look": "Look at the agent block inside definePrimitive on the left: actions list only setValue and clear, plus secret: true. On the right is what the agent actually sees, with value replaced by [redacted].",
+      "judge": {
+        "learn": "The lesson is designing what an agent may do to a control as part of the component, written next to its props: fill it, clear it, never read it back. Design systems now document for two users, people and agents.",
+        "new": "vercel-labs/ui appeared in the 11-16 issue (then about prompt-only quick start). What is new here is the permission model: a write-but-never-read rule for secret fields like a PIN is rare in common component libraries.",
+        "cliche": "\"Agent-first\" is turning into a slogan, and most libraries just export an extra JSON file. This post at least gives one concrete constraint."
+      },
+      "note": "Part 2 of a series; it quotes part 1. Image is from the post. GitHub link is from the author's reply under the post; opened and checked."
+    },
+    {
+      "id": "B3",
+      "title": "Ideating with an agent on an infinite canvas: references, notes and files laid out in space, the agent reading and writing on it",
+      "handle": "daradoescode",
+      "url": "https://x.com/daradoescode/status/2123192463515091350",
+      "links": [],
+      "look": "Watch the clusters of thumbnails and purple notes on the canvas: dozens of references grouped by theme, wired to note cards on the right; the cards hold long passages of text.",
+      "judge": {
+        "learn": "The lesson is turning a conversation with an agent from one long chat into a map: ideas laid out in space, abandoned branches left where they were, so you can see how each direction came about. The author says in replies that the agent reads notes and writes answers directly on the canvas.",
+        "new": "The author credits the idea to @trq212 and says the agent was pointed at the tldraw repo. Canvases for divergent thinking are not new; the agent as a collaborator on the canvas is.",
+        "cliche": "The author admits it \"feels jank sometimes\": with many nodes it becomes the dense wall of images in the clip, and without hierarchy that is just another mess."
+      },
+      "note": "The author's personal tool, no public product; the author says in replies it will be shared after some fixes."
+    },
+    {
+      "id": "B4",
+      "title": "Gemini 4 Neon on frontend: the same landing page with and without the frontend-design skill, side by side",
+      "handle": "daradoescode",
+      "url": "https://x.com/daradoescode/status/2123265903722693065",
+      "links": [
+        {
+          "text": "Site · whichai.dev",
+          "url": "https://whichai.dev"
+        }
+      ],
+      "look": "Left, \"without skill\": beige ground, a red italic serif headline. Right, \"with frontend-design skill\": blue and white sections, tidy cards and product screenshots. Scroll down and the information structure is nearly identical on both sides.",
+      "judge": {
+        "learn": "The lesson is seeing what a skill actually changes: structure and copy stay the same; layout discipline and hierarchy change, and each screen on the right makes one point. Same prompt, side by side, is the cheapest test of a design skill.",
+        "new": "Comparisons of new models with design skills are everywhere lately. This one is useful because both versions scroll side by side, and the author says the gain is mostly less text piled on.",
+        "cliche": "To Nigel's eye the left has more character, while the right is tidier and looks like every SaaS site. The skill raises the floor and pulls the ceiling toward average. Warm beige with red italic serif is itself a stock AI-site look."
+      },
+      "note": "whichai.dev is from the author's reply under the post; it opens to the author's \"Which AI Made This?\" site."
+    },
+    {
+      "id": "D1",
+      "title": "Docker rebrand by Motto: the whale walks out of an illustrated world and settles into a simpler mark",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2123506823302881642",
+      "links": [
+        {
+          "text": "Announcement · docker.com/blog",
+          "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/"
+        }
+      ],
+      "look": "Watch the last seconds: the whale at sunset flattens into a solid shape, the containers on its back shrink into a notch, and it lands as the new mark, followed by TRUSTED RUNTIME, TRUSTED SUPPLY CHAIN and finally \"Run on trust.\"",
+      "judge": {
+        "learn": "The lesson is not throwing the old mascot away but subtracting step by step: illustrated whale, solid silhouette, notched square mark. The audience watches it simplify and so accepts the new mark. The violet-blue to sunset-orange gradient becomes the light of the whole brand.",
+        "new": "Big brands are redoing identities around the AI-agent story right now. Docker turns \"trust\" into both a line and a product hierarchy (runtime, supply chain), which is more complete than a logo swap.",
+        "cliche": "Soft-focus gradients and silhouetted crowds are the stock look of tech brand films lately, and the square whale resembles many app icons; recognition will take time."
+      },
+      "note": "Shared by the Rebrand gallery; the work is by Motto (@wearemotto). The announcement link is from Rebrand's reply under the post; opened and checked."
+    },
+    {
+      "id": "D2",
+      "title": "The Cookies rebrand by Reliquia Studio: a custom typeface, Malun Display, carries the identity",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2123378455592960377",
+      "links": [],
+      "look": "Look at the \"Malun Display 1234567890\" type card top left and the mark of two overlapping ovals on the right: one palette of light green, deep green and black rotating across cards, posters and packaging.",
+      "judge": {
+        "learn": "The lesson is putting the identity's weight on the typeface: the round, chubby display face already feels like a cookie, and the mark is just two rings, so the whole set is recognizable from type and two greens alone.",
+        "new": "Not new: a custom typeface with a single color family is an established brand approach. The craft is the restraint, one set of greens throughout.",
+        "cliche": "Rounded bold type with soft monochrome is a common consumer-brand route lately and could fit another name; the only real difference is the double-ring mark."
+      },
+      "note": "Shared by the Rebrand gallery; the work is by Reliquia Studio. Rebrand's reply links a Behance case study, but it returned 403 here and could not be checked, so no link. Source video is low resolution."
+    }
+  ]
+}
