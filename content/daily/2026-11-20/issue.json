@@ -1,0 +1,192 @@
+{
+  "line": [
+    {
+      "id": "A2",
+      "text": "agent 干活画成一张会亮的接线图"
+    },
+    {
+      "id": "B1",
+      "text": "六小时调出一片雾"
+    },
+    {
+      "id": "F1",
+      "text": "北斋木版画长进 three.js"
+    }
+  ],
+  "reel": [
+    "B1",
+    "A2",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "头像组长出加减按钮：一团灰色液体从头像堆里鼓出来，再分成「−」和「+」",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2123781337320493221",
+      "links": [],
+      "look": "盯住头像堆周围那团半透明灰色：它像水银一样鼓起、拉长，在左上分出「−」、右边分出「+」，边缘始终是连着的。",
+      "judge": {
+        "learn": "可学的是用形状的连续性说明从属关系：加减按钮不是凭空弹出来的，是从头像组里「长」出来的，用户不用读也知道它们管的是这组人。毛玻璃底只给一层灰，不抢头像。",
+        "new": "metaball 黏连效果本身不新（gooey 滤镜早有）；新在把它用在一个极小的、每天都会碰到的控件上，而不是拿来做装饰背景。",
+        "cliche": "大面积模糊人像背景加角落小字的「杂志感」排版是这类概念稿的惯用包装，真实产品里没有这层氛围，效果会打折。"
+      },
+      "note": "概念稿，原帖没有公开成品。"
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "Agent 工作台组件：把 agent 干活的过程画成一张会亮的接线图",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2123713046962983321",
+      "links": [],
+      "look": "盯住中间「Assistant」卡片往下那三根线：调用哪个工具，哪根线就变蓝、那张卡片的标签从 Ready 变成 Calling；鼠标停在 Gmail 上，下面展开它能做什么、连的哪个账号、这次有没有被调用。",
+      "judge": {
+        "learn": "可学的是把「agent 在干嘛」从一行转圈的 loading 拆成三层：左边是人的请求，中间是 agent 的步骤清单（打钩的已完成、转圈的进行中），下面是被调用的工具和权限。权限卡直接回答用户最关心的那句「它能动我什么」。",
+        "new": "节点图做 agent 可视化已经有人做；新在把权限、账号、本次是否调用这些信任信息放进 hover 卡，并且同一套组件给了浅色和深色两版。",
+        "cliche": "白卡片、细灰线、品牌图标排一排的 SaaS 节点图审美已经很普遍，单看画面认不出是谁家的。"
+      },
+      "note": "作者在回复里说组件会放进 affectui，帖子里没有直接链接，所以不填。"
+    },
+    {
+      "id": "A3",
+      "title": "旅行者 1 号的交互小 demo：时间轴拖到哪，飞船和行星轨道就走到哪",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2123842073891659983",
+      "links": [],
+      "look": "盯住手指点下飞船的那一下：卡片从飞船位置弹出，里面是这一段的说明；背景的轨道弧线一直在走，没有因为弹窗停下。",
+      "judge": {
+        "learn": "可学的是用一条真实的弧线当导航：里程碑沿着飞船的轨迹排开，用户拖动时间就是在拖飞船，信息顺序和物理顺序是同一件事。深色底配一条亮绿轨迹，主角只有一个。",
+        "new": "科普类时间轴不新；新在它是 Rive 做的可交互文件，同一个文件里放了动画、状态和点击，平板上直接用手指玩。",
+        "cliche": "深空蓝黑底、细线轨道、白色小字的「宇宙」视觉是航天题材的默认答案，好在它没加星云和光晕堆料。"
+      },
+      "note": "作者为 @HelloJcToon，由 Rive 官方账号转发介绍；帖子里没有试玩链接。"
+    },
+    {
+      "id": "A4",
+      "title": "Cloudflare 控制台安全页的新思路：先画一条流量路径，再列规则表",
+      "handle": "nandafyi",
+      "url": "https://x.com/nandafyi/status/2123839121642913807",
+      "links": [],
+      "look": "看上半部分那条线：公网 → 锁 → app.example.com → 锁 → Worker，第二把锁下挂着「Access · All traffic」；下面的策略表才是具体规则。",
+      "judge": {
+        "learn": "可学的是先给图、后给表：安全规则本来是一串抽象条件，这里先用一条横向路径告诉你「锁在哪一段」，再让表格回答「锁住了谁」。Action 一栏只用三种颜色（Bypass 黄、Block 红、Allow 绿），扫一眼就分得清。",
+        "new": "把网络拓扑画进设置页并不新；新在它小到只有一条线和两把锁，不画成完整拓扑图，正好是这一页需要的信息量。",
+        "cliche": "右上蓝色主按钮、细边框表格是标准后台写法，没什么问题，也没什么个性。"
+      },
+      "note": "作者说是「在想」的方向，是概念稿，没有上线链接。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Meng To 用 AI 做 three.js 落地页：六小时调出森林里的雾，并开源三份技能",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2123794210721804750",
+      "links": [
+        {
+          "text": "成品 · threeui.com/sylva",
+          "url": "https://threeui.com/sylva-woodland-landing-page"
+        },
+        {
+          "text": "GitHub · 排版技能 sylva-field-guide-layout",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/sylva-field-guide-layout"
+        },
+        {
+          "text": "GitHub · 着色器技能 scroll-mesh-survey",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/scroll-mesh-survey"
+        },
+        {
+          "text": "GitHub · 3D 镜头技能 woodland-chapter-cameras",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/woodland-chapter-cameras"
+        }
+      ],
+      "look": "盯住深色森林段和米白纸色段交替的地方：雾从 3D 场景漫进版面，标题「After the rain.」压在雾上；滚到米白段，蕨叶和苔藓石变成像标本一样的单个物件。",
+      "judge": {
+        "learn": "可学的是节奏：深（沉浸 3D）和浅（纸面排版、单个标本）一段一段交替，读者每过一屏就喘一口气。作者原话是「好参考 + 大约六小时的引导」才调出雾，提醒我们 AI 出的是初稿，雾这种连接层要人盯。",
+        "new": "新在把排版、着色器、3D 镜头拆成三份可复用的 agent 技能开源，别人能拿去复现这套节奏，而不是只能看。",
+        "cliche": "大字号细体标题配森林自然主题是 3D 落地页的常见搭配；价格卡区块回到了普通 SaaS 模板，跟前面的气质断了一截。"
+      },
+      "note": "成品和三份技能链接都来自原帖正文，已打开核对。"
+    },
+    {
+      "id": "B2",
+      "title": "用「SVG + 3D 设计」技能做出的立体书：每翻一页，场景从书页里立起来",
+      "handle": "johnlindquist",
+      "url": "https://x.com/johnlindquist/status/2123569842204897753",
+      "links": [
+        {
+          "text": "试玩 · The Folded Atlas",
+          "url": "https://rosy-wisdom-dw86.here.now/"
+        }
+      ],
+      "look": "盯住翻页的那一下：纸页带着弧度翻过去，新场景（磨坊、灯塔）从折痕处立起来，左上标题跟着换成新章节名。",
+      "judge": {
+        "learn": "可学的是用「立体书」这个真实物件的规则约束 3D：所有东西都是纸片厚度、都从书脊立起，镜头不乱飞，所以低多边形也显得有手工感。每章一个地标，一页一个主角。",
+        "new": "新在它是 agent 技能（@pvncher 的 svg + 3d design）配合模型做出来的，可以在浏览器里直接翻；帖子 1000 多收藏说明这种可复现的做法有人要。",
+        "cliche": "暖色低多边形小镇、小狐狸角色是很安全的可爱风，配色接近游戏宣传图，个性不强。"
+      },
+      "note": "试玩链接来自原帖正文，已打开核对（页面标题 The Folded Atlas）。技能作者为 @pvncher。"
+    },
+    {
+      "id": "B3",
+      "title": "shadcn 的 UI SDK 给 agent 加上历史：每处改动记下是谁改的，可以只撤销 agent 的那部分",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2123813706396205232",
+      "links": [],
+      "look": "看代码图最后一行：history.undoSource(\"agent\")，只撤销 agent 做过的改动，人自己改的保留。",
+      "judge": {
+        "learn": "可学的是把「谁改的」做成一等字段：每个改动带 source，于是回放（seek）和按来源撤销都是白送的。设计人机协作界面时，这是信任的底层，界面上的「撤销 AI 的修改」按钮背后需要的正是这个。",
+        "new": "按来源撤销在协作文档里少见，放进 UI 组件库作为默认能力更少见，这一点是新的。",
+        "cliche": "深色代码卡截图是开发者产品宣传的标配，画面本身没信息量，信息全在那几行字。"
+      },
+      "note": "原帖只有代码截图；这是系列第 3 篇。原帖回复里有一条短链，未展开核对，不填。"
+    },
+    {
+      "id": "B4",
+      "title": "Highlight 团队不开 Figma 做完改版：Claude 对话里画线框 → Claude Code 出原型 → 用可试玩链接交接设计",
+      "handle": "___limbo",
+      "url": "https://x.com/___limbo/status/2123556546068226144",
+      "links": [],
+      "look": "看开场那组等距小物件：一块块蓝、绿、橙的小方块分别变成「Catch up on your day」「Start transcribing」「Create agents」的配图，然后切到真实桌面 app 的待办界面。",
+      "judge": {
+        "learn": "可学的是流程顺序：先在聊天里画粗线框（作者说故意保持「粗糙、停在高层」），再进 Claude Code 用设计系统出原型，最后交接的是能点的 playground 链接而不是 Figma 文件，评论直接留在 demo 上。用户测试也提前到了能点的阶段。",
+        "new": "「用活 demo 代替设计稿」在小团队里开始成形；新在它被说成一个已经跑了两个月的完整团队流程，不是个人实验。",
+        "cliche": "等距小方块插画加黄色高亮按钮的引导页审美已经很常见，好在每个图形对应一个功能，不是纯装饰。"
+      },
+      "note": "流程细节来自作者在原帖下的回复。帖子没有直接链接；官网 tryhighlight.com 本机打不开，未核对，不填。"
+    },
+    {
+      "id": "D1",
+      "title": "Studio Freight 为 Thesis 做的视觉识别：荧光黄 + 黑白高反差，标题字每一帧换一种肌理",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2123808805251080201",
+      "links": [],
+      "look": "盯住左上角那个大标题词：ACRE、MEZO、FOLD、ETCHER、TAHO 轮流出现，每个词换一种字形处理（描边、实心、斜体扭曲），网格位置不变。",
+      "judge": {
+        "learn": "可学的是「框不动、内容疯」：网格、荧光黄色块、星号符号都钉死不动，只让标题字和黑白图像疯狂变化，系统就既能撑住识别度又有能量。颜色只有黑、白、一种荧光黄。",
+        "new": "荧光色 + 粗野字体的识别系统这两年很多；这一套的区别在于把字体实验当成系统本身，不是挑一个定稿。",
+        "cliche": "酸性荧光绿黄配黑白扫描肌理是潮流品牌和音乐厂牌的熟面孔，几年后可能会显旧。"
+      },
+      "note": "作者为 Studio Freight（@studiofreight），由 Rebrand Gallery 整理转发；帖子里没有案例页链接。"
+    },
+    {
+      "id": "F1",
+      "title": "Codevember 第 20 天：一块地从种子长出来，按北斋木版画的方式渲染成平涂色块和墨线",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2123805946287685822",
+      "links": [
+        {
+          "text": "demo · Codevember 20 木版画",
+          "url": "https://karimbeyrouti.github.io/rainforest/codevember.html#/woodblock"
+        }
+      ],
+      "look": "盯住镜头飞过水面那几秒：水是一整块平涂的群青，上面只有白色的等高线波纹；岸边是平涂的赭黄，没有任何光照渐变。",
+      "judge": {
+        "learn": "可学的是用「减」做风格：木版画只有几块色版和墨线，所以着色器干脆拿掉光照和阴影，只留平涂色块 + 等高线，3D 场景一下就像印出来的。风格来自对原媒介限制的理解，而不是滤镜。",
+        "new": "three.js 做卡通着色很常见；把「套色版画」的工艺限制（几块色版、无渐变）直接写成渲染规则，比较少见。",
+        "cliche": "黄绿蓝的饱和组合离北斋真正的普鲁士蓝和淡雅底色还有距离，现在看更像儿童绘本；把黄降到米色会更接近原作。"
+      },
+      "note": "demo 链接来自原帖正文，已打开核对。帖子数据很低（1 赞），按手艺入选。"
+    }
+  ]
+}

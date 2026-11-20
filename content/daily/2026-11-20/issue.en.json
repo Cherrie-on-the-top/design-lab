@@ -1,0 +1,192 @@
+{
+  "line": [
+    {
+      "id": "A2",
+      "text": "Draw the agent's work as a wiring map that lights up"
+    },
+    {
+      "id": "B1",
+      "text": "Six hours of steering for one layer of fog"
+    },
+    {
+      "id": "F1",
+      "text": "Hokusai's woodblock grows inside three.js"
+    }
+  ],
+  "reel": [
+    "B1",
+    "A2",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "An avatar stack grows add and remove buttons: grey liquid swells out of the faces and splits into minus and plus",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2123781337320493221",
+      "links": [],
+      "look": "Watch the translucent grey mass around the avatar stack: it swells and stretches like mercury, splitting off a minus at top left and a plus on the right, while the edges stay joined.",
+      "judge": {
+        "learn": "The lesson is using continuity of shape to show ownership. The add and remove buttons do not pop in from nowhere; they grow out of the avatar group, so you know which people they act on without reading a label. The frosted base is one quiet grey layer that never fights the faces.",
+        "new": "The gooey metaball effect is old. What is fresh is spending it on a tiny control people touch every day instead of a decorative background.",
+        "cliche": "Blurred portrait background plus small corner type is the usual magazine wrapper for concept shots. Real products lack that atmosphere, so the effect will land softer."
+      },
+      "note": "Concept piece; no public product in the post."
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "Agent workbench component: the agent's work drawn as a wiring map that lights up",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2123713046962983321",
+      "links": [],
+      "look": "Watch the three lines dropping from the Assistant card: whichever tool is being used, its line turns blue and its badge flips from Ready to Calling. Hover Gmail and a panel opens showing what it may do, which account it uses and whether this request called it.",
+      "judge": {
+        "learn": "The lesson is splitting what the agent is doing out of a single spinner into three layers: the human request on the left, the agent's step list in the middle (ticks done, spinner in progress), and the tools with their permissions below. The permission card answers the question users actually ask: what can it touch of mine.",
+        "new": "Node graphs for agents exist already. New here: trust details such as permissions, account and whether this run used it live in a hover card, and the component ships in both light and dark.",
+        "cliche": "White cards, thin grey wires and a row of brand icons is now the default SaaS node look; on its own you cannot tell whose product it is."
+      },
+      "note": "The author says in replies it will go into affectui; no direct link in the post, so left empty."
+    },
+    {
+      "id": "A3",
+      "title": "Small Voyager 1 interactive demo: scrub the timeline and the probe moves along its real path",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2123842073891659983",
+      "links": [],
+      "look": "Watch the moment the finger taps the probe: a card opens from the probe's position with that leg's notes, while the orbit arc behind keeps moving instead of freezing for the popup.",
+      "judge": {
+        "learn": "The lesson is using a real arc as the navigation. Milestones sit along the probe's path, so scrubbing time means dragging the spacecraft; information order and physical order are the same thing. Dark ground, one bright green trajectory, one hero.",
+        "new": "Science timelines are not new. New is that it is a single interactive Rive file holding animation, states and taps, played by finger on a tablet.",
+        "cliche": "Blue-black void, hairline orbits and small white type is the default space look. At least it skips the nebula and glow pile-up."
+      },
+      "note": "Made by @HelloJcToon, introduced by the official Rive account; no playable link in the post."
+    },
+    {
+      "id": "A4",
+      "title": "A new take on the Cloudflare dashboard security page: draw the traffic path first, then list the rules",
+      "handle": "nandafyi",
+      "url": "https://x.com/nandafyi/status/2123839121642913807",
+      "links": [],
+      "look": "Look at the line across the top: public internet, lock, app.example.com, lock, Worker, with \"Access · All traffic\" hanging off the second lock. The policy table below holds the actual rules.",
+      "judge": {
+        "learn": "The lesson is picture first, table second. Security rules are abstract conditions; a single horizontal path first tells you where the lock sits, then the table tells you who it stops. The Action column uses only three colors (Bypass yellow, Block red, Allow green), readable at a glance.",
+        "new": "Drawing network topology into settings is not new. New is how little it draws: one line and two locks, not a full topology map, exactly the amount this page needs.",
+        "cliche": "Blue primary button top right and a hairline table are standard admin fare. Nothing wrong, nothing personal."
+      },
+      "note": "The author frames it as an exploration; concept, no live link."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Meng To builds a three.js landing page with AI: six hours of steering for the forest fog, and three skills open-sourced",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2123794210721804750",
+      "links": [
+        {
+          "text": "Live · threeui.com/sylva",
+          "url": "https://threeui.com/sylva-woodland-landing-page"
+        },
+        {
+          "text": "GitHub · layout skill sylva-field-guide-layout",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/sylva-field-guide-layout"
+        },
+        {
+          "text": "GitHub · shader skill scroll-mesh-survey",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/scroll-mesh-survey"
+        },
+        {
+          "text": "GitHub · 3D camera skill woodland-chapter-cameras",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/woodland-chapter-cameras"
+        }
+      ],
+      "look": "Watch where the dark forest sections and the off-white paper sections alternate: fog drifts from the 3D scene into the layout under the \"After the rain.\" headline; on the paper sections the fern and mossy stone become single specimens.",
+      "judge": {
+        "learn": "The lesson is rhythm: dark immersive 3D and light paper layout with a single specimen take turns, so the reader breathes every screen. The author credits good references plus about six hours of steering for the fog, a reminder that AI gives a draft and the connective layer still needs a human eye.",
+        "new": "New is splitting layout, shaders and 3D cameras into three reusable open-source agent skills, so others can reproduce the rhythm rather than just admire it.",
+        "cliche": "Large thin headlines on a forest theme are a common 3D landing combo, and the pricing cards fall back to a plain SaaS template that breaks the mood."
+      },
+      "note": "Product and all three skill links are from the post itself; opened and checked."
+    },
+    {
+      "id": "B2",
+      "title": "A pop-up book made with the svg + 3d design skill: each page turn raises a scene from the paper",
+      "handle": "johnlindquist",
+      "url": "https://x.com/johnlindquist/status/2123569842204897753",
+      "links": [
+        {
+          "text": "Play · The Folded Atlas",
+          "url": "https://rosy-wisdom-dw86.here.now/"
+        }
+      ],
+      "look": "Watch a page turn: the sheet curls over and the next scene (the mill, the lighthouse) stands up from the fold, while the chapter title top left updates.",
+      "judge": {
+        "learn": "The lesson is letting a real object, the pop-up book, constrain the 3D. Everything is paper-thin and rises from the spine, the camera stays put, so low-poly still feels handmade. One landmark per chapter, one hero per page.",
+        "new": "New is that it came from an agent skill (@pvncher's svg + 3d design) plus a model, and you can flip it in the browser; over a thousand bookmarks say people want a reproducible recipe.",
+        "cliche": "Warm low-poly village with a little fox is safe cuteness; the palette sits close to game key art and lacks a voice of its own."
+      },
+      "note": "Playable link from the post itself; opened and checked (page title The Folded Atlas). Skill by @pvncher."
+    },
+    {
+      "id": "B3",
+      "title": "shadcn's UI SDK gives agents a history: every change records who made it, and you can undo only the agent's part",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2123813706396205232",
+      "links": [],
+      "look": "Read the last line of the code: history.undoSource(\"agent\") undoes only what the agent did and keeps the human edits.",
+      "judge": {
+        "learn": "The lesson is making who changed it a first-class field. Every change carries a source, so seeking through history and undoing by source come for free. For human and agent collaboration UI this is the trust foundation; an Undo AI changes button needs exactly this underneath.",
+        "new": "Undo by source is rare even in collaborative docs, rarer still as a default in a UI component SDK. That part is new.",
+        "cliche": "A dark code card screenshot is standard developer marketing; the picture carries nothing, the lines carry everything."
+      },
+      "note": "The post is a code screenshot only; part 3 of a series. A short link in the replies was not expanded and checked, so left empty."
+    },
+    {
+      "id": "B4",
+      "title": "Highlight redesigned without opening Figma: wireframes in Claude chat, prototype in Claude Code, handoff as a playable link",
+      "handle": "___limbo",
+      "url": "https://x.com/___limbo/status/2123556546068226144",
+      "links": [],
+      "look": "Watch the opening set of isometric objects: small blue, green and orange blocks become the art for Catch up on your day, Start transcribing and Create agents, then cut to the real desktop app's to-do view.",
+      "judge": {
+        "learn": "The lesson is the order of steps. Rough wireframes in chat (the author keeps them deliberately sketchy and high level), then a prototype in Claude Code using the design system, and the handoff is a clickable playground link instead of a Figma file, with comments left on the demo. User testing moves up to the clickable stage too.",
+        "new": "Live demos replacing mockups is taking shape on small teams. New is hearing it as a full team workflow two months in, not a personal experiment.",
+        "cliche": "Isometric blocks with a yellow highlight button is a common onboarding look; at least each shape maps to a feature rather than pure decoration."
+      },
+      "note": "Workflow details come from the author's replies under the post. No direct link in the post; tryhighlight.com would not load from here, so unchecked and left empty."
+    },
+    {
+      "id": "D1",
+      "title": "Studio Freight's identity for Thesis: acid yellow with stark black and white, headline type changing texture every frame",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2123808805251080201",
+      "links": [],
+      "look": "Watch the big word top left: ACRE, MEZO, FOLD, ETCHER, TAHO cycle through, each with a different letterform treatment (outline, solid, skewed italic), while the grid holds still.",
+      "judge": {
+        "learn": "The lesson is a still frame with wild content. The grid, the acid yellow blocks and the asterisk mark are nailed down; only the headline type and the black and white imagery go wild, so the system keeps recognition and still has energy. Color is just black, white and one acid yellow.",
+        "new": "Acid color plus brutal type has been everywhere lately. The difference here is treating the type experiments as the system itself rather than picking one final form.",
+        "cliche": "Acid yellow-green with black and white scan textures is a familiar face for fashion and music labels, and may date in a few years."
+      },
+      "note": "By Studio Freight (@studiofreight), posted by Rebrand Gallery; no case study link in the post."
+    },
+    {
+      "id": "F1",
+      "title": "Codevember day 20: a patch of land grows from a seed and is rendered like a Hokusai woodblock, flat plates and ink lines",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2123805946287685822",
+      "links": [
+        {
+          "text": "demo · Codevember 20 woodblock",
+          "url": "https://karimbeyrouti.github.io/rainforest/codevember.html#/woodblock"
+        }
+      ],
+      "look": "Watch the seconds the camera flies over water: it is one flat block of ultramarine with only white contour ripples; the shore is flat ochre, with no lighting gradient at all.",
+      "judge": {
+        "learn": "The lesson is building a style by subtraction. A woodblock print has only a few color plates and ink lines, so the shader drops lighting and shadow and keeps flat fills plus contour lines; the 3D scene suddenly looks printed. The style comes from understanding the original medium's limits, not from a filter.",
+        "new": "Toon shading in three.js is common. Writing the limits of multi-block printing (a few plates, no gradients) directly into the render rules is rarer.",
+        "cliche": "The saturated yellow, green and blue is still far from Hokusai's Prussian blue and muted grounds, and reads more like a picture book; pulling the yellow toward cream would get closer to the source."
+      },
+      "note": "Demo link from the post itself; opened and checked. Very low engagement (1 like), picked for craft."
+    }
+  ]
+}
