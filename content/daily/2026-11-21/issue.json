@@ -1,0 +1,209 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "浏览器里的纽约街头，HUD 比车还讲究"
+    },
+    {
+      "id": "B1",
+      "text": "把地铁标识拆成 agent 能拼的零件"
+    },
+    {
+      "id": "F1",
+      "text": "把 Mœbius 的漫画格立成一个能走进去的盒子"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Slop New York：three.js + WebGPU 跑出来的可开车纽约街区",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2124159192701476907",
+      "links": [
+        {
+          "text": "demo · Slop New York",
+          "url": "https://mrdoob.github.io/slop-newyork/"
+        },
+        {
+          "text": "GitHub · mrdoob/slop-newyork",
+          "url": "https://github.com/mrdoob/slop-newyork"
+        }
+      ],
+      "look": "别只看被撞飞的行人，盯住四角的 HUD：路牌用纽约街牌的绿底白字，速度卡、迷你地图、交通方式切换，全都退到半透明深色里。",
+      "judge": {
+        "learn": "游戏 HUD 的分寸：信息贴着四个角放，用真实街牌的视觉语言（7th Ave / W 42nd St）而不是自造图标，画面中心永远留给场景。顶栏「Golden Hour」一键换时段，把光照参数做成了一个按钮。",
+        "new": "three.js 作者本人用 WebGPU + TSL 在浏览器里跑到 60fps 的整片街区，本身就是对「网页能装多重的东西」的示范。帖子没写新功能是什么，画面上看是行人被车撞后的布娃娃物理。",
+        "cliche": "行人乱飞的布娃娃效果是 GTA 式的老笑点；名字里的 Slop 也带着自嘲，别把它当城市写实的标杆。"
+      },
+      "note": "「新功能」具体是什么原帖未写明，上面的判断来自画面。"
+    },
+    {
+      "id": "A2",
+      "title": "Codevember 第 20 天 Cocoon：蝴蝶在浏览器里破茧、展翅",
+      "handle": "ajc_builds",
+      "url": "https://x.com/ajc_builds/status/2123929102373851506",
+      "links": [
+        {
+          "text": "demo · Cocoon（adamwebsite.com）",
+          "url": "https://adamwebsite.com/codevember/20-cocoon/"
+        },
+        {
+          "text": "GitHub · acher249/codevember-2026",
+          "url": "https://github.com/acher249/codevember-2026/tree/main/20-cocoon"
+        }
+      ],
+      "look": "看翅膀第一次展开那一下：先是皱着的深色，再慢慢撑平露出蓝色反光，背后的逆光同时变亮。",
+      "judge": {
+        "learn": "作者自己说「交互很克制，重心在动画上」。破茧这种叙事动效靠节奏：慢的撑开 + 光的配合，比加粒子特效更有分量。右侧调参面板也是公开的，可以直接拿来研究参数怎么暴露。",
+        "new": "WebGPU + react-three-fiber 做出接近实拍的景深和逆光，开源可玩。",
+        "cliche": "浅景深 + 金色光斑是这个月 Codevember 的通用滤镜，构图本身并不新。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "一个时钟组件：像灵动岛一样带弹簧感地展开",
+      "handle": "oliviapruz",
+      "url": "https://x.com/oliviapruz/status/2123918209619283971",
+      "links": [],
+      "look": "看小胶囊「11:09 AM」点开变成卡片的那一瞬：宽高先冲过一点再回弹，数字逐位翻动。",
+      "judge": {
+        "learn": "把「自然弹簧」落到一个极小的组件上：胶囊和卡片是同一个容器的形变，不是淡入淡出换图层，所以眼睛能跟住。数字用等宽字，翻动时不跳宽度。",
+        "new": "不新，作者也说是在学 UI 动画；值得看的是练习选题选得准。",
+        "cliche": "深色卡片 + 小橙点状态灯是 Dribbble 常见配方；Dunder Mifflin 的梗只是彩蛋。"
+      },
+      "note": "概念练习，没有公开成品。"
+    },
+    {
+      "id": "A4",
+      "title": "The Well：WebGPU 实时黑洞，配 Geist Mono 和 Pixel 字体做的科幻界面",
+      "handle": "jasperketone",
+      "url": "https://x.com/jasperketone/status/2123897294928167005",
+      "links": [
+        {
+          "text": "demo · The Well（the-well.jake101.workers.dev）",
+          "url": "https://the-well.jake101.workers.dev/"
+        }
+      ],
+      "look": "看黑洞成形那几秒：引力透镜把背景星光弯成一圈，左下角一行细字「Gravity remembers what we forget.」压在角落不抢戏。",
+      "judge": {
+        "learn": "大场面配小字：画面已经足够满时，文字只用一行细等宽字放角落，靠留白而不是字号建立层级。前面的加载段用 Geist Pixel 做「仪器读数」，和后面的黑洞是同一个世界观。",
+        "new": "光线步进的引力透镜 + 15 万个 GPU 粒子，在手机上也做了优化（作者原话）。",
+        "cliche": "紫蓝色黑洞 + 宇航员剪影是太空题材的标配画面。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Brand engineering：把纽约地铁标识系统拆成人和 agent 都能拼的零件库",
+      "handle": "Markiian_B",
+      "url": "https://x.com/Markiian_B/status/2123895099465797634",
+      "links": [
+        {
+          "text": "文章 · supermega.design/brand-engineering",
+          "url": "https://supermega.design/brand-engineering"
+        }
+      ],
+      "look": "看 Figma 素材面板：圆形线路标、箭头、「Exit / Transfer」条，一个个被拖出来，直接拼成一块完整的站牌。",
+      "judge": {
+        "learn": "品牌不是一本 PDF，而是四层：parts（零件，做成 Figma 组件）、rules（带理由的规则）、tools（生成器和 agent）、guides（给人看的一页 + 给 agent 读的 skill）。拿 Vignelli 和 Noorda 1970 年的地铁规范来试，是因为那套系统本来就是模块化的，最适合验证方法。",
+        "new": "新在把「给 agent 的 guide」当成和人用规范平级的交付物。",
+        "cliche": "用经典地铁系统做演示很讨巧，真实品牌没这么干净；方法论文章有为工作室招揽的成分。"
+      },
+      "note": "同一作者的后续帖专门讲地铁试验：https://x.com/Markiian_B/status/2124241096159166765"
+    },
+    {
+      "id": "B2",
+      "title": "diagram-design：让 agent 画出杂志排版感的图，而不是 Mermaid 味的方框箭头",
+      "handle": "stellargent_lab",
+      "url": "https://x.com/stellargent_lab/status/2123987124752146432",
+      "links": [
+        {
+          "text": "官网 · diagramdesign.dev",
+          "url": "https://diagramdesign.dev/"
+        },
+        {
+          "text": "GitHub · cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        }
+      ],
+      "look": "看「Same content. Redrawn.」那一页：同一份内容，从灰框流程图重画成有标题、有留白、有一处赤红强调的编辑式图表。",
+      "judge": {
+        "learn": "它的规矩值得抄进自己的图表规范：不用阴影、不用 Mermaid 默认样式、一张图只留一个强调色，输出单个 HTML + SVG 文件。还能读你网站的颜色和字体写进 style guide，让图跟品牌走。",
+        "new": "把「图表审美」做成 agent skill，几十种图型（作者写 45 种）按内容自动选。",
+        "cliche": "衬线标题 + 米白底 + 一点红，已经是 2026 年「有品位的 AI 产出」的标准长相，用多了一样会撞脸。"
+      },
+      "note": "原帖是韩文介绍帖，项目作者是 cathrynlavery（GitHub）。"
+    },
+    {
+      "id": "B3",
+      "title": "Vercel 的 UI SDK：只给行为，部件和标签名由你自己定",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2124152543727243399",
+      "links": [
+        {
+          "text": "官网 · ui-sdk.dev",
+          "url": "https://ui-sdk.dev/"
+        }
+      ],
+      "look": "看代码第二段：alertDialog 只是一个行为原语，createParts 时你自己指定 trigger 是 button、title 是 h2，然后叫它 Confirm。",
+      "judge": {
+        "learn": "组件库的分层：键盘、焦点、ARIA 这些「行为」交给库，外观和命名留给自己。对 agent 生成组件库特别友好，因为 agent 只需要拼部件，不用和别人的样式打架。",
+        "new": "同一份原语同时出 React、Vue、Svelte、Solid、Web Components 五套。",
+        "cliche": "无样式组件（headless）不是新概念，Radix、Ark 早就这么做。"
+      },
+      "note": "原帖只有代码截图，无视频。"
+    },
+    {
+      "id": "B4",
+      "title": "Claude Design 的 Tweaks：一份设计，开出几十个可切换的版本",
+      "handle": "futurepedia_io",
+      "url": "https://x.com/futurepedia_io/status/2124014243318284534",
+      "links": [],
+      "look": "看「Explore options」那段：右下角面板切换 Hero 布局、强调色、圆角，同一个落地页实时换样。",
+      "judge": {
+        "learn": "把设计决策做成参数面板：导航、按钮、字号、间距、强调色各自成一个旋钮，先比较再定稿。这是把「出三个方向」变成可以连续调的空间。",
+        "new": "对 AI 设计工具来说，交付的不再是一张图，而是一个带旋钮的设计。",
+        "cliche": "讲解视频是标准的口播 + 大字幕带货格式；示例页本身（深蓝底 + 罐子产品图）很普通。"
+      },
+      "note": "视频讲解人是帖子里写的 Kevin Hutson，futurepedia 是转发介绍方。Claude Design 产品页未能打开核对，所以没填链接。"
+    },
+    {
+      "id": "D1",
+      "title": "STUDIO HERRSTRÖM 给 Sony Music 旗下厂牌 Milkshake 做的识别：路标和改装车文化",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2123942077532885268",
+      "links": [],
+      "look": "看反光背心背后：版权行、厂牌 logo、圆圈里的 P 和 SE，排得像一张唱片封底，印在荧光黄上。",
+      "judge": {
+        "learn": "周边选物就是识别的一部分：反光背心本来就是路上的视觉语言，把唱片封底的法律小字搬上去，一件物品同时讲清「厂牌」和「路」两个概念。",
+        "new": "用工装物件当音乐周边，比 T 恤有态度。",
+        "cliche": "荧光黄 + 黑色几何无衬线这两年在品牌里已经很多，靠的是物件选得好，不是配色。"
+      },
+      "note": "图片来自 abduzeedo 的报道帖，原作者为 STUDIO HERRSTRÖM；没有找到工作室自己的项目页，所以没填链接。"
+    },
+    {
+      "id": "F1",
+      "title": "Codevember 第 21 天：把 Mœbius《Incal》式的漫画格，立成一个能走进去的纸盒世界",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2124057202604261485",
+      "links": [
+        {
+          "text": "demo · Codevember Mœbius strip",
+          "url": "https://karimbeyrouti.github.io/rainforest/codevember.html#/moebius-strip"
+        }
+      ],
+      "look": "看画面边缘的漫画格：镜头往前走时，四周的分格框跟着变，像在一页漫画里换格。",
+      "judge": {
+        "learn": "风格不是贴滤镜：平涂色块、清晰墨线、高饱和赭红和青蓝，加上「纸片立在盒子里」的结构，三件事一起才像 Mœbius。",
+        "new": "把漫画的分格当作镜头语言用在 3D 漫游里。",
+        "cliche": "同一作者这个月一直在做「名家画风 × 小世界」系列，套路已经固定，这一期胜在题材。"
+      }
+    }
+  ]
+}

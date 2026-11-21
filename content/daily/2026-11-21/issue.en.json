@@ -1,0 +1,209 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A New York street in the browser, with a HUD better than the car"
+    },
+    {
+      "id": "B1",
+      "text": "Subway signs broken into parts an agent can assemble"
+    },
+    {
+      "id": "F1",
+      "text": "A Moebius comic panel stood up as a box you can walk into"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Slop New York: a drivable New York block running on three.js and WebGPU",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2124159192701476907",
+      "links": [
+        {
+          "text": "demo · Slop New York",
+          "url": "https://mrdoob.github.io/slop-newyork/"
+        },
+        {
+          "text": "GitHub · mrdoob/slop-newyork",
+          "url": "https://github.com/mrdoob/slop-newyork"
+        }
+      ],
+      "look": "Ignore the flying pedestrians and watch the HUD in the four corners: street signs in New York green-and-white, a speed card, a minimap and a mode switcher, all pushed back into translucent dark panels.",
+      "judge": {
+        "learn": "HUD restraint: information hugs the corners, borrows real street-sign language (7th Ave / W 42nd St) instead of invented icons, and the center stays with the scene. The Golden Hour toggle turns lighting parameters into one button.",
+        "new": "The three.js author running a whole city block at 60fps in the browser with WebGPU and TSL is a demonstration of how heavy the web can get. The post does not say what the new feature is; on screen it looks like ragdoll physics for pedestrians hit by the taxi.",
+        "cliche": "Ragdoll pedestrians are an old GTA joke, and the word Slop in the name is self-mocking. Do not treat it as a benchmark for urban realism."
+      },
+      "note": "The post does not say what the new feature is; the read above comes from the footage."
+    },
+    {
+      "id": "A2",
+      "title": "Codevember day 20, Cocoon: a butterfly emerging and opening its wings in the browser",
+      "handle": "ajc_builds",
+      "url": "https://x.com/ajc_builds/status/2123929102373851506",
+      "links": [
+        {
+          "text": "demo · Cocoon (adamwebsite.com)",
+          "url": "https://adamwebsite.com/codevember/20-cocoon/"
+        },
+        {
+          "text": "GitHub · acher249/codevember-2026",
+          "url": "https://github.com/acher249/codevember-2026/tree/main/20-cocoon"
+        }
+      ],
+      "look": "Watch the first time the wings open: crumpled and dark, then slowly flattening into blue sheen while the backlight brightens behind it.",
+      "judge": {
+        "learn": "The author says the interaction is subtle and the focus is the animation. Narrative motion like this runs on pacing: a slow unfold plus light that answers it carries more weight than extra particles. The tuning panel on the right is public too, a good study in how to expose parameters.",
+        "new": "WebGPU and react-three-fiber reach near-photographic depth of field and backlight, open source and playable.",
+        "cliche": "Shallow focus with golden bokeh is this month's Codevember default filter; the composition is not new."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "A clock component that springs open like the Dynamic Island",
+      "handle": "oliviapruz",
+      "url": "https://x.com/oliviapruz/status/2123918209619283971",
+      "links": [],
+      "look": "Watch the small 11:09 AM pill open into a card: width and height overshoot slightly, settle back, and the digits roll one by one.",
+      "judge": {
+        "learn": "A natural spring applied to a tiny component: the pill and the card are one container changing shape, not two layers cross-fading, so the eye can follow it. Monospaced digits keep the width steady while they roll.",
+        "new": "Not new, and the author says they are learning UI animation. What is worth seeing is how well the exercise was chosen.",
+        "cliche": "Dark card plus a small orange status dot is a common Dribbble recipe; the Dunder Mifflin joke is just an easter egg."
+      },
+      "note": "Concept exercise, no public build."
+    },
+    {
+      "id": "A4",
+      "title": "The Well: a real-time WebGPU black hole with a sci-fi interface in Geist Mono and Geist Pixel",
+      "handle": "jasperketone",
+      "url": "https://x.com/jasperketone/status/2123897294928167005",
+      "links": [
+        {
+          "text": "demo · The Well (the-well.jake101.workers.dev)",
+          "url": "https://the-well.jake101.workers.dev/"
+        }
+      ],
+      "look": "Watch the seconds where the black hole forms: lensing bends the starlight into a ring, while one thin line, Gravity remembers what we forget, sits quietly in the lower left.",
+      "judge": {
+        "learn": "Big scene, small type: when the image is already full, one line of thin monospace in a corner builds hierarchy through space, not size. The loading sequence uses Geist Pixel as instrument readouts, the same world as the black hole that follows.",
+        "new": "Ray-marched gravitational lensing and 150,000 GPU particles, with mobile optimization according to the author.",
+        "cliche": "A violet-blue black hole and an astronaut silhouette are the stock space picture."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Brand engineering: the New York subway sign system broken into a parts library for people and agents",
+      "handle": "Markiian_B",
+      "url": "https://x.com/Markiian_B/status/2123895099465797634",
+      "links": [
+        {
+          "text": "article · supermega.design/brand-engineering",
+          "url": "https://supermega.design/brand-engineering"
+        }
+      ],
+      "look": "Watch the Figma assets panel: route bullets, arrows and Exit / Transfer bars dragged out one by one and assembled into a complete station sign.",
+      "judge": {
+        "learn": "A brand is not a PDF but four layers: parts (Figma components), rules (decisions with reasons), tools (generators and an agent) and guides (one page for people, one skill for agents). Testing it on the 1970 Vignelli and Noorda subway manual works because that system was modular to begin with.",
+        "new": "The guide for agents is treated as a deliverable on equal footing with the guide for people.",
+        "cliche": "A classic subway system is a flattering demo; real brands are messier, and the method write-up is partly studio marketing."
+      },
+      "note": "The same author's follow-up post covers the subway test: https://x.com/Markiian_B/status/2124241096159166765"
+    },
+    {
+      "id": "B2",
+      "title": "diagram-design: agents drawing editorial diagrams instead of Mermaid-style boxes and arrows",
+      "handle": "stellargent_lab",
+      "url": "https://x.com/stellargent_lab/status/2123987124752146432",
+      "links": [
+        {
+          "text": "site · diagramdesign.dev",
+          "url": "https://diagramdesign.dev/"
+        },
+        {
+          "text": "GitHub · cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        }
+      ],
+      "look": "Watch the Same content. Redrawn. page: the same content goes from a grey box flowchart to an editorial diagram with a title, white space and one red accent.",
+      "judge": {
+        "learn": "Its rules are worth copying into any chart standard: no shadows, no default Mermaid styling, one accent color per diagram, a single HTML plus SVG file as output. It can also read your site's colors and fonts into a style guide so diagrams follow the brand.",
+        "new": "Diagram taste packaged as an agent skill, picking from dozens of diagram types (45 by the author's count) based on the content.",
+        "cliche": "Serif headline, off-white ground and a touch of red is already the standard look of tasteful AI output in 2026; overuse will make it collide."
+      },
+      "note": "The source post is a Korean introduction; the project author is cathrynlavery on GitHub."
+    },
+    {
+      "id": "B3",
+      "title": "Vercel's UI SDK: it ships behavior, you choose the parts and the tag names",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2124152543727243399",
+      "links": [
+        {
+          "text": "site · ui-sdk.dev",
+          "url": "https://ui-sdk.dev/"
+        }
+      ],
+      "look": "Read the second block of code: alertDialog is only a behavior primitive; in createParts you decide trigger is a button and title is an h2, then call it Confirm.",
+      "judge": {
+        "learn": "Layering a component library: keyboard, focus and ARIA behavior come from the library, while look and naming stay yours. That suits agents building component libraries, since they only assemble parts and never fight someone else's styles.",
+        "new": "One primitive outputs React, Vue, Svelte, Solid and Web Components at once.",
+        "cliche": "Headless components are not a new idea; Radix and Ark have done this for years."
+      },
+      "note": "The post is a code screenshot only, no video."
+    },
+    {
+      "id": "B4",
+      "title": "Tweaks in Claude Design: one design opened up into dozens of switchable versions",
+      "handle": "futurepedia_io",
+      "url": "https://x.com/futurepedia_io/status/2124014243318284534",
+      "links": [],
+      "look": "Watch the Explore options section: the panel at lower right swaps hero layout, accent color and corner radius, and the same landing page changes live.",
+      "judge": {
+        "learn": "Design decisions as a parameter panel: navigation, buttons, type size, spacing and accent each become a knob, compared before committing. It turns giving three directions into a continuous space to tune.",
+        "new": "For AI design tools, the deliverable stops being one image and becomes a design with knobs.",
+        "cliche": "The explainer is the standard talking head with big captions; the sample page itself, dark blue with a product can, is ordinary."
+      },
+      "note": "The presenter is Kevin Hutson, as named in the post; futurepedia is the account resharing it. The Claude Design product page could not be opened to check, so no link is given."
+    },
+    {
+      "id": "D1",
+      "title": "STUDIO HERRSTRÖM's identity for Milkshake, a Sony Music label: road signs and car culture",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2123942077532885268",
+      "links": [],
+      "look": "Look at the back of the hi-vis vest: copyright line, label logo, the circled P and SE, set like the back of a record sleeve, printed on acid yellow.",
+      "judge": {
+        "learn": "Merch choice is part of the identity: a hi-vis vest already speaks the visual language of the road, and moving the record sleeve's legal small print onto it lets one object say both label and road.",
+        "new": "Workwear as music merch has more attitude than another T-shirt.",
+        "cliche": "Acid yellow with black geometric sans is common in branding these days; the strength is the object, not the palette."
+      },
+      "note": "Images come from abduzeedo's coverage post; the work is by STUDIO HERRSTRÖM. No project page from the studio was found, so no link is given."
+    },
+    {
+      "id": "F1",
+      "title": "Codevember day 21: a comic panel in the style of Moebius's Incal, stood up as a paper box world you can walk into",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2124057202604261485",
+      "links": [
+        {
+          "text": "demo · Codevember Moebius strip",
+          "url": "https://karimbeyrouti.github.io/rainforest/codevember.html#/moebius-strip"
+        }
+      ],
+      "look": "Watch the comic frames at the edge of the image: as the camera moves forward, the panel borders around it change, like turning from one panel to the next.",
+      "judge": {
+        "learn": "Style is not a filter: flat color fields, clean ink lines, saturated ochre-red and teal, plus the structure of paper cutouts standing in a box. All three together make it read as Moebius.",
+        "new": "Comic paneling used as camera language in a 3D walkthrough.",
+        "cliche": "The same author has run a famous-style-times-tiny-world series all month; the formula is set, and this one wins on subject."
+      }
+    }
+  ]
+}
