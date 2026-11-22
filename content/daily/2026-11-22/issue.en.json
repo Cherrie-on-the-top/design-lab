@@ -1,0 +1,175 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Tap “Sunset” and the whole room warms up"
+    },
+    {
+      "id": "B1",
+      "text": "Agent handoffs drawn as swimlanes"
+    },
+    {
+      "id": "D1",
+      "text": "RIBA’s letters are built from gaps"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "A4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "A desk rebuilt in three.js: every object is clickable, and a Liquid Glass panel switches time of day",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2124431846859813234",
+      "links": [
+        {
+          "text": "demo · threeui.com/studio-glass",
+          "url": "https://threeui.com/studio-glass"
+        }
+      ],
+      "look": "Watch the glass panel top-left: tap “Sunset” and walls, desk and window light all warm together; switch to night and the lamp is the only warm thing left.",
+      "judge": {
+        "learn": "Lighting designed as UI state: one button drives the whole scene’s colour temperature, not just a background swap. The panel sits translucent in a corner and leaves the centre to the scene.",
+        "new": "The author says GPT 6.2 Astra built it, and open-sourced three skills (glass, shaders, 3D room), turning the craft into reusable recipes.",
+        "cliche": "Dark wood desk, tree shadows, mountain wallpaper on the monitor: the stock set for 3D desks. Liquid Glass is the skin of the moment."
+      },
+      "note": "The skill links are in the original post; only the demo is listed here."
+    },
+    {
+      "id": "A2",
+      "title": "A rating flow that replaces scores with four quick either-or picks",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2124428446197764214",
+      "links": [],
+      "look": "Watch the middle: two posters side by side, pick one, the other is replaced; after four rounds it lands on a rank, “#8”.",
+      "judge": {
+        "learn": "Swap a hard judgement (score 1–10) for an easy one (pick one of two) and let the system compute the rank. Less effort, more trustworthy data.",
+        "new": "Pairwise comparison is old; the new part is squeezing it into four steps with big posters, so ranking becomes a few-second game.",
+        "cliche": "Dark list plus poster thumbnails is the usual film-app shell; the flow is the only highlight."
+      },
+      "note": "Concept exploration; no public product link."
+    },
+    {
+      "id": "A3",
+      "title": "Drip: drag a file to the Mac notch and see only the jobs that fit it",
+      "handle": "neebarp_tech",
+      "url": "https://x.com/neebarp_tech/status/2124496481860383229",
+      "links": [
+        {
+          "text": "Product · drip.neebarp.com",
+          "url": "https://drip.neebarp.com/"
+        }
+      ],
+      "look": "Watch the moment the file reaches the top: the notch opens into a row of action cards, and on release the new file lands next to the original.",
+      "judge": {
+        "learn": "Entry organised by object, not by app: hold the file first, then see what it can do. The “which app does this?” step disappears.",
+        "new": "Turning the notch from decoration into a drop target is a serious use of a hardware gap.",
+        "cliche": "Lilac gradient and big headline are the standard Mac-utility launch film."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Pocket World: a three.js village where seasons and weather switch, and the ambience changes with them",
+      "handle": "cipherwrk",
+      "url": "https://x.com/cipherwrk/status/2124465696025547212",
+      "links": [
+        {
+          "text": "demo · pocket-world1.vercel.app",
+          "url": "https://pocket-world1.vercel.app"
+        }
+      ],
+      "look": "Watch one camera angle go from snow to green to autumn orange: only materials and tones change, buildings and terrain stay put.",
+      "judge": {
+        "learn": "One set of geometry, several palettes: colour carries the seasons. The cheapest structure for theme switching.",
+        "new": "The author says ambient sound changes with season and weather; the clip is muted, so open the demo to hear it.",
+        "cliche": "Low-poly villages are the most common three.js subject."
+      },
+      "note": "The sound change is the author’s claim; the site clip has no audio."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Handoff Swimlanes: a BPMN swimlane component for AI agents",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2124467796491067537",
+      "links": [
+        {
+          "text": "Component · affectUI Handoff Swimlanes",
+          "url": "https://www.affectui.com/components/handoff-swimlanes"
+        }
+      ],
+      "look": "Watch the orange “waiting on you” node: the flow stops where a human must approve, shows a card, and only moves right after approval.",
+      "judge": {
+        "learn": "Each lane is a role (you, planner, coder, reviewer); a handoff is a line across lanes. Who is waiting on whom is visible at a glance.",
+        "new": "Borrows classic BPMN swimlanes for agent workflows and makes human approval a first-class node.",
+        "cliche": "Thin-line light mode, then the same in dark: the standard component showcase."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Steve Ruiz lays out his Linear tickets on a canvas, dependencies flowing left to right",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2124574931354882131",
+      "links": [],
+      "look": "Watch it zoom out from cards to the full dependency map: the further right, the more it depends on what’s to the left.",
+      "judge": {
+        "learn": "Space instead of a list: direction is information (left first, right later), so you know what to do next without reading.",
+        "new": "A side tool by the tldraw author for tracking big projects, by his own account not a product.",
+        "cliche": "Dependency graphs aren’t new; the strength is one simple constraint: a single direction."
+      },
+      "note": "The author calls it a personal side project; no public product."
+    },
+    {
+      "id": "B3",
+      "title": "Tiny Actors: an ant simulation driven directly by a statechart; tap an ant to see its state",
+      "handle": "_dhamidi",
+      "url": "https://x.com/_dhamidi/status/2124420778737164325",
+      "links": [],
+      "look": "Watch the statechart panel below: while following an ant, its current state lights up and jumps with its behaviour.",
+      "judge": {
+        "learn": "Model and program are the same thing: the drawn statechart is the running logic, so it doubles as a debugging UI.",
+        "new": "Statecharts as observable UI, not just a diagram in a doc.",
+        "cliche": "Still an engineer’s interface: dense, and the layout needs more air."
+      },
+      "note": "tinyactors.dev from the post didn’t load when checked (timeout), so no product link is listed."
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Johnson Banks’ new mark for RIBA: letters made of gaps",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2124545933383983609",
+      "links": [],
+      "look": "Look at the space inside R, B and A: the letters aren’t drawn, they are the gaps left between geometric blocks.",
+      "judge": {
+        "learn": "Concept and audience fit tightly: architects work with solid and void, and the mark turns that act into letterforms.",
+        "new": "The post mentions the old RIBA red is back, plus a stencil ruler: the brand reaches the architect’s own tools.",
+        "cliche": "Side-lit 3D letters are a pitch-deck render, not how the mark will look on real materials."
+      },
+      "note": "Designed by Johnson Banks (per the post); the still is the post’s first image."
+    },
+    {
+      "id": "D2",
+      "title": "Tabbbb: an online bakery for office workers, with pixel letters morphing to a typing rhythm",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2124465620167037166",
+      "links": [
+        {
+          "text": "Case study · M — N Associates: Tabbbb",
+          "url": "https://m-n.associates/work/tabbbb/"
+        }
+      ],
+      "look": "Watch the big letter bottom-left: pixel blocks break and re-form through B, A, K, E while the input on the right types “tabbbb_”.",
+      "judge": {
+        "learn": "The “bbbb” in the name is the sound of hammering a key; the whole identity is built on typing — cursor, input field, pixel type — which matches the office setting.",
+        "new": "Putting a bakery into the visual language of a work computer: the category-context mismatch is the hook.",
+        "cliche": "Butter yellow with dark brown is a safe bakery palette; the novelty is in the concept."
+      },
+      "note": "Designed by M — N Associates (per the post and case study)."
+    }
+  ]
+}

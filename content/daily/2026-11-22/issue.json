@@ -1,0 +1,175 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "点一下「日落」，整间屋子跟着变暖"
+    },
+    {
+      "id": "B1",
+      "text": "把 agent 交接画成泳道图"
+    },
+    {
+      "id": "D1",
+      "text": "RIBA 的字母是用缝隙搭出来的"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "A4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "three.js 复刻的一张书桌：桌上每件东西都能点，Liquid Glass 面板一键换时段",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2124431846859813234",
+      "links": [
+        {
+          "text": "demo · threeui.com/studio-glass",
+          "url": "https://threeui.com/studio-glass"
+        }
+      ],
+      "look": "盯住左上角那块玻璃面板：点下「Sunset」，墙面、桌面、窗外光线一起转暖，再切到夜里，台灯成了唯一的暖色。",
+      "judge": {
+        "learn": "光照当成界面状态来设计：一个按钮驱动整场的色温和明暗，而不是只换背景图。面板半透明、贴在角上，画面中心留给场景。",
+        "new": "作者说这是用 GPT 6.2 Astra 做的，并开源了玻璃、着色器、3D 房间三份 skill，等于把手艺拆成了可复用的配方。",
+        "cliche": "「深色木桌 + 窗外树影 + 显示器上的山景壁纸」是这类 3D 桌面的标准布景；Liquid Glass 也是当下最流行的皮。"
+      },
+      "note": "开源 skill 的具体链接在原帖正文里，这里只放 demo。"
+    },
+    {
+      "id": "A2",
+      "title": "用四次「二选一」代替打分的评分流程",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2124428446197764214",
+      "links": [],
+      "look": "看中间几秒：两张海报并排，选一张，另一张换新；四轮之后直接给出「#8」的名次。",
+      "judge": {
+        "learn": "把难的判断（给 1–10 分）换成容易的判断（两个里挑一个），排名由系统算。交互成本降了，数据反而更可信。",
+        "new": "成对比较本身是老方法，新在把它压进四步、配上海报大图，让「排名」变成一段几秒的小游戏。",
+        "cliche": "深色列表 + 海报缩略图的影视 app 外壳很常见，亮点只在流程。"
+      },
+      "note": "概念探索，作者未给公开成品链接。"
+    },
+    {
+      "id": "A3",
+      "title": "Drip：把文件拖到 Mac 刘海，只弹出这个文件能用的操作",
+      "handle": "neebarp_tech",
+      "url": "https://x.com/neebarp_tech/status/2124496481860383229",
+      "links": [
+        {
+          "text": "产品 · drip.neebarp.com",
+          "url": "https://drip.neebarp.com/"
+        }
+      ],
+      "look": "看文件被拖到屏幕顶部的瞬间：刘海展开成一排操作卡，松手后新文件落在原文件旁边。",
+      "judge": {
+        "learn": "入口按「对象」而不是按「应用」组织：先拿着文件，再看它能做什么，省掉「这事该用哪个 app」那一步。",
+        "new": "把刘海从摆设变成拖放目标，是对硬件缺口的一次正经利用。",
+        "cliche": "演示片的浅紫渐变底和大标题是 Mac 小工具发布片的常规打法。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Pocket World：切换季节和天气的 three.js 小村庄，环境音跟着变",
+      "handle": "cipherwrk",
+      "url": "https://x.com/cipherwrk/status/2124465696025547212",
+      "links": [
+        {
+          "text": "demo · pocket-world1.vercel.app",
+          "url": "https://pocket-world1.vercel.app"
+        }
+      ],
+      "look": "看同一个机位里雪地变绿、再变成秋天的橙色：只换材质和色调，房子和地形一动不动。",
+      "judge": {
+        "learn": "同一套几何、几套配色方案，靠色彩撑起四季，是做主题切换最省的结构。",
+        "new": "作者说环境音会随季节天气变化；片段已去声，这一点要打开 demo 自己听。",
+        "cliche": "低多边形小村庄是 three.js 作品里最常见的题材。"
+      },
+      "note": "环境音变化是原帖的说法，网站片段无声。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Handoff Swimlanes：给 AI agent 用的 BPMN 泳道图组件",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2124467796491067537",
+      "links": [
+        {
+          "text": "组件 · affectUI Handoff Swimlanes",
+          "url": "https://www.affectui.com/components/handoff-swimlanes"
+        }
+      ],
+      "look": "看橙色的「等待你」节点：流程走到需要人批准时停住，弹出卡片，点了批准才继续往右走。",
+      "judge": {
+        "learn": "每条泳道是一个角色（人、规划、写代码、审查），交接就是跨泳道的线。谁在等谁，一眼就能看清。",
+        "new": "把老牌的 BPMN 泳道借给 agent 工作流，并把「人工审批」做成流程里的一个一等节点。",
+        "cliche": "浅色细线 + 深色模式各来一遍，是组件展示的标准动作。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Steve Ruiz 把 Linear 工单铺在画布上，依赖关系从左往右走",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2124574931354882131",
+      "links": [],
+      "look": "看画面从卡片拉远成整张依赖图：越靠右的票，越依赖左边的票先完成。",
+      "judge": {
+        "learn": "把列表换成空间：方向本身就是信息（左先右后），不用读字就知道该先做什么。",
+        "new": "tldraw 作者自己的副业小工具，作者说是为了追踪大项目，不是产品。",
+        "cliche": "依赖图本身不新，好在约束简单：只有一个方向。"
+      },
+      "note": "作者称这是自用的副业项目，没有公开成品。"
+    },
+    {
+      "id": "B3",
+      "title": "Tiny Actors：用 statechart 直接驱动的蚂蚁模拟，点一只蚂蚁看它的状态",
+      "handle": "_dhamidi",
+      "url": "https://x.com/_dhamidi/status/2124420778737164325",
+      "links": [],
+      "look": "看下方的状态图面板：跟随某只蚂蚁时，它当前所在的状态会亮起，跟着它的行为跳转。",
+      "judge": {
+        "learn": "模型和程序是同一个东西：画出来的状态图就是运行中的逻辑，所以能直接拿来做调试界面。",
+        "new": "把 statechart 当成可观察的 UI，而不只是写在文档里的设计图。",
+        "cliche": "界面还偏工程师审美，信息很密，排版要再松一些。"
+      },
+      "note": "原帖给的 tinyactors.dev 在核对时没有打开（超时），所以没填成品链接。"
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Johnson Banks 给 RIBA（英国皇家建筑师学会）做的新标志：字母由缝隙构成",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2124545933383983609",
+      "links": [],
+      "look": "看 R、B、A 之间的空白：字母不是画出来的，是相邻几何块之间留下的缝隙。",
+      "judge": {
+        "learn": "概念和受众贴得很紧：建筑师就是在处理实体与空隙，标志把这个动作做成了字形。",
+        "new": "帖子提到恢复了 RIBA 的老红色，还有一把镂空模板尺，品牌延伸到了建筑师的工具上。",
+        "cliche": "图里这种侧光打出的 3D 字是提案常用的渲染，不等于标志在实际物料上的样子。"
+      },
+      "note": "设计方为 Johnson Banks（据原帖）；静态图为原帖第一张。"
+    },
+    {
+      "id": "D2",
+      "title": "Tabbbb：卖给上班族的线上面包店，像素字母在键盘节奏里变形",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2124465620167037166",
+      "links": [
+        {
+          "text": "案例 · M — N Associates: Tabbbb",
+          "url": "https://m-n.associates/work/tabbbb/"
+        }
+      ],
+      "look": "看左下角的大字母：像素块在 B、A、K、E 之间碎开再拼起，右边输入框同步打出「tabbbb_」。",
+      "judge": {
+        "learn": "名字里的「bbbb」就是连按键盘的声音，整个识别围绕「打字」展开：光标、输入框、像素字，和办公室场景对上了。",
+        "new": "把面包店放进工作电脑的视觉语言里，品类和场景的错位是记忆点。",
+        "cliche": "奶黄底 + 深棕字的烘焙配色很安全，新意主要靠概念。"
+      },
+      "note": "设计方为 M — N Associates（据原帖和案例页）。"
+    }
+  ]
+}
