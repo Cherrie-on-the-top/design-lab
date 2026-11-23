@@ -1,0 +1,185 @@
+{
+  "line": [
+    {
+      "id": "B2",
+      "text": "把 agent 的每个状态画成一张地铁图"
+    },
+    {
+      "id": "A2",
+      "text": "先读后写，160ms 变 4ms"
+    },
+    {
+      "id": "A1",
+      "text": "商品页从一屏乱码里显影"
+    }
+  ],
+  "reel": [
+    "B2",
+    "A1",
+    "A4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "Decoding interfaces：商品页先是一屏字符雨，再「解码」成真正的界面",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2124903277036745191",
+      "links": [],
+      "look": "盯住右上角的标题「Terminal MK II」：字符一格格乱跳，再一格格定住，图片区同时从 ASCII 拼成照片。",
+      "judge": {
+        "learn": "转场不是淡入，而是让每个字符都有自己的「锁定时刻」：标题先定、正文后定，读者的视线被这个顺序牵着走。深色底、低饱和绿，字符雨不抢产品的戏。",
+        "new": "把常见的文字 scramble 效果扩展到整页，连图片也走同一套解码语言，界面和内容第一次用同一种材质出场。",
+        "cliche": "黑客帝国式字符雨本身是老梗，复古终端电脑也是当下最常见的道具；放进真实产品要克制使用频率，否则只剩噱头。"
+      },
+      "note": "作者在评论里说可能会放进 aiforui.dev/lab，目前没有公开成品。"
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "瀑布流卡顿的根因：读一个高度、写一个样式，循环里每次都逼浏览器重排",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2124867210258563232",
+      "links": [],
+      "look": "看两张卡片下方的数字：同样拖动宽度滑杆、264 张图，左边 160 ms 一帧，右边 4 ms 一帧，代码只差一行顺序。",
+      "judge": {
+        "learn": "先把所有 offsetHeight 读完，再一次性写 gridRowEnd。左右并排、同一个滑杆、底下直接贴代码，这种「对照实验式」的演示比任何解释都有说服力。",
+        "new": "layout thrashing 是老知识，新在把它放进设计师常用的 moodboard 场景，并把帧耗时直接标红标蓝，设计和性能讲成一件事。",
+        "cliche": "左错右对的双栏对比图是技巧帖的标准格式，好在信息密度够。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Fieldnote CRM：拖一张卡进「Closed won」，预测曲线、配额和 toast 一起更新",
+      "handle": "dejvdesign",
+      "url": "https://x.com/dejvdesign/status/2124865552250515922",
+      "links": [
+        {
+          "text": "demo · fieldnote-crm-pi.vercel.app",
+          "url": "https://fieldnote-crm-pi.vercel.app"
+        }
+      ],
+      "look": "盯住卡片落进最右一列的瞬间：上方的加权预测数字跳动，右下角冒出彩色纸屑，底部 toast 带着「Undo」。",
+      "judge": {
+        "learn": "一次拖拽同时回写三层信息（看板、预测曲线、配额进度），用户能立刻看到「我这一下改变了什么」。破坏性操作给 Undo 而不是确认弹窗，节奏不被打断。",
+        "new": "把看板和预测图放在同一屏且实时联动，在 CRM 里少见；大多数产品要切到报表页才看得到影响。",
+        "cliche": "成交时撒纸屑是 Linear 系产品的常规彩蛋；浅灰底加细边卡片的 SaaS 皮也很标准。"
+      },
+      "note": "与 @madebymicrodose 合作。"
+    },
+    {
+      "id": "A4",
+      "title": "Codevember 第 23 天：用球面反演搭出的 Kleinian 分形，镜头读分形自己的距离场自动飞行",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2124801833990508977",
+      "links": [
+        {
+          "text": "demo · Codevember Fractal Voids",
+          "url": "https://karimbeyrouti.github.io/rainforest/codevember.html#/fractal-voids?look=bone&seed=4439"
+        }
+      ],
+      "look": "看镜头穿过圆洞时的景深：近处的骨白色环圈虚化，远处的青绿空腔清楚，像在显微镜下游过一块珊瑚。",
+      "judge": {
+        "learn": "配色只用骨白、暗金、青绿三种，分形的复杂度靠明度层次而不是彩虹色来读，这是数学图形避免「屏保感」的关键。",
+        "new": "镜头路径不是手调关键帧，而是根据距离场自己避障，形式和运动出自同一套数学。",
+        "cliche": "分形飞行本身是 shader 圈的经典题材，难出新意；这条胜在调色和景深。"
+      }
+    },
+    {
+      "id": "B1",
+      "title": "两层 token：原始值不带含义，语义 token 只管角色，切主题时界面不乱",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2124828365823615017",
+      "links": [],
+      "look": "看会议室预订卡片在浅色、深色、更深三套主题间切换：左右标注的 token 名字不变，只有后面的原始色值在换。",
+      "judge": {
+        "learn": "content-tertiary 指向 sand.1000、accent 指向 cobalt.900：组件只认角色名，主题只改映射。作者的论点是这同样约束 AI agent，让它更难写出错的颜色。",
+        "new": "把设计系统的目的从「统一」重新表述为「让人和 agent 都更难做错决定」，这是给 AI 时代设计系统的一个好定义。",
+        "cliche": "primitive / semantic 两层 token 是业界通行做法（各大设计系统都这么分），不新，新的只是论述角度。"
+      },
+      "note": "作者在回复里给的链接是他的课程报名页，不算成品，这里不放。"
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Agent State Machine：把 AI agent 能处在的每个状态和此刻所在的位置画成一张图",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2124893987332837691",
+      "links": [
+        {
+          "text": "组件 · affectUI Agent State Machine",
+          "url": "https://www.affectui.com/components/agent-state-machine"
+        }
+      ],
+      "look": "盯住橙色的「Waiting for you」节点：点开后弹出「需要你批准才能改账单代码」，边上写着停留 41 秒、进入 1 次，下面是 Reject / Approve。",
+      "judge": {
+        "learn": "每条边上标进入次数（1×、0×），没走到的状态整块变淡并写「Not reached」，一眼看出 agent 走过哪条路、卡在哪。需要人介入的状态单独用暖色，是整张图唯一的强调色。",
+        "new": "把 statechart 从工程文档变成可交互的运行时界面：同一张图既是流程说明，也是实时监控面板。",
+        "cliche": "浅灰卡片节点加细线箭头的样式和常见流程图工具接近，好在信息层级克制。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Context Compaction：agent 的上下文窗口逐渐填满，再折叠成一段摘要",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2124801481270493221",
+      "links": [
+        {
+          "text": "组件 · affectUI Context Compaction",
+          "url": "https://www.affectui.com/components/context-compaction"
+        }
+      ],
+      "look": "看顶部那条彩色进度条：按「你、agent、工具、文件、摘要」分色堆叠，虚线标出 160K 的压缩线，压缩后彩段收拢成一段绿色摘要。",
+      "judge": {
+        "learn": "把抽象的 token 用量拆成可读的来源构成，每一行列出占用多少（18.4K 的文件、6.2K 的搜索），用户知道该删什么，而不只是看到一个百分比。",
+        "new": "「上下文压缩」以前只是后台行为，这里第一次把它做成看得见、可以手动触发的界面状态。",
+        "cliche": "分段进度条加图例是存储空间界面的老样式（像手机存储那条），借得恰当。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Agentic UI 设计系统的 Toast 组件：同一个提示框按有无图标、操作、关闭键拆成变体",
+      "handle": "alexgilev",
+      "url": "https://x.com/alexgilev/status/2124721957614530962",
+      "links": [
+        {
+          "text": "产品 · agenticui.dev",
+          "url": "https://agenticui.dev/"
+        }
+      ],
+      "look": "看文档页中间那四个黑色 toast：「转账完成」带绿色 View 按钮，「付款 2/5 处理中」只留一个 Stop，每种组合都有标签写明。",
+      "judge": {
+        "learn": "组件文档按「组合」而不是按属性列表展示，每种变体配一句真实业务文案，开发者和 agent 都能照着挑，不用猜。",
+        "new": "把 agent 场景特有的状态（处理中、可停止）作为 toast 的一等公民，而不是传统的成功 / 失败二元。",
+        "cliche": "深色圆角浮层加底部光晕是当下最流行的 toast 皮；蓝色渐变包装页是常见的发布片背景。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Café Saint-Henri 的新形象：用色带区分季节豆和常年豆",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2124827996771008797",
+      "links": [],
+      "look": "看左上那块色带：从「Saisonniers」（季节款）切到「Annuels」（常年款），条纹配色整组替换，右上的粗体「SAINT HENRI」字标不动。",
+      "judge": {
+        "learn": "系统里只让一个变量（色带）承担产品线的区分，字标和插图保持固定，所以包装再多也认得出同一家店。",
+        "new": "不算新：色带编码产品线是咖啡包装的常见手法，好在配色偏旧报纸的灰调，不落俗套。",
+        "cliche": "复古粗体字标加线描插图是精品咖啡品牌的通用配方。"
+      },
+      "note": "Studio Miles 设计，@rebrandgallery 转载介绍。原帖无公开项目链接。"
+    },
+    {
+      "id": "D2",
+      "title": "BUCK 给保护组织 Tula Global 做的形象：像素星芒里藏着一个小写 t",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2124907626181931205",
+      "links": [],
+      "look": "看左上角的标志和中间的大图：像素拼成的星芒，中心那一竖一横就是 t；下方橙色和淡紫底上的等高线把整套物料串起来。",
+      "judge": {
+        "learn": "符号同时有两层读法（远看是火花，近看是字母），等高线做辅助图形，把「土地」主题落到可复用的纹理上，而不是放风景照了事。",
+        "new": "像素符号配有机等高线，硬与软的对比是这套的新意；配色里深绿、亮橙、淡紫的组合也不常见。",
+        "cliche": "粗体无衬线标语加大色块网格的提案排版，是当下品牌案例图的标准版式。"
+      },
+      "note": "BUCK 设计，@abduzeedo 介绍；原帖正文链接是 abduzeedo.com 的介绍文章，不是成品本身，这里不放。素材为原帖第 1 张图。"
+    }
+  ]
+}

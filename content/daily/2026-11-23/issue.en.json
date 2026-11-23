@@ -1,0 +1,185 @@
+{
+  "line": [
+    {
+      "id": "B2",
+      "text": "Every agent state, drawn as a subway map"
+    },
+    {
+      "id": "A2",
+      "text": "Read first, write after: 160ms becomes 4ms"
+    },
+    {
+      "id": "A1",
+      "text": "A product page develops out of noise"
+    }
+  ],
+  "reel": [
+    "B2",
+    "A1",
+    "A4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "Decoding interfaces: a product page starts as character rain, then decodes into the real UI",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2124903277036745191",
+      "links": [],
+      "look": "Watch the title \"Terminal MK II\" top right: characters flicker, then lock one by one, while the image area resolves from ASCII into a photo.",
+      "judge": {
+        "learn": "Not a fade but a lock-in moment per character: the title settles first, body copy later, and that order leads the eye. Dark ground and muted green keep the rain from upstaging the product.",
+        "new": "It stretches the familiar text-scramble effect to a whole page, images included, so interface and content enter in the same material.",
+        "cliche": "Matrix rain is an old trope and the retro terminal is today's most common prop; in a real product it needs restraint or it is just a gimmick."
+      },
+      "note": "The author said in replies it might go into aiforui.dev/lab; no public build yet."
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "Why masonry stutters: read one height, write one style, and the loop forces a layout every time",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2124867210258563232",
+      "links": [],
+      "look": "Watch the numbers under each card: same width slider, 264 images, 160 ms per frame on the left, 4 ms on the right. One line of ordering apart.",
+      "judge": {
+        "learn": "Read every offsetHeight first, then write all gridRowEnd values at once. Side by side, one slider, code right below: the controlled-experiment demo beats any explanation.",
+        "new": "Layout thrashing is old knowledge; the new part is staging it in a designer's moodboard and color-coding frame cost, so design and performance read as one topic.",
+        "cliche": "Wrong-left, right-right comparison is the standard tip format, but the information density earns it."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Fieldnote CRM: drag a card into Closed won and the forecast, quota and toast update together",
+      "handle": "dejvdesign",
+      "url": "https://x.com/dejvdesign/status/2124865552250515922",
+      "links": [
+        {
+          "text": "demo · fieldnote-crm-pi.vercel.app",
+          "url": "https://fieldnote-crm-pi.vercel.app"
+        }
+      ],
+      "look": "Watch the moment the card drops into the last column: the weighted forecast ticks, confetti pops bottom right, and a toast offers Undo.",
+      "judge": {
+        "learn": "One drag writes back to three layers (board, forecast curve, quota), so users see exactly what their move changed. Undo instead of a confirm dialog keeps the rhythm.",
+        "new": "Board and forecast on one screen, live-linked, is rare in CRMs; most make you open a report to see the impact.",
+        "cliche": "Confetti on a win is a standard Linear-style easter egg; light gray with hairline cards is a stock SaaS skin."
+      },
+      "note": "Made with @madebymicrodose."
+    },
+    {
+      "id": "A4",
+      "title": "Codevember day 23: a Kleinian fractal from sphere inversions, the camera flies by reading the fractal's own distance field",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2124801833990508977",
+      "links": [
+        {
+          "text": "demo · Codevember Fractal Voids",
+          "url": "https://karimbeyrouti.github.io/rainforest/codevember.html#/fractal-voids?look=bone&seed=4439"
+        }
+      ],
+      "look": "Watch the depth of field as the camera passes the holes: bone-white rings blur up close, teal cavities stay sharp far away, like swimming through coral under a microscope.",
+      "judge": {
+        "learn": "Only bone white, dark gold and teal. The fractal reads through value, not rainbow color, which is how math imagery avoids looking like a screensaver.",
+        "new": "The camera path is not keyframed; it avoids walls via the distance field, so form and motion come from the same math.",
+        "cliche": "Fractal fly-throughs are a shader classic and hard to make fresh; this one wins on grading and depth of field."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Two token layers: primitives carry no meaning, semantic tokens carry roles, so themes switch cleanly",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2124828365823615017",
+      "links": [],
+      "look": "Watch the meeting-room booking card cycle through light, dark and darker themes: the token names in the callouts stay, only the raw values behind them change.",
+      "judge": {
+        "learn": "content-tertiary points to sand.1000, accent to cobalt.900: components know roles, themes only remap. The author argues the same constraint keeps AI agents from picking wrong colors.",
+        "new": "Reframing a design system's purpose from consistency to making bad decisions harder for humans and agents alike is a good definition for the AI era.",
+        "cliche": "Primitive and semantic token layers are standard industry practice; only the framing is new."
+      },
+      "note": "The link in the author's reply is a course waitlist, not a product, so it is left out."
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Agent State Machine: every state an AI agent can be in, and where it is right now, on one map",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2124893987332837691",
+      "links": [
+        {
+          "text": "component · affectUI Agent State Machine",
+          "url": "https://www.affectui.com/components/agent-state-machine"
+        }
+      ],
+      "look": "Watch the orange \"Waiting for you\" node: it opens a card saying it needs your OK to change billing code, with 41s spent, entered once, and Reject / Approve below.",
+      "judge": {
+        "learn": "Each edge carries a visit count (1x, 0x); unreached states fade and say Not reached, so you see the path taken and where it stalled. The human-in-the-loop state gets the only warm accent.",
+        "new": "It turns a statechart from engineering doc into a live runtime UI: the same diagram explains the flow and monitors it.",
+        "cliche": "Gray card nodes with thin arrows resemble common diagram tools, but the hierarchy is restrained."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Context Compaction: an agent's context window fills up, then folds itself into a summary",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2124801481270493221",
+      "links": [
+        {
+          "text": "component · affectUI Context Compaction",
+          "url": "https://www.affectui.com/components/context-compaction"
+        }
+      ],
+      "look": "Watch the colored bar on top: stacked by you, agent, tools, files and summary, a dashed line marks the 160K compaction point, then the segments collapse into one green summary.",
+      "judge": {
+        "learn": "Abstract token use becomes a readable breakdown with per-row costs (an 18.4K file, a 6.2K search), so users know what to drop instead of staring at a percentage.",
+        "new": "Compaction used to be invisible background behavior; here it becomes a visible state you can trigger by hand.",
+        "cliche": "A segmented bar with a legend is the old storage-meter pattern, borrowed well."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "The Toast component in the Agentic UI design system: one toast split into variants by icon, actions and close",
+      "handle": "alexgilev",
+      "url": "https://x.com/alexgilev/status/2124721957614530962",
+      "links": [
+        {
+          "text": "product · agenticui.dev",
+          "url": "https://agenticui.dev/"
+        }
+      ],
+      "look": "Watch the four dark toasts mid-page: \"Transfer complete\" with a green View button, \"Payment 2 of 5 processing\" with only Stop, each combination labeled.",
+      "judge": {
+        "learn": "Docs show combinations, not prop lists, each with real product copy, so developers and agents can pick without guessing.",
+        "new": "Agent-specific states like processing and stoppable become first-class toast cases, not just success or failure.",
+        "cliche": "Dark rounded floating panels with a bottom glow are today's default toast skin; the blue gradient frame is a common launch backdrop."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Café Saint-Henri's new identity: color bands separate seasonal and year-round coffees",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2124827996771008797",
+      "links": [],
+      "look": "Watch the band block top left: it switches from Saisonniers to Annuels and the whole stripe palette swaps, while the bold SAINT HENRI wordmark stays put.",
+      "judge": {
+        "learn": "Only one variable, the color band, carries the product line; wordmark and illustration stay fixed, so many packs still read as one shop.",
+        "new": "Not new: color-coded bands are a common coffee packaging device, but the faded-newsprint palette keeps it from feeling stock.",
+        "cliche": "Retro bold wordmark plus line illustration is the default specialty-coffee recipe."
+      },
+      "note": "Designed by Studio Miles, shared by @rebrandgallery. No public project link in the post."
+    },
+    {
+      "id": "D2",
+      "title": "BUCK's identity for conservation nonprofit Tula Global: a pixel spark with a small t hidden inside",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2124907626181931205",
+      "links": [],
+      "look": "Watch the mark top left and the large image beside it: a pixel spark whose central stroke and bar form a t; contour lines on orange and lilac tie the system together.",
+      "judge": {
+        "learn": "The symbol has two readings, a spark from afar and a letter up close, and contour lines turn the land theme into a reusable texture instead of a landscape photo.",
+        "new": "Hard pixels against soft contours is the fresh contrast here; deep green, bright orange and lilac is an unusual mix.",
+        "cliche": "Bold sans taglines on a big color-block grid is the standard brand case-study layout right now."
+      },
+      "note": "Designed by BUCK, shared by @abduzeedo; the body link is an abduzeedo.com write-up, not the work itself, so it is left out. Image is the post's first picture."
+    }
+  ]
+}
