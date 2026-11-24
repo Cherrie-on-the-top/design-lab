@@ -1,0 +1,197 @@
+{
+  "line": [
+    {
+      "id": "B2",
+      "text": "List the AI's default answer, then ban it line by line"
+    },
+    {
+      "id": "D2",
+      "text": "A monograph numbered by battery size"
+    },
+    {
+      "id": "A1",
+      "text": "A fintech page set in warm wheat-field light"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "A4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "Grain payments landing page: three frosted transaction cards rise in sequence over a warm wheat-field photo",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2125237339199066384",
+      "links": [],
+      "look": "Watch the lower half of the first screen: the middle \"Quote ready\" card sits half a step higher than its neighbours, and as you scroll the three cards float up with a slight stagger while the photo barely moves.",
+      "judge": {
+        "learn": "Fintech usually buys trust with cold blue and pure white. Here a blurred caramel photo carries the mood and translucent white cards carry the numbers. Two layers, two jobs. Lifting the middle card makes the eye land on the core pair: what you send, what they receive.",
+        "new": "The material is new: a real photo blurred into a colour field is warmer than a gradient and never fights the numbers.",
+        "cliche": "Frosted cards in a row of three is the standard SaaS hero right now; the motion is a familiar staggered rise with no new grammar."
+      },
+      "note": "No link from the author; it looks like a concept. Whether Grain is a real product is unverified."
+    },
+    {
+      "id": "A2",
+      "title": "Fieldnote CRM email drafting: write from the account view, then change recipient, tone and length in one panel",
+      "handle": "dejvdesign",
+      "url": "https://x.com/dejvdesign/status/2125227948521492630",
+      "links": [
+        {
+          "text": "demo · fieldnote-crm-pi.vercel.app",
+          "url": "https://fieldnote-crm-pi.vercel.app"
+        }
+      ],
+      "look": "Watch the bottom row of the panel: Friendly / Direct / Formal and Shorter / Longer / Rewrite. One click rewrites the body in place, and the recipient dropdown shows each contact's role.",
+      "judge": {
+        "learn": "AI rewrite sits as segmented controls next to tone, not buried in a sparkle menu, so you see at a glance which dimensions you can tune. The \"Based on Negotiation · $84k\" tag above the body tells you which deal the draft came from, giving the output a source.",
+        "new": "AI writing moves out of the chat box and back into the form itself: generate, adjust and send without leaving the panel.",
+        "cliche": "Purple accent, light grey table and a right-hand detail drawer are the stock B2B admin template; the drag-to-board part of this demo already ran yesterday."
+      },
+      "note": "Made with @madebymicrodose."
+    },
+    {
+      "id": "A3",
+      "title": "Codevember day 14, \"Tension\": a rope that is always snapping and never finishes",
+      "handle": "grgrdvrt",
+      "url": "https://x.com/grgrdvrt/status/2125232243371290977",
+      "links": [
+        {
+          "text": "demo · grgrdvrt.com Codevember 14",
+          "url": "https://grgrdvrt.com/works/codevember-2026/14_tension/"
+        }
+      ],
+      "look": "Watch the thinnest strand in the middle: fibres burst one by one while the frame keeps sliding down, so the break always stays at the same height.",
+      "judge": {
+        "learn": "The author uses a Risset rhythm, the rhythmic twin of the Shepard tone: picture and sound keep accelerating or sinking, and the ending never arrives. An auditory illusion translated into a visual loop, with all the tension held by \"about to snap\". Off-white ground, one-colour rope, soft light: nothing left but the tension.",
+        "new": "Turning Shepard and Risset illusions into a seamless visual loop adds a reason why it never stops, which most loop animations lack.",
+        "cliche": "Codevember is mostly shader showpieces; this one wins on concept, though the material rendering itself is not new."
+      },
+      "note": "The original has sound; the site clip is muted. The author says to watch until the end."
+    },
+    {
+      "id": "A4",
+      "title": "The \"How it works\" page for a shadcn/ui design system manager: one scroll, one step, from picking a system to a single install command",
+      "handle": "matsugfx",
+      "url": "https://x.com/matsugfx/status/2125210957039497686",
+      "links": [
+        {
+          "text": "Page · shadcndesign.com/how-it-works",
+          "url": "https://www.shadcndesign.com/how-it-works"
+        }
+      ],
+      "look": "Watch the small black label at the bottom centre: Start with a design system, Search from a prompt, Fine-tune on the canvas. Each time it changes, the same window above turns into the next step's interface.",
+      "judge": {
+        "learn": "The page has a single stage window. Scrolling only swaps what is inside it and the one-line label below, so readers never jump between screenshots. Five steps, each a short phrase starting with a verb: explaining the product like a recipe.",
+        "new": "The product walkthrough becomes a scroll-driven single take that lands on big white type on black, \"one command away\": explanation and conversion in one gesture.",
+        "cliche": "Black, white and grey with big rounded windows is the default shadcn look, with no visual surprise; the story structure does the work."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Agent Org Chart: people and AI agents in one org chart, with whoever is waiting for approval visible at a glance",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2125281041560564142",
+      "links": [],
+      "look": "Watch Noah Bennett's card on the left: an orange dot on the avatar, and the popover holds an agent's request, \"Refund €640?\", with Reply and Approve right on the card.",
+      "judge": {
+        "learn": "\"1 waiting · 3 people · 4/5 working\" in the top right compresses the whole chart into one line. Orange is reserved for one thing, a person being waited on; everything else is grey. Agent cards show the model and tools behind them, and people and agents share one card structure, told apart only by the icon.",
+        "new": "Treating agents as staff with a manager and a reporting line, and approving right on the chart, is a clear proposal for agent management UI.",
+        "cliche": "This series of agent components by flohoeller is very uniform (light grey cards, thin connectors, dark mode toggle) and gets tiring in a row; it is a component concept with no public product."
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "An explainer of Anthropic's frontend design skill: name the AI's default answer, then ban it; about 400 tokens against \"every AI interface looks the same\"",
+      "handle": "rossa404",
+      "url": "https://x.com/rossa404/status/2125234058837754085",
+      "links": [
+        {
+          "text": "Source · claude.com/blog",
+          "url": "https://claude.com/blog/improving-frontend-design-through-skills"
+        }
+      ],
+      "look": "Look at the second panel of \"The six parts\": Inter, Roboto, purple gradient on white and hero plus three cards are struck out one by one.",
+      "judge": {
+        "learn": "\"No AI look\" becomes six executable steps: name the default, ban it, push weights apart to 200 vs 800, one orchestrated page load, one dominant colour plus one sharp accent, and load it only on frontend tasks. Step one is the one to copy: making the model list its own bland answer works better than asking it to be creative.",
+        "new": "Taste is written as a tiny, task-loaded skill rather than stuffed into the system prompt. The structure applies directly to our own design skills.",
+        "cliche": "The explainer imitates paper layout (Abstract, Figure 1, Listing 1), more form than substance; the author notes it is not affiliated with Anthropic."
+      },
+      "note": "A self-made explainer; the footer says independent notes, not affiliated with Anthropic. The original source is Anthropic's blog."
+    },
+    {
+      "id": "B3",
+      "title": "The Practical UI author turns his whole UI design book and design system into one DESIGN.md as rules for Claude Code plus Figma MCP",
+      "handle": "AdhamDannaway",
+      "url": "https://x.com/AdhamDannaway/status/2125236998936129967",
+      "links": [
+        {
+          "text": "Product · practical-ui.com",
+          "url": "https://www.practical-ui.com/"
+        }
+      ],
+      "look": "Look at the green terminal window in the middle panel: DESIGN.md opens with Tokens / Guidelines / Components, and the first principle below says every design decision needs a logical reason.",
+      "judge": {
+        "learn": "A book is worth its judgement criteria, and the author packs them into a rules file an AI can read, in three layers: tokens, guidelines, components. The structure is worth borrowing for our own taste rules. In a reply he says the book has no motion chapter, so neither does the DESIGN.md: an honest boundary.",
+        "new": "Design book to machine-readable spec is a new way to productise design knowledge.",
+        "cliche": "The image is a Matrix \"I know kung fu\" meme, pure marketing; \"works surprisingly well\" is only the author's own claim, with no comparison."
+      },
+      "note": "The DESIGN.md is sold in a paid bundle with the book (the author's reply gives a Black Friday price); included here for the idea only."
+    },
+    {
+      "id": "B4",
+      "title": "Cash App's design lead on a magic wand you can pay with: from 3D renders and button sheets to prototypes, getting an odd idea into a finance product",
+      "handle": "mobbin",
+      "url": "https://x.com/mobbin/status/2125217963527786865",
+      "links": [
+        {
+          "text": "Full interview · YouTube",
+          "url": "https://youtu.be/-X4L9vnpl3Q"
+        }
+      ],
+      "look": "Watch the two work boards cut in mid-interview: one a grid of 3D wand renders, the other a full column of button styles beside a phone prototype.",
+      "judge": {
+        "learn": "An odd idea ships when you deliver two things at once: a 3D object that excites people, and a dull but complete sheet of button styles. The first wins support, the second lets engineering build it.",
+        "new": "Paying becomes a collectible physical symbol, the wand, where brand, hardware feel and UI meet in one object.",
+        "cliche": "Mobbin's interview cut is standard social packaging: neon green type, fast cuts, quotable lines. \"3 million on the waitlist\" is the post's claim and unverified."
+      },
+      "note": "The interviewee is Cash App's Head of Product Design, @camworboys."
+    },
+    {
+      "id": "D1",
+      "title": "Ofform Studio's identity for Atlas Garden: gardens, objects and stories held together by one serif display face and a grid",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2125258331006615823",
+      "links": [
+        {
+          "text": "Case study · offormdesign.com",
+          "url": "https://offormdesign.com/cases/atlas-garden"
+        }
+      ],
+      "look": "Watch the middle-right panel: giant S, G and R letters rotate in on black; top left shows display boards in the garden, top right the line \"Gardens, objects and stories worth keeping\".",
+      "judge": {
+        "learn": "One high-contrast serif plays three roles at once, tagline, single-letter graphic and wayfinding, with hierarchy carried by size jumps. The palette is only deep green, grey blue and cream, drawn from the garden's own colours.",
+        "new": "Giant cropped single letters work as motion graphics on both physical signs and screens, so the identity does not depend on a logo.",
+        "cliche": "Big serif plus cream grid plus nature photography has been the lifestyle brand formula for two years; Atlas Garden does it cleanly but breaks no ground."
+      }
+    },
+    {
+      "id": "D2",
+      "must": true,
+      "title": "Stockholm Design Lab's second monograph: the cover is a smaller battery marked with a red \"2\", and the back already teases an orange \"3\"",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2125246252548055454",
+      "links": [],
+      "look": "Look at the two books side by side: the first (1998–2019) has a large silver battery marked \"1\"; the new one (1998–2025) has a battery one size down with a red \"2\".",
+      "judge": {
+        "learn": "Volume numbers are not Roman numerals or years but borrowed from the Askul alkaline battery packaging the studio designed: smaller size, next number. The series ties itself to the studio's own work. One object, one colour, generous white.",
+        "new": "A sequel built on product-model logic: seeing the second book, you can predict the third, and the post says the back already teases a \"3\".",
+        "cliche": "A single centred object on white is not a new book cover; it works because this object has a history, not because it is a prop."
+      },
+      "note": "Images and write-up from abduzeedo; published by Victionary (visible on the spine). No public product page found."
+    }
+  ]
+}

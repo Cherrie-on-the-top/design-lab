@@ -1,0 +1,197 @@
+{
+  "line": [
+    {
+      "id": "B2",
+      "text": "先列出 AI 的默认答案，再一条条禁掉"
+    },
+    {
+      "id": "D2",
+      "text": "一本作品集，用电池型号排卷号"
+    },
+    {
+      "id": "A1",
+      "text": "金融落地页把卡片放进麦田的暖光里"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "A4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "Grain 支付落地页：三张毛玻璃交易卡浮在暖色麦田照片上，随滚动依次升起",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2125237339199066384",
+      "links": [],
+      "look": "看首屏下半部：中间「Quote ready」卡片比左右两张高出半截，向下滚时三张卡带着轻微延迟依次上浮，背景照片几乎不动。",
+      "judge": {
+        "learn": "金融产品通常用冷蓝和纯白求可信，这里换成焦糖色模糊摄影做底，卡片用半透明白承接数字。暖色负责情绪，白卡负责信息，两层分工清楚。中间卡抬高一级，视线自然落在「你付多少、对方收多少」这一对核心数字上。",
+        "new": "新在材质：把实景照片糊成色场当背景，比渐变更有温度，又不抢数字的戏。",
+        "cliche": "毛玻璃卡片 + 三卡并排的 hero 是当下 SaaS 落地页的标配；动效本身是常见的错峰上浮，没有新语法。"
+      },
+      "note": "作者没有给出链接，看起来是概念稿；Grain 是否为真实产品未核实。"
+    },
+    {
+      "id": "A2",
+      "title": "Fieldnote CRM 的写邮件交互：从客户详情直接起草，收件人、语气、长短都在一个浮层里改",
+      "handle": "dejvdesign",
+      "url": "https://x.com/dejvdesign/status/2125227948521492630",
+      "links": [
+        {
+          "text": "demo · fieldnote-crm-pi.vercel.app",
+          "url": "https://fieldnote-crm-pi.vercel.app"
+        }
+      ],
+      "look": "盯住浮层底部那一排：Friendly / Direct / Formal 和 Shorter / Longer / Rewrite，点一下正文就原地改写，收件人下拉直接带出对方职位。",
+      "judge": {
+        "learn": "AI 改写按钮做成和「语气」并列的分段控件，而不是藏在一个 ✨ 菜单里，用户一眼知道能调哪几个维度。正文上方的「Based on Negotiation · $84k」标签说明这封信是根据哪笔交易写的，给生成结果留了出处。",
+        "new": "把 AI 写作从聊天框挪回表单本身，生成、调整、发送在同一个浮层里完成，不切上下文。",
+        "cliche": "紫色主色、浅灰表格、右侧详情抽屉是标准 B2B 后台模板；同一个 demo 昨天已出现过拖拽看板那一段。"
+      },
+      "note": "与 @madebymicrodose 合作。"
+    },
+    {
+      "id": "A3",
+      "title": "Codevember 第 14 天「Tension」：一根绳子永远在断，却永远断不完",
+      "handle": "grgrdvrt",
+      "url": "https://x.com/grgrdvrt/status/2125232243371290977",
+      "links": [
+        {
+          "text": "demo · grgrdvrt.com Codevember 14",
+          "url": "https://grgrdvrt.com/works/codevember-2026/14_tension/"
+        }
+      ],
+      "look": "看中段最细的那股绳：纤维一根根崩开，画面却一直在往下滑，断口始终停在同一高度。",
+      "judge": {
+        "learn": "作者说用的是 Risset rhythm，也就是节奏版的 Shepard tone：画面和声音都在无限加速或下沉，人却永远等不到结局。把一个听觉错觉翻译成视觉循环，紧张感完全靠「快要断」撑住。米白底、单色绳、柔光，干净到只剩张力本身。",
+        "new": "把 Shepard / Risset 这类听觉错觉做成可视化的无缝循环，比常见的 loop 动画多了一层「为什么停不下来」的原理。",
+        "cliche": "Codevember 的作品多是炫技 shader，这一条靠概念取胜，但材质渲染本身不算新。"
+      },
+      "note": "原片有声音，网站片段已去声；作者提示要看到结尾。"
+    },
+    {
+      "id": "A4",
+      "title": "shadcn/ui 设计系统管理器的「How it works」页：滚一下走一步，从选系统到一行命令装进项目",
+      "handle": "matsugfx",
+      "url": "https://x.com/matsugfx/status/2125210957039497686",
+      "links": [
+        {
+          "text": "页面 · shadcndesign.com/how-it-works",
+          "url": "https://www.shadcndesign.com/how-it-works"
+        }
+      ],
+      "look": "看底部居中的黑色小标签：Start with a design system → Search from a prompt → Fine-tune on the canvas，标签换字时，上方同一个窗口原地变成下一步的界面。",
+      "judge": {
+        "learn": "整页只有一个「舞台」窗口，滚动只改窗口里的内容和底部一句话标签，读者不用在多张截图之间跳。流程五步，每步一句动词开头的短语，讲产品像讲菜谱。",
+        "new": "把产品流程讲解做成 scroll-driven 的单镜头长片，结尾直接落到黑底大字「one command away」，说明和转化在同一个动作里完成。",
+        "cliche": "黑白灰 + 大圆角窗口是 shadcn 生态的默认审美，视觉上没有惊喜；靠的是叙事结构。"
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Agent Org Chart：真人和 AI agent 画进同一张组织架构图，谁在等人审批一眼可见",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2125281041560564142",
+      "links": [],
+      "look": "看左边 Noah Bennett 的卡片：头像右上角一个橙点，点开浮层里是 agent 发来的「退款 €640？」，Reply / Approve 两个按钮就在卡片里。",
+      "judge": {
+        "learn": "右上角「1 waiting · 3 people · 4/5 working」把整张图的状态压成一行；橙色只留给「等人」这一件事，其余全是灰。agent 卡片标出背后用的模型和接入的工具，人和 agent 共用同一套卡片结构，只在图标上区分。",
+        "new": "把 agent 当成有上级、有汇报线的「员工」放进组织图，审批直接在架构图上完成，是对 agent 管理界面的一个清楚提案。",
+        "cliche": "flohoeller 这一系列 agent 组件风格高度一致（浅灰卡片、细连线、暗色模式切换），连续看会审美疲劳；目前是组件概念，没有公开成品。"
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "图解 Anthropic 的前端设计 skill：先点名 AI 的默认答案，再禁掉，约 400 token 解决「所有 AI 界面都长一样」",
+      "handle": "rossa404",
+      "url": "https://x.com/rossa404/status/2125234058837754085",
+      "links": [
+        {
+          "text": "原文 · claude.com/blog",
+          "url": "https://claude.com/blog/improving-frontend-design-through-skills"
+        }
+      ],
+      "look": "看「The six parts」六格图的第二格：Inter、Roboto、purple gradient on white、hero + 3 cards 被一条条划掉。",
+      "judge": {
+        "learn": "把「不要 AI 味」拆成可执行的六步：说出默认答案、禁掉它、字重拉开到 200 对 800、一次编排好的入场动效、一个主色加一个强调色、只在前端任务加载。第一步最值得抄：先让模型自己列出它会给的平庸答案，比直接要求「有创意」有效。",
+        "new": "新在把审美要求写成 token 预算极小、按任务加载的 skill，而不是塞进系统提示。对我们自己的设计 skill 是直接可用的结构。",
+        "cliche": "图解本身是论文排版的模仿（Abstract、Figure 1、Listing 1），形式大于内容；作者注明非 Anthropic 官方。"
+      },
+      "note": "作者自制图解，页脚注明 independent notes, not affiliated with Anthropic；原始出处为 Anthropic 博客。"
+    },
+    {
+      "id": "B3",
+      "title": "Practical UI 作者把整本 UI 设计书和设计系统改写成一份 DESIGN.md，给 Claude Code + Figma MCP 当规矩",
+      "handle": "AdhamDannaway",
+      "url": "https://x.com/AdhamDannaway/status/2125236998936129967",
+      "links": [
+        {
+          "text": "产品 · practical-ui.com",
+          "url": "https://www.practical-ui.com/"
+        }
+      ],
+      "look": "看中间那格左侧的绿色终端窗口：DESIGN.md 开头三项 Tokens / Guidelines / Components，下面第一条原则是「每个设计决定都要有逻辑理由」。",
+      "judge": {
+        "learn": "一本书的价值在于判断标准，作者把它整理成 AI 能读的规则文件，分 token、准则、组件三层，结构可以直接借来整理我们自己的审美规矩。他在回复里说书里没有动效章节，所以 DESIGN.md 也没有，边界说得很老实。",
+        "new": "设计书 → 机器可读规范，是设计知识产品化的一条新路径。",
+        "cliche": "配图是黑客帝国「I know kung fu」梗图，纯营销；效果「works surprisingly well」只有作者自述，没有对比。"
+      },
+      "note": "DESIGN.md 随书捆绑付费销售（作者回复中写明黑五价），这里只收录思路。"
+    },
+    {
+      "id": "B4",
+      "title": "Cash App 设计负责人讲「能付钱的魔法棒」：从 3D 渲染、按钮状态表到原型，怎么把怪点子做进金融产品",
+      "handle": "mobbin",
+      "url": "https://x.com/mobbin/status/2125217963527786865",
+      "links": [
+        {
+          "text": "完整访谈 · YouTube",
+          "url": "https://youtu.be/-X4L9vnpl3Q"
+        }
+      ],
+      "look": "看访谈中段切出的两张工作板：一张是魔法棒的多版 3D 渲染拼图，一张是手机原型旁边整列的按钮样式对照。",
+      "judge": {
+        "learn": "怪点子能上线，靠的是同时交付两种东西：一张让人兴奋的 3D 物件，和一张枯燥但完整的按钮状态表。前者争取支持，后者让工程能落地。",
+        "new": "支付行为被做成一个可收藏的实体符号（魔法棒），品牌、硬件感和 UI 在一个物件上汇合。",
+        "cliche": "Mobbin 的访谈剪辑是标准社媒包装：荧光绿大字、快切、口播金句；「300 万人排队」是帖子说法，未核实。"
+      },
+      "note": "受访者为 Cash App 产品设计负责人 @camworboys。"
+    },
+    {
+      "id": "D1",
+      "title": "Ofform Studio 给 Atlas Garden 做的形象：花园、物件和故事，用一套衬线大字和网格收拢",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2125258331006615823",
+      "links": [
+        {
+          "text": "案例 · offormdesign.com",
+          "url": "https://offormdesign.com/cases/atlas-garden"
+        }
+      ],
+      "look": "看右中格：黑底上的 S、G、R 大字母轮换出场；左上是花园里的几块展示牌，右上是「Gardens, objects and stories worth keeping」那句标语。",
+      "judge": {
+        "learn": "一个高对比衬线字体同时承担标语、单字母图形和导视三种角色，靠字号差撑起层级；配色只用墨绿、灰蓝、米白，和真实花园的颜色同源。",
+        "new": "单字母巨型裁切当动态图形，在物理招牌和屏幕上都成立，形象不依赖 logo。",
+        "cliche": "衬线大字 + 米白网格 + 自然摄影是近两年生活方式品牌的通用公式，Atlas Garden 做得干净，但不算突破。"
+      }
+    },
+    {
+      "id": "D2",
+      "must": true,
+      "title": "Stockholm Design Lab 第二本作品集：封面是一节写着红色「2」的小一号电池，封底已预告橙色「3」",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2125246252548055454",
+      "links": [],
+      "look": "看两本书并排：左边第一本（1998–2019）是大号银色电池印「1」，右边新书（1998–2025）电池小一号、数字换成红色「2」。",
+      "judge": {
+        "learn": "卷号不用罗马数字或年份，而是借用他们自己做过的 Askul 碱性电池包装：型号越来越小、编号递增，系列感和工作室的作品本身绑在一起。整个封面只有一个物件、一个颜色，白底留得极足。",
+        "new": "把「续集」做成一种产品型号逻辑，读者看到第二本就能预期第三本长什么样，作者也说封底已经在预告「3」。",
+        "cliche": "白底单物件居中的极简书封并不新，好在这个物件有来历，不是随便摆的道具。"
+      },
+      "note": "图片与介绍来自 abduzeedo；书由 Victionary 出版（书脊可见）。没有找到公开的成品页面。"
+    }
+  ]
+}
