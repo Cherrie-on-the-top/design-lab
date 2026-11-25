@@ -1,0 +1,177 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "金融小票随滚动吐出，一拉就撕"
+    },
+    {
+      "id": "B1",
+      "text": "把「一屏只能有一个主按钮」写进 linter"
+    },
+    {
+      "id": "D2",
+      "text": "威士忌店用紫色离开品类的安全区"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A4",
+    "B4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "金融官网的收尾段：滚动时打印机吐出一张小票，往下一拉就撕下来",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2125565531222647068",
+      "links": [],
+      "look": "盯住出纸口：页面每往下滚一点，小票就多吐一截；最后一拉，纸沿着锯齿撕开。",
+      "judge": {
+        "learn": "滚动进度直接映射成出纸长度，用户的手就是进纸马达，因果一眼看懂。作者在回复里拆了做法：打印机只是一张图，上面叠一层 canvas 管纸的逻辑。真实感交给一张好照片，代码只处理会动的那张纸，成本低、效果足。",
+        "new": "把「交易完成」这种最枯燥的金融时刻做成能摸的实物隐喻：撕下就是完成。",
+        "cliche": "拟物打印机不新；金融站用它有被当噱头的风险，手机上拖拽的手感视频里没演示。"
+      },
+      "note": "作者回复说这是给一个即将上线的金融科技网站做的，放在页脚上方收尾；尚未公开。"
+    },
+    {
+      "id": "A2",
+      "title": "Rauno Freiberg 的课程预告页 Back to Basics：一页「我不会」的清单，最后落在「我会回到基本功」",
+      "handle": "raunofreiberg",
+      "url": "https://x.com/raunofreiberg/status/2125641835003654572",
+      "links": [
+        {
+          "text": "课程页 · gobacktobasics.com",
+          "url": "https://gobacktobasics.com"
+        }
+      ],
+      "look": "看白底细网格上的字：句子一行行淡入，灰字是「不会做的事」，只有最后一句是黑字。",
+      "judge": {
+        "learn": "文案结构是减法誓言：不用渐进模糊、不让布局抖动、不把玻璃做成液态。每一条都点名当下界面的流行病，列出来本身就是审美立场。版面只剩网格线和小字，页面自己先做到了它说的克制。",
+        "new": "预告片把界面设计放进更大的手艺传统里讲，穿插厨房、发布会演讲和包豪斯海报的画面。",
+        "cliche": "「回归基础」人人会喊；课程内容（图标配文字、选字号、用形状想界面）还没上线，好不好要等成品。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "锚点跳转被吸顶栏挡住标题：一行 scroll-margin-top: 64px 解决",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2125538988945535434",
+      "links": [],
+      "look": "左右对比：左边点「Pricing」，标题钻到吸顶栏底下；右边加了 scroll-margin-top，标题刚好停在栏下面。",
+      "judge": {
+        "learn": "问题的本质是浏览器把锚点对齐到视口顶边，它不知道你有固定头部。scroll-margin-top 让目标元素自己声明要留多少空，不用 JS 算偏移。并排录屏的前后对比，6 秒讲清一个 bug。",
+        "new": "不新，这个 CSS 属性早就有；值得学的是讲法。",
+        "cliche": "64px 是硬编码，头部高度一改就失效；更稳的做法是和头部共用一个 CSS 变量。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Brice Deguigne 的 3D 作品集：粗野主义房间被光一笔笔画出来，项目像粒子雨落下",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2125603009518579978",
+      "links": [
+        {
+          "text": "作品集 · bricelab.dev",
+          "url": "https://bricelab.dev"
+        }
+      ],
+      "look": "看开头几秒：黑暗里光线先勾出房间的线框，再亮起混凝土墙，然后中央的粒子团变形成下一个项目。",
+      "judge": {
+        "learn": "用光做加载过程：先线框、后材质，等待被包装成登场仪式。作者在 Codrops 文中直说，完整 3D 作品集是一场赌博，加载慢或卡顿，打开它的招聘方就走了。他把性能当成第一风险来设计。",
+        "new": "项目切换不用卡片列表，而是同一团粒子变形，作品之间有连续性。",
+        "cliche": "暗色混凝土、体积光、粒子是 WebGPU 作品集的常见配方。"
+      },
+      "note": "原帖是 Codrops 的介绍，作者为 @brice_deg；Codrops 另有他写的制作过程文章。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Emil Kowalski 的设计系统 linter：不只报错，还用视觉后果解释为什么",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2125538455144775715",
+      "links": [],
+      "look": "看报错第二行：它不说「违规」，而说两个深色药丸按钮在抢，读者分不清哪个往前走，再给出改法 variant=\"secondary\"。",
+      "judge": {
+        "learn": "把设计规则写成可执行的检查：生硬的颜色值、一次性的数值、有组件却写裸 HTML、同一视图出现第二个主按钮。最好的一处是报错文案：用视觉后果解释规则，人和 agent 读完都能自己改对。",
+        "new": "「每个视图的主按钮上限」这种层级规则写进组件定义、由 linter 执行，品味成了可以测试的东西。",
+        "cliche": "查硬编码颜色和魔法数值早有 stylelint 一类工具；新的只是 limit-per-view 这类层级规则。"
+      },
+      "note": "原帖和作者回复里都没有链接，未查到公开仓库。"
+    },
+    {
+      "id": "B2",
+      "title": "shadcn 用手绘小片讲 agent 为什么还需要界面：MCP 替你办事，WebMCP 让它和你在同一页上改",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2125650883761332700",
+      "links": [],
+      "look": "看中段：agent 帮你订酒店时没有自己拍板，而是甩出三张房型卡片，等你点「The city one」再继续。",
+      "judge": {
+        "learn": "把「让 agent 自己跑」和「要人一起看」画了条分界：需要判断的地方就给界面。火柴人加手写字的画风把协议讲成故事，信息密但不吓人。",
+        "new": "讲到 WebMCP：页面把自己的工具开放给 agent，人和 agent 在同一张画布上协作，片尾用一张里斯本海报演示。",
+        "cliche": "手绘解说是常见讲法；「agent 也需要 UI」是这阵子很多人都在讲的观点。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Peter Yang 开源 /video-explainer：一句话生成 1 分钟讲解片，动态图形、手绘、3D 三种风格",
+      "handle": "petergyang",
+      "url": "https://x.com/petergyang/status/2125609241264456150",
+      "links": [
+        {
+          "text": "GitHub · petergyang/video-explainer",
+          "url": "https://github.com/petergyang/video-explainer"
+        }
+      ],
+      "look": "看输入框：敲下「/video-explainer explain how black holes form」，同一个题目随即分成 Motion、Illustrated、3D 三版。",
+      "judge": {
+        "learn": "风格做成三档明确选项，不让用户写风格提示词：选比描述容易。打包成 skill 后，时长、配音、字幕这些输出规格被固定，产出稳定。",
+        "new": "讲解片从「做视频」变成「调一个命令」，可以拿来给设计决策和流程做可视化说明。",
+        "cliche": "示例画面是霓虹网格、发光的鹿和黑洞，审美偏 AI 默认的炫光，拿来用要先换掉。"
+      },
+      "note": "作者在回复里另附了制作过程教程（YouTube 和 creatoreconomy.so）。"
+    },
+    {
+      "id": "B4",
+      "title": "四套品牌标志，用 Claude + Remotion 写代码做成动画，没开 After Effects",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2125484632502161689",
+      "links": [],
+      "look": "看 secuno 的符号：斜线和碎块先拼成那个「2」形标志，再铺开成整片方块纹样，最后收回文字标。",
+      "judge": {
+        "learn": "几何标志天生适合参数化：碎块怎么进场，就是符号自己的构造逻辑。动画跟着标志的造型走，不套通用转场。源文件来自 Figma，代码出动画，改一个参数就能出一版。",
+        "new": "品牌动态的生产方式从手调关键帧换成代码。",
+        "cliche": "线条汇聚成标志、标志铺满成纹样，是品牌动态的标准三段式。"
+      },
+      "note": "原帖有 4 段视频，这里只剪了第一段（secuno）；这些品牌是否为真实客户未核实。"
+    },
+    {
+      "id": "D1",
+      "title": "Branders 给 Trio 餐厅做的形象：酒红大字、暗绿和炭火食物照片拼成一张网格",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2125552774234399119",
+      "links": [],
+      "look": "看左上角的「TRIO」：字母裁出画布边缘，旁边格子里的照片和小标志轮流替换。",
+      "judge": {
+        "learn": "配色关系稳：酒红做主声、暗绿做底、奶白留给细字。食物照片里的红正好接上品牌红，图和字在一个色温里。超大字裁边，让名字像招牌一样压住画面。",
+        "new": "不新，是餐饮品牌的成熟做法；值得学的是配色和摄影一起定调。",
+        "cliche": "网格拼贴是 Behance 式提案的标准版面，超大裁切字也很常见。"
+      },
+      "note": "设计方为 @Branders_design，由 rebrandgallery 转介。"
+    },
+    {
+      "id": "D2",
+      "title": "Otherway 给 The Whisky Exchange 换形象：用鲜紫打破烈酒行业惯用的深绿和棕",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2125632727265288213",
+      "links": [],
+      "look": "看中间的品鉴会票：紫底配浅紫线描酒杯，叠在一张橙色票上，背后是撑满画面的张开式衬线大字。",
+      "judge": {
+        "learn": "整套只做了一个大决定：用鲜紫统一全局，离开烈酒惯用的深绿和棕，在货架和街头一眼可辨。衬线大字负责老牌的可信，颜色负责「好奇心」的年轻感，两件事各有分工。",
+        "new": "新在颜色策略：品类惯用色是安全区，故意离开它就是差异化。",
+        "cliche": "票据锯齿边、橙粉撞色是当下文化活动海报的流行做法。"
+      },
+      "note": "图片与介绍来自 abduzeedo 2026-11-25 的文章；据文章，双狮徽章也被重画得更轻。没有找到单独的公开案例页。"
+    }
+  ]
+}

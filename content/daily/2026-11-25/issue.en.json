@@ -1,0 +1,177 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A fintech receipt that prints as you scroll and tears when you pull"
+    },
+    {
+      "id": "B1",
+      "text": "Putting one primary button per view into a linter"
+    },
+    {
+      "id": "D2",
+      "text": "A whisky shop leaves the category comfort zone with purple"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A4",
+    "B4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "A fintech site's closing section: a printer feeds out a receipt as you scroll, and you tear it off with a pull",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2125565531222647068",
+      "links": [],
+      "look": "Watch the paper slot: every bit of scroll feeds out more receipt; one final pull tears it along the serrated edge.",
+      "judge": {
+        "learn": "Scroll progress maps straight to paper length, so your hand becomes the feed motor and cause and effect are obvious. The author explained the build in a reply: the printer is just an image with a canvas on top handling the paper logic. A good photo carries the realism; code only handles the paper that moves.",
+        "new": "It turns the dullest fintech moment, confirming a transaction, into a tactile physical metaphor: tearing it off means done.",
+        "cliche": "A skeuomorphic printer is not new; on a finance site it risks reading as a gimmick, and mobile drag feel is not shown."
+      },
+      "note": "The author says in a reply it was built for an upcoming fintech website, as the section above the footer; not public yet."
+    },
+    {
+      "id": "A2",
+      "title": "Rauno Freiberg's Back to Basics course teaser: a list of things he will not do, ending on going back to basics",
+      "handle": "raunofreiberg",
+      "url": "https://x.com/raunofreiberg/status/2125641835003654572",
+      "links": [
+        {
+          "text": "Course page · gobacktobasics.com",
+          "url": "https://gobacktobasics.com"
+        }
+      ],
+      "look": "Watch the type on the fine white grid: lines fade in one by one, grey for what he will not do, and only the last line in black.",
+      "judge": {
+        "learn": "The copy is a vow of subtraction: no progressive blur, no layout shift, no liquid glass. Each line names a current interface fad, so the list itself is a taste statement. The layout is only grid lines and small type, so the page practices the restraint it preaches.",
+        "new": "The teaser places interface design in a wider craft tradition, cutting between a kitchen, a keynote speaker and a Bauhaus poster.",
+        "cliche": "Everyone can shout back to basics; the course content (icons with type, picking a font size, thinking in shapes) is not out yet, so the verdict waits."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "A sticky header hides the heading you jumped to: one line of scroll-margin-top: 64px fixes it",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2125538988945535434",
+      "links": [],
+      "look": "Side by side: on the left, clicking Pricing tucks the heading under the sticky bar; on the right, with scroll-margin-top, it lands just below it.",
+      "judge": {
+        "learn": "The root cause is that the browser aligns the anchor to the viewport top and knows nothing about your fixed header. scroll-margin-top lets the target declare its own clearance, no JS offset math. A side-by-side before and after explains a bug in six seconds.",
+        "new": "Not new; the CSS property has been around. The lesson is in how it is explained.",
+        "cliche": "64px is hard-coded and breaks when the header height changes; sharing one CSS variable with the header is sturdier."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Brice Deguigne's 3D portfolio: a brutalist room drawn in light, with projects raining down as particles",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2125603009518579978",
+      "links": [
+        {
+          "text": "Portfolio · bricelab.dev",
+          "url": "https://bricelab.dev"
+        }
+      ],
+      "look": "Watch the first seconds: light traces the room's wireframe in the dark, then the concrete walls light up, then the central particle cloud morphs into the next project.",
+      "judge": {
+        "learn": "Light becomes the loading sequence: wireframe first, materials second, so the wait is staged as an entrance. In his Codrops write-up the author says a full 3D portfolio is a gamble: if it loads slowly or stutters, the recruiter is gone. He designs with performance as the first risk.",
+        "new": "Projects do not switch through a card list but through one particle cloud morphing, giving the work continuity.",
+        "cliche": "Dark concrete, volumetric light and particles are a common WebGPU portfolio recipe."
+      },
+      "note": "The post is a Codrops feature; the author is @brice_deg, and Codrops also published his making-of article."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Emil Kowalski's design system linter: it flags mistakes and explains them through their visual cost",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2125538455144775715",
+      "links": [],
+      "look": "Read the second line of the error: not a bare violation, but that two dark pills compete and the reader cannot tell which moves them forward, followed by the fix variant=\"secondary\".",
+      "judge": {
+        "learn": "Design rules become executable checks: raw color values, one-off values, raw HTML where a component exists, a second primary button in one view. The best part is the error copy: it explains the rule by its visual consequence, so a person or an agent can fix it alone.",
+        "new": "A hierarchy rule like a primary button limit per view lives in the component definition and is enforced by a linter; taste becomes testable.",
+        "cliche": "Linting hard-coded colors and magic numbers is old stylelint territory; only the hierarchy rules such as limit-per-view are new."
+      },
+      "note": "No link in the post or the author's replies; no public repository found."
+    },
+    {
+      "id": "B2",
+      "title": "shadcn's hand-drawn short on why agents still need UI: MCP does things for you, WebMCP lets it edit the page with you",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2125650883761332700",
+      "links": [],
+      "look": "Watch the middle: booking a hotel, the agent does not decide alone; it throws up three room cards and waits for you to pick the city one.",
+      "judge": {
+        "learn": "It draws a line between letting the agent run and wanting a human in the loop: wherever judgment is needed, give it an interface. Stick figures and handwriting turn a protocol into a story, dense but not intimidating.",
+        "new": "It introduces WebMCP: a page exposes its own tools to the agent, so person and agent work on one canvas, shown with a Lisbon poster at the end.",
+        "cliche": "Hand-drawn explainers are a familiar format, and agents still need UI is a point many people are making right now."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Peter Yang open-sources /video-explainer: one line in, a one-minute explainer out, in motion graphics, hand-drawn or 3D",
+      "handle": "petergyang",
+      "url": "https://x.com/petergyang/status/2125609241264456150",
+      "links": [
+        {
+          "text": "GitHub · petergyang/video-explainer",
+          "url": "https://github.com/petergyang/video-explainer"
+        }
+      ],
+      "look": "Watch the input box: typing /video-explainer explain how black holes form splits the same topic into Motion, Illustrated and 3D versions.",
+      "judge": {
+        "learn": "Style is three explicit options instead of a style prompt: choosing is easier than describing. Packaged as a skill, the output spec of length, voiceover and captions is fixed, so results stay consistent.",
+        "new": "An explainer stops being a video production and becomes one command, useful for visualizing design decisions and flows.",
+        "cliche": "The samples are neon grids, a glowing deer and a black hole, the default AI glow; swap that look out before using it."
+      },
+      "note": "In a reply the author also links a making-of tutorial on YouTube and creatoreconomy.so."
+    },
+    {
+      "id": "B4",
+      "title": "Four brand marks animated in code with Claude and Remotion, no After Effects",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2125484632502161689",
+      "links": [],
+      "look": "Watch the secuno symbol: diagonal lines and blocks assemble the 2-shaped mark, spread into a full block pattern, then resolve into the wordmark.",
+      "judge": {
+        "learn": "Geometric marks are naturally parametric: how the pieces enter is how the symbol is built. The motion follows the mark's construction instead of a generic transition. Source files come from Figma, code makes the animation, and one parameter yields a new version.",
+        "new": "Brand motion moves from hand-tuned keyframes to code.",
+        "cliche": "Lines converging into a mark and the mark tiling into a pattern is the standard three-act brand animation."
+      },
+      "note": "The post has four videos; only the first (secuno) is clipped here. Whether these are real clients is not verified."
+    },
+    {
+      "id": "D1",
+      "title": "Branders' identity for Trio restaurant: oxblood display type, dark green and fire-cooked food photography in one grid",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2125552774234399119",
+      "links": [],
+      "look": "Watch TRIO in the top left: the letters bleed off the canvas while photos and small marks rotate in the neighbouring cells.",
+      "judge": {
+        "learn": "The palette is steady: oxblood leads, dark green grounds, cream is kept for fine type. The reds in the food photos pick up the brand red, so image and type share one color temperature. Oversized cropped type makes the name weigh down the frame like a sign.",
+        "new": "Not new; a mature restaurant branding approach. The lesson is setting tone with palette and photography together.",
+        "cliche": "A collage grid is the standard Behance pitch layout, and oversized cropped type is common."
+      },
+      "note": "Designed by @Branders_design, shared by rebrandgallery."
+    },
+    {
+      "id": "D2",
+      "title": "Otherway's rebrand for The Whisky Exchange: vivid purple breaks the dark greens and browns of spirits branding",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2125632727265288213",
+      "links": [],
+      "look": "Look at the tasting ticket in the middle: purple ground with pale purple line-drawn glasses, layered on an orange ticket, against huge flared serif type.",
+      "judge": {
+        "learn": "The system rests on one big decision: vivid purple across everything, leaving the dark greens and browns of spirits, recognizable on shelf and street. The serif carries heritage trust and the color carries curiosity, each with its own job.",
+        "new": "The news is the color strategy: a category color is a comfort zone, and leaving it on purpose is differentiation.",
+        "cliche": "Serrated ticket edges and orange and pink clashes are a current trend in cultural event posters."
+      },
+      "note": "Images and description from an abduzeedo article dated 2026-11-25; per the article, the twin-lion crest was also redrawn lighter. No separate public case page found."
+    }
+  ]
+}
