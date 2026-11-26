@@ -28,7 +28,7 @@
       "links": [],
       "look": "Two windows stream text side by side. The cursor scrolls up to re-read: the left one yanks you back down, the right one stays put. Compare the two code snippets below.",
       "judge": {
-        "learn": "The real question is who controls the viewport. Scrolling up means 'let me read that again'. Setting scrollTop on every chunk overrules the reader every few milliseconds. The right side uses only CSS overflow-anchor: off everywhere, except a 1px anchor at the bottom, so the browser decides whether you are at the bottom. Zero JS.",
+        "learn": "The real question is who controls the viewport. Scrolling up means 'let me read that again'. Setting scrollTop on every chunk overrules the reader with every chunk. The right side uses only CSS overflow-anchor: off everywhere, except a 1px anchor at the bottom, so the browser decides whether you are at the bottom. Zero JS.",
         "new": "The technique is old (overflow-anchor has been around); the value is applying it to AI chat, where it is most often wrong, and showing it as a side-by-side.",
         "cliche": "Only a desktop browser is shown; Safari support for overflow-anchor is not covered in the video, check it yourself."
       }
