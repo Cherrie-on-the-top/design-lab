@@ -1,0 +1,205 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Don't drag readers back to the bottom while streaming"
+    },
+    {
+      "id": "A3",
+      "text": "Can't show client work, so rebuild the interaction"
+    },
+    {
+      "id": "D1",
+      "text": "A cancer institute speaks in newspaper headlines"
+    }
+  ],
+  "reel": [
+    "A3",
+    "B1",
+    "A2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Stop scrolling the chat to the bottom on every streamed chunk",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2125956576343114022",
+      "links": [],
+      "look": "Two windows stream text side by side. The cursor scrolls up to re-read: the left one yanks you back down, the right one stays put. Compare the two code snippets below.",
+      "judge": {
+        "learn": "The real question is who controls the viewport. Scrolling up means 'let me read that again'. Setting scrollTop on every chunk overrules the reader every few milliseconds. The right side uses only CSS overflow-anchor: off everywhere, except a 1px anchor at the bottom, so the browser decides whether you are at the bottom. Zero JS.",
+        "new": "The technique is old (overflow-anchor has been around); the value is applying it to AI chat, where it is most often wrong, and showing it as a side-by-side.",
+        "cliche": "Only a desktop browser is shown; Safari support for overflow-anchor is not covered in the video, check it yourself."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Critical path component: drag a step shorter and see when all agents finish",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2125912963856933077",
+      "links": [],
+      "look": "Watch the bar being dragged: as it shortens, every downstream step slides left and the finish time in the corner rewrites itself. The second half switches to dark mode.",
+      "judge": {
+        "learn": "It turns a Gantt chart from something you read into something you ask: each drag is a what-if, and the cause is explained by the downstream blocks moving, not by numbers. In both themes the accent color is reserved for the one line that matters.",
+        "new": "Critical-path thinking applied to multi-agent orchestration is a new context; the drag interaction itself is classic Gantt.",
+        "cliche": "Row labels and small text are dense; it likely won't fit a phone width, and mobile isn't shown."
+      },
+      "note": "In a reply the author points to affectui.com for similar components, but doesn't say this one is there, so no product link."
+    },
+    {
+      "id": "A3",
+      "title": "Houmahani Kane's portfolio: client work can't be shown, so one sphere morphs for every project",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2125974894902923567",
+      "links": [
+        {
+          "text": "Portfolio · houmahani.com",
+          "url": "https://houmahani.com/"
+        },
+        {
+          "text": "Case study · Codrops",
+          "url": "https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio/"
+        }
+      ],
+      "look": "Watch the contour lines: the sphere turns from planet to blob to balloons and the lines stay glued to the surface; the background color changes with each project.",
+      "judge": {
+        "learn": "It solves a real constraint: work under NDA can't be screenshotted, so each project's feel is rebuilt as one state of the same object. One hero object across the site says more about the author than ten thumbnails. The lines come from West African wax prints, which gives the tech a cultural source.",
+        "new": "One object, many states as portfolio navigation is rare. Per Codrops, the lines are computed from the original sphere normals so they don't slide during deformation; that's the craft.",
+        "cliche": "A 3D sphere hero is common in Three.js portfolios; project text is small and the hierarchy is weak."
+      },
+      "note": "Original author is @houma_hani, shared by Codrops; technical details come from her Codrops case study."
+    },
+    {
+      "id": "A4",
+      "title": "A one-line journal: write one sentence today, next to the same day in past years",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2126020951720804383",
+      "links": [],
+      "look": "Look below the input: after typing a line, a row of 'photos from today' appears; pick one and it attaches to the line. Above sit past entries for 18 November.",
+      "judge": {
+        "learn": "Retention treated as a design problem: people quit because the ask is a full page, so the ask becomes one line, and 'this day in past years' is the reward. A serif date header with sans body text feels quiet and paper-like, not like a productivity tool.",
+        "new": "One-line-a-day is an old idea (the paper journal); connecting it to today's camera roll removes the blank-page moment.",
+        "cliche": "An exploration, not shipped; the card list layout is conventional."
+      },
+      "note": "The author calls it an exploration; no public product."
+    },
+    {
+      "id": "B1",
+      "title": "Meng To's endless three.js motorcycle ride built with GPT-6.2 Astra, with three camera tricks open-sourced as agent skills",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2125995984400654658",
+      "links": [
+        {
+          "text": "demo · threeui.com/cloud-pass",
+          "url": "https://threeui.com/cloud-pass"
+        },
+        {
+          "text": "GitHub · MengTo/Skills (fisheye)",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/scroll-fisheye-dolly-zoom"
+        },
+        {
+          "text": "GitHub · MengTo/Skills (parallax)",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/endless-riding-parallax"
+        },
+        {
+          "text": "GitHub · MengTo/Skills (particles and sky)",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/ride-particles-and-clouds"
+        }
+      ],
+      "look": "Watch the sky: the rider stays centered while the sky turns from clear to dusk; grass and far mountains separate through parallax. The 'Cloud Pass.' title never moves.",
+      "judge": {
+        "learn": "Learn the breakdown, not the picture: one effect is split into fisheye, parallax and particle-sky skills, so next time the agent gets a method instead of a prompt. That is how craft becomes tooling.",
+        "new": "Writing camera language (fisheye dolly, endless parallax) as callable agent skills has more lasting value than one flashy demo.",
+        "cliche": "The scenery is game-trailer epic; the taste isn't new, and mobile performance isn't covered."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Diagram Design: agents that draw editorial diagrams instead of generic boxes and arrows",
+      "handle": "Alanhou7",
+      "url": "https://x.com/Alanhou7/status/2125904145634975788",
+      "links": [
+        {
+          "text": "Website · diagramdesign.dev",
+          "url": "https://diagramdesign.dev"
+        },
+        {
+          "text": "GitHub · cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        }
+      ],
+      "look": "Look at the three stacked layers on the right: a CI budget flow on top, a loop in the middle, an architecture diagram at the bottom. Thin lines, small monospace type, and a single coral accent on 'Decide'.",
+      "judge": {
+        "learn": "Restraint is the pitch: no shadows, no gradients; hierarchy comes from line weight, whitespace and one accent color. It's the same need as the statecharts used for reporting. The repo says it can read a site's palette and fonts before drawing, which feeds brand rules into diagrams.",
+        "new": "Diagram taste as a standalone skill, with Mermaid and draw.io import, fixes the ugliest part of AI output.",
+        "cliche": "This is a promo image; real output quality needs a test run. Monospace-on-black 'engineering' style is becoming its own cliche."
+      },
+      "note": "The poster is sharing it; the repo author is GitHub user cathrynlavery."
+    },
+    {
+      "id": "B3",
+      "title": "AgentDesign: the agent draws every screen first; you pin problems and approve before it builds",
+      "handle": "hpn_speaks",
+      "url": "https://x.com/hpn_speaks/status/2125968440196268462",
+      "links": [
+        {
+          "text": "Product · getagentdesign.com",
+          "url": "https://getagentdesign.com"
+        }
+      ],
+      "look": "Look at the comments panel: Claude Code asks 'Should Home show today's goal too?', you reply, and it marks the note addressed in r0002.",
+      "judge": {
+        "learn": "It moves design review between a person and an agent: draw first, pin comments, resolve by version, then check the build against the approved screen. Get the order right and rework drops.",
+        "new": "An agent asking questions on the canvas, with every change tied to a version, is closer to real design collaboration than 'generate UI'.",
+        "cliche": "The sample UI (purple card, rounded progress bars) is exactly the AI default look; the process is good, taste still has to come from a person."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Writing down the design system in your head so Framer's agent builds by the same rules",
+      "handle": "eduard_designs",
+      "url": "https://x.com/eduard_designs/status/2125974828788130136",
+      "links": [
+        {
+          "text": "Template · Framer Marketplace · HyperConvert",
+          "url": "https://www.framer.com/marketplace/templates/hyperconvert/"
+        }
+      ],
+      "look": "Look at the overview card: Geist with 14 text styles, a light-to-dark blue ramp, a few components, and an 'AGENT-READY' tag.",
+      "judge": {
+        "learn": "He names the core issue: people can keep rules by habit, agents can't; an unwritten rule doesn't exist. Write color, type and spacing down as a readable system first, or the agent drifts.",
+        "new": "'A design system written for agents' is becoming a template selling point. That's a signal.",
+        "cliche": "Dark blue gradient with glowing borders is standard SaaS template styling; the visuals aren't new."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Pentagram's identity for the Parker Institute for Cancer Immunotherapy: newspaper layout, big condensed type",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2126039189795782849",
+      "links": [],
+      "look": "Look at the newspaper spread: five adjectives stacked to fill the left page, and on the right, white on black, 'CANCER HAS MET ITS MATCH', one sentence per page.",
+      "judge": {
+        "learn": "Medical brands usually go blue and white with gentle portraits; this one takes the tone of a front page, condensed type that announces news. The white and black pages side by side are the hierarchy.",
+        "new": "The institute's voice shifts from reassurance to confrontation through type and layout, not illustration.",
+        "cliche": "Big condensed all caps has been everywhere in branding lately; the electric violet mentioned in the post isn't in this image, see the other shots."
+      },
+      "note": "Posted by abduzeedo about a Pentagram project; the abduzeedo article is coverage, not the product itself."
+    },
+    {
+      "id": "D2",
+      "title": "&Walsh's rebrand for Insomnia Cookies: deep purple, bold type and close-up cookie shots",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2125915159197593721",
+      "links": [],
+      "look": "Look at the whole grid: every tile is deep purple, type is cream and bold, cookies are shot close enough to see melted chocolate, and the moon icon moves between tiles.",
+      "judge": {
+        "learn": "One color carries everything: deep purple maps straight to the late-night cookie promise, faster than any slogan. Close, warm food shots against cool purple create the appetite.",
+        "new": "A late-night category using night as the brand color: obvious logic, consistent execution.",
+        "cliche": "Grid collages are the standard rebrand reveal; chunky rounded type with food close-ups is a common FMCG route."
+      },
+      "note": "Original work by &Walsh, shared by rebrandgallery."
+    }
+  ]
+}

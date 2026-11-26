@@ -1,0 +1,205 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "流式输出别把读者拽回底部"
+    },
+    {
+      "id": "A3",
+      "text": "不能公开的作品，就把交互重做一遍"
+    },
+    {
+      "id": "D1",
+      "text": "癌症研究所用报纸大字说话"
+    }
+  ],
+  "reel": [
+    "A3",
+    "B1",
+    "A2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "聊天流式输出时，别每来一段就把页面滚到底",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2125956576343114022",
+      "links": [],
+      "look": "左右两个窗口同时在吐字：光标往上滚去重读，左边被一把拽回底部，右边原地不动；看下方两段代码的差别。",
+      "judge": {
+        "learn": "本质是「谁在控制视口」：读者往上滚，就是在说「我要看前面」。左边每个 chunk 都写 scrollTop，等于每 50 毫秒否决一次读者。右边只用 CSS 的 overflow-anchor：全局关掉，只留底部一个 1px 锚点，浏览器自己判断你在不在底部，零 JS。",
+        "new": "做法本身不新（overflow-anchor 早就有），新在把它放进 AI 聊天这个最常见、最常做错的场景，并用并排对比让人一眼看到差别。",
+        "cliche": "只演示了桌面 Chrome 式的滚动；Safari 对 overflow-anchor 的支持要自己核实，视频里没交代。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "关键路径组件：拖短一步，直接看到所有 agent 什么时候完工",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2125912963856933077",
+      "links": [],
+      "look": "盯住被拖动的那一条：它一缩短，下游所有步骤跟着往左滑，右下角的完成时间立刻改写；后半段切到深色版。",
+      "judge": {
+        "learn": "把甘特图从「看」变成「问」：拖一下就是一次假设分析，因果靠下游块的联动位移讲清楚，不用读数字。浅色、深色两套都把关键路径的颜色留给了唯一要紧的那条线。",
+        "new": "把项目管理里的关键路径用在多 agent 编排上，是新的语境；交互本身是经典甘特拖拽。",
+        "cliche": "行标签和小字在视频里偏密，手机宽度下大概率挤不下；作者没演示移动端。"
+      },
+      "note": "作者在回复里提到 affectui.com 上有很多同类组件，但没说这一个是否在上面，所以不放成品链接。"
+    },
+    {
+      "id": "A3",
+      "title": "Houmahani Kane 的作品集：客户作品不能公开，就让同一个球为每个项目变形",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2125974894902923567",
+      "links": [
+        {
+          "text": "作品集 · houmahani.com",
+          "url": "https://houmahani.com/"
+        },
+        {
+          "text": "幕后拆解 · Codrops",
+          "url": "https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio/"
+        }
+      ],
+      "look": "盯住球面上的等高线：球从行星变成软团、变成气球，线条一直贴着表面走，没有一处断开；背景色跟着项目换。",
+      "judge": {
+        "learn": "解决的是一个真实约束：NDA 下的作品不能放截图，她就把每个项目的交互感觉重做成同一个物体的一种形态。一个主角贯穿全站，比十张缩略图更像作者本人。线条取自西非蜡染布，让技术炫技有了文化出处。",
+        "new": "「一个物体，多种形态」做作品集导航，少见；Codrops 文章说等高线是按原始球面法线算的，所以变形时不会滑走，这是手艺所在。",
+        "cliche": "三维球体当主视觉在 Three.js 作品集里很常见；项目信息字很小，信息层级偏弱。"
+      },
+      "note": "原作者是 @houma_hani，由 Codrops 转介；技术细节出自她在 Codrops 写的幕后文章。"
+    },
+    {
+      "id": "A4",
+      "title": "只要一行的日记：今天写一句，旁边摆着往年同一天",
+      "handle": "alidalton",
+      "url": "https://x.com/alidalton/status/2126020951720804383",
+      "links": [],
+      "look": "看输入框下面：打完一行字，弹出「今天的照片」一排缩略图，选一张就贴进这一行；上方是往年 11 月 18 日的几条。",
+      "judge": {
+        "learn": "留存问题当成设计问题处理：用户不坚持是因为门槛是一整页，那就把门槛降到一行，再用「往年今天」给回报。衬线日期标题配无衬线正文，安静、像纸本，不像效率工具。",
+        "new": "「一行日记」概念早有（One Line a Day 纸本），新在把它和相册的当日照片接起来，写一句不用想。",
+        "cliche": "探索稿，没有发布；卡片列表的版式很常规。"
+      },
+      "note": "作者说这是探索稿，没有公开产品。"
+    },
+    {
+      "id": "B1",
+      "title": "Meng To 用 GPT-6.2 Astra 写的 three.js 无尽骑行页，并把三个镜头技巧开源成 agent skill",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2125995984400654658",
+      "links": [
+        {
+          "text": "demo · threeui.com/cloud-pass",
+          "url": "https://threeui.com/cloud-pass"
+        },
+        {
+          "text": "GitHub · MengTo/Skills（鱼眼）",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/scroll-fisheye-dolly-zoom"
+        },
+        {
+          "text": "GitHub · MengTo/Skills（视差）",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/endless-riding-parallax"
+        },
+        {
+          "text": "GitHub · MengTo/Skills（粒子与天空）",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/3d/ride-particles-and-clouds"
+        }
+      ],
+      "look": "盯住天色：骑手一直在路中间，天空从晴转黄昏，草和远山的层次靠视差拉开；左下「Cloud Pass.」标题始终不动。",
+      "judge": {
+        "learn": "值得学的是拆法而不是画面：他把一页效果拆成鱼眼、视差、粒子天空三个可复用的 skill，下次交给 agent 的就是「做法」而不是一句 prompt。这是把手艺沉淀成工具的正确姿势。",
+        "new": "把镜头语言（鱼眼推拉、无尽视差）写成 agent 能调用的 skill，比单发一个酷炫 demo 更有长期价值。",
+        "cliche": "画面本身是游戏宣传片式的史诗风景，审美不新；手机性能没交代。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Diagram Design：让 agent 画出像编辑部做的图，而不是一堆通用方框箭头",
+      "handle": "Alanhou7",
+      "url": "https://x.com/Alanhou7/status/2125904145634975788",
+      "links": [
+        {
+          "text": "官网 · diagramdesign.dev",
+          "url": "https://diagramdesign.dev"
+        },
+        {
+          "text": "GitHub · cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        }
+      ],
+      "look": "看右边三层叠起来的图：最上是 CI 预算的流量带，中间是闭环流程，最下是架构图；全用细线、等宽小字，只有「Decide」一处点了珊瑚色。",
+      "judge": {
+        "learn": "克制就是卖点：没有阴影、没有渐变，靠线宽、留白和一个强调色分出层级，和我们给豪力讲流程用的 statechart 是同一种需求。仓库说能读取网站的配色和字体再出图，等于把品牌规范喂给图表。",
+        "new": "把「图表审美」做成独立 skill，并支持从 Mermaid、draw.io 导入，是在补 AI 出图里最丑的一块。",
+        "cliche": "这张是宣传图，实际出图质量要自己跑一次才知道；等宽字黑底的「工程感」也正在变成新套路。"
+      },
+      "note": "发帖人是介绍者；仓库作者是 GitHub 用户 cathrynlavery。"
+    },
+    {
+      "id": "B3",
+      "title": "AgentDesign：让 agent 先画每一屏，你在图上点出问题、批准后它才开写",
+      "handle": "hpn_speaks",
+      "url": "https://x.com/hpn_speaks/status/2125968440196268462",
+      "links": [
+        {
+          "text": "产品 · getagentdesign.com",
+          "url": "https://getagentdesign.com"
+        }
+      ],
+      "look": "看右栏评论：Claude Code 自己提问「首页要不要显示今日目标」，你回一句，它标成 addressed 并写明改到了 r0002。",
+      "judge": {
+        "learn": "把设计评审的流程搬到人和 agent 之间：先出图、钉点评论、按版本号落实、最后用批准的图核对构建。顺序对了，返工就少了。",
+        "new": "agent 主动在图上提问、并且每条修改挂版本号，这一步比「生成 UI」更接近真实设计协作。",
+        "cliche": "示例界面（紫色卡片、圆角进度条）恰恰是 AI 默认审美，流程好，品味还得人来给。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "把自己脑子里的设计系统写成文档，交给 Framer 的 agent 按同样规矩搭页",
+      "handle": "eduard_designs",
+      "url": "https://x.com/eduard_designs/status/2125974828788130136",
+      "links": [
+        {
+          "text": "模板 · Framer Marketplace · HyperConvert",
+          "url": "https://www.framer.com/marketplace/templates/hyperconvert/"
+        }
+      ],
+      "look": "看这张总览卡：Geist 字体 14 个层级、一列由浅到深的蓝、几个组件，右下角标着「AGENT-READY」。",
+      "judge": {
+        "learn": "他说到了本质：人可以靠默契守规范，agent 不行，没写下来的规则等于不存在。先把颜色、字号、间距写成可读的系统，agent 的产出才可能不跑偏。",
+        "new": "「为 agent 写设计系统」正在成为模板卖点，这是个信号。",
+        "cliche": "深蓝渐变加发光边框是 SaaS 模板的标配，视觉本身不新。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Pentagram 给 Parker 癌症免疫治疗研究所做的形象：报纸版式，大号窄体字",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2126039189795782849",
+      "links": [],
+      "look": "看这张报纸跨页：左边五个形容词一字排开压满版面，右边黑底白字「CANCER HAS MET ITS MATCH」，一句话占一整版。",
+      "judge": {
+        "learn": "医疗机构通常用蓝白和温和人像，这里反过来用报纸头版的语气，窄体大字像在宣布消息。白版和黑版一左一右，节奏就是信息层级。",
+        "new": "把研究机构的口吻从「安慰」换成「宣战」，靠的是字体和版式，不是插画。",
+        "cliche": "大号窄体全大写近年在品牌里用得很多；帖子提到的电光紫在这张图里没出现，要看其余几张。"
+      },
+      "note": "发帖人是 abduzeedo，介绍的是 Pentagram 的项目；abduzeedo 的文章属于报道，不当成品链接。"
+    },
+    {
+      "id": "D2",
+      "title": "&Walsh 给 Insomnia Cookies 换的形象：深紫底、粗体字和近距离饼干照",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2125915159197593721",
+      "links": [],
+      "look": "看整张网格：每一格都是深紫，字是奶白粗体，饼干照拍得很近、能看到融化的巧克力；中间的月亮图标在几格间换位置。",
+      "judge": {
+        "learn": "一个颜色撑起全部物料：深紫直接对应「深夜饼干」这个卖点，比任何口号都快。照片统一近景、暖光，和冷紫形成冷暖对比，食欲出来了。",
+        "new": "深夜品类用夜色当品牌色，逻辑直白但执行统一。",
+        "cliche": "网格拼贴展示是品牌发布的标准姿势；粗圆体加食物特写也是快消常见路线。"
+      },
+      "note": "原作者是 &Walsh，由 rebrandgallery 转介。"
+    }
+  ]
+}
