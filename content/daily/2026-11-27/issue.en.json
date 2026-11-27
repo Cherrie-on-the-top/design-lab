@@ -1,0 +1,164 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Deleting can be an act of aiming"
+    },
+    {
+      "id": "B3",
+      "text": "The agent delivers, with a row-by-row review sheet"
+    },
+    {
+      "id": "F1",
+      "text": "A whole cathedral in 980 KB"
+    }
+  ],
+  "reel": [
+    "A1",
+    "F1",
+    "B2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Dragging a file to the Trash becomes a slingshot: pull back, and a dotted arc previews where it lands",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2126321083116925366",
+      "links": [],
+      "look": "Watch the dotted arc: as you pull back it draws the landing point live, the Trash in the Dock lights up when you're on target, and a miss bounces off the Dock.",
+      "judge": {
+        "learn": "The core move swaps a long drag for charge plus preview: your hand travels a short distance, and the system draws the outcome ahead of time. A hit highlights the target as confirmation; a miss gets a physical bounce instead of a silent failure. Preview, confirm, fail: all three layers of feedback are there.",
+        "new": "The slingshot is an old game mechanic. What's new is dropping it into file management, the dullest operation on the desktop. The author says it was built with Opus 5.5.",
+        "cliche": "Deleting is destructive, and making it fun can invite mistakes; the video shows no undo. Good as a prototype idea, not as a system default."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Double-clicking a button shouldn't select its label: set toggle text to user-select: none",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2126262003090006393",
+      "links": [],
+      "look": "Two reminder settings panels side by side: tap the toggles quickly, and the left labels get covered by a blue selection while the right ones stay still.",
+      "judge": {
+        "learn": "The underlying mechanism: the browser reads a fast double click as select-a-word. Labels on buttons and toggles aren't reading material, they're part of the control, so they should opt out of selection. One line of CSS fixes a flaw that makes an interface feel like a web page instead of an app.",
+        "new": "Not new; it's an old rule. The value is the side-by-side that puts a flaw most people never noticed right in front of you.",
+        "cliche": "Don't slap user-select: none on the whole page: people need to copy body text, data and error messages. Apply it to controls only."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Portals on a canvas: draw into one circle and the line comes out of the other",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2126325075259633890",
+      "links": [],
+      "look": "Watch the blue and orange circles: the pen sweeps through the blue one, the stroke appears in the orange one at the same time, and a signature ends up spanning both.",
+      "judge": {
+        "learn": "Two shapes on the canvas act as two windows onto the same space, with coordinates mapped between them. The demo itself is the lesson: not a word of explanation, one signature and the rule is obvious.",
+        "new": "Portals are rare in canvas tools. Whether this becomes a real feature, the post doesn't say; unavailable.",
+        "cliche": "The post is two words long, so the use case (comparison view? mirrored editing?) is guesswork. For now it reads as a toy."
+      },
+      "note": "The post doesn't say whether this is an official tldraw feature, so no product link."
+    },
+    {
+      "id": "A4",
+      "title": "Agent Issue Stack: what your agents are working on, stacked as a deck of cards",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2126273476830875663",
+      "links": [],
+      "look": "Watch the stack: the top card expands to spell out one issue, the ones underneath show only an edge; switching tabs reshuffles the same stack, and the second half switches to dark mode.",
+      "judge": {
+        "learn": "Stacking says there's more, but it doesn't matter right now: one card explains one thing, the rest only hint at the count with their edges. In both light and dark versions, color is reserved for the tiny status icons, no rainbow screen.",
+        "new": "Stacked cards are an old iOS notification pattern. The new part is borrowing a ready-made metaphor for a new situation: several agents working in parallel.",
+        "cliche": "The small text and metadata on the cards are dense, and the video never shows a phone width. Same visual language as his earlier agent components: a strong series, but it's starting to repeat."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "/interaction-details: the same screens, Before vs After, differing only in interaction details",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2126363152254443942",
+      "links": [],
+      "look": "Each pair is Before on the left, After on the right: watch where the context menu grows from, how the rename dialog appears, and the press feedback on the checkboxes.",
+      "judge": {
+        "learn": "Pair by pair, the vague phrase interaction details breaks into checkable units: menu origin, dialog enter and exit, pressed state. A design bot can audit itself with the same structure: not is it pretty, but for each component, are appear, press and disappear handled.",
+        "new": "The post is just a slash-command name, which reads like a command for an agent; but there's no skill by that name in his public skills repo, so whether it's a new skill can't be confirmed.",
+        "cliche": "The differences are subtle, and a 4 to 6 second clip only shows part of them; with no captions, you have to compare frame by frame to see what changed."
+      },
+      "note": "The post text is only /interaction-details. His public repo emilkowalski/skills has no skill by that name right now, so the link can't be confirmed and none is listed."
+    },
+    {
+      "id": "B2",
+      "title": "filming-software: have an agent shoot a product demo with camera moves and lighting",
+      "handle": "Ibelick",
+      "url": "https://x.com/Ibelick/status/2126235256156016673",
+      "links": [],
+      "look": "Follow the camera: it pushes in on a button, red hand-drawn arrows point at menu items, then it pulls back to the full page as a blue light sweeps across the headline.",
+      "judge": {
+        "learn": "It breaks a product film into variables an agent can execute: camera, light, animation. That's the right grain for a skill: spell out the parameters of a craft instead of asking for a cool video.",
+        "new": "An extension of his earlier photographing-software skill, moving from stills to motion; the post says you can also just ask your agent to film a feature.",
+        "cliche": "Angled push-ins, shallow depth of field and light sweeps are standard SaaS launch-film moves; overused, everyone's video looks the same."
+      },
+      "note": "The post is long and the text X returned was truncated, so the full description and any link weren't available."
+    },
+    {
+      "id": "B3",
+      "title": "Claude finishes the job and hands you a review page: Approve each component or leave a note",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2126319377792598376",
+      "links": [],
+      "look": "Look at the Approved checkbox and the Note for this row field beside each row of button variants: you review row by row, and a note like padding too tight stays on that row.",
+      "judge": {
+        "learn": "The core idea turns human review of agent output from a long chat message into a structured table: every item has its own approval state and comment, so the agent knows exactly which row to fix. This is designing the handoff interface of an AI workflow.",
+        "new": "Line-by-line comments exist in code review; the new part is applying it to visual component review, with the agent generating the review page itself.",
+        "cliche": "One page packs many variants across Figma, Web and iOS; in real use the reviewer will tire, so it needs sorting or a diff-only view."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Test whether your agent follows your design system: give a deliberately vague prompt and ask for 20 to 30 variations",
+      "handle": "nonzeroexitcode",
+      "url": "https://x.com/nonzeroexitcode/status/2126410123187028461",
+      "links": [],
+      "look": "Watch the moment the canvas zooms out: dozens of screens built from the same components fill the view, and a recurring flaw jumps out at a glance.",
+      "judge": {
+        "learn": "This is a testing mindset, not a generation mindset: a vague prompt forces the agent to rely on the design system for decisions, and batch variations turn one-off glitches into patterns. When the same bad pattern keeps appearing, the system's rules are unclear; it isn't the agent slipping once.",
+        "new": "It's essentially fuzzing a design system, a framing rarely heard in design circles.",
+        "cliche": "The second half of the post was truncated, so the full method wasn't available; scanning dozens of variations by eye won't scale without automated comparison."
+      }
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Codevember day 18: a procedural Amiens cathedral, the whole page just 980 KB",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2126203332708721102",
+      "links": [
+        {
+          "text": "demo · Codevember 2026 / 18",
+          "url": "https://mrdoob.github.io/codevember-2026/18/"
+        }
+      ],
+      "look": "Watch the light: shafts from the high windows fall on the checkered floor, and the golden altar and floor reflections move with the camera.",
+      "judge": {
+        "learn": "Lighting is vertex-based radiosity baked once at load time (ray traced with three-mesh-bvh), then simply played back; floor reflections use hashblur. Moving the expensive computation to load time to buy real-time smoothness is the fundamental trade-off behind all real-time imagery.",
+        "new": "Procedurally generating an entire Gothic cathedral and keeping it under 1 MB is rare discipline.",
+        "cliche": "Checkered floor plus volumetric light is the classic pretty recipe in 3D. The post carries a #claude tag but doesn't say which part AI did."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "The Büro's identity for NeueHaus: a mark built from five characters you can type",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2126400591148847434",
+      "links": [],
+      "look": "Look at the bottom row, I \\ I – I: that's the mark; the letters, Roman numerals and arrows above are the companion typeface.",
+      "judge": {
+        "learn": "A mark you can type shows up intact in emails, texts and any system field, with no image file needed. The brand's durability comes from how it's generated, not from how intricate the graphic is.",
+        "new": "Logos made of typable characters aren't new; the new part is using one for a membership space, an experience-heavy brand, paired with a full typeface that includes Roman numerals and arrows.",
+        "cliche": "This image is mostly a type specimen and shows nothing of the space; the post says LL Bradford and member work carry the rest, and this issue shows only the first image."
+      },
+      "note": "A curator post: the work is by The Büro, the write-up is on abduzeedo.com, and the typeface is LL Bradford."
+    }
+  ]
+}
