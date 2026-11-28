@@ -1,0 +1,180 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "One number, one way to write it"
+    },
+    {
+      "id": "A2",
+      "text": "Refresh should be undoable"
+    },
+    {
+      "id": "B2",
+      "text": "Agent handoffs as swimlanes"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "B2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "How a clinical design system writes numbers: 0.5 not .5, 5 mg not 5.0 mg",
+      "handle": "BarelyDesigner",
+      "url": "https://x.com/BarelyDesigner/status/2126534048063566097",
+      "links": [],
+      "look": "Watch the big value: \".5\" gains a leading zero, \"5.0 mg\" drops its trailing zero, and in the next table the decimal points line up in one column.",
+      "judge": {
+        "learn": "The point is removing ambiguity: on a ward, numbers are read at a glance, and two ways to write one value force the reader to stop and guess. Each of the five rules (leading zero, no trailing zero, space before unit, tabular digits aligned on the decimal, locale grouping) maps to a real misreading, like 5.0 seen as 50. Every rule shows the wrong version before the right one, so the reasoning travels with it.",
+        "new": "The rules are old consensus in medical typesetting. What is new is packaging them as a demoable, votable page inside a design system, ending with \"which rule would you add, change or throw out?\"",
+        "cliche": "The author says it is pending clinical sign-off and uses dummy data. Tabular digits widen body text; keep them to tables and numeric columns."
+      },
+      "note": "The rule text is spread across the author's own reply thread."
+    },
+    {
+      "id": "A2",
+      "title": "X is testing \"Undo refresh\": one tap back to what you were reading",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2126721158783680626",
+      "links": [],
+      "look": "After the pull to refresh, watch the small \"Undo refresh\" pill at the bottom: one tap and the timeline jumps back to where you were.",
+      "judge": {
+        "learn": "In a feed, refresh is destructive: it washes away the post you were reading. Giving it an undo admits that. The pill sits within thumb reach at the bottom, stays briefly and does not interrupt reading.",
+        "new": "Undo usually belongs to delete or send; pairing it with refresh is rare. The author calls it exploratory; whether it ships is unknown.",
+        "cliche": "The deeper fix is a refresh that never loses your place; an undo button is a patch, not the answer."
+      },
+      "note": "The author credits @dinkin_flickaa in a reply."
+    },
+    {
+      "id": "A3",
+      "title": "New Claude iOS: long press the + for a quick photo strip",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2126405256124981317",
+      "links": [],
+      "look": "Hold the + left of the input: recent photos fan out above the field, and one tap attaches a photo.",
+      "judge": {
+        "learn": "One button, two layers: a tap opens the full menu, a long press jumps to the most common item. Beginners lose nothing, regulars skip a menu. The strip appears right above the input, so the eye never leaves.",
+        "new": "Long-press shortcuts are an old iOS move; new here is using one on an AI chat attachment entry, with restraint. Designed by @RobertJBye and @DanHollick, per the post.",
+        "cliche": "The long press has no visual hint, so most people will never find it; it can only be a bonus, never the only path."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Animate a list reorder with one view transition rule",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2126703378344591651",
+      "links": [],
+      "look": "When the sort changes, each row slides to its new place instead of jumping; the bars move with their rows.",
+      "judge": {
+        "learn": "The mechanism is view-transition-name: match-element. The browser gives each row an identity and tweens between the two frames by identity, with no hand-written FLIP and no per-row names. view-transition-class then tunes duration and easing for the whole group.",
+        "new": "match-element is a fairly new value that removes the per-row naming step.",
+        "cliche": "Long reorder animations slow people down; around 200ms suits frequent lists. Browser support is not covered in the post; check it yourself."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "The tldraw MCP works both ways: sketch a wireframe, let the agent build it",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2126391627321393230",
+      "links": [
+        {
+          "text": "Guide · tldraw.dev/blog",
+          "url": "https://tldraw.dev/blog/building-with-the-tldraw-mcp"
+        }
+      ],
+      "look": "Hand-drawn phone wireframes on the left, the agent reading the canvas in a terminal on the right; at the end a row of real app screens matches the sketch.",
+      "judge": {
+        "learn": "The key is two-way: the canvas is both the agent's output and its input. A rough wireframe explains layout faster than prose, and the agent reads structured shapes rather than a screenshot.",
+        "new": "Sketch to code is not new; reading live shape data from the editor through MCP is, and the sketch can keep changing and resync.",
+        "cliche": "The resulting screens look template-generic; the sketch only fixes the skeleton, visual judgment still needs a person."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "A handoff screen for multi-agent runs, drawn as BPMN swimlanes",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2126623827136500184",
+      "links": [
+        {
+          "text": "Screen · affectui.com",
+          "url": "https://www.affectui.com/screens/agent-handoffs"
+        }
+      ],
+      "look": "Watch the lanes: one per agent, work crossing from lane to lane; select a handoff and the path lights up orange while the table below jumps to it.",
+      "judge": {
+        "learn": "Handoffs are the hardest part of multi-agent runs to read. Swimlanes put roles on one axis and time on the other, so a handoff is simply a line crossing lanes. Diagram and table are linked both ways: overview in one, detail in the other.",
+        "new": "BPMN swimlanes are an old process tool; repurposing them as observability UI for agent runs fits well.",
+        "cliche": "With many lanes it will turn to mush; the video shows only a few, and how it scales is unknown."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Building full apps inside Claude Artifacts with UI SDK web components",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2126412976559128658",
+      "links": [
+        {
+          "text": "Docs · ui-sdk.dev",
+          "url": "https://ui-sdk.dev/docs/guides/claude-artifacts"
+        }
+      ],
+      "look": "The screenshot is a Mock API tool: route tree on the left, latency and error-rate sliders and a JSON tree editor on the right, a request waterfall below. The author says it runs entirely in Artifacts, installed as a desktop app.",
+      "judge": {
+        "learn": "A few lines in CLAUDE.md make the model use a ready, accessible component library instead of improvising styles each time. Constrain the components and you get a floor for consistency and accessibility.",
+        "new": "Bringing web components into a sandbox like Artifacts is a new use; being framework-free is what lets them fit.",
+        "cliche": "One static screenshot says nothing about interaction quality, and the dark developer-tool look is common."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "picot: a homemade AI motion tool with a storyboard reel",
+      "handle": "devvsam_",
+      "url": "https://x.com/devvsam_/status/2126728577354010857",
+      "links": [],
+      "look": "Watch the row of blue keyframes at the bottom: the animation is split into storyboard frames, and selecting one jumps the canvas to that moment.",
+      "judge": {
+        "learn": "The big problem with AI-generated motion is that you can only regenerate the whole thing. A storyboard flattens time into frames you can inspect and edit one by one; an old animation-industry method that works well as checkpoints for AI output.",
+        "new": "Making the storyboard the main interface of an AI motion tool is rare. The author says in a reply that the sample is a logo for his other tool, kolophon.",
+        "cliche": "An early personal project with no public link, so it cannot be tried."
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Widehue's identity for robotics company Mecha: node lines, a burgundy accent and line illustrations",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2126707884142567609",
+      "links": [
+        {
+          "text": "Case study · widehue.co",
+          "url": "https://www.widehue.co/case-studies/mecha"
+        }
+      ],
+      "look": "Watch the opening: circuit-like node lines join into the MECHA wordmark, then a serif \"Revolution\" stacks three times before cutting to burgundy cards and isometric line art.",
+      "judge": {
+        "learn": "The system rests on three things: one line (node connectors, both the wordmark's origin and the illustration language), one accent (burgundy) and one type pair (geometric sans wordmark plus an elegant serif for headlines). The serif and burgundy warm up a cold robotics subject; the contrast is well chosen.",
+        "new": "Robotics brands usually go black and neon; this goes pale grey, burgundy and line art, stepping outside the category habit.",
+        "cliche": "Isometric line illustrations and mockup scenes are standard pitch moves."
+      },
+      "note": "Original work by Widehue, shared by @rebrandgallery."
+    },
+    {
+      "id": "D2",
+      "title": "Mufflo Bakery: one bear, one blue, one stripe on every cup, bag and box",
+      "handle": "pialbisaws46",
+      "url": "https://x.com/pialbisaws46/status/2126600445070360849",
+      "links": [],
+      "look": "See the sleeve, bag and box side by side: the same royal blue and white vertical stripe repeat, while the bear mark stays small.",
+      "judge": {
+        "learn": "Subtraction taken all the way: three fixed elements, so any new item can follow the rule. The stripe is recognised before the logo, even from a distance.",
+        "new": "Not new; a classic single-colour plus pattern system. The value is that the author states the rule in one sentence.",
+        "cliche": "Royal blue, white stripes and a mascot are common in bakery branding; the bear mark has too much detail and will blur when small."
+      },
+      "note": "The author links a Behance case study in a reply: https://www.behance.net/gallery/253916725/Mufflo-Bakery-Brand-Identity . Behance refused the request from the box (403), so it was not verified or added to links."
+    }
+  ]
+}

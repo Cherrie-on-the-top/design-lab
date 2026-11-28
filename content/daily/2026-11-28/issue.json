@@ -1,0 +1,180 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "一个数字只许有一种写法"
+    },
+    {
+      "id": "A2",
+      "text": "刷新也该能撤销"
+    },
+    {
+      "id": "B2",
+      "text": "多 agent 交接画成泳道图"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "B2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "临床设计系统里数字怎么写：0.5 不写 .5，5 mg 不写 5.0 mg",
+      "handle": "BarelyDesigner",
+      "url": "https://x.com/BarelyDesigner/status/2126534048063566097",
+      "links": [],
+      "look": "盯住那个大号数值：「.5」被补成「0.5」，「5.0 mg」去掉尾零变成「5 mg」，下一屏表格里的小数点排成一条竖线。",
+      "judge": {
+        "learn": "本质是消灭歧义：病房里数字是扫一眼读的，同一个值有两种写法，读者就得停下来猜。五条规则（补前导零、去尾零、单位前空格、表格用等宽数字对齐小数点、按本地习惯分组）各对应一种真实误读，比如 5.0 看成 50。每条都先展示错法再展示对法，规则自带理由。",
+        "new": "规则本身是医疗排版的老共识，新在把它做成设计系统里可演示、可投票的组件页，最后一屏还留了「你会加、改、删哪条」。",
+        "cliche": "作者写明还在等临床签字、数据是假的。等宽数字会让正文变宽，只该用在表格和数值列。"
+      },
+      "note": "规则原文分散在作者同一串回复里。"
+    },
+    {
+      "id": "A2",
+      "title": "X 在试「撤销刷新」：下拉刷新后，一键回到刚才看的那条",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2126721158783680626",
+      "links": [],
+      "look": "看下拉刷新之后底部冒出的「Undo refresh」小胶囊：一点，时间线跳回刷新前的位置。",
+      "judge": {
+        "learn": "刷新在信息流里其实是破坏性操作：它把你正在读的那条冲走了。给它配一个撤销，等于承认这一点。胶囊出现在拇指够得到的底部，短暂停留，不打断阅读。",
+        "new": "撤销通常给删除、发送，给「刷新」配撤销很少见。作者说还在探索阶段，是否上线拿不到。",
+        "cliche": "更根本的解法是别让刷新丢位置；撤销按钮是补丁，不是答案。"
+      },
+      "note": "作者在回复里致谢 @dinkin_flickaa 参与。"
+    },
+    {
+      "id": "A3",
+      "title": "新版 Claude iOS：长按「+」直接弹出照片条",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2126405256124981317",
+      "links": [],
+      "look": "手指按住输入框左边的「+」不松开：最近照片横向展开在输入框上方，点一张就进了附件。",
+      "judge": {
+        "learn": "同一个按钮分两层：点一下是完整菜单，长按是最常用的那一项的快捷路径。新手不受影响，熟手省掉一层菜单。照片条直接贴着输入框出现，视线不用离开。",
+        "new": "长按快捷方式是 iOS 老套路，新在用在 AI 聊天的附件入口上，做得很克制。设计者是 @RobertJBye 和 @DanHollick（据原帖）。",
+        "cliche": "长按没有任何视觉提示，大多数人永远不会发现；它只能是加分项，不能是唯一入口。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "一行 view transition 给列表重排加动画",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2126703378344591651",
+      "links": [],
+      "look": "看切换排序时每一行滑向新位置，而不是瞬间跳过去；进度条跟着行一起走。",
+      "judge": {
+        "learn": "机制是 view-transition-name: match-element：浏览器自动给每行一个身份，前后两帧之间按身份补间，不用手写 FLIP，也不用给每行起名。再用 view-transition-class 统一调这一类的时长和缓动。",
+        "new": "match-element 是比较新的写法，省掉了逐行命名这一步。",
+        "cliche": "重排动画太长会拖慢操作，常用列表建议 200ms 左右；浏览器支持度要自己查，帖子没说。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "tldraw MCP 双向打通：在画布上画个草图，让 agent 照着做出来",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2126391627321393230",
+      "links": [
+        {
+          "text": "教程 · tldraw.dev/blog",
+          "url": "https://tldraw.dev/blog/building-with-the-tldraw-mcp"
+        }
+      ],
+      "look": "左边是手画的几张手机线框，右边终端里 agent 读画布；片尾变成一排真的 app 页面，结构和草图一一对应。",
+      "judge": {
+        "learn": "关键在「双向」：画布既是 agent 的输出，也是给 agent 的输入。手画线框比文字描述更快说清布局，agent 读到的是结构化的形状而不是截图。",
+        "new": "「草图转代码」不新，新在通过 MCP 直接读编辑器里的形状数据，草图可以继续改、再同步。",
+        "cliche": "成品页面偏通用模板味，草图只定了骨架，视觉判断还得人来。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "多 agent 运行的交接页：用 BPMN 泳道图画清谁把活交给了谁",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2126623827136500184",
+      "links": [
+        {
+          "text": "页面 · affectui.com",
+          "url": "https://www.affectui.com/screens/agent-handoffs"
+        }
+      ],
+      "look": "看中间的泳道：每个 agent 一条横道，任务从一条道走到另一条；点中一次交接，路径高亮成橙色，下方表格同步定位。",
+      "judge": {
+        "learn": "多 agent 最难看懂的是「交接」，泳道图正好把角色放在纵轴、时间放在横轴，交接就是跨道的那根线。图和表双向联动，图看全局、表看细节。",
+        "new": "BPMN 泳道是流程管理的老工具，搬来给 agent 运行做可观测界面很对路。",
+        "cliche": "道一多就会糊成一团；视频里只有几条道，规模上去怎么办拿不到。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "在 Claude Artifacts 里用 UI SDK 的 web components 搭完整应用",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2126412976559128658",
+      "links": [
+        {
+          "text": "文档 · ui-sdk.dev",
+          "url": "https://ui-sdk.dev/docs/guides/claude-artifacts"
+        }
+      ],
+      "look": "截图是一个 Mock API 工具：左侧路由树，右侧延迟和错误率滑杆、JSON 树编辑，底部请求瀑布图。作者说它整个跑在 Artifacts 里，并装成了桌面应用。",
+      "judge": {
+        "learn": "做法是在 CLAUDE.md 里写几行，让模型用一套现成、可访问的组件库，而不是每次现编样式。约束住组件，产出的一致性和无障碍就有了底。",
+        "new": "把 web components 带进 Artifacts 这种沙盒是新的用法；web components 不依赖框架，所以能塞进去。",
+        "cliche": "截图只是静态一张，交互质量看不到；深色开发者工具风也很常见。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "picot：自制 AI 动效工具，底部一条故事板胶片",
+      "handle": "devvsam_",
+      "url": "https://x.com/devvsam_/status/2126728577354010857",
+      "links": [],
+      "look": "看画面底部那排蓝色关键帧：动效被拆成一格一格的故事板，选中一格，上方画布跳到那一刻。",
+      "judge": {
+        "learn": "AI 生成动效最大的问题是只能整段重来。故事板把时间摊平成可以逐格看、逐格改的画面，这是动画行业的老办法，用来给 AI 产出做检查点正合适。",
+        "new": "把故事板作为 AI 动效工具的主界面，少见。作者回复里说示例是给他另一个工具 kolophon 做的 logo。",
+        "cliche": "个人项目，还在早期；没有公开链接，拿不到试用。"
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Widehue 给机器人公司 Mecha 做的形象：节点线路、酒红色和一套线稿插画",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2126707884142567609",
+      "links": [
+        {
+          "text": "案例 · widehue.co",
+          "url": "https://www.widehue.co/case-studies/mecha"
+        }
+      ],
+      "look": "盯住开头：电路般的节点线慢慢连成 MECHA 字标，随后衬线大字「Revolution」叠三行，再切到酒红色名片和等距线稿。",
+      "judge": {
+        "learn": "整套只靠三样东西撑：一种线（节点连线，既是字标的来历也是插画语言）、一种强调色（酒红）、一对字体（几何无衬线字标 + 优雅衬线标题）。冷硬的机器人题材用衬线和酒红变得有温度，这是反差选得准。",
+        "new": "机器人品牌多半走黑底霓虹，这套走浅灰底、酒红、线稿，跳出了品类惯例。",
+        "cliche": "等距线稿插画和样机场景是品牌提案的常规动作。"
+      },
+      "note": "原作者是 Widehue，@rebrandgallery 转发介绍。"
+    },
+    {
+      "id": "D2",
+      "title": "Mufflo 烘焙店形象：一只熊、一种蓝、一种条纹，用遍每个杯子、袋子和盒子",
+      "handle": "pialbisaws46",
+      "url": "https://x.com/pialbisaws46/status/2126600445070360849",
+      "links": [],
+      "look": "看杯套、纸袋和盒子并排：同一抹宝蓝和同一道白色竖条纹反复出现，熊头标只占一小块。",
+      "judge": {
+        "learn": "减法做到底：三个元素定死，任何新物料都能照着推。条纹比标志更早被认出来，远看也是这家店。",
+        "new": "不新，经典的单色 + 图案系统；价值在作者把规则一句话说清楚了。",
+        "cliche": "宝蓝 + 白条纹 + 吉祥物，烘焙品牌里很常见；熊头标细节偏多，缩小后会糊。"
+      },
+      "note": "作者在回复里放了 Behance 案例 https://www.behance.net/gallery/253916725/Mufflo-Bakery-Brand-Identity ，box 上打开被 Behance 拒绝（403），未核对，所以没填进 links。"
+    }
+  ]
+}
