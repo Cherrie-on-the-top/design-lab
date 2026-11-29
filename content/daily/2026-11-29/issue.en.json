@@ -1,0 +1,189 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Glass that bends real text"
+    },
+    {
+      "id": "B4",
+      "text": "Render 3D, then edit the source"
+    },
+    {
+      "id": "D1",
+      "text": "Visa leaves its wordmark alone"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "B4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Liquid Glass that refracts the page's real text, running at 60fps on WebKit",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2126808276419383706",
+      "links": [],
+      "look": "Watch the rim of the loupe: the line underneath bends toward the center at the edge and splits into a red-blue fringe, while the text in the middle stays readable.",
+      "judge": {
+        "learn": "It treats glass as optics, not a blur filter: only the rim refracts and the middle stays clear, so it can sit on body text without blocking reading. The page itself says every letter under the lens is the page's own text drawn again, not a screenshot. The fps, draw count and frame time sit in the corner, so the performance claim can be checked.",
+        "new": "Most Liquid Glass copies refract a background image. This one refracts live DOM text, at 60fps on Safari's engine. That is the hard part.",
+        "cliche": "The loupe is a demo prop; real products rarely need you to drag a lens over an article. The clip does not show it on a nav bar or overlay. No public demo yet."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Agent flame graph component: see at a glance which step ate your agent's time",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2127060845213397353",
+      "links": [],
+      "look": "Watch the card that pops up when the cursor hovers a bar: each segment shows its time and cost, in both light and dark themes.",
+      "judge": {
+        "learn": "It borrows the flame graph from performance engineering: time on the x-axis, nesting shows who called whom, the widest bar is the bottleneck. The hover card shows only time, tokens and cost.",
+        "new": "The flame graph is old. The reader is new: someone watching agent runs, not CPU profiles.",
+        "cliche": "The author has posted agent components for weeks in one house style; labels, colors and cards start to look like the same chart with new data. The post does not say whether the data is real."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "A dark page with a white scrollbar: one line of color-scheme: dark fixes it",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2126989043703464349",
+      "links": [],
+      "look": "Compare the right edge of the list: Before has a glaring white scrollbar, After has a dark one matching the panel. Every other pixel is the same.",
+      "judge": {
+        "learn": "Native controls (scrollbars, form fields, selects) do not know your page is dark unless color-scheme tells them. One declaration beats custom-drawn scrollbars and keeps accessibility intact.",
+        "new": "Not new; it is an old property. Worth keeping because it is easy to miss and easy to overlook in screenshot reviews.",
+        "cliche": "None. A plain before and after with no packaging is the right way to show it."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Don't count characters with .length: use Intl.Segmenter to count what people see",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2127095835108479379",
+      "links": [],
+      "look": "Watch the counters under the two inputs: after an emoji, the .length count on the left jumps by several, while the Segmenter count on the right adds one.",
+      "judge": {
+        "learn": ".length counts UTF-16 code units, so an emoji or a skin-tone sequence counts as two or more. Intl.Segmenter counts grapheme clusters, which matches what a user calls one character. Any input with a limit depends on this.",
+        "new": "The API is not new. Two inputs side by side make the point in a second.",
+        "cliche": "None. One caution: Segmenter has a cost, so throttle live counting on long text."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "transitions.dev: one source of UI motion for coding agents, now 48+ transitions",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2127062528018485509",
+      "links": [
+        {
+          "text": "Product · transitions.dev",
+          "url": "https://transitions.dev/"
+        }
+      ],
+      "look": "Watch the note card open: it grows from its place into the detail view while neighbors make room, with no dropped frame or flash.",
+      "judge": {
+        "learn": "It moves motion feel out of each prompt and into a library or skill the agent can call. Agents usually pick durations and easing at random; fixing a set of transitions first makes the output consistent.",
+        "new": "The post says it works as a skill or library with Claude Code, Codex or Cursor: a concrete way to hand a motion spec to an agent.",
+        "cliche": "Card-wall showreels are common; the clip alone cannot tell whether each transition's timing is careful. Check them one by one on the site."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "A highlight input built with UI SDK: entities turn into colored tags as you type, result cards follow",
+      "handle": "rauchg",
+      "url": "https://x.com/rauchg/status/2127116788391616847",
+      "links": [
+        {
+          "text": "Demo · highlight-input.vercel.app",
+          "url": "https://highlight-input.vercel.app/"
+        }
+      ],
+      "look": "Watch the input: names are wrapped in colored tags as they appear, and matching table cards and bar charts grow below. Change a word and the cards change.",
+      "judge": {
+        "learn": "It draws which words the model understood right inside the input, so the user can check before the answer arrives. Show the understanding first, then the result: a way to make generative UI checkable.",
+        "new": "Most generative UI shows cards after the conversation. Here understanding and results appear while you type.",
+        "cliche": "rauchg is sharing it; the maker is @kostyniuk00. There are many highlight colors, which gets noisy with more tags."
+      },
+      "note": "Made by @kostyniuk00; the clip comes from the video quoted in the post."
+    },
+    {
+      "id": "B3",
+      "title": "Claude Desktop gives mockups a Figma-like canvas you can edit by hand or by chat",
+      "handle": "dani_avila7",
+      "url": "https://x.com/dani_avila7/status/2127122560479355384",
+      "links": [],
+      "look": "Look at the toolbar under the canvas (select, hand, text, frame, sticky, pen, rectangle) and the thread on the right: the layout moves on the left, and the thread says the plan and mockups are done but nothing has been built yet.",
+      "judge": {
+        "learn": "The order is the lesson: the agent writes a plan and an editable mockup, the person edits and approves on the canvas, and only then does code get written. Design changes stay cheap on the canvas.",
+        "new": "An editable canvas inside a chat client, not just an image or a block of HTML.",
+        "cliche": "Figma being replaced is the post's mood, not a fact. The clip shows mid-fidelity lists and cards only, no complex design system or multiplayer."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Kiln: coding agents write programs that build 3D models, then render, check and edit the source instead of regenerating",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2126934185956782405",
+      "links": [
+        {
+          "text": "Site · kilnstudio.tools",
+          "url": "https://kilnstudio.tools/"
+        },
+        {
+          "text": "GitHub · instruktlabs/kiln",
+          "url": "https://github.com/instruktlabs/kiln"
+        }
+      ],
+      "look": "Watch the cabin grow: frame first, then the full house, then the living room, a stair to the loft, and a final render in a snowy forest, with a caption at each step.",
+      "judge": {
+        "learn": "It turns generation into a loop: write source, render several views, run structural checks, edit the source. The GitHub readme says it returns renders and checks, exports GLB and keeps editable source. Generation is cheap and checking is not; this tool puts checking into the loop.",
+        "new": "Most text-to-3D outputs one mesh and you start over when it is wrong. Here you edit a parametric program, so fixes can be local.",
+        "cliche": "@cutetoxicguy is a tool-roundup account; the tool is by Instrukt Labs. A cabin is the easiest subject for procedural modeling; organic shapes are not shown."
+      },
+      "note": "Tool by Instrukt Labs, shared by @cutetoxicguy."
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Base Design's Visa refresh: the wordmark untouched, a V cut from the logo, and a new typeface, Visa Sans",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2127141223144263716",
+      "links": [
+        {
+          "text": "Case study · basedesign.com",
+          "url": "https://www.basedesign.com/projects/visa"
+        }
+      ],
+      "look": "Look at the Visa Sans specimen: clean terminals on a, g and R, figures and arrows in the same weight, one Visa blue and no second color.",
+      "judge": {
+        "learn": "It starts from knowing the most valuable asset. Billions of people know the Visa wordmark, so it stays; the new work sits around it: a V that can stand alone and a new typeface. Restraint is knowing what not to touch.",
+        "new": "The new parts are the standalone V and Visa Sans; abduzeedo says the type was drawn with Displaay.",
+        "cliche": "Single blue plus a sans is the safe zone for finance brands: steady, but hard to tell apart from peers. A single specimen cannot show how distinct the system is in use."
+      },
+      "note": "By Base Design (type drawn with Displaay), shared by @abduzeedo."
+    },
+    {
+      "id": "D2",
+      "title": "Kurppa Hosk's Beatport identity: a vertical wordmark on a neon green raincoat, and a new typeface for each genre's posters",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2126900245938483240",
+      "links": [
+        {
+          "text": "Case study · kurppahosk.com",
+          "url": "https://www.kurppahosk.com/work/beatport"
+        }
+      ],
+      "look": "Look at the posters below: in one system, The Residency uses a high-contrast serif and the Label page a thin monospace. Type follows the genre; neon green and black and white are only the base.",
+      "judge": {
+        "learn": "The system fixes color and mark and hands type to the content. Electronic sub-genres differ a lot; type tells them apart better than a color per genre, and the brand color stays strong.",
+        "new": "Not new: Kurppa Hosk launched this identity in 2021 (Design Week covered it in June 2021). abduzeedo is looking back at it.",
+        "cliche": "Neon green and club mood is a well-worn road for electronic music brands; the raincoat is a photo prop. Judge it by the app and posters."
+      },
+      "note": "By Kurppa Hosk, shared by @abduzeedo; launched in 2021."
+    }
+  ]
+}

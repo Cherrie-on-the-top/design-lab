@@ -1,0 +1,189 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "玻璃折弯的是真文字"
+    },
+    {
+      "id": "B4",
+      "text": "3D 先渲染再改源码"
+    },
+    {
+      "id": "D1",
+      "text": "Visa 一笔不动字标"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "B4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Liquid Glass 折射的是网页里真实的文字，WebKit 上跑满 60fps",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2126808276419383706",
+      "links": [],
+      "look": "盯住放大镜的边缘：底下那行字在镜片边上被拉弯、往中心收，边缘还分出一圈红蓝色散，镜片正中的字却原样可读。",
+      "judge": {
+        "learn": "本质是把「玻璃」当光学问题而不是模糊滤镜：只有边缘折射、中间保持清晰，所以盖在正文上也不挡阅读。页面自己的说明写得很清楚：镜片下的每个字都是页面原文重画一遍，不是截图贴图，滚动和选中都还成立。右下角常驻 fps、draw 次数和每帧耗时，性能是摆出来给人验的。",
+        "new": "大多数 Liquid Glass 仿作只折射一张背景图；这条折射的是活的 DOM 文字，而且在 Safari 内核上跑到 60fps，这是难点所在。",
+        "cliche": "放大镜本身是展示用的道具，真实产品里很少需要拖着镜片读文章；技术能不能用在导航栏、浮层这种真实位置上，片子里没给答案。作者没有放公开 demo。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Agent 火焰图组件：一眼看出 agent 的时间花在哪一步",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2127060845213397353",
+      "links": [],
+      "look": "看鼠标悬停在某一段条上时弹出的卡片：每一段都能看到耗时和花费，浅色和深色两套主题都过了一遍。",
+      "judge": {
+        "learn": "把性能工程里的火焰图搬来给 agent 用：横轴是时间，层级是谁调用了谁，宽的那段就是瓶颈。悬停卡只给耗时、token 和花费这几个数，不堆字段。",
+        "new": "火焰图本身是老工具，新在读者换了：给看 agent 运行的人，而不是给看 CPU 的工程师。",
+        "cliche": "作者这几周连发 agent 组件，套路相近：标签、颜色和卡片都很统一，看多了容易像同一张图换数据。片子里的数据是否真实，帖子没说。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "深色页面却冒出白色滚动条：给页面加一行 color-scheme: dark",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2126989043703464349",
+      "links": [],
+      "look": "左右对照看列表右侧：Before 是一根刺眼的白色滚动条，After 换成和面板同色的深色滚动条，其余像素完全一样。",
+      "judge": {
+        "learn": "本质是浏览器原生控件（滚动条、表单、下拉）不知道你的页面是深色的，只有 color-scheme 告诉它。一行声明，比自己画滚动条更稳，也不伤无障碍。",
+        "new": "不新，是老属性；值得收是因为它常被漏掉，而且这类问题截图审查时最容易看漏。",
+        "cliche": "无。片子就是一个纯对照，没有多余包装，这是对的做法。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "字数统计别用 .length：用 Intl.Segmenter 按「看到的字」来数",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2127095835108479379",
+      "links": [],
+      "look": "看两个输入框下面的计数：打进 emoji 之后，左边 .length 的数字一下多跳好几位，右边 Segmenter 只加 1。",
+      "judge": {
+        "learn": "本质是 .length 数的是 UTF-16 编码单元，一个 emoji 或带肤色的组合字会被算成 2 个甚至更多；Intl.Segmenter 按字形簇数，和用户眼里的「一个字」一致。凡是有字数上限的输入框，这关乎用户会不会被误判超字数。",
+        "new": "API 不新，新在用并排输入框直接演示，结论一秒看懂。",
+        "cliche": "无。只是提醒：Segmenter 有性能成本，长文本实时计数要节流。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "transitions.dev：给编程 agent 用的 UI 动效统一来源，已有 48 种以上转场",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2127062528018485509",
+      "links": [
+        {
+          "text": "产品 · transitions.dev",
+          "url": "https://transitions.dev/"
+        }
+      ],
+      "look": "看便签卡片被点开那一下：卡片从原位置放大成详情，周围的卡片同时让位，没有跳帧也没有闪白。",
+      "judge": {
+        "learn": "本质是把「动效手感」从每次 prompt 里描述，变成一份 agent 能直接调用的库或 skill。agent 写动效最常见的毛病是时长、缓动随手写；先把一套转场定死，再让 agent 照着用，结果才一致。",
+        "new": "帖子写明可以当 skill 或库，接 Claude Code、Codex、Cursor 用，这是把设计规范交给 agent 的具体做法。",
+        "cliche": "卡片墙式的展示片很常见，单看片子分不出每种转场的参数是不是讲究，要去站上一条条看。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "用 UI SDK 做的高亮输入框：边打字边把实体标成彩色标签，结果卡片随之生成",
+      "handle": "rauchg",
+      "url": "https://x.com/rauchg/status/2127116788391616847",
+      "links": [
+        {
+          "text": "demo · highlight-input.vercel.app",
+          "url": "https://highlight-input.vercel.app/"
+        }
+      ],
+      "look": "盯住输入框：打出的名字一出现就被套上彩色标签，下面跟着长出对应的表格卡片和柱状图，换个词卡片就跟着换。",
+      "judge": {
+        "learn": "把「我理解了你哪几个词」直接画在输入框里，用户不用等结果就知道模型抓对了没有。这是让生成式界面可被核对的一种办法：先展示理解，再展示答案。",
+        "new": "生成式 UI 多数是对话完了才出卡片；这里理解和结果在打字时就同步出现。",
+        "cliche": "rauchg 转介绍，作品作者是 @kostyniuk00；高亮颜色偏多，标签一多会花。"
+      },
+      "note": "作品作者 @kostyniuk00，片段取自原帖引用的视频。"
+    },
+    {
+      "id": "B3",
+      "title": "Claude Desktop 出 mockup 时直接给一块像 Figma 的画布，能手改也能对话改",
+      "handle": "dani_avila7",
+      "url": "https://x.com/dani_avila7/status/2127122560479355384",
+      "links": [],
+      "look": "看画布底部那排工具（选择、抓手、文字、框、便签、钢笔、矩形）和右侧对话：左边拖动改布局，右边线程写着「计划和 mockup 已完成，还没开始写代码」。",
+      "judge": {
+        "learn": "值得学的是顺序：agent 先列计划、出可编辑的 mockup，等人在画布上改完、点头，才开始写代码。改设计的成本留在画布里，不留到代码里。",
+        "new": "直接在聊天客户端里给出可编辑画布，而不是只给一张图或一段 HTML。",
+        "cliche": "「Figma 要被取代」是帖子的情绪，不是事实；片子里只看到中低保真的列表和卡片，复杂的设计系统和多人协作没有展示。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Kiln：让编程 agent 写程序建 3D 模型，渲染、检查、再改源码，而不是整个重生成",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2126934185956782405",
+      "links": [
+        {
+          "text": "官网 · kilnstudio.tools",
+          "url": "https://kilnstudio.tools/"
+        },
+        {
+          "text": "GitHub · instruktlabs/kiln",
+          "url": "https://github.com/instruktlabs/kiln"
+        }
+      ],
+      "look": "看小木屋一层层长出来：先是框架，再拼成整栋，接着布置客厅、加通往阁楼的楼梯，最后放进雪林里出图；每一步左下角都有一行说明。",
+      "judge": {
+        "learn": "本质是把生成改成「写源码 → 渲染多角度 → 结构检查 → 改源码」的循环。GitHub 说明写着它会返回渲染图和结构检查、导出 GLB 并保留可编辑源码。生成便宜，核对才贵，这个工具把核对做进了流程。",
+        "new": "多数 text-to-3D 是一次出一个网格，错了只能重来；这里改的是参数化的程序，能局部修。",
+        "cliche": "@cutetoxicguy 是工具转介绍账号，工具出自 Instrukt Labs。小木屋是程序化建模最舒服的题材，有机形体效果如何，片子没展示。"
+      },
+      "note": "工具出自 Instrukt Labs，@cutetoxicguy 转介绍。"
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Base Design 给 Visa 换形象：字标一笔不动，从标志里切出一个 V，配新字体 Visa Sans",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2127141223144263716",
+      "links": [
+        {
+          "text": "案例 · basedesign.com",
+          "url": "https://www.basedesign.com/projects/visa"
+        }
+      ],
+      "look": "看 Visa Sans 的字样：a、g、R 的收笔干脆，数字和箭头符号同一套粗细，只用一种 Visa 蓝，整页没有第二个颜色。",
+      "judge": {
+        "learn": "本质是认出最值钱的资产是什么。Visa 的字标被几十亿人认得，所以不动它，只在外围加东西：一个能单独用的 V 符号和一套新字体。克制不是什么都不做，是知道哪里不能碰。",
+        "new": "新增的是独立的 V 符号和 Visa Sans；abduzeedo 写明字体由 Displaay 绘制。",
+        "cliche": "单色蓝加无衬线字体是金融品牌的安全区，好处是稳，代价是和同行拉不开距离；区分度要看这套系统在应用里怎么用，单张字样看不出来。"
+      },
+      "note": "原作者 Base Design（字体由 Displaay 绘制），@abduzeedo 介绍。"
+    },
+    {
+      "id": "D2",
+      "title": "Kurppa Hosk 给 Beatport 做的形象：荧光绿雨衣上的竖排字标，海报每个曲风换一种字",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2126900245938483240",
+      "links": [
+        {
+          "text": "案例 · kurppahosk.com",
+          "url": "https://www.kurppahosk.com/work/beatport"
+        }
+      ],
+      "look": "看下排海报：同一个系统里，Residency 用高对比衬线体，Label 页用细线等宽体，字体跟着曲风变，荧光绿和黑白只当底。",
+      "judge": {
+        "learn": "值得学的是「系统定颜色和标志，字体放给内容」：电子乐的子曲风差异大，用字体表达曲风，比给每个曲风配一种颜色更好认，也不会把品牌色稀释。",
+        "new": "不新：这套形象 Kurppa Hosk 2021 年就发布了（Design Week 2021 年 6 月有报道），abduzeedo 这次是回顾性介绍。",
+        "cliche": "荧光绿加夜店感是电子乐品牌的老路；雨衣上的竖排字标更像是拍摄用的道具，日常落地看 app 和海报。"
+      },
+      "note": "原作者 Kurppa Hosk，@abduzeedo 介绍；项目 2021 年发布。"
+    }
+  ]
+}
