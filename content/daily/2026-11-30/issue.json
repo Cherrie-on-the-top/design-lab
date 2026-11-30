@@ -1,0 +1,190 @@
+{
+  "line": [
+    {
+      "id": "A2",
+      "text": "长按要慢填快退"
+    },
+    {
+      "id": "B1",
+      "text": "滑杆替掉「再圆一点」"
+    },
+    {
+      "id": "D1",
+      "text": "Remote 换色不换骨架"
+    }
+  ],
+  "reel": [
+    "A2",
+    "A4",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "为 grok.com 和 spacexsi.com 做的两个新官网：几百页共用一套深色骨架",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2127472249225814093",
+      "links": [
+        {
+          "text": "官网 · grok.com",
+          "url": "https://grok.com/"
+        },
+        {
+          "text": "官网 · spacexsi.com",
+          "url": "https://spacexsi.com/"
+        }
+      ],
+      "look": "看翻页时什么没变：黑底、一行白色大标题、一条细蓝光带；新闻、模型卡、历史列表全是同一种细线列表。",
+      "judge": {
+        "learn": "几百页的站，撑住它的不是首屏，而是列表页、模型卡、新闻这些「无聊页」用同一套网格和字号层级。片子大半时间在翻这些页，工作量也在这里。",
+        "new": "手法不新；新在克制：除了一条光带几乎没有装饰，层级全靠留白和字重。",
+        "cliche": "黑底加蓝紫光晕已经是 AI 公司官网的制服，和别家并排很难一眼认出是谁，辨识度主要压在 logo 上。"
+      },
+      "note": "原帖有两段视频，片段取自第一段；作者自述「hundreds of pages」。"
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "长按确认按钮：按住慢慢填满，松手立刻退回",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2127447163068371428",
+      "links": [],
+      "look": "看松手那一下：按住时浅蓝色从左往右慢慢铺满，中途放开，颜色几乎瞬间退回去。",
+      "judge": {
+        "learn": "本质是进出两段时长不对称：填充慢，给人反悔时间，也给危险操作分量；退回快，松手立刻告诉你「没删」，不让人等一段撤销动画。一个 clip-path 加两段 transition 就做到。",
+        "new": "原则不新；值得收的是它把「进出不对称」讲成一句能复用的规则，还附了能直接抄的 CSS。",
+        "cliche": "对照片子干净，没有包装。可挑的是没讲无障碍：键盘和读屏用户怎么「长按」，帖子没提。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "告警分六级：每级有自己的形状和标签，从不只靠颜色",
+      "handle": "BarelyDesigner",
+      "url": "https://x.com/BarelyDesigner/status/2127251278539665809",
+      "links": [],
+      "look": "看右侧通知落下：普通 toast 带倒计时圆环自己关掉，最高级那条钉住不走，只脉冲一次。",
+      "judge": {
+        "learn": "关键约束是颜色不能单独承载意义：色弱用户、黑白打印都会丢信息，所以每级配形状加文字。行为也分级：低级自动消失，危急必须手动处理。严重程度决定的是交互，不只是配色。",
+        "new": "无障碍原则是老的；新在把「级别 → 形状 → 消失方式」排成一张完整阶梯，可以直接当设计系统规范抄。",
+        "cliche": "作者注明是演示 UI、假数据；六级在真实医疗场景里分不分得清，片子没有验证。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "手游 RPG 背包：药水是实时 GPU 着色器，瓶子换屏时液体慢半拍",
+      "handle": "TrninhHuy1",
+      "url": "https://x.com/TrninhHuy1/status/2127429613135483330",
+      "links": [],
+      "look": "看瓶子从格子飞进详情页的那一下：瓶身先到，里面的液体晚一拍才晃平。",
+      "judge": {
+        "learn": "让东西有重量的诀窍是滞后：容器和内容物用不同的跟随速度，大脑自己就读出惯性，比单加一条弹簧曲线更有说服力。",
+        "new": "在 React Native 的 UI 里用实时着色器做液体滞后，少见。",
+        "cliche": "发光、粒子、高饱和是游戏 UI 的老套装。框架是作者说的 Margelo 未公开项目，暂时无法复现；60fps 是作者自述，片子里没有帧率读数。"
+      },
+      "note": "作者在回复里说框架公布后会开源。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Framer Agent 在聊天里直接给滑杆：调视觉不用再靠打字描述",
+      "handle": "framer",
+      "url": "https://x.com/framer/status/2127429446772859213",
+      "links": [
+        {
+          "text": "更新说明 · framer.com/updates",
+          "url": "https://www.framer.com/updates/agents-design-controls"
+        }
+      ],
+      "look": "看对话里冒出的三根滑杆：间距、圆角、高度，拖一下数字就变，不用再打一句「再圆一点」。",
+      "judge": {
+        "learn": "本质是承认语言不适合调连续量：「再大一点」要来回好几轮，滑杆一秒到位。生成交给语言，微调交还给控件，agent 知道什么时候把方向盘还给人。",
+        "new": "新在形态：控件面板按这一次请求临时生成，嵌在聊天流里，而不是让人切回属性面板。",
+        "cliche": "演示只有一张卡片三根滑杆；复杂页面上控件会不会堆满一屏，片子没回答。帖子本身带推广口吻。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "AgentDesign：把定稿设计和做出来的 app 并排，标出哪里不一样",
+      "handle": "hpn_speaks",
+      "url": "https://x.com/hpn_speaks/status/2127402268064452869",
+      "links": [],
+      "look": "看底部两个按钮：设计稿里紫色 CHECK 在上、SHOW A HINT 在下；做出来的版本顺序对调，CHECK 还变成了蓝色。",
+      "judge": {
+        "learn": "agent 说「做完了」不等于和设计一致。并排对照加差异标注，把设计验收从凭眼睛找变成系统先圈出来；顶栏的 Compare with Live、Accept Difference、Request Changes 把验收流程直接做成了按钮。",
+        "new": "截图对比做视觉回归不新；新在把它放进 agent 的交付环节，并且以设计稿为准。",
+        "cliche": "只有一张截图，看不到差异是怎么自动检测的；帖子几乎没有互动，产品是否公开可用拿不到信息。"
+      },
+      "note": "原帖只有截图，作者回复里没有链接。"
+    },
+    {
+      "id": "B3",
+      "title": "给 3D 场景写批注：点中一个物体，写一句话让 agent 去改",
+      "handle": "nonzeroexitcode",
+      "url": "https://x.com/nonzeroexitcode/status/2127148658915463451",
+      "links": [],
+      "look": "看点中物体后弹出的黑色批注框：写下要求、提交，场景里的形体跟着换色、重排。",
+      "judge": {
+        "learn": "批注锚在物体上，而不是一句全局 prompt：「这个」指哪个，agent 不用猜。设计评审本来就是圈图改稿，现在搬进了 3D。",
+        "new": "把定点评论用在 3D 场景给 agent 下指令，这个思路少见；帖子标着 v3，作者在持续迭代。",
+        "cliche": "帖子只有一句标题，没说用什么工具、agent 具体改了什么；以上读法来自画面，可能不完整。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "session-reels：把过去的 Claude Code 会话做成竖屏短视频流",
+      "handle": "Ibelick",
+      "url": "https://x.com/Ibelick/status/2127444586260004943",
+      "links": [
+        {
+          "text": "GitHub · ibelick/skills",
+          "url": "https://github.com/ibelick/skills"
+        }
+      ],
+      "look": "看每张卡片：上面一句标题（如「Type that breathes」），中间是那次做出来的东西在动，下面是会话信息。",
+      "judge": {
+        "learn": "让成品当记录的主角：比起翻聊天记录，一段几秒的成品动画更快唤起「那次做了什么」。借短视频的刷屏格式，复盘成本降到最低。",
+        "new": "把 agent 工作日志变成作品集式的视频流，这个用法新。",
+        "cliche": "TikTok 界面是借来的外壳，右侧那列按钮在个人复盘里没有实际用处；对做视觉的人有效，纯后端会话就没什么可看。"
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Remote 新品牌：圆胖字标配一套高饱和色块，从界面一路铺到地铁灯箱",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2127402462222954972",
+      "links": [
+        {
+          "text": "官网 · remote.com",
+          "url": "https://remote.com/"
+        }
+      ],
+      "look": "看色板展开后的海报：橙、亮绿、蓝、紫大块铺满，「Pay the world.」粗体压在上面，同一版式换色就是另一张。",
+      "judge": {
+        "learn": "系统只靠两件事：色块和粗字。所以从产品界面、户外灯箱到展台、帆布袋都能落地，换色不换结构。片子里给字标标了 36 px、50 px 的尺寸，说明小尺寸也做过规定。",
+        "new": "圆胖字标加高饱和色是近年科技品牌常见手法，不新；值得学的是它在产品界面和户外之间的一致性做得完整。",
+        "cliche": "超粗圆体加多色高饱和，和不少金融科技品牌长得接近，辨识度多靠字标本身；片中的线框立方体和其余部分关系偏弱。"
+      },
+      "note": "品牌由 @wearecollins（Collins）设计，原帖来自 rebrandgallery 的转介。"
+    },
+    {
+      "id": "D2",
+      "title": "CoType 的 Lock 超级字族：衬线和无衬线共用一副骨架",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2127489707013542282",
+      "links": [
+        {
+          "text": "字体 · cotypefoundry.com",
+          "url": "https://cotypefoundry.com/font-family/lock"
+        }
+      ],
+      "look": "看底下红蓝叠印的「Lock」：红色衬线体和蓝色无衬线体叠在一起，字宽、斜度、粗细落点几乎一一对应。",
+      "judge": {
+        "learn": "共用骨架意味着两套字能混排而不打架：比例和字宽一致，换风格不换节奏。官网还写明 stencil 版与原版比例相同，可以互换而不影响排版。叠印这张图把这个抽象卖点一眼讲清楚。",
+        "new": "字族不是今天才发布，abduzeedo 这次是撰文介绍；新的只是这张叠印示范的讲法。",
+        "cliche": "红蓝叠印是字体发布的常见展示方式；帖子只有三张图，正文排印效果要去官网看。"
+      },
+      "note": "原帖链接到 abduzeedo 的介绍文章；字体由 Mark Bloom 与 Diana Ovezea 设计（见图中署名）。"
+    }
+  ]
+}

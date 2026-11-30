@@ -1,0 +1,190 @@
+{
+  "line": [
+    {
+      "id": "A2",
+      "text": "Hold slow, release fast"
+    },
+    {
+      "id": "B1",
+      "text": "A slider beats 'a bit rounder'"
+    },
+    {
+      "id": "D1",
+      "text": "Remote swaps color, keeps the frame"
+    }
+  ],
+  "reel": [
+    "A2",
+    "A4",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "Two new sites for grok.com and spacexsi.com: hundreds of pages on one dark skeleton",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2127472249225814093",
+      "links": [
+        {
+          "text": "Site · grok.com",
+          "url": "https://grok.com/"
+        },
+        {
+          "text": "Site · spacexsi.com",
+          "url": "https://spacexsi.com/"
+        }
+      ],
+      "look": "Watch what stays put as pages change: black ground, one line of big white headline, one thin blue light band; news, model cards and archives all share the same hairline list.",
+      "judge": {
+        "learn": "What holds up a site of hundreds of pages is not the hero but the boring pages: lists, model cards and news on one grid and one type scale. Most of the clip is spent on those pages, and so was the work.",
+        "new": "The technique is not new; the restraint is. Apart from the light band there is almost no decoration, and hierarchy comes from space and weight alone.",
+        "cliche": "Black plus a blue-violet glow is now the uniform of AI company sites. Side by side with others it is hard to tell whose it is; recognition leans on the logo."
+      },
+      "note": "The post has two videos; the clip is from the first. The author says the sites span hundreds of pages."
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "Hold-to-confirm button: fill slowly while held, snap back on release",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2127447163068371428",
+      "links": [],
+      "look": "Watch the release: the light blue fills slowly left to right while held, and when let go midway it drains almost instantly.",
+      "judge": {
+        "learn": "The essence is asymmetric timing. A slow fill gives time to change your mind and gives a destructive action weight; a fast drain tells you at once that nothing was deleted, with no undo animation to wait for. One clip-path and two transitions do it.",
+        "new": "The principle is old. Worth keeping because it turns in-out asymmetry into one reusable rule, with CSS you can copy.",
+        "cliche": "A clean side-by-side with no packaging. The gap is accessibility: how keyboard and screen reader users hold, the post does not say."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Six alert levels, each with its own shape and label, never color alone",
+      "handle": "BarelyDesigner",
+      "url": "https://x.com/BarelyDesigner/status/2127251278539665809",
+      "links": [],
+      "look": "Watch the notifications drop in on the right: ordinary toasts close themselves on a countdown ring; the top level stays pinned and pulses once.",
+      "judge": {
+        "learn": "The key constraint is that color must never carry meaning alone: color-blind users and grayscale prints lose it, so every level pairs a shape with words. Behavior is tiered too: low levels dismiss themselves, critical ones need a hand. Severity decides the interaction, not just the palette.",
+        "new": "The accessibility rule is old; what is new is a complete ladder of level, shape and dismissal that you can lift straight into a design system.",
+        "cliche": "The author labels it demo UI with dummy data. Whether six levels stay distinguishable in a real clinical setting is not tested."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Mobile RPG inventory: potions are live GPU shaders, and the liquid lags when bottles move",
+      "handle": "TrninhHuy1",
+      "url": "https://x.com/TrninhHuy1/status/2127429613135483330",
+      "links": [],
+      "look": "Watch a bottle fly from its slot into the detail view: the glass arrives first, the liquid settles a beat later.",
+      "judge": {
+        "learn": "The trick to weight is lag. Give the container and its contents different follow speeds and the brain reads inertia on its own, more convincingly than a spring curve alone.",
+        "new": "Live shader liquid lag inside a React Native UI is rare.",
+        "cliche": "Glow, particles and high saturation are the stock game UI kit. The framework is, per the author, an unreleased Margelo project, so it cannot be reproduced yet; 60fps is self-reported, with no frame counter in the clip."
+      },
+      "note": "In a reply the author says the framework will be open-sourced once announced."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Framer Agent puts sliders in the chat: no more describing visual tweaks in words",
+      "handle": "framer",
+      "url": "https://x.com/framer/status/2127429446772859213",
+      "links": [
+        {
+          "text": "Changelog · framer.com/updates",
+          "url": "https://www.framer.com/updates/agents-design-controls"
+        }
+      ],
+      "look": "Watch three sliders appear in the conversation: spacing, rounding, height. Drag and the value changes, no need to type 'a bit rounder'.",
+      "judge": {
+        "learn": "It admits language is bad at continuous values: 'a little bigger' takes several rounds, a slider takes a second. Language for generating, controls for fine-tuning; the agent knows when to hand the wheel back.",
+        "new": "New in form: a control panel generated for this one request and embedded in the chat, instead of sending you back to a properties panel.",
+        "cliche": "The demo is one card and three sliders; whether controls pile up into a full screen on a complex page is not answered. The post reads as promotion."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "AgentDesign: the approved design next to the built app, with differences marked",
+      "handle": "hpn_speaks",
+      "url": "https://x.com/hpn_speaks/status/2127402268064452869",
+      "links": [],
+      "look": "Watch the two bottom buttons: in the design the purple CHECK sits above SHOW A HINT; in the build the order is swapped and CHECK has turned blue.",
+      "judge": {
+        "learn": "An agent saying done does not mean it matches the design. Side-by-side plus marked differences turns design QA from hunting by eye into the system flagging first; the top bar's Compare with Live, Accept Difference and Request Changes make the review flow into buttons.",
+        "new": "Screenshot diffs for visual regression are not new; putting one into the agent hand-off, with the design as the source of truth, is.",
+        "cliche": "Only one screenshot, so how differences are detected is not shown; the post has almost no engagement and whether the product is publicly available is unknown."
+      },
+      "note": "The post has only a screenshot, and the author's replies contain no link."
+    },
+    {
+      "id": "B3",
+      "title": "Annotating a 3D scene: click an object, write a line, let the agent change it",
+      "handle": "nonzeroexitcode",
+      "url": "https://x.com/nonzeroexitcode/status/2127148658915463451",
+      "links": [],
+      "look": "Watch the black comment box after an object is clicked: write the request, submit, and the shapes in the scene recolor and rearrange.",
+      "judge": {
+        "learn": "The comment is anchored to the object instead of being one global prompt, so the agent does not have to guess what 'this' means. Design review has always been circle-and-fix; now it moves into 3D.",
+        "new": "Using pinned comments in a 3D scene to instruct an agent is an uncommon idea; the post is marked v3, so the author keeps iterating.",
+        "cliche": "The post is a single title line with no word on tools or what the agent changed; this reading comes from the footage and may be incomplete."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "session-reels: past Claude Code sessions as a vertical short-video feed",
+      "handle": "Ibelick",
+      "url": "https://x.com/Ibelick/status/2127444586260004943",
+      "links": [
+        {
+          "text": "GitHub · ibelick/skills",
+          "url": "https://github.com/ibelick/skills"
+        }
+      ],
+      "look": "Watch each card: a title on top (such as 'Type that breathes'), the thing made in that session moving in the middle, session details below.",
+      "judge": {
+        "learn": "Let the output be the hero of the record. A few seconds of the finished piece brings back what that session did faster than scrolling a chat log. Borrowing the short-video feed keeps review effort near zero.",
+        "new": "Turning an agent work log into a portfolio-style video feed is a new use.",
+        "cliche": "The TikTok interface is a borrowed shell; the column of buttons on the right does nothing for personal review. It works for visual makers, much less for backend-only sessions."
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Remote's new brand: a chunky round wordmark and saturated color blocks, from product UI to subway lightboxes",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2127402462222954972",
+      "links": [
+        {
+          "text": "Site · remote.com",
+          "url": "https://remote.com/"
+        }
+      ],
+      "look": "Watch the posters after the palette unfolds: orange, lime, blue and purple blocks fill the frame, 'Pay the world.' sits in heavy type on top, and a color swap makes a new poster.",
+      "judge": {
+        "learn": "The system rests on two things: color blocks and heavy type. That is why it lands everywhere from product screens and outdoor lightboxes to booths and tote bags, changing color without changing structure. The clip marks the wordmark at 36 px and 50 px, so small sizes were specified too.",
+        "new": "Chunky round wordmarks with saturated color are a common tech brand move, not new; what is worth learning is how consistent it stays between product UI and outdoor.",
+        "cliche": "Ultra-bold rounded type with many saturated colors looks close to plenty of fintech brands, so recognition rests on the wordmark; the wireframe cubes in the film connect weakly to the rest."
+      },
+      "note": "Brand designed by @wearecollins (Collins); the post is a share by rebrandgallery."
+    },
+    {
+      "id": "D2",
+      "title": "CoType's Lock superfamily: serif and sans on one shared skeleton",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2127489707013542282",
+      "links": [
+        {
+          "text": "Typeface · cotypefoundry.com",
+          "url": "https://cotypefoundry.com/font-family/lock"
+        }
+      ],
+      "look": "Watch the red and blue overprinted 'Lock' at the bottom: the red serif and the blue sans sit on top of each other, with widths, slant and weight points almost one to one.",
+      "judge": {
+        "learn": "A shared skeleton means the two can mix without fighting: same proportions and widths, so the style changes but the rhythm does not. The foundry also states the stencil cuts match the originals, so they swap without reflowing text. The overprint makes that abstract selling point readable at a glance.",
+        "new": "The family was not released today; abduzeedo is writing it up. Only the overprint demonstration is new as a way of telling it.",
+        "cliche": "Red and blue overprint is a common type launch device; the post has three images, so text setting has to be checked on the foundry site."
+      },
+      "note": "The post links to an abduzeedo article; typeface by Mark Bloom and Diana Ovezea (credited in the image)."
+    }
+  ]
+}
