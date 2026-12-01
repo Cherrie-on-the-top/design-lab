@@ -1,0 +1,171 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "播放器抄 YouTube 的肌肉记忆"
+    },
+    {
+      "id": "B2",
+      "text": "给 agent 设计流程，不只给组件"
+    },
+    {
+      "id": "A3",
+      "text": "弹窗打开，页面不许挪"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "A2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "AI for UI 的视频播放器：照着 YouTube 的手感把九个细节补齐",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2127765095212052777",
+      "links": [
+        {
+          "text": "课程 · aiforui.dev",
+          "url": "https://aiforui.dev"
+        }
+      ],
+      "look": "看方向键那几下：音量直接浮在画面中央，连按右键跳秒数会累加，提示出现又自己退掉。",
+      "judge": {
+        "learn": "本质是「借用户已有的肌肉记忆」：长按 2 倍速、方向键跳 5 秒、手机单击出控件而不是暂停，全是 YouTube 教会大家的。播放器不该让人重新学，作者把这些约定逐条列成清单，能直接当验收表。",
+        "new": "单个细节都不新；新在颗粒度——连「加载超过 300ms 才出转圈」「进度存 localStorage」都写明了，这是多数自制播放器漏掉的部分。",
+        "cliche": "深色底、居中图标是标准播放器长相，视觉上没有自己的东西；好在这里本来就不该有。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Truffle 的引导页：散落的应用图标被吸进一颗会发光的软球",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2127760751259492739",
+      "links": [],
+      "look": "看图标飞进去的那一刻：灰白的半球被点亮，里面泛出粉紫色的光。",
+      "judge": {
+        "learn": "用一个物件把「连接你的各种应用」讲成一个动作：图标是输入，球是产品，亮起来就是完成。引导页最难的是不写字也让人懂，这条做到了。",
+        "new": "玻璃球加渐变光不新；新的是材质很克制——雾面、低饱和，没有常见的霓虹味。",
+        "cliche": "「东西飞进 AI 球」正在变成 AI 产品引导页的通用镜头，下一个人再用就是套路。帖子没给产品链接，作者自述是与 Truffle 合作的多个引导体验之一。"
+      },
+      "note": "客户项目，未找到公开成品链接。"
+    },
+    {
+      "id": "A3",
+      "title": "一行 CSS：弹窗锁滚动时，scrollbar-gutter: stable 让页面不再横跳",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2127648003834187987",
+      "links": [],
+      "look": "左右对比看底下的数字：左边没留滚动条位置，打开弹窗内容往旁边挪了约 12px；右边是 0。",
+      "judge": {
+        "learn": "根因是锁滚动时滚动条消失，可用宽度突然变宽，整页重排。把位置提前留住就从根上没了这次跳动。改动一行，体感却是「这个站很稳」。",
+        "new": "属性早就有，不新；值得收的是对比演示把一个肉眼难描述的问题量化成了像素。",
+        "cliche": "无套路。注意留出的空槽在没有滚动条的页面上也会占位，窄屏布局要自己确认。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "tldraw 去掉文字外圈的画布色描边：想了四年的一处小改动",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2127802708228702692",
+      "links": [
+        {
+          "text": "产品 · tldraw.com",
+          "url": "https://www.tldraw.com"
+        }
+      ],
+      "look": "看三行 Sorry 被拖到红色方块上：文字不再带一圈白边，直接压在色块上。",
+      "judge": {
+        "learn": "那圈描边原本是为了文字压在图形上也能读，代价是每个字都像贴纸。去掉它是在「可读性兜底」和「画面干净」之间重新取舍，说明工具的默认值也要定期回头审。",
+        "new": "新在敢删：大多数工具只会往上加保护。",
+        "cliche": "演示只有一种红底，浅色字压在深色或花纹上的可读性还没展示，帖子也没说如何补。"
+      }
+    },
+    {
+      "id": "B1",
+      "title": "tldraw MCP：让 agent 把复杂话题直接铺在画布上，而不是再给一墙字",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2127801686261698573",
+      "links": [
+        {
+          "text": "博客 · tldraw MCP 用法",
+          "url": "https://tldraw.dev/blog/building-with-the-tldraw-mcp"
+        },
+        {
+          "text": "产品 · tldraw.com",
+          "url": "https://www.tldraw.com"
+        }
+      ],
+      "look": "看画布怎么一块块长出来：公式、人物卡、散点图、折线图各占一格，右下角是对话框。",
+      "judge": {
+        "learn": "把「解释」从线性文字变成空间排版：读者能同时看到概念、例子和图，自己决定读的顺序。跟豪力用流程图汇报是同一个思路。",
+        "new": "新在交付面：agent 的产出落在可继续编辑的画布上，而不是一张死图。",
+        "cliche": "版面还是一格一卡的平均分布，没有主次，主角不明确；要当汇报用还得人来定重点。"
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "设计系统给的是组件，设计流程给的是思路：同一张工单，agent 走五步重做",
+      "handle": "putrikarunian",
+      "url": "https://x.com/putrikarunian/status/2127817553733157168",
+      "links": [],
+      "look": "看左下角的状态词依次换：Who's the customer → Why were they confused → Trying three directions → Pushing to prod。",
+      "judge": {
+        "learn": "抓到了本质：工单说「加标签」，agent 照做就交差，但用户真正困惑的是「哪个模型、什么强度在跑」。作者把自己的设计流程（先问用户、查别家、试三个方向、对照设计系统）写给 agent 读，结果从「补标签」变成「把模型放进一个芯片里，全站统一」。",
+        "new": "新在把流程本身当成 agent 的上下文，而不只是 .md 规范和组件库。",
+        "cliche": "片子剪得像发布会，节奏偏营销；流程具体写在哪个工具里，帖子只说是 Lunagraph，没有公开链接。"
+      },
+      "note": "客户项目，片段取自原帖视频 27 秒起「Trying three directions」一段。"
+    },
+    {
+      "id": "B3",
+      "title": "diagram-design skill：让 agent 画编辑级的泳道图、流程图，替掉粗糙的 Mermaid",
+      "handle": "chasen_liao",
+      "url": "https://x.com/chasen_liao/status/2127715662273679469",
+      "links": [
+        {
+          "text": "GitHub · cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        }
+      ],
+      "look": "看第 3 步 ALLOCATE：唯一一处橙色，连到它的那根线也是橙色，其余都是灰。",
+      "judge": {
+        "learn": "一张图只有一个主角：用一种强调色标出关键交接，其余全部降成灰，图例在底部一次讲清颜色和线型。泳道、步骤编号、数据类型标签三套信息不打架。",
+        "new": "图型本身不新；新的是把编辑级排版做成 agent 可调用的 skill，还能把 Mermaid、Excalidraw 现有的图导入重画。",
+        "cliche": "等宽字小标签加米色网格是这一波「工程感」图的统一制服，用多了会千篇一律。"
+      },
+      "note": "原帖只有静态图；skill 作者为 cathrynlavery，发帖人是介绍者。"
+    },
+    {
+      "id": "D1",
+      "title": "Studio Dumbar 给 Aithyra 做的形象：一小套点和胶囊，放大成字、铺成地图",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2127805044485693780",
+      "links": [],
+      "look": "看中间橙色海报：「AI for Life Science」的大字周围，同一种点和胶囊排成数据流，右边绿色海报里它们直接组成巨大的「AI」。",
+      "judge": {
+        "learn": "整套识别只靠一个极小的元素库：点、胶囊、一款无衬线。元素少，所以能在海报、名单页、广告牌上反复变形还认得出是同一家。",
+        "new": "「点阵即数据」不新；新在高饱和渐变底配浅灰元素，科研机构做得不冷。",
+        "cliche": "点和胶囊组成的「生物数据」图形在 AI＋生命科学品牌里已经很常见，辨识度靠配色撑着。"
+      },
+      "note": "发帖人为介绍者，作品出自 Studio Dumbar；abduzeedo 有文章介绍，属报道不放进成品链接。"
+    },
+    {
+      "id": "D2",
+      "title": "Roleplay 为外卖品牌 Shuffle 做的形象：一个奔跑的小人字标，配城市缩写",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2127795048418803932",
+      "links": [],
+      "look": "看中间那格：奔跑小人的标志单独出现，再接上 Shuffle 字标，两侧换成 LDN、LIV、GLA 的城市格。",
+      "judge": {
+        "learn": "标志能拆能合：小人单用当图标，加字成字标，城市缩写一换就是地方版。深紫配洋红的双色把食物照片框住，照片再杂乱也压得住。",
+        "new": "不新，是成熟的模块化品牌套路，胜在执行整齐。",
+        "cliche": "奔跑小人表达「快」太直白；网格拼贴展示是 rebrand 帖的标准开场。"
+      },
+      "note": "发帖人为转介者，作品出自 Roleplay；客户项目，未找到公开成品链接。"
+    }
+  ]
+}

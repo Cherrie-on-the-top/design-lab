@@ -1,0 +1,171 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A player that borrows YouTube muscle memory"
+    },
+    {
+      "id": "B2",
+      "text": "Give the agent a process, not just components"
+    },
+    {
+      "id": "A3",
+      "text": "Open the modal, the page stays put"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "A2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "The AI for UI video player: nine details copied from how YouTube feels",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2127765095212052777",
+      "links": [
+        {
+          "text": "Course · aiforui.dev",
+          "url": "https://aiforui.dev"
+        }
+      ],
+      "look": "Watch the arrow-key presses: volume floats in the middle of the frame, repeated right presses add up the skip, and the hint fades on its own.",
+      "judge": {
+        "learn": "The core idea is borrowing muscle memory people already have: hold for 2x, arrows skip 5s, a tap on phones shows controls instead of pausing. A player should not need learning. The list works as an acceptance checklist.",
+        "new": "No single detail is new. The granularity is: a spinner only after 300ms, position saved in localStorage. Most home-made players skip exactly these.",
+        "cliche": "Dark frame, centered icons, the standard player look. Nothing of its own visually, which is right for a player."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Truffle onboarding: scattered app icons get pulled into a soft glowing orb",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2127760751259492739",
+      "links": [],
+      "look": "Watch the moment the icons fly in: the grey dome lights up with a pink-violet glow inside.",
+      "judge": {
+        "learn": "One object tells the story of connecting your apps: icons are the input, the orb is the product, the glow means done. Onboarding that reads without words.",
+        "new": "Glass orb plus gradient light is not new. The restraint in the material is: matte, low saturation, no neon.",
+        "cliche": "Things flying into an AI orb is becoming the default shot for AI onboarding. The post gives no product link; the author calls it one of several onboarding pieces made with Truffle."
+      },
+      "note": "Client work, no public product link found."
+    },
+    {
+      "id": "A3",
+      "title": "One line of CSS: scrollbar-gutter: stable stops the page jumping when a modal locks scroll",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2127648003834187987",
+      "links": [],
+      "look": "Compare the numbers below: without a reserved gutter the content shifts about 12px when the modal opens; with it, 0.",
+      "judge": {
+        "learn": "Root cause: locking scroll removes the scrollbar, the usable width grows, the page reflows. Reserving the space removes the jump at its source. One line, and the site feels steady.",
+        "new": "The property is old. Worth keeping because the side-by-side turns a hard-to-describe glitch into pixels.",
+        "cliche": "None. Note the reserved gutter also takes space on pages without a scrollbar; check narrow layouts."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "tldraw drops the canvas-colored outline around text: a small change four years in the making",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2127802708228702692",
+      "links": [
+        {
+          "text": "Product · tldraw.com",
+          "url": "https://www.tldraw.com"
+        }
+      ],
+      "look": "Watch the three Sorry lines dragged onto the red square: no white halo now, the text sits right on the color.",
+      "judge": {
+        "learn": "The outline kept text readable over shapes, at the cost of making every word look like a sticker. Removing it re-weighs legibility insurance against a clean canvas. Defaults deserve review too.",
+        "new": "New in that it deletes. Most tools only ever add safeguards.",
+        "cliche": "The demo shows only one red fill; legibility of light text over dark or patterned shapes is not shown, and the post does not say how it is handled."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "tldraw MCP: the agent lays a complex topic out on the canvas instead of another wall of text",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2127801686261698573",
+      "links": [
+        {
+          "text": "Blog · Building with the tldraw MCP",
+          "url": "https://tldraw.dev/blog/building-with-the-tldraw-mcp"
+        },
+        {
+          "text": "Product · tldraw.com",
+          "url": "https://www.tldraw.com"
+        }
+      ],
+      "look": "Watch the canvas fill block by block: formula, portrait cards, scatter plot, line chart, with the chat in the lower right.",
+      "judge": {
+        "learn": "It turns explanation from linear text into spatial layout: concept, example and chart visible at once, and the reader picks the order. Same idea as reporting with flow diagrams.",
+        "new": "The delivery surface is new: the output lands on an editable canvas, not a dead image.",
+        "cliche": "Cards are still spread evenly with no hierarchy and no clear lead; a human still has to set the emphasis."
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "A design system gives components, a design process gives judgment: same ticket, redone in five steps",
+      "handle": "putrikarunian",
+      "url": "https://x.com/putrikarunian/status/2127817553733157168",
+      "links": [],
+      "look": "Watch the status line in the lower left change: Who's the customer, Why were they confused, Trying three directions, Pushing to prod.",
+      "judge": {
+        "learn": "It gets to the real problem: the ticket said add labels, the agent did and stopped, but users were confused about which model runs at what effort. The author gave the agent her process (ask about the user, check others, try three directions, check the system), and the result became one model chip used everywhere.",
+        "new": "The process itself becomes agent context, not only markdown rules and a component library.",
+        "cliche": "Cut like a launch film, a bit promotional. The post names Lunagraph as where the process lives but gives no public link."
+      },
+      "note": "Client work; clip taken from 0:27, the Trying three directions section."
+    },
+    {
+      "id": "B3",
+      "title": "diagram-design skill: editorial swimlanes and flowcharts from an agent, instead of rough Mermaid",
+      "handle": "chasen_liao",
+      "url": "https://x.com/chasen_liao/status/2127715662273679469",
+      "links": [
+        {
+          "text": "GitHub · cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        }
+      ],
+      "look": "Look at step 3, ALLOCATE: the only orange on the page, and the line into it is orange too; everything else is grey.",
+      "judge": {
+        "learn": "One lead per diagram: a single accent color marks the critical handoff, the rest drops to grey, and one legend at the bottom explains colors and line styles. Lanes, step numbers and data tags do not fight.",
+        "new": "The chart types are not new. Packaging editorial layout as a skill an agent can call, and re-drawing existing Mermaid or Excalidraw files, is.",
+        "cliche": "Small monospace tags on a beige grid is the uniform of this engineering-look wave; it will get samey."
+      },
+      "note": "Original post has a still only; the skill is by cathrynlavery, the poster is sharing it."
+    },
+    {
+      "id": "D1",
+      "title": "Studio Dumbar for Aithyra: a tiny kit of dots and pills that scales into type and maps",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2127805044485693780",
+      "links": [],
+      "look": "Look at the orange poster: around AI for Life Science the same dots and pills run like a data stream; on the green poster they build a giant AI.",
+      "judge": {
+        "learn": "The whole identity runs on a tiny element library: dot, pill, one sans. Few parts, so it can morph across posters, speaker lists and billboards and still read as one brand.",
+        "new": "Dots as data is not new. Saturated gradients under pale grey elements keep a research institute from feeling cold.",
+        "cliche": "Dot-and-pill bio-data graphics are common in AI plus life science branding; recognition leans on the color."
+      },
+      "note": "Poster is sharing the work; it is by Studio Dumbar. abduzeedo has a write-up, which counts as coverage, so it is not linked as the product."
+    },
+    {
+      "id": "D2",
+      "title": "Roleplay for Shuffle: a running-figure mark paired with city codes",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2127795048418803932",
+      "links": [],
+      "look": "Watch the center tile: the running figure appears alone, then joins the Shuffle wordmark, while side tiles swap LDN, LIV, GLA.",
+      "judge": {
+        "learn": "The mark splits and recombines: figure alone as icon, with type as wordmark, plus a city code for local versions. Deep plum and magenta frame the food photos and hold them together however busy they get.",
+        "new": "Not new; a mature modular brand system, carried by tidy execution.",
+        "cliche": "A running figure for fast is too literal; the grid collage reveal is the standard rebrand-post opener."
+      },
+      "note": "Poster is sharing the work; it is by Roleplay. Client work, no public product link found."
+    }
+  ]
+}
