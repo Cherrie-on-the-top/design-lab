@@ -1,0 +1,179 @@
+{
+  "line": [
+    {
+      "id": "F1",
+      "text": "笔触自己会接光"
+    },
+    {
+      "id": "B1",
+      "text": "一份 9 KB 的规矩胜过十个文件"
+    },
+    {
+      "id": "A2",
+      "text": "先读完再写，160ms 变 4ms"
+    }
+  ],
+  "reel": [
+    "F1",
+    "A1",
+    "B1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "shadcn 用 UI SDK 拼出的选座器：方向键在弧形座位里走格，空格选中",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2128117452911362229",
+      "links": [],
+      "look": "看黑格怎么跳：座位排成扇形，方向键仍按「视觉上的上下左右」走，跳过灰掉的已售座位，右下角价格跟着变。",
+      "judge": {
+        "learn": "难点从来不是画格子，是二维键盘导航：非矩形排列里「上」该去哪一格、被占的格子要跳过、焦点要看得见。把这些做成可组合的 behavior，组件就只剩长相。",
+        "new": "作者原话说以前这要写大量代码，现在是几个 UI SDK behavior 拼起来——新在把交互逻辑当零件卖，而不是组件。",
+        "cliche": "黑白方块、圆角胶囊输入框是 shadcn 一贯的中性长相，视觉无新意。"
+      },
+      "note": "帖子正文提到 @uisdk，未在帖内拿到可核实的官网链接；uisdk.com 是待售域名，不是它。"
+    },
+    {
+      "id": "A2",
+      "title": "瀑布流卡顿的根：读一个高度、写一个样式，循环 264 次",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2128134390890779014",
+      "links": [],
+      "look": "拖动宽度滑块，盯住下面的数字：左边每帧 160ms，右边 4ms，两边画面完全一样。",
+      "judge": {
+        "learn": "本质是强制同步布局：写完样式再读 offsetHeight，浏览器只能当场重排。先 map 把高度全读完，再一次性写，264 次布局变 1 次。对比图把代码和毫秒数并排放，原因和结果一眼对上。",
+        "new": "原理是老知识（layout thrashing），不新；新的是演示做得好——同一块情绪板、同一个滑块，只有代码不同。",
+        "cliche": "无套路。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "图标对齐首行：margin-top: calc((1lh - 1em) / 2)",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2128001535523381552",
+      "links": [],
+      "look": "看左右两张卡片的小图标：文字折成两行后，左边图标掉到两行中间，右边钉在第一行。",
+      "judge": {
+        "learn": "align-items: center 对齐的是整个文字块，而读者的眼睛对齐的是第一行。用 1lh（一行行高）减 1em（字号）再除二，正好是首行文字上方的留白，图标就落在首行中线上，字号行高怎么变都成立。",
+        "new": "lh 单位是近两年才普及的，用它解这个老问题比写死像素干净。",
+        "cliche": "无套路。旧浏览器不认 lh，要兜底。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "tldraw 的「屏中屏」：在画布上放笔记本、平板、手机，里面跑真网站",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2128096374956949855",
+      "links": [],
+      "look": "看左上角的小面板：选设备、填网址，一台装着真网页的笔记本落到画布上，旁边还摆着平板和手机。",
+      "judge": {
+        "learn": "把「设备外框」做成画布上的一个形状，作品集、多端对照、评审都能在同一张白板上摊开比较。设备框只给轮廓不抢戏，主角仍是里面的网页。",
+        "new": "设备 mockup 不新；新在它是活的、可滚动的网页，并且和白板的标注工具在同一个空间里。",
+        "cliche": "帖子只有一句话，没说明是正式功能还是演示，不下结论。"
+      },
+      "note": "帖子未给出这个 demo 的链接，未填成品链接。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "同一份落地页需求，四次跑 Claude Code：不装 skill vs 三个设计 skill",
+      "handle": "Velkrux",
+      "url": "https://x.com/Velkrux/status/2128140568832176360",
+      "links": [],
+      "look": "看四个版本轮播：没装 skill 那版是奶油底、衬线体、橙色点缀；装了 Frontend Design 那版这些全没了。",
+      "judge": {
+        "learn": "这才是评估设计 skill 的正确姿势：同一份需求（语音笔记 app 落地页、1440 和 390 两个宽度）、每次新会话、记录时长和 token。结论很反直觉——一个 9 KB 的 markdown 改变最大，读 13 个文件、跑 8 次 linter 的 Hallmark 花了 2.5 倍 token。",
+        "new": "新在有对照组。满屏「装这 5 个 skill」的清单帖里，只有这条真跑过。作者自述没装网站类的 Uizze 和 Impeccable。",
+        "cliche": "样本只有一份需求、各跑一次，算个案，不能当排名。"
+      },
+      "note": "作者在同串回复里补了需求原文。"
+    },
+    {
+      "id": "B2",
+      "title": "Emil 统计自己的提示词：六成不到 80 个字符",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2128103384402292915",
+      "links": [],
+      "look": "看柱状图逐根亮起：最高的一档是短句，气泡里是「make the font 500」「why so much space at the top」这种话。",
+      "judge": {
+        "learn": "好提示词不长，是具体：一次只改一处，带数字（降 20% 透明度）或指向（顶部空太多）。这和设计评审一样——「哪一处、改成什么」比一段感受有用。",
+        "new": "拿自己的真实记录做分布图，比空谈「怎么写提示词」可信。",
+        "cliche": "浅灰底配蓝色高亮柱是标准数据卡长相，无自己的东西。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "/fix-layout-shift：把昨天那段防跳动提示词做成可重复跑的 skill",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2128144147479708045",
+      "links": [
+        {
+          "text": "skill · aiforui.dev/skills/fix-layout-shift",
+          "url": "https://aiforui.dev/skills/fix-layout-shift"
+        }
+      ],
+      "look": "看左右两个浏览器刷新：左边按钮先出现再被图片挤下去，右边内容一次到位，不再挪。",
+      "judge": {
+        "learn": "把一次性的好提示词升级成命令，才能「隔一阵对全站跑一遍」。质量检查变成习惯，而不是想起来才做。",
+        "new": "内容是昨天那条提示词（已推过）的扩写，新在形态——从一段话变成可调用的 skill。",
+        "cliche": "前后对比的演示格式是 Emil 的固定套路，好用但已眼熟。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Cal.com 用 Linear 修了 600 个 bug：从 Slack 一句话到自动合并的流水线",
+      "handle": "linear",
+      "url": "https://x.com/linear/status/2128146464840798290",
+      "links": [
+        {
+          "text": "产品 · linear.app",
+          "url": "https://linear.app"
+        }
+      ],
+      "look": "看 Slack 频道里那条 @Linear：一句「把描述框加高 3 行」配一张截图，就是一张工单的全部输入。",
+      "judge": {
+        "learn": "帖子正文把流程按时间码写成五步：Slack 里 agent 建单 → 自动化评复杂度 → coding agent 起草 PR → 第二道自动化查 CI → 低风险自动合并、其余交人审。每一步谁负责、在哪儿停，写得清清楚楚，这就是可以画成状态图的流程。",
+        "new": "新的是「风险分级后才放行」这一刀：不是全自动，是把人的注意力留给高风险那部分。",
+        "cliche": "客户证言视频的形式（大头访谈）很常规，干货在正文时间码里。600 个 bug 是帖子自述数字。"
+      }
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Maxime Heckel 磨了一年的绘画 shader：笔触全是程序生成，还会受光",
+      "handle": "MaximeHeckel",
+      "url": "https://x.com/MaximeHeckel/status/2128146667853787474",
+      "links": [
+        {
+          "text": "demo · r3f.maximeheckel.com/painting10",
+          "url": "https://r3f.maximeheckel.com/painting10"
+        }
+      ],
+      "look": "看树冠：每一笔是一个椭圆色块，叠了好几层，镜头动时亮面和暗面的笔触各自变化，不像一张贴图。",
+      "judge": {
+        "learn": "做「油画感」的捷径是滤镜，难的是让笔触有方向、有层次、会接光。作者让笔触跟着形体走、分层叠、再参与光照，所以树还是树、柠檬还是圆的——风格没有吃掉形体。",
+        "new": "程序化绘画 shader 不少，多数停在 Kuwahara 滤镜的糊感；这版的笔触颗粒和厚度更接近印象派的点彩。",
+        "cliche": "无明显套路。注意部分镜头笔触偏均匀，近看会有「花纹感」。"
+      },
+      "note": "帖子里的 demo 链接打开后会跳到 /painting9，内容以作者页面为准。"
+    },
+    {
+      "id": "F2",
+      "title": "mrdoob Codevember 第 19 天：洪水冲出来的峡谷，整页只有 970 KB",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2128036578539003929",
+      "links": [
+        {
+          "text": "demo · Codevember 2026 / 19 / Erosion",
+          "url": "https://mrdoob.github.io/codevember-2026/19/"
+        }
+      ],
+      "look": "看岩壁的层理和顶上漏下的光：一束光打在地面，再被反弹回来照亮橙色石壁，中间那颗钢球映着整条峡谷。",
+      "judge": {
+        "learn": "真实感来自过程而不是素材：地形用模拟洪水侵蚀「刻」出来，所以层理自然；光照在加载时烘焙顶点辐射度，所以石壁之间有互相反射的暖光。一颗镜面球就把全部环境告诉你。",
+        "new": "970 KB 装下一整个可漫游的写实场景，这个预算感本身就是作品的一部分。",
+        "cliche": "无套路。作者标签里写了 #claude #nanobanana，具体哪一步用了 AI 帖子没说。"
+      }
+    }
+  ]
+}

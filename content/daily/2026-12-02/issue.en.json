@@ -1,0 +1,179 @@
+{
+  "line": [
+    {
+      "id": "F1",
+      "text": "Brushstrokes that catch light"
+    },
+    {
+      "id": "B1",
+      "text": "A 9 KB rulebook beats thirteen files"
+    },
+    {
+      "id": "A2",
+      "text": "Read first, then write: 160ms to 4ms"
+    }
+  ],
+  "reel": [
+    "F1",
+    "A1",
+    "B1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "shadcn's seat picker built from UI SDK behaviors: arrow keys walk a curved seat map, Space selects",
+      "handle": "shadcn",
+      "url": "https://x.com/shadcn/status/2128117452911362229",
+      "links": [],
+      "look": "Watch the black square: seats fan out in an arc, yet arrows still move by visual up/down/left/right, skip the greyed-out taken seats, and the price updates bottom right.",
+      "judge": {
+        "learn": "The hard part was never drawing squares. It's 2D keyboard navigation: where 'up' goes in a non-grid layout, skipping taken cells, keeping focus visible. Package those as composable behaviors and the component is left with only its looks.",
+        "new": "In his words this used to take a lot of code; now it's a few UI SDK behaviors snapped together. What's new is selling interaction logic as parts, not components.",
+        "cliche": "Black-and-white squares and the rounded pill input are the usual neutral shadcn look. Nothing new visually."
+      },
+      "note": "The post mentions @uisdk; no verifiable official link in the post. uisdk.com is a parked domain for sale, not this."
+    },
+    {
+      "id": "A2",
+      "title": "Why masonry grids stutter: read one height, write one style, 264 times",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2128134390890779014",
+      "links": [],
+      "look": "Drag the width slider and watch the numbers: 160ms per frame on the left, 4ms on the right, identical visuals.",
+      "judge": {
+        "learn": "It's forced synchronous layout: reading offsetHeight right after writing a style makes the browser re-layout on the spot. Read all heights first with map, then write them all — 264 layouts become one. Code and milliseconds side by side make cause and effect obvious.",
+        "new": "Layout thrashing is old knowledge. The demo is what's good: same moodboard, same slider, only the code differs.",
+        "cliche": "None."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Pin an icon to the first line: margin-top: calc((1lh - 1em) / 2)",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2128001535523381552",
+      "links": [],
+      "look": "Compare the two cards: once the text wraps, the left icon sinks to the middle of two lines; the right one stays on line one.",
+      "judge": {
+        "learn": "align-items: center aligns to the whole text block; the reader's eye aligns to the first line. One line-height minus the font size, halved, is exactly the space above the first line's glyphs — so the icon sits on that line at any size.",
+        "new": "The lh unit only became widely available recently; it solves an old problem more cleanly than hard-coded pixels.",
+        "cliche": "None. Older browsers lack lh, so add a fallback."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "tldraw 'screens within screens': laptops, tablets and phones on the canvas, running real websites",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2128096374956949855",
+      "links": [],
+      "look": "Watch the small panel top left: pick a device, enter a URL, and a laptop with a live page lands on the canvas next to a tablet and a phone.",
+      "judge": {
+        "learn": "Making the device frame a canvas shape lets portfolios, cross-device checks and reviews sit on one whiteboard. The frame is just an outline; the page inside stays the star.",
+        "new": "Device mockups aren't new. Live, scrollable pages living alongside the whiteboard's annotation tools are.",
+        "cliche": "The post is one line and doesn't say whether this is a shipped feature or a demo, so no verdict."
+      },
+      "note": "No link to this demo in the post; links left empty."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Same landing-page brief, four Claude Code runs: no skill vs three design skills",
+      "handle": "Velkrux",
+      "url": "https://x.com/Velkrux/status/2128140568832176360",
+      "links": [],
+      "look": "Watch the four versions cycle: the no-skill page is cream, serif, orange accent; with Frontend Design all of that is gone.",
+      "judge": {
+        "learn": "This is how to evaluate a design skill: one brief (voice-memo app landing page, held at 1440 and 390 px), a fresh session each time, time and tokens logged. The result is counterintuitive — a single 9 KB markdown changed the page most, while Hallmark read 13 files, ran its linter 8 times and used 2.5x the tokens.",
+        "new": "It has a control group. Among endless 'install these 5 skills' list posts, this one actually ran them. The author says he skipped Uizze and Impeccable because they're websites.",
+        "cliche": "One brief, one run each: an anecdote, not a ranking."
+      },
+      "note": "The author posted the full brief in a reply in the same thread."
+    },
+    {
+      "id": "B2",
+      "title": "Emil counted his own prompts: 60% are under 80 characters",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2128103384402292915",
+      "links": [],
+      "look": "Watch the bars light up one by one: the tallest bucket is short lines like 'make the font 500' and 'why so much space at the top'.",
+      "judge": {
+        "learn": "Good prompts aren't long, they're specific: one change at a time, with a number (reduce opacity by 20%) or a pointer (too much space at the top). Same as a design review — 'which spot, change it to what' beats a paragraph of feelings.",
+        "new": "A distribution from his real history is more convincing than generic prompt advice.",
+        "cliche": "Light grey with a blue highlighted bar is the standard data-card look."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "/fix-layout-shift: yesterday's anti-jump prompt turned into a repeatable skill",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2128144147479708045",
+      "links": [
+        {
+          "text": "Skill · aiforui.dev/skills/fix-layout-shift",
+          "url": "https://aiforui.dev/skills/fix-layout-shift"
+        }
+      ],
+      "look": "Watch both browsers refresh: on the left the button appears then gets pushed down by the image; on the right everything lands once and stays.",
+      "judge": {
+        "learn": "Turning a one-off good prompt into a command is what lets you 'run it over the whole app every now and then'. Quality checks become a habit instead of an afterthought.",
+        "new": "The content expands yesterday's prompt (already featured); what's new is the form — from a paragraph to a callable skill.",
+        "cliche": "The before/after demo is Emil's standard format: effective, but familiar."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Cal.com fixed 600 bugs with Linear: from one Slack line to auto-merge",
+      "handle": "linear",
+      "url": "https://x.com/linear/status/2128146464840798290",
+      "links": [
+        {
+          "text": "Product · linear.app",
+          "url": "https://linear.app"
+        }
+      ],
+      "look": "Watch the @Linear message in Slack: 'make the description box 3 rows taller' plus a screenshot is the entire input for a ticket.",
+      "judge": {
+        "learn": "The post lays the flow out in five timestamped steps: agent files the bug from Slack → automation rates complexity → coding agent drafts a PR → a second automation checks CI → low-risk PRs auto-merge, the rest go to an engineer. Who owns each step and where it stops is explicit — a flow you could draw as a statechart.",
+        "new": "The new cut is gating by risk: not fully automatic, but saving human attention for the risky part.",
+        "cliche": "The talking-head customer video is conventional; the substance is in the timestamps. 600 bugs is the post's own figure."
+      }
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Maxime Heckel's painting shader, a year in the making: procedural brushstrokes that react to light",
+      "handle": "MaximeHeckel",
+      "url": "https://x.com/MaximeHeckel/status/2128146667853787474",
+      "links": [
+        {
+          "text": "demo · r3f.maximeheckel.com/painting10",
+          "url": "https://r3f.maximeheckel.com/painting10"
+        }
+      ],
+      "look": "Watch the tree canopy: each stroke is an oval dab, layered several deep, and lit and shadowed strokes shift as the camera moves — not a flat texture.",
+      "judge": {
+        "learn": "The shortcut to 'painterly' is a filter; the hard part is strokes with direction, layers and lighting. Strokes follow form, stack in layers and take part in lighting, so a tree stays a tree and a lemon stays round — the style doesn't eat the form.",
+        "new": "Most procedural painting shaders stop at a Kuwahara-style smear; this one's grain and thickness are closer to Impressionist dabs.",
+        "cliche": "No obvious cliché. Some shots have overly even strokes that read as a pattern up close."
+      },
+      "note": "The demo link in the post redirects to /painting9; trust the author's page."
+    },
+    {
+      "id": "F2",
+      "title": "mrdoob Codevember day 19: a flood-carved slot canyon in 970 KB",
+      "handle": "mrdoob",
+      "url": "https://x.com/mrdoob/status/2128036578539003929",
+      "links": [
+        {
+          "text": "demo · Codevember 2026 / 19 / Erosion",
+          "url": "https://mrdoob.github.io/codevember-2026/19/"
+        }
+      ],
+      "look": "Watch the rock strata and the light from above: a shaft hits the floor and bounces back onto the orange walls, while the steel ball mirrors the whole canyon.",
+      "judge": {
+        "learn": "Realism from process, not assets: terrain is carved by simulated flash floods, so the strata look natural; vertex radiosity baked at load time gives warm inter-reflections between walls. One mirror ball tells you the whole environment.",
+        "new": "A walkable, realistic scene in 970 KB — the budget is part of the work.",
+        "cliche": "None. The tags include #claude #nanobanana; the post doesn't say which step used AI."
+      }
+    }
+  ]
+}
