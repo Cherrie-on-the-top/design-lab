@@ -1,0 +1,189 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Every field points back to its source"
+    },
+    {
+      "id": "A3",
+      "text": "Cut what repeats, keep what differs"
+    },
+    {
+      "id": "B3",
+      "text": "Point at the button instead of describing it"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B3",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Source map component: every field the AI extracts traces back to the email with one line",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2128439382818345045",
+      "links": [],
+      "look": "Watch the thin lines between the email and the field table: hover invoice_no and INV-20418 lights up in the source text, with a line tying the two together.",
+      "judge": {
+        "learn": "Trust in AI products is really about traceability: people doubt a result when they can't see where it came from. No explanatory copy here, just one line and one highlight answering 'says who?'. Keys left, values right, lines leave from the row end and never cross text.",
+        "new": "It brings the source map idea from code into a data-extraction UI; the same component covers several sources such as email, in light and dark themes.",
+        "cliche": "White cards with pale grey strokes are the stock look of AI tools now; nothing new visually. The new part is how the relationship is drawn."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "An honest save button: on failure it shakes once, stays on 'Retry' and tells you your edits are kept",
+      "handle": "BarelyDesigner",
+      "url": "https://x.com/BarelyDesigner/status/2128361280977481786",
+      "links": [
+        {
+          "text": "Component · 21st.dev honest-save-button",
+          "url": "https://21st.dev/@Barely-Designer/components/honest-save-button"
+        }
+      ],
+      "look": "Watch the second click: after the spinner the button shakes once, turns into 'Not saved', and a small line says your edits are safe; only the next click brings back 'Saved'.",
+      "judge": {
+        "learn": "Most save buttons only design the happy path. Here failure is a real state: motion (one shake, no loop), copy (Retry, not back to Save) and reassurance (edits are kept) each do one job, so nobody has to guess.",
+        "new": "The shake is old, login forms have used it for years; the new part is tying it to the promise that your data is still there.",
+        "cliche": "Thick-edged tactile pills with monospace type are a common 21st.dev look lately."
+      },
+      "note": "The author notes this is a demo UI with dummy data."
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "Truncation isn't only cutting the end: keep whatever part tells the items apart",
+      "handle": "Nil_phy_dreamer",
+      "url": "https://x.com/Nil_phy_dreamer/status/2128451792451129829",
+      "links": [],
+      "look": "Watch the three columns: titles that differ at the start get cut at the end, file names that differ at both ends get cut in the middle, paths with a shared prefix get cut at the start; every column stays recognisable.",
+      "judge": {
+        "learn": "One rule: cut what repeats, keep what differs. Where the ellipsis goes is an information design question, not a CSS one. First find which part of the set distinguishes the items, then decide where to cut.",
+        "new": "Native CSS text-overflow: ellipsis only cuts the end; middle and start truncation need other tricks. Putting the three cases side by side is more useful than a lone snippet.",
+        "cliche": "Dark code cards with a new headline per screen are the standard tutorial-clip format."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Grow the hit area by 12px and leave the icon alone: ::after { inset: -12px }",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2128549835380842863",
+      "links": [],
+      "look": "Compare where the cursor sits on each side: on the left, slightly off the star misses; on the right, the same spot still fills the star.",
+      "judge": {
+        "learn": "Visible size and tappable size are two different things. A pseudo-element pushes outward, so layout and icon stay put while the target grows. It matters even more on phones, where a fingertip is far wider than a cursor.",
+        "new": "Not new, it's the old rule about generous touch targets; the side-by-side before / after makes it obvious at a glance.",
+        "cliche": "No cliche. When you use it, keep neighbouring buttons' expanded areas from overlapping."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Generative effect skill: the UI is 'scanned and analysed' on entry before it settles into the real screen",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2128523405078970790",
+      "links": [
+        {
+          "text": "Site · transitions.dev",
+          "url": "https://transitions.dev"
+        },
+        {
+          "text": "GitHub · Jakubantalik/transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev"
+        }
+      ],
+      "look": "Watch the balance card's numbers and bar chart: on entry they show as dashed boxes and annotations, as if read by a scan, before turning into the finished interface.",
+      "judge": {
+        "learn": "It turns 'the AI is generating' into a reusable entrance animation instead of a spinner. Variants like Analyze and Scan are packaged as a skill, so an agent applies them when it builds a screen.",
+        "new": "Motion shipped to agents as a skill, not as a Figma file or a code snippet: a new container for design assets.",
+        "cliche": "Scan lines, dashed boxes and callouts are old 'tech' tropes and cheapen fast; save them for places where something really is being generated."
+      },
+      "note": "The post says the UI examples in the video were made by the transitions.dev agent; the link comes from the author's reply under the post."
+    },
+    {
+      "id": "B2",
+      "title": "A design system built with agents, for agents: contrast and colour scales written as rules a machine can enforce",
+      "handle": "nanacodesign",
+      "url": "https://x.com/nanacodesign/status/2128580026954326524",
+      "links": [
+        {
+          "text": "Article and demo · nanacodesign.com",
+          "url": "https://nanacodesign.com/articles/a-design-system-built-with-agents-for-agents"
+        }
+      ],
+      "look": "Watch the 'Accessibility audit' panel: drag the slider and the APCA contrast value updates, with failing pairs marked red.",
+      "judge": {
+        "learn": "The reader of a design system has changed: people used to read docs, now agents read rules. The focus shifts from a pretty style page to enforceable constraints: contrast measured with APCA, colour ordered in OKLCH, so the agent has a ruler while it builds.",
+        "new": "The accessibility audit and OKLCH scales live inside the system as interactive demos, not in a static spec.",
+        "cliche": "A pink-purple isometric layer stack is the most common visual metaphor for 'system'."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Fragments: point at a button on the page and let your own Claude Code or Codex change it",
+      "handle": "ConanMcN",
+      "url": "https://x.com/ConanMcN/status/2128582621039079685",
+      "links": [
+        {
+          "text": "Product · usefragments.com",
+          "url": "https://usefragments.com"
+        }
+      ],
+      "look": "Watch the moment 'New company' is selected: 'What should change on Button?' pops up, you type make it green, and the button turns green in place.",
+      "judge": {
+        "learn": "The biggest friction in editing UI through chat is saying which thing you mean. Pointing hands over the selected element as context, and words only say what to change. Reference and intent are split, each through its cheapest channel.",
+        "new": "It ships no model of its own, only the pointing layer; the work goes to the coding agent you already use.",
+        "cliche": "'Select an element, then ask' is becoming standard, and Figma promoted something similar the same day; the difference is a desktop app that works across any page."
+      },
+      "note": "The product link comes from the website field on the author's X profile; the homepage leads with checking whether your agent sticks to your design system."
+    },
+    {
+      "id": "B4",
+      "title": "Agent branches component: how one run forks into sub-agents, read on a single timeline",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2128535042196709726",
+      "links": [],
+      "look": "Follow the horizontal timeline: Report lead plans first, then splits into Market research, Competitors and Customer voice, while the context bars below grow in step.",
+      "judge": {
+        "learn": "The agent flow is drawn as a Gantt-style fork: rows are who is working, the axis is time, colours map to subtasks, and the usage bars below line up with the lanes above. Process and cost read in one picture.",
+        "new": "The same author's other post today (A1) shows where results come from; this one shows how the work unfolds. Both add the missing 'visible' layer to agent products.",
+        "cliche": "Soft coloured pills with hairlines are a familiar Linear-style look."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Bedow's Bimmi wordmark: every large letter is typed out of hundreds of small typewriter characters",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2128198949857042827",
+      "links": [
+        {
+          "text": "Case study · bedow.se",
+          "url": "https://www.bedow.se/work/bimmi/"
+        }
+      ],
+      "look": "Look at the edges of the a and the f: up close they are individual typed characters, from afar they merge into one letter, with a rough, handmade outline.",
+      "judge": {
+        "learn": "A frozen smoothie that promises 'all natural' gets lettering that is all handmade too, built cell by cell on the most basic typewriter. Material and brand promise are the same thing; that is a concept carried all the way through.",
+        "new": "Not new: the studio's case page dates it 2024 and abduzeedo is reintroducing it; building big letters from small ones is an old concrete-poetry move.",
+        "cliche": "No cliche."
+      },
+      "note": "The post is abduzeedo featuring Bedow's work; Bedow is the original author. The post only has images, so this uses the first one, the alphabet."
+    },
+    {
+      "id": "D2",
+      "title": "Mother Design's air up identity: a fixed grid, with big letters and flavour colours rotating cell by cell",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2128451875406053846",
+      "links": [],
+      "look": "Watch the big letter bottom left: a, e and i take turns while the colour blocks and bottle switch to each flavour's colour, and the grid itself never moves.",
+      "judge": {
+        "learn": "Fixed grid, swappable content: that is how a brand holds many flavours. Structure brings maturity, colour and the chunky rounded type bring play. Study how one frame carries a slogan, the product and a letter at three levels.",
+        "new": "Not new: Creative Boom covered this project in 2024, and Rebrand Gallery is resharing it.",
+        "cliche": "Bento-grid layouts with saturated colour blocks are a fashionable move for consumer brands these past two years."
+      },
+      "note": "Mother Design is the original author; no public case page found, so links are empty."
+    }
+  ]
+}

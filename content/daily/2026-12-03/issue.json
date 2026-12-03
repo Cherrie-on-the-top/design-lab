@@ -1,0 +1,189 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "每个字段都指得回原文"
+    },
+    {
+      "id": "A3",
+      "text": "砍掉重复，留下区别"
+    },
+    {
+      "id": "B3",
+      "text": "指着按钮改，不用描述"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B3",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "来源映射组件：AI 抽出来的每个字段，用一根线指回邮件原文",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2128439382818345045",
+      "links": [],
+      "look": "看左边邮件和右边字段表之间的细线：停在 invoice_no 上，原文里的 INV-20418 同时高亮，线把两头接上。",
+      "judge": {
+        "learn": "AI 产品的信任问题，本质是可追溯：用户不信结果，是因为看不到它从哪来。这里不加一句解释，只用一根线和一处高亮回答「凭什么」。键左值右，线从行尾出发，不压文字。",
+        "new": "把写代码时的 source map 概念搬进数据抽取界面；同一个组件给了邮件等几种来源，深浅两套主题都做了。",
+        "cliche": "白卡片加浅灰描边是现在 AI 工具的标准长相，视觉不新；新在关系怎么画。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "诚实的保存按钮：失败时抖一下，停在「Retry」，并告诉你改动还在",
+      "handle": "BarelyDesigner",
+      "url": "https://x.com/BarelyDesigner/status/2128361280977481786",
+      "links": [
+        {
+          "text": "组件 · 21st.dev honest-save-button",
+          "url": "https://21st.dev/@Barely-Designer/components/honest-save-button"
+        }
+      ],
+      "look": "看第二次点击：转圈之后按钮左右抖一次，变成「Not saved」，下面一行小字说编辑没丢；再点一次才回到 Saved。",
+      "judge": {
+        "learn": "大多数保存按钮只设计了成功的那条路。这里把失败当成正式状态：动作（只抖一次，不循环）、文案（Retry，而不是变回 Save）、安抚（edits are kept）三件事各管一层，用户不用猜。",
+        "new": "抖动反馈不新，登录框早就在用；新的是把它和「数据还在」的承诺绑在一起。",
+        "cliche": "厚边仿实物胶囊按钮配等宽字，是最近 21st.dev 上常见的 tactile 风格。"
+      },
+      "note": "作者注明是演示 UI、假数据。"
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "文字截断不只砍结尾：看一组内容哪里不同，就保留哪里",
+      "handle": "Nil_phy_dreamer",
+      "url": "https://x.com/Nil_phy_dreamer/status/2128451792451129829",
+      "links": [],
+      "look": "看三列对照：标题开头不同就砍尾，文件名两头不同就砍中间，路径前缀相同就砍开头；每列都还认得出是哪一个。",
+      "judge": {
+        "learn": "规则就一句：砍掉重复的，留下有区别的。省略号放哪是信息设计问题，不是 CSS 问题——先看这组数据里哪一段在区分彼此，再决定从哪下刀。",
+        "new": "CSS 原生的 text-overflow: ellipsis 只会砍尾；中间和开头截断要另想办法。这条把三种场景并排讲透，比单讲技巧有用。",
+        "cliche": "深色代码卡片加逐屏换标题，是教程短视频的标准做法。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "点击区域放大 12px，图标一像素不动：::after { inset: -12px }",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2128549835380842863",
+      "links": [],
+      "look": "看左右两边鼠标停的位置：左边离星星稍远就点不中，右边同样的位置一点，星星照样变黑。",
+      "judge": {
+        "learn": "看得见的尺寸和点得中的尺寸是两件事。用伪元素向外撑，布局不动、图标不变，只把命中区放大；手机上更要紧，指尖比鼠标粗得多。",
+        "new": "不新，是触控目标要够大的老规矩；好在 before / after 并排，一眼就懂。",
+        "cliche": "无套路。用的时候留意相邻按钮的扩展区不要互相重叠。"
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Generative effect skill：界面出场先被「扫描、分析」一遍，再落成实图",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2128523405078970790",
+      "links": [
+        {
+          "text": "官网 · transitions.dev",
+          "url": "https://transitions.dev"
+        },
+        {
+          "text": "GitHub · Jakubantalik/transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev"
+        }
+      ],
+      "look": "看余额卡片上的数字和柱状图：出场时先是虚线框和标注，像被一道扫描读过，然后才变成正式的界面。",
+      "judge": {
+        "learn": "把「AI 正在生成」做成可复用的出场动效，而不是一个转圈 loading。效果按 Analyze、Scan 等变体打包成 skill，agent 生成界面时直接调用。",
+        "new": "动效以 skill 的形式交给 agent，而不是 Figma 文件或代码片段——这是设计资产的新载体。",
+        "cliche": "扫描线、虚线框、标注都是老派「科技感」，用滥了会廉价；只该用在确实有生成过程的地方。"
+      },
+      "note": "帖子说视频里的 UI 示例由 transitions.dev 的 agent 做；链接来自作者在帖子下的回复。"
+    },
+    {
+      "id": "B2",
+      "title": "「由 agent 搭、给 agent 用」的设计系统：对比度、色阶都写成机器能执行的规则",
+      "handle": "nanacodesign",
+      "url": "https://x.com/nanacodesign/status/2128580026954326524",
+      "links": [
+        {
+          "text": "文章与 demo · nanacodesign.com",
+          "url": "https://nanacodesign.com/articles/a-design-system-built-with-agents-for-agents"
+        }
+      ],
+      "look": "看「Accessibility audit」面板：拖动滑块，APCA 对比度数值跟着变，不合格的组合标成红色。",
+      "judge": {
+        "learn": "设计系统的读者变了：以前是人读文档，现在是 agent 读规则。重点就从「好看的样式页」变成「能执行的约束」——对比度用 APCA 算，颜色用 OKLCH 排，agent 生成时手里有尺子。",
+        "new": "无障碍审计和 OKLCH 色阶做成交互 demo，放进系统本身，而不是留在静态规范里。",
+        "cliche": "粉紫等距叠层的封面，是「系统」最常见的视觉比喻。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Fragments：在页面上指着一个按钮，让你自己的 Claude Code 或 Codex 去改",
+      "handle": "ConanMcN",
+      "url": "https://x.com/ConanMcN/status/2128582621039079685",
+      "links": [
+        {
+          "text": "产品 · usefragments.com",
+          "url": "https://usefragments.com"
+        }
+      ],
+      "look": "看选中「New company」按钮那一下：弹出「What should change on Button?」，输入 make it green，按钮就在原页面变绿。",
+      "judge": {
+        "learn": "用聊天改 UI，最大的摩擦是说清「哪一个」。指一下就把选中元素当上下文交出去，文字只用来说改什么——指代和意图被拆开了，各走最省力的通道。",
+        "new": "自己不带模型，只做「指认」这一层，活交给用户已有的 coding agent。",
+        "cliche": "「选中元素再提问」正在变成标配，同一天 Figma 也在宣传类似能力；它的区别是桌面应用、跨任意页面。"
+      },
+      "note": "产品链接来自作者 X 主页的网址栏；官网首页主打「检查 agent 是否守设计系统」。"
+    },
+    {
+      "id": "B4",
+      "title": "Agent 分支组件：一次运行怎么分叉成子 agent，一条时间轴看清",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2128535042196709726",
+      "links": [],
+      "look": "看横向时间轴：Report lead 先 Plan，再分出 Market research、Competitors、Customer voice 三条线，下方的 context 用量条同步变长。",
+      "judge": {
+        "learn": "把 agent 流程画成甘特式分叉图：纵向是谁在做，横向是时间，颜色对应子任务，底部用量和上方一一对上。过程和成本放在同一张图里读。",
+        "new": "同一作者今天另一条（A1）讲结果从哪来，这条讲过程怎么走——都在给 agent 产品补上「看得见」这一层。",
+        "cliche": "柔和彩色胶囊加细线，是 Linear 一路的常见长相。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Bedow 给 Bimmi 做的字标：每个大字母都由上百个打字机小字敲成",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2128198949857042827",
+      "links": [
+        {
+          "text": "案例 · bedow.se",
+          "url": "https://www.bedow.se/work/bimmi/"
+        }
+      ],
+      "look": "看字母 a 和 f 的边缘：凑近是一个个打字机打出的小字符，退远才合成一个字母，轮廓毛糙得像手作。",
+      "judge": {
+        "learn": "冷冻果昔要说「全天然」，字体也就做成全手工——用最原始的打字机一格格堆出字形。材料和品牌承诺是同一件事，这才叫概念落地。",
+        "new": "不新：官网案例页标的是 2024 年，abduzeedo 这次重新介绍；用小字拼大字的具象诗手法也是老传统。",
+        "cliche": "无套路。"
+      },
+      "note": "原帖是 abduzeedo 介绍 Bedow 的作品，原作者为 Bedow。原帖只有图片，这里用第一张字母表。"
+    },
+    {
+      "id": "D2",
+      "title": "Mother Design 给 air up 的品牌：网格不动，大字母和口味色一格格轮换",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2128451875406053846",
+      "links": [],
+      "look": "看左下角的大字母：a、e、i 轮流出现，旁边的色块和瓶子同步换成对应口味的颜色，整个网格纹丝不动。",
+      "judge": {
+        "learn": "网格固定、内容替换，是品牌撑住多口味的关键：结构给成熟感，颜色和圆胖的字给玩心。看它怎么在一个框里同时排下标语、产品、字母三层信息。",
+        "new": "不新：Creative Boom 2024 年就报道过这个项目，Rebrand Gallery 这次是转发。",
+        "cliche": "便当格拼版加高饱和色块，是这两年快消品牌的流行做法。"
+      },
+      "note": "原作者为 Mother Design；没找到它的公开案例页，links 留空。"
+    }
+  ]
+}
