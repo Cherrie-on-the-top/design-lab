@@ -1,0 +1,177 @@
+{
+  "line": [
+    {
+      "id": "A3",
+      "text": "按下和松开都在外面，才算点外面"
+    },
+    {
+      "id": "B2",
+      "text": "给一张图，拆出一整套设计语言"
+    },
+    {
+      "id": "D1",
+      "text": "馆名写在玻璃上，让人看穿进去"
+    }
+  ],
+  "reel": [
+    "B1",
+    "A1",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "滚动时，左上角的名字退成一个返回箭头",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2128908871452500253",
+      "links": [],
+      "look": "看左上角：页面一滚动，「Benji Taylor」淡出，原位只剩一个「‹」；鼠标移上去，名字又回来。",
+      "judge": {
+        "learn": "同一个位置在不同阅读阶段承担不同职责：刚进来时告诉你这是谁的站，读进去以后只需要一个回去的入口。不加新按钮，只换掉那一格的内容，页面没多一样东西。",
+        "new": "折叠式页头不新；新在折叠后留下的是「返回」而不是缩小的 logo，悬停再还原，身份和导航在同一格里切换。",
+        "cliche": "米白底、小字号、大留白的个人站，是设计工程师圈子目前的标准长相。"
+      },
+      "note": "原帖展示的是作者个人站里 Drawesome 项目页；帖子没有给出网址，链接未查到，不填。"
+    },
+    {
+      "id": "A2",
+      "title": "Prompt History 组件：每次改提示词都长出一条分支，不覆盖上一版",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2128897178529902745",
+      "links": [],
+      "look": "看左边那根竖线：改一次提示词，就从当前那行分出一条新枝，旧的回答还挂在原处，可以点回去。",
+      "judge": {
+        "learn": "和 AI 来回改稿，真正怕的是改坏了回不去。把线性的聊天记录换成 git 式的树，每一版都留着，「对比」和「回退」就变成看得见的操作。",
+        "new": "版本树在代码工具里很常见，放进提示词编辑器的列表行里、用一根细线表达分叉，比单独开一个历史面板轻得多。",
+        "cliche": "浅灰描边卡片加小头像标签，是 flohoeller 这一系列组件的统一外观，视觉本身不新。"
+      }
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "点遮罩关弹窗：按下和松开都在遮罩上才关",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2128726260348235891",
+      "links": [],
+      "look": "看左右对照：在弹窗里拖选文字、松手时滑出边缘一点——左边弹窗直接关掉、选区丢了；右边弹窗留着，文字还选中。",
+      "judge": {
+        "learn": "「点击」其实是两个事件：按下和松开。只检查 click 落在哪，就会把一次拖选误判成「点外面」。只在 pointerdown 和 pointerup 都落在遮罩上时才关闭，这个 bug 就没了。",
+        "new": "不新，是老问题；但很少有人用左右对照把它演示得这么清楚。",
+        "cliche": "浅蓝底、红叉绿勾的对照格式，是 UI 小技巧视频的固定模板。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "深色模式里，越高的层越亮，而不是靠阴影",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2128877663880466506",
+      "links": [],
+      "look": "看卡片、菜单、确认框三层叠在一起：每高一层，底色就亮一点，层次靠明度分开，不靠黑底上看不见的阴影。",
+      "judge": {
+        "learn": "黑底上阴影几乎看不见，所以深色界面要用明度表达高度。作者给每层一个 --level，再用 color-mix 按层级往背景里混白，一条规则管所有浮层。",
+        "new": "思路来自 Material 深色主题的 elevation overlay，不新；新的是用一个 CSS 变量加 color-mix 写完，不用为每层单独调色。",
+        "cliche": "黑底配等宽代码字，是 CSS 技巧帖的标准外观。"
+      },
+      "note": "帖子正文里的代码用了数学等宽 Unicode 字符排版，不能直接复制运行。"
+    },
+    {
+      "id": "B1",
+      "title": "Juice-1：号称第一个「设计品味模型」",
+      "handle": "skirano",
+      "url": "https://x.com/skirano/status/2128907172826288167",
+      "links": [
+        {
+          "text": "产品 · tryjuice.ai",
+          "url": "https://tryjuice.ai/"
+        },
+        {
+          "text": "宣言 · tryjuice.ai/manifesto",
+          "url": "https://tryjuice.ai/manifesto"
+        }
+      ],
+      "look": "看发布片中段的输入框：一句「Create a beautiful landing page for my business」，下面是 Landing Page、App Screens、Dashboard 几个快捷选项，随后出现「Juicing your style」。",
+      "judge": {
+        "learn": "方向值得盯：把「品味」从提示词里拆出来，交给专门训练的模型。作者在同一串帖子里说，他先做了一个判断页面好坏的评估模型，再用它来训练和衡量 Juice，品味问题被转成了可以打分的问题。",
+        "new": "作者称 Juice 只有 27B 参数，在自家设计基准上胜过 Opus 等前沿模型，并提供 API、MCP 和给编程 agent 用的插件。这些数字都是团队自报，没有第三方复测。",
+        "cliche": "发布片本身走的是暖橙渐变、毛玻璃输入框、圆脸吉祥物这套 AI 产品发布的常见路子。"
+      },
+      "note": "「82% 与专家一致」「92% 页面无 slop」「27B」等说法均来自作者同一串帖子里的自述。"
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "extract-taste：给一张参考图，在画布上还原它的整套设计语言",
+      "handle": "Ibelick",
+      "url": "https://x.com/Ibelick/status/2128766346716500384",
+      "links": [],
+      "look": "看画布：先是 iPhone 的页面被拆成字体、组件、数据卡片，接着换成 SpaceX 风格的黑底一套，最后是一张橙色专辑封面拆出来的字体和版式。",
+      "judge": {
+        "learn": "它交付的不是「一张像的图」，而是一张规格板：字体层级、组件、版式、动效分开摆。参考图于是变成 agent 能照着写的规则，不再是一句「做成这种感觉」。",
+        "new": "作者说它对任何视觉参考都适用，演示里网站和专辑封面都用上了；同一套拆解格式套到不同来源，是这个 skill 的价值所在。",
+        "cliche": "灰底画布上平铺卡片，是 AI 设计工具演示的通行画面。"
+      },
+      "note": "原帖没有给出 skill 的下载链接，作者回复里也没有找到，所以不填链接。"
+    },
+    {
+      "id": "B3",
+      "title": "用 Claude 去 Pinterest 搜参考、自动收进情绪板，再到 Figma 里做传单",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2128758611039895709",
+      "links": [],
+      "look": "看 Figma 里那块情绪板：发光字、紫绿配色、像素块、Google Labs 风格插画按主题分了两区，这是 Claude 替他从 Pinterest 一张张找来的。",
+      "judge": {
+        "learn": "AI 用在了最费时间、又最不需要拍板的那一步：找参考。方向是设计师先用长描述定好的，Claude 只负责照着描述收集，筛选和发挥还在人手里。",
+        "new": "作者让 Claude 操作浏览器、用他自己的 Chrome 扩展 Zaboard 存图，把「搜图」变成一条可以交出去的流程。",
+        "cliche": "成品传单用的是渐变加大字标语这套当下常见的科技海报风格。"
+      },
+      "note": "Zaboard 是作者提到的自己的扩展，没有查到公开链接。"
+    },
+    {
+      "id": "B4",
+      "title": "把设计书的规矩和设计系统写进 DESIGN.md，再让 Claude Code 在 Figma 里出招聘看板",
+      "handle": "AdhamDannaway",
+      "url": "https://x.com/AdhamDannaway/status/2128872202523357638",
+      "links": [
+        {
+          "text": "官网 · practical-ui.com",
+          "url": "https://www.practical-ui.com/"
+        }
+      ],
+      "look": "看看板的五列：Applied 到 Hired，每张候选人卡片的头像、职位、标签位置都一致，亮色和暗色两套都出来了。",
+      "judge": {
+        "learn": "让 AI 出稿稳定的办法，是把规矩写成它读得懂的文件：DESIGN.md 里一半是书里的原则，一半是设计系统的 token。原帖连提示词都贴了，写清楚了列、人数和筛选项，可以照着复现。",
+        "new": "规则文件 + Figma MCP 的组合最近很多人在试；这里少见的是把一本设计方法书压成 agent 的规则。",
+        "cliche": "看板卡片本身是标准 SaaS 样式，好在克制，没有 AI 常见的渐变和卡片套卡片。"
+      },
+      "note": "作者是 Practical UI 这本书和设计系统的作者，帖子也在推自己的产品。"
+    },
+    {
+      "id": "D1",
+      "title": "Stockholm Design Lab 给 Sven-Harrys 美术馆：金色馆名直接写在玻璃上",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2128938605900886252",
+      "links": [],
+      "look": "看夜景里的金字：馆名贴在整面玻璃上，人隔着字就能看到里面的展厅；再看画册，每个展览各有自己的配色。",
+      "judge": {
+        "learn": "标识不挂在建筑上，而是成为看进建筑的一层：金字半透明的存在感，既是招牌，又不挡展品。系统只定字体和这个姿态，每场展览自己换颜色，统一和变化分开管。",
+        "new": "「每个展览一套视觉」不是新做法；这套把衬线大字、彩色渐变字和折页画册放在一起，节奏很稳。",
+        "cliche": "大号衬线配高饱和单色，是近几年美术馆品牌的常见组合。"
+      },
+      "note": "abduzeedo 是转介，原作为 Stockholm Design Lab；abduzeedo 原文页面拒绝了自动抓取，未能打开核对。"
+    },
+    {
+      "id": "D2",
+      "title": "Wildish & Co 给 Victorious 音乐节：太阳顶替了 O",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2128814265695952908",
+      "links": [],
+      "look": "看中间那格「VICTORI☀US」：O 被换成一个太阳；周围的格子轮流换色、换图，网格本身不动。",
+      "judge": {
+        "learn": "一个字母换成太阳，就把「海边夏日音乐节」说完了，不需要额外的插画。外面再用固定网格承接所有物料，颜色和照片怎么换都不乱。",
+        "new": "把字母换成图形是老招；这里的好处是太阳够简单，缩成小图标也认得出。",
+        "cliche": "高饱和多色拼格子是音乐节视觉的常见做法，热闹有余，个性一般。"
+      },
+      "note": "rebrandgallery 是转介，原作为 Wildish & Co。"
+    }
+  ]
+}

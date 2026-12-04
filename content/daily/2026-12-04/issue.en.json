@@ -1,0 +1,177 @@
+{
+  "line": [
+    {
+      "id": "A3",
+      "text": "It's only outside if press and release are both outside"
+    },
+    {
+      "id": "B2",
+      "text": "One reference in, a whole design language out"
+    },
+    {
+      "id": "D1",
+      "text": "The name on the glass, so you look through it"
+    }
+  ],
+  "reel": [
+    "B1",
+    "A1",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "On scroll, the name in the top-left steps back into a back arrow",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2128908871452500253",
+      "links": [],
+      "look": "Watch the top-left: as the page scrolls, 'Benji Taylor' fades and only a '‹' remains; hover it and the name returns.",
+      "judge": {
+        "learn": "One slot does different jobs at different moments: on arrival it says whose site this is; once you are reading, all you need is a way back. No new button, just the content of that slot swaps, so the page gains nothing extra.",
+        "new": "Collapsing headers are not new. What is new is that the collapsed state is a 'back' affordance rather than a shrunken logo, and hover restores it, so identity and navigation share one slot.",
+        "cliche": "Off-white background, small type, lots of air: the standard look of design-engineer personal sites right now."
+      },
+      "note": "The clip shows the Drawesome project page on the author's personal site. The post gives no URL and none was found, so no link."
+    },
+    {
+      "id": "A2",
+      "title": "Prompt History component: every prompt edit grows a branch instead of overwriting",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2128897178529902745",
+      "links": [],
+      "look": "Watch the vertical line on the left: each edit branches from the current row, and the old answer stays in place, clickable.",
+      "judge": {
+        "learn": "The real fear when iterating with AI is not being able to go back. Swapping a linear chat log for a git-like tree keeps every version, so comparing and reverting become visible actions.",
+        "new": "Version trees are common in code tools; putting one into the rows of a prompt editor, with a single thin line for the fork, is far lighter than a separate history panel.",
+        "cliche": "Light grey bordered cards with small avatar tags are the house look of this component series; the visuals are not new."
+      }
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "Closing a dialog on backdrop click: only when press and release both land on the backdrop",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2128726260348235891",
+      "links": [],
+      "look": "Compare left and right: select text inside the dialog and release just past its edge. Left closes and loses the selection; right stays open with the text still selected.",
+      "judge": {
+        "learn": "A 'click' is two events: press and release. Checking only where the click lands misreads a drag-select as 'clicked outside'. Close only when pointerdown and pointerup are both on the backdrop and the bug is gone.",
+        "new": "Not new, an old bug, but rarely demonstrated this clearly side by side.",
+        "cliche": "Pale blue background with red cross and green tick comparisons is the stock template for UI tip videos."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "In dark mode, higher layers get lighter instead of relying on shadows",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2128877663880466506",
+      "links": [],
+      "look": "Watch card, menu and confirm dialog stacked: each layer up is a little lighter, separated by value rather than by shadows that vanish on black.",
+      "judge": {
+        "learn": "Shadows barely read on black, so dark UIs should express elevation through lightness. The author gives each layer a --level and uses color-mix to blend white into the background by level: one rule for every surface.",
+        "new": "The idea comes from Material's dark theme elevation overlays, so not new; the fresh part is doing it with one CSS variable and color-mix instead of hand-tuning each layer.",
+        "cliche": "Black background with monospace code is the standard look of CSS tip posts."
+      },
+      "note": "The code in the post is typeset with mathematical monospace Unicode characters and cannot be copied and run as is."
+    },
+    {
+      "id": "B1",
+      "title": "Juice-1: billed as the first 'design taste model'",
+      "handle": "skirano",
+      "url": "https://x.com/skirano/status/2128907172826288167",
+      "links": [
+        {
+          "text": "Product · tryjuice.ai",
+          "url": "https://tryjuice.ai/"
+        },
+        {
+          "text": "Manifesto · tryjuice.ai/manifesto",
+          "url": "https://tryjuice.ai/manifesto"
+        }
+      ],
+      "look": "Watch the input box mid-film: 'Create a beautiful landing page for my business', with Landing Page, App Screens and Dashboard shortcuts below, then 'Juicing your style'.",
+      "judge": {
+        "learn": "The direction is worth watching: pull taste out of the prompt and hand it to a model trained for it. In the same thread the author says he first built a model that judges good pages from weak ones, then used it to train and measure Juice, turning taste into something you can score.",
+        "new": "The author says Juice is only 27B parameters, beats frontier models like Opus on their own design benchmark, and ships as an API, an MCP and a plugin for coding agents. All of these figures are self-reported; no third party has re-tested them.",
+        "cliche": "The launch film runs the usual AI-launch playbook: warm orange gradients, a frosted input box, a round-faced mascot."
+      },
+      "note": "'82% agreement with experts', '92% of pages free of slop' and '27B' are all the author's own claims in the same thread."
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "extract-taste: give it one reference and it rebuilds the whole design language on a canvas",
+      "handle": "Ibelick",
+      "url": "https://x.com/Ibelick/status/2128766346716500384",
+      "links": [],
+      "look": "Watch the canvas: first an iPhone page broken into type, components and data cards, then a black SpaceX-style set, then type and layout pulled from an orange album cover.",
+      "judge": {
+        "learn": "What it delivers is not 'a lookalike image' but a spec board: type hierarchy, components, layout and motion laid out separately. The reference becomes rules an agent can write against, instead of 'make it feel like this'.",
+        "new": "The author says it works on any visual reference, and the demo covers both websites and an album cover; one breakdown format across very different sources is the value of the skill.",
+        "cliche": "Cards tiled on a grey canvas is the default shot of every AI design tool demo."
+      },
+      "note": "The post gives no download link for the skill and none was found in the author's replies, so no link."
+    },
+    {
+      "id": "B3",
+      "title": "Claude searches Pinterest for references, files them into a mood board, then the flyer happens in Figma",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2128758611039895709",
+      "links": [],
+      "look": "Look at the Figma mood board: glowing type, purple and green palettes, pixel blocks, Google Labs style illustrations, grouped into two zones, all fetched from Pinterest by Claude one by one.",
+      "judge": {
+        "learn": "AI is used on the step that costs the most time and needs the least judgment: finding references. The designer set the direction first with a long description; Claude only collects against it, and selection and invention stay human.",
+        "new": "The author has Claude drive the browser and save images with his own Chrome extension, Zaboard, turning 'search for images' into a process you can hand off.",
+        "cliche": "The finished flyer uses the gradient plus big slogan look that is everywhere in tech posters now."
+      },
+      "note": "Zaboard is the author's own extension; no public link was found."
+    },
+    {
+      "id": "B4",
+      "title": "A design book's rules and a design system written into DESIGN.md, then Claude Code builds a hiring board in Figma",
+      "handle": "AdhamDannaway",
+      "url": "https://x.com/AdhamDannaway/status/2128872202523357638",
+      "links": [
+        {
+          "text": "Site · practical-ui.com",
+          "url": "https://www.practical-ui.com/"
+        }
+      ],
+      "look": "Look at the five columns from Applied to Hired: avatar, role and tags sit in the same place on every candidate card, and both light and dark versions came out.",
+      "judge": {
+        "learn": "The way to get steady output from AI is to write the rules into a file it can read: DESIGN.md is half principles from the book, half tokens from the design system. The post even includes the prompt, with columns, headcount and filters spelled out, so it can be reproduced.",
+        "new": "Rules file plus Figma MCP is a combo many people are trying; rarer is compressing a whole design method book into agent rules.",
+        "cliche": "The board itself is standard SaaS styling, but restrained: none of the usual AI gradients or cards inside cards."
+      },
+      "note": "The author wrote the Practical UI book and design system, and the post also promotes his product."
+    },
+    {
+      "id": "D1",
+      "title": "Stockholm Design Lab for Sven-Harrys Konstmuseum: the gold name sits right on the glass",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2128938605900886252",
+      "links": [],
+      "look": "Look at the gold letters in the night shot: the name runs across the glass and you see the galleries through it; then the catalogues, each show with its own palette.",
+      "judge": {
+        "learn": "The sign is not hung on the building but becomes a layer you look through: translucent gold reads as signage without blocking the work. The system fixes the type and this gesture, and each show changes colour, so unity and variation are managed separately.",
+        "new": "'Every show gets its own look' is not a new idea; pairing big serifs, multicolour type and a folding catalogue keeps the rhythm steady.",
+        "cliche": "Large serif with one saturated colour is a common museum identity combo of recent years."
+      },
+      "note": "abduzeedo is reposting; the work is by Stockholm Design Lab. The abduzeedo article refused automated access and could not be opened to check."
+    },
+    {
+      "id": "D2",
+      "title": "Wildish & Co for Victorious Festival: a sun takes the place of the O",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2128814265695952908",
+      "links": [],
+      "look": "Look at the centre tile 'VICTORI☀US': the O is a sun; the tiles around it cycle colours and images while the grid stays put.",
+      "judge": {
+        "learn": "Swapping one letter for a sun says 'seaside summer music festival' without any extra illustration. A fixed grid then carries every asset, so colours and photos can change without chaos.",
+        "new": "Letter-for-symbol is an old move; the payoff here is that the sun is simple enough to read even as a tiny icon.",
+        "cliche": "Saturated multicolour tiles are standard festival visuals: lively, not very distinctive."
+      },
+      "note": "rebrandgallery is reposting; the work is by Wildish & Co."
+    }
+  ]
+}
