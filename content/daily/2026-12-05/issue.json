@@ -1,0 +1,192 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "面板揭开文字，而不是挤压文字"
+    },
+    {
+      "id": "B1",
+      "text": "调好的数值直接写回代码"
+    },
+    {
+      "id": "D1",
+      "text": "街区的天井藏进字母 O 里"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "侧栏展开时，文字先排好最终宽度，面板只负责把它揭开",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2129221180901212298",
+      "links": [],
+      "look": "看右侧「Sand House」信息栏滑出的那一下：里面的段落从第一帧起就是最终的换行，没有一行在跟着宽度重新折行、跳字。",
+      "judge": {
+        "learn": "动画宽度时，文字会每一帧重新折行，读者看到的是一团在抖的字。做法是把内层固定成最终宽度（248px），外层 overflow: hidden，只让外框变宽。动的是「窗口」，不是「内容」。这条规矩适用于所有带文字的展开、抽屉、手风琴。",
+        "new": "技法不新（老派 Flash 时代的遮罩思路），新在讲清了「为什么别直接动宽度」，并给了两行就能用的 CSS。",
+        "cliche": "深色风景图配白色浮动信息卡，是现在设计工程师演示组件的标准布景。"
+      },
+      "note": "原帖为概念演示，未见公开成品链接。"
+    },
+    {
+      "id": "A2",
+      "title": "表格斑马纹按过滤后剩下的行重新数，不按源码里的行数",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2129283968428396665",
+      "links": [],
+      "look": "看搜索框里输入字母后：被筛掉的行消失，剩下几行的深浅条纹仍然一深一浅交替，没有出现两条同色挨在一起。",
+      "judge": {
+        "learn": "普通 :nth-child(even) 会把被 hidden 隐藏的行也算进去，一筛选条纹就乱。改成 :nth-child(even of :not([hidden]))，只数看得见的行。斑马纹的用途是帮眼睛横向对行，规则应该跟着「看得见的东西」走。",
+        "new": "nth-child 的 of S 选择器语法各大浏览器已支持一段时间，但很少有人用在筛选表格这个具体场景，这是个干净的实用例子。",
+        "cliche": "深色表格、红色强调条，演示外观本身没有新意。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Tegaki：任何字体都能一笔一笔「写」出来，写完仍是可选中的真文字",
+      "handle": "AdhamDannaway",
+      "url": "https://x.com/AdhamDannaway/status/2129238617759293787",
+      "links": [
+        {
+          "text": "官网 · tegaki.ink",
+          "url": "https://tegaki.ink/"
+        }
+      ],
+      "look": "看「With love always」和彩色「Happy birthday」：笔画按书写顺序和粗细逐笔出现，像有人在纸上写。",
+      "judge": {
+        "learn": "它从字形里提取笔画、顺序和宽度，在 canvas 上逐笔画，下面垫的是真实、可选中的文字。动画只是表层，可访问性和复制粘贴都没丢，这是装饰动效该有的底线。",
+        "new": "以前手写动画多半要逐字手工描路径、或者只支持专门做过的字体；这里号称任何字体都行，门槛明显降了。效果还要看笔顺提取在复杂字体上是否靠谱，原帖没展示。",
+        "cliche": "卡片墙式的生日贺卡、霓虹粉字，演示素材偏甜。"
+      },
+      "note": "Adham Dannaway 转介绍，原作者为 Gokhan Kurt（帖中署名）。"
+    },
+    {
+      "id": "A4",
+      "title": "极简个人站里藏进一个手绘小人，在列表行上走动、躺下",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2129305096093876272",
+      "links": [
+        {
+          "text": "个人站 · benji.org",
+          "url": "https://benji.org/"
+        }
+      ],
+      "look": "看「Stageshow」那一行右侧：一个线描小人趴在字的尾巴上，旁边手写着「New」。",
+      "judge": {
+        "learn": "整页依旧是灰字、细线、两栏对齐，没有为了「个性」去改版式；个性只放在一个会动的小东西上，还让它顺便承担功能：替新项目标「New」。克制和趣味可以并存，前提是只加一处。",
+        "new": "网页吉祥物不新；新在它和内容发生关系（站在分隔线上、躺在条目旁），而不是浮在角落里自己玩。",
+        "cliche": "白底灰字的设计师个人履历站是这个圈子的标准长相；小人是唯一不同的地方。"
+      },
+      "note": "原视频长 105 秒，片段取第 47–53 秒。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "DialKit 2.3：在运行中的界面里调好参数，一键存回源码",
+      "handle": "joshpuckett",
+      "url": "https://x.com/joshpuckett/status/2129037167762776327",
+      "links": [
+        {
+          "text": "官网 · dialkit.dev",
+          "url": "https://www.dialkit.dev/"
+        },
+        {
+          "text": "GitHub · joshpuckett/dialkit",
+          "url": "https://github.com/joshpuckett/dialkit"
+        }
+      ],
+      "look": "看右上角的面板：把数字从 300k 拨到 500k，点「Save changes」，按钮变成「Saving…」。",
+      "judge": {
+        "learn": "设计微调最费时的是「调好了→复制提示词→让 AI 改代码」这一来回。2.3 把这一步省掉，直接从面板写回，不再耗模型 token。设计工作流的好工具，是把「看着调」和「落到代码」之间的缝合上。",
+        "new": "实时调参面板（如 Leva、Tweakpane）早就有；把结果直接持久化回源码、并明确绕开 AI 中转，是这一版的新东西。",
+        "cliche": "贴纸风的 500k 下载庆祝卡是演示素材，跟工具本身无关。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Instrument：一套设计系统撑起实验室里 300 多个小工具",
+      "handle": "Markiian_B",
+      "url": "https://x.com/Markiian_B/status/2129251000288502167",
+      "links": [],
+      "look": "看开头的缩略图墙：字体工具、3D 场景、配色、海报生成器排成网格，都套着同一套界面外壳；后面红花粒子工具的右侧也是同一种控制面板。",
+      "judge": {
+        "learn": "他把它叫「视觉设计系统 + 上下文设计系统」：不只是组件和配色，还把规则和语境写进去，让上百个一次性工具长得像一家人。给 AI 批量造工具时，这正是缺的那一层。",
+        "new": "把设计系统从「产品 UI」扩到「内部创作工具」并配上上下文规则，是 AI 时代才有的需求，提法新。",
+        "cliche": "黑底、像素风宽体 wordmark、满屏缩略图墙，实验室展示片的标准剪法。"
+      },
+      "note": "帖子正文被截断，原帖未给出 Instrument 的公开链接，未填。"
+    },
+    {
+      "id": "B3",
+      "title": "同一套设计系统，用假数据和真数据各跑一遍：真数据才会把布局撑坏",
+      "handle": "Ouss_Designs",
+      "url": "https://x.com/Ouss_Designs/status/2129214219761352948",
+      "links": [],
+      "look": "先看 Before 里整齐的 John Doe、Jane Smith、$1,000.00；切到 After，长名字、缺失的邮箱、参差的余额进来，盯住哪一列先开始挤。",
+      "judge": {
+        "learn": "占位数据永远长度一致，所以设计稿永远好看。用真实分布的内容（超长、缺失、极值）去压测表格，才知道截断、空状态和数字对齐有没有设计过。AI 生成界面时尤其要喂真数据。",
+        "new": "不新，是老规矩；但 Before/After 并排一放，说服力比十篇文章强。",
+        "cliche": "毛玻璃窗口浮在森林风景上的展示背景。"
+      },
+      "note": "原帖为概念演示，无公开成品。"
+    },
+    {
+      "id": "B4",
+      "title": "Linear Documents：流程图直接用 Mermaid 写在文档里，和工单连在一起",
+      "handle": "karrisaarinen",
+      "url": "https://x.com/karrisaarinen/status/2128963127412965495",
+      "links": [
+        {
+          "text": "更新说明 · linear.app/changelog",
+          "url": "https://linear.app/changelog/2026-12-03-linear-documents"
+        }
+      ],
+      "look": "看「Bug fix software factory」这篇文档里的流程图：Intake → Investigation → Testing 三段分框，「TESTS FAIL: REVISE THE FIX」那条回路箭头标得清清楚楚。",
+      "judge": {
+        "learn": "把流程讲清楚的图，最好就住在团队天天打开的文档里，用文本写、能版本管理，而不是另存一张导出的 PNG。分组框 + 标注过的回路，是流程图最该学的两处：哪几步是一组，失败了回哪里。",
+        "new": "Mermaid 本身不新，Notion、GitHub 早就支持；新在和 Linear 的工单、Agent 放在同一个上下文里。",
+        "cliche": "等宽字体、灰线框的「终端风」流程图，现在 AI 产品都爱这个长相。"
+      },
+      "note": "原帖 4 段视频，片段取第 3 段（Math and Mermaid）。产品 2026-12-03 发布。"
+    },
+    {
+      "id": "D1",
+      "title": "Mother Design 给 Brooklyn Org：字母 O 的方形内腔取自布鲁克林街区的天井",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2129075203234029628",
+      "links": [
+        {
+          "text": "官网 · brooklyn.org",
+          "url": "https://brooklyn.org/"
+        }
+      ],
+      "look": "看「BROOKLYN ORG」里三个 O：中间不是圆洞，而是窄长的矩形，像街区中央的天井；其余字母也有对应的切角。",
+      "judge": {
+        "learn": "地方品牌最容易掉进地标陷阱（布鲁克林大桥）。这里取的是从天上看才看得见的城市结构：街区和天井，再把它压进字形的内腔，一眼不点破，细看又对得上。这是把「地方感」做成字体细节而不是插图。",
+        "new": "这套识别是 2023–2024 年的旧作，abduzeedo 这次是重新介绍，作品本身不新。",
+        "cliche": "超窄高的粗黑体占满整屏，是近几年文化机构识别的常见做法。"
+      },
+      "note": "abduzeedo 转介绍，设计方为 Mother Design。"
+    },
+    {
+      "id": "F1",
+      "title": "雾不再逐帧读灯光：先把光照烘进一张小 3D 贴图，再让雾在里面步进",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2129139272376570092",
+      "links": [],
+      "look": "看画面中间那条分割线：左边是没烘焙的，右边月光、台灯和圣诞树的光在雾里成束成团，分割线扫过时对比最明显。",
+      "judge": {
+        "learn": "实时体积雾每帧要问每盏灯、每张阴影贴图，在头显和手机上太贵；而大多数房间的灯根本不动。先烘焙一次再查表，是把「不变的东西只算一次」用到了氛围光上。做 3D 网页时，这是让画面有空气感又不卡的正路。",
+        "new": "技术本身是 David Matos 的 Unity 方案（Baked Volumetrics，MIT），这里的新意是移植到 three.js，并用左右对比把收益讲明白。",
+        "cliche": "暗房间配一束窗光、一棵发光圣诞树，节日 demo 的常见布景。"
+      },
+      "note": "移植自 David Matos 的 Unity-Baked-Volumetrics（作者在回复里注明仓库与 MIT 许可）；three.js 版 demo 链接原帖未给出。"
+    }
+  ]
+}

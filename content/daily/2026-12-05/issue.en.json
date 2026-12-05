@@ -1,0 +1,192 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Let the panel uncover the text, not squeeze it"
+    },
+    {
+      "id": "B1",
+      "text": "Tuned values written straight back to code"
+    },
+    {
+      "id": "D1",
+      "text": "A block's courtyard hidden inside the O"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "When a side panel opens, the text is already set at its final width; the panel only uncovers it",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2129221180901212298",
+      "links": [],
+      "look": "Watch the 'Sand House' panel slide in: the paragraph has its final line breaks from the first frame. No line rewraps or jumps as the width grows.",
+      "judge": {
+        "learn": "Animate the width of a text box and the text reflows every frame, so the reader sees a shivering block. Fix the inner box at its final width (248px), set overflow: hidden on the outer one, and let only the frame grow. The window moves, not the content. This applies to every drawer, accordion or expanding panel with text in it.",
+        "new": "The technique is old (classic masking); what is useful is the clear 'why not animate width' plus two lines of CSS you can use today.",
+        "cliche": "A dark landscape photo with a floating white info card is the standard stage for design-engineering demos."
+      },
+      "note": "Concept demo; no public product link found."
+    },
+    {
+      "id": "A2",
+      "title": "Zebra stripes count only the rows left after filtering, not the rows in the markup",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2129283968428396665",
+      "links": [],
+      "look": "Type into the search box: filtered rows disappear and the remaining rows still alternate light and dark, with no two same-colored rows touching.",
+      "judge": {
+        "learn": "Plain :nth-child(even) still counts rows hidden by a search, so stripes break as soon as you filter. :nth-child(even of :not([hidden])) counts only visible rows. Stripes exist to guide the eye across a row, so the rule should follow what is visible.",
+        "new": "The 'of S' syntax has shipped in major browsers for a while, but this filtered-table case is a clean, practical use few people reach for.",
+        "cliche": "The dark table with a red accent bar is an ordinary demo look."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Tegaki: any font written stroke by stroke, and the result is still real, selectable text",
+      "handle": "AdhamDannaway",
+      "url": "https://x.com/AdhamDannaway/status/2129238617759293787",
+      "links": [
+        {
+          "text": "Site · tegaki.ink",
+          "url": "https://tegaki.ink/"
+        }
+      ],
+      "look": "Watch 'With love always' and the rainbow 'Happy birthday': strokes appear in writing order and with varying width, like a pen on paper.",
+      "judge": {
+        "learn": "It extracts each glyph's strokes, order and width, draws them on a canvas, and keeps real selectable text underneath. The animation is a surface layer; accessibility and copy-paste survive. That is the floor decorative motion should meet.",
+        "new": "Handwriting animation used to mean hand-tracing paths per glyph or using a specially prepared font; 'any font' lowers the bar a lot. How well stroke order holds up on complex fonts is not shown in the post.",
+        "cliche": "Greeting-card tiles and neon pink script make the demo rather sugary."
+      },
+      "note": "Shared by Adham Dannaway; the creator is Gokhan Kurt, as credited in the post."
+    },
+    {
+      "id": "A4",
+      "title": "A tiny hand-drawn figure hidden in a minimal personal site, walking and lying on the list rows",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2129305096093876272",
+      "links": [
+        {
+          "text": "Personal site · benji.org",
+          "url": "https://benji.org/"
+        }
+      ],
+      "look": "Look at the right end of the 'Stageshow' row: a line-drawn figure lies on the text, with a handwritten 'New' beside it.",
+      "judge": {
+        "learn": "The page stays gray text, hairlines and a two-column grid; personality is not pushed into the layout. It lives in one moving thing, which also does a job: it tags the new project as 'New'. Restraint and play can coexist if you add exactly one thing.",
+        "new": "Website mascots are not new; this one interacts with the content (standing on the rule, lying next to an entry) instead of floating in a corner.",
+        "cliche": "White background, gray type, designer CV: the standard look in this circle. The figure is the only difference."
+      },
+      "note": "The source video runs 105 seconds; the clip is 0:47 to 0:53."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "DialKit 2.3: tune values in the running interface and save them straight back to source",
+      "handle": "joshpuckett",
+      "url": "https://x.com/joshpuckett/status/2129037167762776327",
+      "links": [
+        {
+          "text": "Site · dialkit.dev",
+          "url": "https://www.dialkit.dev/"
+        },
+        {
+          "text": "GitHub · joshpuckett/dialkit",
+          "url": "https://github.com/joshpuckett/dialkit"
+        }
+      ],
+      "look": "Watch the panel at top right: the count is dialed from 300k to 500k, then 'Save changes' is clicked and the button turns into 'Saving…'.",
+      "judge": {
+        "learn": "The slow part of fine-tuning is the loop of tune, copy a prompt, ask the AI to edit code. Version 2.3 removes it: write back from the panel, no model tokens spent. Good design-workflow tools close the gap between tuning by eye and landing it in code.",
+        "new": "Live tweak panels (Leva, Tweakpane) have existed for years; persisting the result back to source and explicitly skipping the AI round-trip is what is new here.",
+        "cliche": "The sticker-style 500k celebration card is demo material and unrelated to the tool."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Instrument: one design system behind more than 300 small tools in a studio lab",
+      "handle": "Markiian_B",
+      "url": "https://x.com/Markiian_B/status/2129251000288502167",
+      "links": [],
+      "look": "Watch the opening thumbnail wall: type tools, 3D scenes, color tools and poster generators in a grid, all inside the same interface shell; the red flower particle tool later uses the same control panel.",
+      "judge": {
+        "learn": "He calls it a visual design system plus a context design system: not just components and colors, but rules and context written down so hundreds of one-off tools look like one family. When you have AI build tools in bulk, this is the missing layer.",
+        "new": "Extending a design system from product UI to internal creative tools, with context rules attached, is a need that only appears with AI-built tooling. The framing is new.",
+        "cliche": "Black background, pixel-style wide wordmark and a wall of thumbnails: the standard lab showreel cut."
+      },
+      "note": "The post text is truncated and gives no public link for Instrument, so none is listed."
+    },
+    {
+      "id": "B3",
+      "title": "One design system, run once with placeholder data and once with real data: only real data breaks the layout",
+      "handle": "Ouss_Designs",
+      "url": "https://x.com/Ouss_Designs/status/2129214219761352948",
+      "links": [],
+      "look": "First the tidy John Doe, Jane Smith, $1,000.00 in Before; then After brings long names, missing emails and uneven balances. Watch which column starts to squeeze first.",
+      "judge": {
+        "learn": "Placeholder data is always the same length, so mockups always look fine. Stress-test tables with realistic content (very long, missing, extreme values) to learn whether truncation, empty states and numeric alignment were ever designed. Feed AI-generated UIs real data too.",
+        "new": "Not new; it is an old rule. But the side-by-side Before/After argues it better than ten articles.",
+        "cliche": "A frosted-glass window floating over a forest backdrop."
+      },
+      "note": "Concept demo; no public product."
+    },
+    {
+      "id": "B4",
+      "title": "Linear Documents: flowcharts written in Mermaid inside the doc, next to the issues they describe",
+      "handle": "karrisaarinen",
+      "url": "https://x.com/karrisaarinen/status/2128963127412965495",
+      "links": [
+        {
+          "text": "Changelog · linear.app/changelog",
+          "url": "https://linear.app/changelog/2026-12-03-linear-documents"
+        }
+      ],
+      "look": "Look at the flowchart in the 'Bug fix software factory' doc: three grouped stages, Intake, Investigation and Testing, and the labeled loop back, 'TESTS FAIL: REVISE THE FIX'.",
+      "judge": {
+        "learn": "A diagram that explains a process belongs in the document the team opens every day, written as text and versioned, not exported as a PNG. Grouping boxes and a labeled failure loop are the two things to learn: which steps belong together, and where you go when something fails.",
+        "new": "Mermaid itself is not new; Notion and GitHub support it. The new part is living in the same context as Linear issues and agents.",
+        "cliche": "Monospace labels in gray outlined boxes: the 'terminal' diagram look every AI product likes right now."
+      },
+      "note": "The post has four videos; the clip comes from the third (Math and Mermaid). The product launched on 2026-12-03."
+    },
+    {
+      "id": "D1",
+      "title": "Mother Design for Brooklyn Org: the counters of the O's come from Brooklyn's block courtyards",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2129075203234029628",
+      "links": [
+        {
+          "text": "Site · brooklyn.org",
+          "url": "https://brooklyn.org/"
+        }
+      ],
+      "look": "Look at the three O's in 'BROOKLYN ORG': the counters are narrow rectangles, not round holes, like the courtyard in the middle of a city block; the other letters carry matching angled cuts.",
+      "judge": {
+        "learn": "Place brands fall into the landmark trap (the Brooklyn Bridge). This one takes a structure you only see from above, the block and its courtyard, and presses it into the letter counters: not spelled out at first glance, but it holds up on a closer look. Sense of place as a type detail, not an illustration.",
+        "new": "This identity dates from 2023 to 2024; abduzeedo is re-featuring it, so the work itself is not new.",
+        "cliche": "Ultra-condensed heavy sans filling the screen is a common move for cultural institutions in recent years."
+      },
+      "note": "Shared by abduzeedo; the identity is by Mother Design."
+    },
+    {
+      "id": "F1",
+      "title": "Fog that never reads a light at runtime: the lighting is baked once into a small 3D texture and the fog marches through it",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2129139272376570092",
+      "links": [],
+      "look": "Watch the split line in the middle: the left side is unbaked; on the right the moonlight, desk lamp and tree lights form shafts and glows in the fog. The contrast is clearest as the line sweeps.",
+      "judge": {
+        "learn": "Real-time volumetric fog asks every light and shadow map every frame, which is too costly on headsets and phones, and most rooms never change their lighting. Bake once, then look up: compute what does not change only once, applied to atmosphere. For 3D on the web, this is the honest way to get air without frame drops.",
+        "new": "The technique is David Matos's Unity approach (Baked Volumetrics, MIT); the new part is the port to three.js and the left-right comparison that makes the payoff obvious.",
+        "cliche": "A dark room, a shaft of window light and a glowing Christmas tree: a typical holiday demo set."
+      },
+      "note": "Ported from David Matos's Unity-Baked-Volumetrics (the author credits the repo and MIT license in a reply); no link to the three.js demo in the post."
+    }
+  ]
+}
