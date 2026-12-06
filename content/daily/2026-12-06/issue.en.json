@@ -1,0 +1,166 @@
+{
+  "line": [
+    {
+      "id": "A2",
+      "text": "Eyes riding an invisible sphere"
+    },
+    {
+      "id": "B1",
+      "text": "One URL, a whole brand reverse-engineered"
+    },
+    {
+      "id": "F1",
+      "text": "A tiny self walking through clouds"
+    }
+  ],
+  "reel": [
+    "A2",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "The AI for UI 404: an empty office lit by one lamp",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2129604970014183800",
+      "links": [
+        {
+          "text": "demo · aiforui.dev 404 page",
+          "url": "https://aiforui.dev/not-found"
+        }
+      ],
+      "look": "Watch the ceiling tube: it cuts out for a beat, leaving only the blue 404 on the monitor, then comes back.",
+      "judge": {
+        "learn": "An error page doesn't need to explain the error; one mood is enough. Empty room, one desk, an old monitor, a flickering tube. When the light dies, your eye is forced onto the only light source, the 404. Light does the hierarchy work type usually does.",
+        "new": "The author credits OpenCode's 404 as the inspiration, and admits in a reply that reference shots were fed to the AI. What's new isn't the idea; it's turning a still into a breathing space.",
+        "cliche": "Dark room, single cold light, retro CRT: the standard answer for a moody 404 these days."
+      },
+      "note": "In a reply the author says reference screenshots went in with the prompt."
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "A flat sticker mascot fakes a 3D head turn: features ride an invisible sphere",
+      "handle": "FriedFedT",
+      "url": "https://x.com/FriedFedT/status/2129584692248838150",
+      "links": [],
+      "look": "Watch the eyes and hat slide sideways: they get narrower toward the outline and hit zero exactly at the edge, while the body silhouette never changes.",
+      "judge": {
+        "learn": "Keep the silhouette 100% flat and move only the features on a hidden sphere whose radius equals the body half-width: x = R·sinθ, width × cosθ. One line of trig gives a flat character volume without breaking the sticker look. Any flat icon that needs to turn its head can copy this.",
+        "new": "The trick is old animation cheating; what's new is a formula you can paste into code, plus why the eye must vanish at the outline.",
+        "cliche": "The round yellow mascot in a hat is not a new character design."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Popovers should grow from their trigger, not explode from the center",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2129451120187846932",
+      "links": [],
+      "look": "Watch the moment the label under each demo flips from red X to green check: menus, tooltips and toasts switch their scale origin from dead center to the corner that triggered them.",
+      "judge": {
+        "learn": "transform-origin defaults to center, so a dropdown inflates out of thin air. Set the origin on the trigger side (top-left, bottom-right, the source button) and the motion says where it came from. A centered dialog is the one case that should keep center, and the video does exactly that.",
+        "new": "Not new; Radix and Emil have covered it. The value is a red/green side-by-side of eight components that anyone can read.",
+        "cliche": "The white-background, grey-border component demo wall."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Checkboxes: a double-click shouldn't select the label, but drag-select should still copy",
+      "handle": "billowlight",
+      "url": "https://x.com/billowlight/status/2129636962667463129",
+      "links": [],
+      "look": "Watch the quick double-click on the checkbox: the label isn't highlighted blue; drag across it and the text still selects and copies.",
+      "judge": {
+        "learn": "Many libraries just slap on select-none and kill copying too. The fix is to block only the double-click (preventDefault on mousedown when detail > 1) and leave drag selection alone. Separate the accident from the real intent instead of banning both.",
+        "new": "The author names shadcn's select-none and points to Radix's label as the better reference.",
+        "cliche": "The author's own reply: nail the fundamentals first, only designers notice this. Right, so it's polish, not the main course."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Give Opus a URL and it reverse-engineers Revolut's whole design system",
+      "handle": "AmirMushich",
+      "url": "https://x.com/AmirMushich/status/2129375855214247962",
+      "links": [
+        {
+          "text": "prompt · GitHub Gist",
+          "url": "https://gist.github.com/amirmushichge/ede82d51439e4bd70817c329e36c4cc7"
+        }
+      ],
+      "look": "Watch the Colour and Layout and spacing pages: tints come with percentages and the grid spells out 8 / 12 / 24 / 1000 spacing steps, not a screenshot collage.",
+      "judge": {
+        "learn": "The prompt's value is its output structure: type, colour, grid, components, voice, tokens (CSS variables plus JSON, hex and OKLCH), one page each, packed into a single offline HTML file. When you dissect someone else's brand, fix the deliverable list first, then let the model fill it, so the result can be checked.",
+        "new": "The extras listed in the author's reply (social slides, a 60fps presentation video) show it's become a small pipeline, not image description.",
+        "cliche": "Black background, big portrait, glassy cards. And it's an unofficial inference: treat the numbers as study material, not truth."
+      },
+      "note": "The author labels this an unofficial teardown."
+    },
+    {
+      "id": "B2",
+      "title": "Hand Claude a motion-design screen recording and say rebuild this; original and copy side by side",
+      "handle": "SherifZebo",
+      "url": "https://x.com/SherifZebo/status/2129580383520039262",
+      "links": [],
+      "look": "Watch the green block grid fill the frame and then shatter into pixels: rhythm, easing and pauses are where a copy gives itself away.",
+      "judge": {
+        "learn": "A recording is a sharper motion spec than any written brief: duration, order and easing are all in it. Testing a model with rebuild this also tests your own eye; comparing pause lengths and easing curves frame by frame tells you more than whether it looks similar.",
+        "new": "Treats rebuild-from-video as a public, comparable test instead of just showing off the result.",
+        "cliche": "White background, one neon green: standard tech SaaS launch-film grammar."
+      },
+      "note": "The post doesn't say which version is the original; no product link available."
+    },
+    {
+      "id": "B3",
+      "title": "Same prompt, same model, skiing in Godot and three.js: one line of damping apart",
+      "handle": "captaingreybox",
+      "url": "https://x.com/captaingreybox/status/2129606803097092399",
+      "links": [
+        {
+          "text": "full comparison · YouTube",
+          "url": "https://www.youtube.com/watch?v=L5R5DiKt15Y"
+        }
+      ],
+      "look": "Watch the ONE LINE OF CODE card: Godot uses 2.0 on ice and 8.0 on snow, so ice slows you four times less and you slide; three.js uses damp(vel, target, 7, dt) everywhere, ice or snow.",
+      "judge": {
+        "learn": "When AI-built work feels wrong, the cause is often engine defaults, not a dumb model. Before the model starts, ask what the engine's default physics, easing and units are. Feel is a parameter, not luck.",
+        "new": "It traces the gap to one specific line and explains it on a card non-programmers can follow, which most comparison videos skip.",
+        "cliche": "Same prompt, A vs B is now the most common content format in AI circles."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Khyati Trehan's identity for ADC Young Guns 23: Inter's circled glyphs become wheels",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2129435872596799768",
+      "links": [],
+      "look": "Watch the two YOUNG GUNS 23 lines: every letter sits in a circle like a row of wheels about to roll away, over a monospaced stream of arrows.",
+      "judge": {
+        "learn": "No custom type, just the circled glyphs already inside an off-the-shelf font (Inter), turned into a signature mark. One font feature becomes a whole system: headline, date numerals, even the award cube carry the same circle. A tight budget carried by one idea.",
+        "new": "The poster says August 2025, so the work isn't new; abduzeedo just resurfaced it.",
+        "cliche": "Neon yellow, black type and a monospaced text background is a common palette for design-award identities lately."
+      },
+      "note": "Original designer Khyati Trehan; the X post is abduzeedo's write-up, and the abduzeedo.com article is coverage, so it's not listed as a product link."
+    },
+    {
+      "id": "F1",
+      "title": "Codevember day 26: a tiny figure walks a Monument Valley tower inside raymarched clouds",
+      "handle": "akella",
+      "url": "https://x.com/akella/status/2129646305467379777",
+      "links": [
+        {
+          "text": "demo · Codevember 2026 / 26 Anamorph",
+          "url": "https://akella.github.io/codevember-2026/26/"
+        }
+      ],
+      "look": "Watch the cloud edge swallowing the base of the tower: the clouds aren't textures; with sun from the top left, their shadow side darkens and the thin parts glow.",
+      "judge": {
+        "learn": "Volumetric clouds convince through value layers, not shape: one cloud carries lit, shadowed and translucent values. Paired with Monument Valley's orthographic geometry and warm window light, the warm-cool contrast holds the frame. All real-time in the browser.",
+        "new": "Raymarched clouds aren't new in shader circles; what's new is putting them in a small scene with a character and a story, one a day.",
+        "cliche": "The white tower with a red roof has been paid homage many times."
+      }
+    }
+  ]
+}
