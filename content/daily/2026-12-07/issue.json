@@ -1,0 +1,166 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "图标换形时先糊一下"
+    },
+    {
+      "id": "B1",
+      "text": "装了 skill 才不撞衫"
+    },
+    {
+      "id": "F1",
+      "text": "像素也配上闪卡"
+    }
+  ],
+  "reel": [
+    "A2",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "图标切换别用淡入淡出，离场那个加 3px 模糊",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2129946535303741443",
+      "links": [],
+      "look": "对比左右两个按钮：勾变成复制的那一瞬，左边两个图形叠在一起是重影，右边糊成一团再长出新形状。",
+      "judge": {
+        "learn": "交叉淡化的问题在于两个清晰轮廓同时存在，眼睛读到的是「两个图标」。离场的那个加 filter: blur(3px)，边缘先散掉，大脑就把这一帧当成同一个形状在变。一行 CSS，成本几乎为零。",
+        "new": "不新。design engineering 圈早就在讲这招，好在左右对照演示得干净，一眼看懂。",
+        "cliche": "「Before / After」浅灰卡片演示是这类小技巧帖的标准版式。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Codrops 新 demo：一条照片走廊，滚动就穿过隧道、折墙和白盒展厅",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2129831521976488025",
+      "links": [
+        {
+          "text": "demo · Depth Scroll Effects（Codrops）",
+          "url": "https://tympanus.net/Demos/DepthScrollEffects/"
+        }
+      ],
+      "look": "看照片墙从平铺卷成隧道的那一下：滚动量直接变成相机往前推的距离，不是翻页。",
+      "judge": {
+        "learn": "同一批图片，换四种空间组织（走廊、曲速隧道、折叠墙、白盒展厅），情绪就完全不同。滚动被映射成纵深而不是位移，这是给作品集类页面「进场感」最直接的办法。",
+        "new": "基于 Corentin Bernadou 的 Shapes in Space，原帖写明了出处。新在把一个效果拆成四种可选场景，方便比较。",
+        "cliche": "three.js + GSAP 的 3D 照片隧道在 Awwwards 系网站里不少见，用不好就是炫技晕眩。"
+      },
+      "note": "效果原型来自 @CorentinBerndu 的 Shapes in Space。"
+    },
+    {
+      "id": "A3",
+      "title": "侧边栏对不齐，是因为没有一个「主值」：改一个 padding，整条 rail 跟着算",
+      "handle": "Nil_phy_dreamer",
+      "url": "https://x.com/Nil_phy_dreamer/status/2129907571251139012",
+      "links": [
+        {
+          "text": "组件 · craftUI Rail sidebar",
+          "url": "https://www.craftui.space/docs/blocks/rail-sidebar"
+        }
+      ],
+      "look": "看右边那块数值面板：只改 padding 一项，rail 宽度、按钮尺寸、图标尺寸全部自动重算，左边的图标列始终对着折叠后的边。",
+      "judge": {
+        "learn": "rail 的宽度定义成「折叠侧栏的宽度」，图标居中在这条线上，logo、标题和顶栏共用一条基线。尺寸之间写成公式而不是各填各的数，对齐就不再靠眼睛。",
+        "new": "把「设计 token 互相推导」做成了可视的调参演示，比讲道理直观。",
+        "cliche": "深色 SaaS 侧栏本身毫无新意。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "一个幻灯机片盘组件：转盘换片、拧焦距、按 Home 重新对焦",
+      "handle": "ClodronStudio",
+      "url": "https://x.com/ClodronStudio/status/2130015852539818093",
+      "links": [],
+      "look": "看换到 Positano 那张：照片先是虚的，拧焦距旋钮才慢慢变清楚。",
+      "judge": {
+        "learn": "拟物不是贴纹理，是借真实物件的操作逻辑：片盘＝索引，旋钮＝对焦状态，Home＝重置。每个控件都在讲同一个隐喻，所以不用说明书。",
+        "new": "把「失焦」当成状态而不是装饰，换片后默认是虚的，交互有了一个小小的仪式。",
+        "cliche": "暖白底、浮动卡片、意大利海岸照片，是这季组件展示的默认审美。"
+      },
+      "note": "帖子说来自 Clodron 的组件展示，没有找到可公开打开的成品页。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "同一个 prompt 跑三遍：不装 skill、装 Anthropic 的、装 Google 的设计 skill",
+      "handle": "alphabatcher",
+      "url": "https://x.com/alphabatcher/status/2130010211008352361",
+      "links": [],
+      "look": "看第一版（NO SKILL）：米白底、衬线大标题、陶土色——正是两个 skill 都明令要避开的那套。",
+      "judge": {
+        "learn": "不给约束，模型就回到它的平均审美。skill 的价值不在「教它变好看」，而在把默认值赶出去：Anthropic 版换成紫色等高线，Google 版画了山丘和太阳。对照实验比任何评测分数都有说服力。",
+        "new": "和昨天那条读 SKILL.md 的帖子互相印证：这次是用成品证明，而不是读文档。",
+        "cliche": "三版都还是「hero + 三张卡片 + 地图」的结构，换的只是皮。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Remotion 官方给 agent 写了一套 skill：Claude Code 写动效视频前先学会 Remotion 的规矩",
+      "handle": "kv1nsiii",
+      "url": "https://x.com/kv1nsiii/status/2129940803401216252",
+      "links": [
+        {
+          "text": "文档 · Remotion Agent Skills",
+          "url": "https://www.remotion.dev/docs/agents/skills"
+        }
+      ],
+      "look": "看那块深色仪表盘：面板和图表一块块长出来，全是 React 代码渲染出的视频帧。",
+      "judge": {
+        "learn": "真正的瓶颈不在模型会不会写代码，而在它懂不懂一个框架的约定。官方把构图、时间、字体、字幕拆成 /remotion-markup、/remotion-captions 等独立 skill，按需加载，比一份大提示词稳。",
+        "new": "官方 skill 取代了原来的文档 MCP，还能导出可编辑的 OpenTimelineIO 时间线，这一点对接剪辑流程有用。",
+        "cliche": "演示片本身是紫色霓虹数据面板，标准「AI 生成感」。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "maxibestof 收了 800 多个顶级网站的微交互，还开了 MCP 给 agent 查",
+      "handle": "bertwitt",
+      "url": "https://x.com/bertwitt/status/2129961162800607409",
+      "links": [
+        {
+          "text": "产品 · maxibestof.one",
+          "url": "https://maxibestof.one/interactions"
+        }
+      ],
+      "look": "看每张卡片右下角的小标签（Page transition、Scroll reveal、Pointer sweep）：交互被按类型编目，点开就是真实网站的录屏。",
+      "judge": {
+        "learn": "让 agent 做 hover 效果，与其描述「高级一点」，不如给它一个真实参考。按交互类型而不是按网站分类，是这个库最有用的一刀。",
+        "new": "参考库本身不新，新在 MCP 接口：参考从「人去翻」变成「agent 自己查」。",
+        "cliche": "瀑布流截图墙，和所有灵感站长得一样。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Yep! Type 的新字体 Fichu：一根光学尺寸轴，从正文滑到展示",
+      "handle": "yeptype",
+      "url": "https://x.com/yeptype/status/2130026093444792443",
+      "links": [],
+      "look": "盯住「Equal / Selfy / Night」三个词在几帧之间的变化：从 Text 滑到 Display，笔画粗细对比拉大，字形收紧，气质从朴素变优雅。",
+      "judge": {
+        "learn": "光学尺寸轴解决的是同一字形在 9pt 和 90pt 下需要不同的对比与间距。一根连续轴覆盖 Text、Subhead、Display 三个子家族，排版时按字号取值，而不是在三套字体之间硬切。",
+        "new": "可变光学尺寸本身已有先例，Fichu 的看点是「优雅程度让设计师自己调」这个定位。",
+        "cliche": "「Equal / Selfy / Night」三词黑白演示，是字体发布片的通用格式。"
+      },
+      "note": "Fichu 还未发布（原帖写 upcoming），暂无成品页。"
+    },
+    {
+      "id": "F1",
+      "title": "给宝可梦集换式卡牌做一张像素风全图卡概念",
+      "handle": "zaebucca",
+      "url": "https://x.com/zaebucca/status/2129717821416378573",
+      "links": [],
+      "look": "看卡翻到正面那一下：卡面的铜镜纹样一直铺到卡框外的背景里，反光扫过时整张卡亮一下。",
+      "judge": {
+        "learn": "像素不是怀旧滤镜，是对图形的约束。Bronzong 的古镜纹样本身就是几何重复，最适合被像素化；亮部和暗部只用几阶色，读起来反而更像青铜。",
+        "new": "作者写了工具链：Aseprite 画像素，Photoshop 排版，Blender 做翻卡和反光，三件工具各管一层。",
+        "cliche": "官方卡框原样照搬，版式上没有冒险。"
+      },
+      "note": "概念稿，非官方卡牌。"
+    }
+  ]
+}

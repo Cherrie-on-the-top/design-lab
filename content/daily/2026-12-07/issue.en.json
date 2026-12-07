@@ -1,0 +1,166 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Blur the icon as it swaps"
+    },
+    {
+      "id": "B1",
+      "text": "Skills stop the default look"
+    },
+    {
+      "id": "F1",
+      "text": "Pixel art earns a holo card"
+    }
+  ],
+  "reel": [
+    "A2",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Swapping icons? Skip the crossfade, blur the outgoing one by 3px",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2129946535303741443",
+      "links": [],
+      "look": "Compare the two buttons: as the check turns into the copy icon, the left one shows a double image, the right one smears into a blob and grows the new shape.",
+      "judge": {
+        "learn": "A crossfade keeps two sharp outlines on screen at once, so the eye reads two icons. Add filter: blur(3px) to the outgoing one and its edges dissolve first; the brain reads one shape changing. One line of CSS, almost free.",
+        "new": "Not new. The design engineering crowd has preached this for a while. What helps is a clean side-by-side demo you get in one glance.",
+        "cliche": "Before / After pale grey cards are the standard layout for this kind of tip post."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Codrops demo: a corridor of photos you scroll through, into a warp tunnel, past folding walls and white gallery rooms",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2129831521976488025",
+      "links": [
+        {
+          "text": "demo · Depth Scroll Effects (Codrops)",
+          "url": "https://tympanus.net/Demos/DepthScrollEffects/"
+        }
+      ],
+      "look": "Watch the photo wall curl into a tunnel: scroll distance becomes camera travel, not a page turn.",
+      "judge": {
+        "learn": "Same images, four spatial arrangements (corridor, warp tunnel, folding walls, white cube gallery), four different moods. Mapping scroll to depth instead of offset is the most direct way to give a portfolio page a sense of entry.",
+        "new": "Built on Corentin Bernadou's Shapes in Space, credited in the post. The new part is splitting one effect into four scenes you can compare.",
+        "cliche": "three.js + GSAP 3D photo tunnels are common on award sites; done carelessly it is just dizzying showing off."
+      },
+      "note": "Effect based on Shapes in Space by @CorentinBerndu."
+    },
+    {
+      "id": "A3",
+      "title": "Sidebars misalign because there is no master value: change one padding, the whole rail recalculates",
+      "handle": "Nil_phy_dreamer",
+      "url": "https://x.com/Nil_phy_dreamer/status/2129907571251139012",
+      "links": [
+        {
+          "text": "component · craftUI Rail sidebar",
+          "url": "https://www.craftui.space/docs/blocks/rail-sidebar"
+        }
+      ],
+      "look": "Watch the value panel on the right: only padding changes, yet rail width, button size and icon size all recompute, and the icon column stays on the collapsed edge.",
+      "judge": {
+        "learn": "The rail is defined as the collapsed sidebar width, icons center on that line, and logo, title and top bar share one baseline. Sizes are formulas, not separate numbers, so alignment no longer depends on eyeballing.",
+        "new": "Turns derived design tokens into a visible tuning demo, which explains more than any argument.",
+        "cliche": "A dark SaaS sidebar is nothing new in itself."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "A slide projector tray component: rotate the tray, turn the focus knob, press Home to refocus",
+      "handle": "ClodronStudio",
+      "url": "https://x.com/ClodronStudio/status/2130015852539818093",
+      "links": [],
+      "look": "Watch the switch to Positano: the photo arrives soft, and only sharpens as the focus knob turns.",
+      "judge": {
+        "learn": "Skeuomorphism is not texture, it is borrowing an object's operating logic: tray = index, knob = focus state, Home = reset. Every control speaks the same metaphor, so no manual is needed.",
+        "new": "Treats blur as state rather than decoration. Each new slide lands out of focus, which gives the interaction a small ritual.",
+        "cliche": "Warm white background, floating card, Italian coast photos: this season's default component showcase taste."
+      },
+      "note": "The post says it is from Clodron's component showcase; no public page for it was found."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Same prompt, three runs: no skill, Anthropic's design skill, Google's design skill",
+      "handle": "alphabatcher",
+      "url": "https://x.com/alphabatcher/status/2130010211008352361",
+      "links": [],
+      "look": "Watch the first version (NO SKILL): cream background, serif headline, terracotta. Exactly the look both skills tell Claude to avoid.",
+      "judge": {
+        "learn": "Without constraints the model falls back to its average taste. A skill's value is not teaching it to look good but evicting the defaults: Anthropic's version switches to purple contour lines, Google's draws hills and a sun. A controlled comparison convinces more than any benchmark score.",
+        "new": "It backs up yesterday's post that read the SKILL.md: this time the proof is the output, not the docs.",
+        "cliche": "All three keep the hero + three cards + map structure. Only the skin changes."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Remotion ships official agent skills: Claude Code learns Remotion's conventions before writing motion videos",
+      "handle": "kv1nsiii",
+      "url": "https://x.com/kv1nsiii/status/2129940803401216252",
+      "links": [
+        {
+          "text": "docs · Remotion Agent Skills",
+          "url": "https://www.remotion.dev/docs/agents/skills"
+        }
+      ],
+      "look": "Watch the dark dashboard: panels and charts build in one by one, every frame rendered from React code.",
+      "judge": {
+        "learn": "The bottleneck is not whether the model can code but whether it knows a framework's conventions. Remotion splits composition, timing, type and captions into separate skills like /remotion-markup and /remotion-captions, loaded on demand. Steadier than one giant prompt.",
+        "new": "The official skills replace the old docs MCP and can export an editable OpenTimelineIO timeline, which matters for editing pipelines.",
+        "cliche": "The demo itself is a purple neon data dashboard, the standard AI-made look."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "maxibestof catalogs 800+ microinteractions from top websites, with an MCP so agents can browse them",
+      "handle": "bertwitt",
+      "url": "https://x.com/bertwitt/status/2129961162800607409",
+      "links": [
+        {
+          "text": "product · maxibestof.one",
+          "url": "https://maxibestof.one/interactions"
+        }
+      ],
+      "look": "Look at the small tags under each card (Page transition, Scroll reveal, Pointer sweep): interactions are filed by type, each opening a recording of the real site.",
+      "judge": {
+        "learn": "When asking an agent for a hover effect, a real reference beats telling it to make it feel premium. Filing by interaction type rather than by website is the library's most useful cut.",
+        "new": "Reference libraries are not new; the MCP is. References go from something a person digs through to something an agent queries.",
+        "cliche": "A masonry wall of screenshots, like every inspiration site."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Fichu from Yep! Type: one optical size axis sliding from text to display",
+      "handle": "yeptype",
+      "url": "https://x.com/yeptype/status/2130026093444792443",
+      "links": [],
+      "look": "Watch the words Equal / Selfy / Night across frames: from Text to Display, stroke contrast widens and letterforms tighten, plain turning elegant.",
+      "judge": {
+        "learn": "An optical size axis solves the fact that one design needs different contrast and spacing at 9pt and at 90pt. One continuous axis covers Text, Subhead and Display, so you pick a value by size instead of hard-switching between three fonts.",
+        "new": "Variable optical size has precedents. Fichu's angle is letting the designer decide how much elegance they want.",
+        "cliche": "Three words in black and white is the generic type release format."
+      },
+      "note": "Fichu is not released yet (the post says upcoming), so there is no product page."
+    },
+    {
+      "id": "F1",
+      "title": "A pixel art full-art card concept for the Pokémon TCG",
+      "handle": "zaebucca",
+      "url": "https://x.com/zaebucca/status/2129717821416378573",
+      "links": [],
+      "look": "Watch the flip to the front: the bronze mirror pattern runs past the card frame into the background, and the whole card flashes as the shine sweeps.",
+      "judge": {
+        "learn": "Pixel art is not a nostalgia filter, it is a constraint on form. Bronzong's ancient mirror pattern is already geometric repetition, ideal for pixels; highlights and shadows use only a few steps of color and read more like bronze for it.",
+        "new": "The author names the toolchain: Aseprite for pixels, Photoshop for layout, Blender for the flip and shine, one tool per layer.",
+        "cliche": "The official card frame is copied as is; no risk taken in the layout."
+      },
+      "note": "Concept art, not an official card."
+    }
+  ]
+}
