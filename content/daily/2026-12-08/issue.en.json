@@ -1,0 +1,159 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Type your name, the computer becomes the cover"
+    },
+    {
+      "id": "A2",
+      "text": "A watermark that appears only at screenshot time"
+    },
+    {
+      "id": "F1",
+      "text": "866,400 pixels placed by hand"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Emil Kowalski's course onboarding: your name is prefilled, and the little computer becomes the first lesson's thumbnail",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2130351007544619146",
+      "links": [
+        {
+          "text": "Course · aiforui.dev",
+          "url": "https://aiforui.dev"
+        }
+      ],
+      "look": "Watch the last second: the little computer showing your name doesn't fade or cut. It flies into the course page and lands as the first lesson's thumbnail.",
+      "judge": {
+        "learn": "The usual onboarding failure is dumping you on a new page once the form is done. Here View Transitions carry one object from the welcome screen into the course, so the thing you just customised is the first thing you see next. Continuity reads as ownership. The name comes from checkout, which removes a step and leaves only the fun part: picking a colour.",
+        "new": "The tech isn't new; View Transitions have shipped for a while. What's worth learning is using it for a handoff rather than a show-off.",
+        "cliche": "The beige retro Mac is the stock symbol of indie dev sites right now. Use it only if you know what it's saying."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Aave Pro's screenshot watermark: press the screenshot shortcut and the UI stamps itself",
+      "handle": "lochieaxon",
+      "url": "https://x.com/lochieaxon/status/2130072744847130678",
+      "links": [],
+      "look": "Watch the moment Shift-Cmd-4 is pressed: the AAVE mark rises on the chart cards, then backs off as soon as the mouse moves.",
+      "judge": {
+        "learn": "Branding shows up at the exact moment a user is most likely to share, instead of sitting in the UI all the time. The author adds a key detail in the replies: screenshot tools take over the pointer, so the mark only leaves on the next mouse move, which covers the seconds of the capture.",
+        "new": "Using the screenshot shortcut as a trigger to change the UI is something I've rarely seen. Counts as new.",
+        "cliche": "Dark dashboard with a purple area chart is the default DeFi skin."
+      },
+      "note": "No public page for Aave Pro could be confirmed, so no product link for now."
+    },
+    {
+      "id": "A3",
+      "title": "Chrome's CSS Wrapped 2026: a year of CSS features turned into a playable year-in-review",
+      "handle": "ChromiumDev",
+      "url": "https://x.com/ChromiumDev/status/2130313773005058117",
+      "links": [
+        {
+          "text": "Site · chrome.dev/css-wrapped-2026",
+          "url": "https://chrome.dev/css-wrapped-2026/"
+        }
+      ],
+      "look": "Watch the 'CSS WRAPPED 2026' title card: geometric shapes and the pointing hand pop in together, then each category switches to its own background colour.",
+      "judge": {
+        "learn": "33 features in 5 categories, each with one key colour (blue, green, yellow). Lots of information, but you always know which section you're in. Every feature has a live demo and copyable code, so the docs become an exhibition you can walk through.",
+        "new": "Spotify wore out the year-in-review format long ago. The fresh part is using it for a spec, turning a dry changelog into something with rhythm.",
+        "cliche": "Thick black outlines and cartoon hands: the friendly-tech illustration grammar of the 2020s, everywhere."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Motion turns the flare bend effect into a ready-made shader that squashes real HTML",
+      "handle": "motiondotdev",
+      "url": "https://x.com/motiondotdev/status/2130309569780072884",
+      "links": [
+        {
+          "text": "Docs · motion.dev FX",
+          "url": "https://motion.dev/docs/react-fx"
+        }
+      ],
+      "look": "Watch the top and bottom of the lamp grid while it scrolls: cards bend into a curved surface while the middle row stays flat and readable.",
+      "judge": {
+        "learn": "The distortion lives only at the viewport edges and the reading zone stays still. That restraint keeps flashy from hurting legibility. It works on the real DOM, not a screenshot, so text stays selectable and clickable. That's what makes an effect shippable.",
+        "new": "The effect has been all over the timeline; the news is packaging it as a <motion-fx> component that composes with blur and depth of field.",
+        "cliche": "Spread this curved scroll across a whole site and it turns into an ad for motion-sickness pills."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "A colour loupe for tldraw office: drag it over any image on the canvas and read the hex values underneath",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2130347446169633129",
+      "links": [
+        {
+          "text": "Blog · tldraw office",
+          "url": "https://tldraw.dev/blog/tldraw-office"
+        }
+      ],
+      "look": "Watch the loupe pass over the pasta image: the swatch list on the right updates live with the six main hex values of that patch.",
+      "judge": {
+        "learn": "Colour picking moves from a toolbar feature to an object on the canvas, usable and readable by both people and agents. The form follows the metaphor: a loupe should be round and dragged around.",
+        "new": "The distribution is new: a small tool a team or an agent builds itself, and once it's on the team server everyone has it. Design tools start growing like a plugin market.",
+        "cliche": "The moodboard collage is the oldest trick in design tool demos."
+      },
+      "note": "The post says the loupe file can be downloaded from the author's reply; only the tldraw office blog is linked here."
+    },
+    {
+      "id": "B2",
+      "title": "Design every scene in Figma first, then hand the frames to Claude through Figma MCP to animate",
+      "handle": "astapable17",
+      "url": "https://x.com/astapable17/status/2130362384141459592",
+      "links": [],
+      "look": "Watch the lamp sequence after 'I have an idea': the composition was clearly fixed in the design file, and Claude only handles how shots transition.",
+      "judge": {
+        "learn": "A clear split: people lock composition, type and colour in Figma, the model only does the timeline. The author admits in the replies that one prompt was nowhere near enough, and that transitions needed rework and Claude kept adding sound effects that had to go. Far more honest than one-sentence-to-video, and closer to a usable process.",
+        "new": "Using Figma MCP as a storyboard input for motion, instead of for front-end code, is an uncommon use.",
+        "cliche": "Frosted gradient backgrounds with small 3D objects: the shared face of AI product promos this year."
+      },
+      "note": "The brand in the video is Directn; the post doesn't say how the author relates to it."
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Ruin Valley from Pokemon FireRed and LeafGreen, redrawn: 1140x760, two years of hand-placed pixels",
+      "handle": "zaebucca",
+      "url": "https://x.com/zaebucca/status/2130364427211862315",
+      "links": [],
+      "look": "Zoom in where the cliffs meet the water: every highlight on the rocks and every moss transition is placed dot by dot, nothing smeared by a filter.",
+      "judge": {
+        "learn": "Good pixel art isn't about resolution; every pixel has a reason. The original tile map becomes a panorama with depth while keeping the limited-palette feel of the GBA, so upgrade and nostalgia both hold.",
+        "new": "Part of the Kanto Redrawn collaboration, redrawing a whole map at illustration scale. The subject isn't new; the effort and finish are rare.",
+        "cliche": "Pokemon fan redraws are a hot pixel-art topic with mediocre versions everywhere. This isn't one of them."
+      },
+      "note": "Another piece by zaebucca ran yesterday; this is a different post."
+    },
+    {
+      "id": "F2",
+      "title": "An open-source browser spell VFX pack: eight attack spells, fluid-sim fire, sound generated in code",
+      "handle": "techartist_",
+      "url": "https://x.com/techartist_/status/2130039155346534765",
+      "links": [
+        {
+          "text": "Source page · iamtechartist.com",
+          "url": "https://iamtechartist.com/spell-vfx-pack-source/"
+        }
+      ],
+      "look": "Watch the fireball burst into rising black smoke: the fire isn't a sprite sequence, its edges roll, and the whole arena's lighting dims as the smoke appears.",
+      "judge": {
+        "learn": "An effect becomes believable through its effect on the environment: fire lights the scene, smoke darkens it. Each spell has one key colour (green, orange, purple, white) that maps straight to the list on the left.",
+        "new": "Real-time fluids in the browser on three.js WebGPU, plus procedural sound with no audio files, is still rare on the web.",
+        "cliche": "A circular arena with golden candelabras is the usual showroom stage in game VFX."
+      },
+      "note": "The source page returned 403 to automated fetches; the link comes from the post text and couldn't be opened during this run."
+    }
+  ]
+}
