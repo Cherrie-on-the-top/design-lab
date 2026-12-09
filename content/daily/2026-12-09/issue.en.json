@@ -1,0 +1,179 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Interrupted motion keeps going"
+    },
+    {
+      "id": "A2",
+      "text": "A delete that waits five seconds"
+    },
+    {
+      "id": "F1",
+      "text": "No snow where the sky can't see"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A3",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Emil Kowalski's /interrupt-ui: animations that pick up new input mid-flight",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2130408379206033658",
+      "links": [
+        {
+          "text": "Skill · aiforui.dev/skills/interrupt-ui",
+          "url": "https://aiforui.dev/skills/interrupt-ui"
+        }
+      ],
+      "look": "Watch the file-list comparison: change the sort before the animation ends. One side jumps and restarts; the other turns toward the new order from where it is.",
+      "judge": {
+        "learn": "Interruptibility is the most underrated part of motion quality: the hand is always faster than the animation. Here it becomes checkable behavior: new input starts from the current state, no jumping, no replay, no waiting in line. In a reply he says he runs it as periodic maintenance, not while building a feature. That habit is worth copying too.",
+        "new": "The idea is old (springs, Core Animation). What's new is turning it into a rule an agent can check.",
+        "cliche": "The demo is a plain grey list, no tricks, which makes the difference obvious."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "A delete becomes an Undo toast with a countdown that pauses on hover",
+      "handle": "BarelyDesigner",
+      "url": "https://x.com/BarelyDesigner/status/2130520311967940962",
+      "links": [
+        {
+          "text": "Component · 21st.dev held-undo-toast",
+          "url": "https://21st.dev/@Barely-Designer/components/held-undo-toast"
+        }
+      ],
+      "look": "Watch after Remove: the row doesn't vanish, it folds into a toast at the bottom. Hover it and the countdown stops; Undo puts the row back in place.",
+      "judge": {
+        "learn": "Pause-on-hover is the key move: moving toward the toast means hesitation, so the system shouldn't decide for you. One step lighter than a confirm dialog, one layer safer than deleting outright.",
+        "new": "Undo toasts are a Gmail-era pattern. New is tying the countdown to hover intent.",
+        "cliche": "Black title card, neon yellow, a giant 'Undo.' is the standard wrapper for component showcases."
+      },
+      "note": "The author labels it demo UI with dummy data, built with GSAP."
+    },
+    {
+      "id": "A3",
+      "title": "Tonami Komuro's portfolio: dive inward through the walls, closer to the person each layer",
+      "handle": "TONASY99",
+      "url": "https://x.com/TONASY99/status/2130529458205679959",
+      "links": [
+        {
+          "text": "Site · v2.tonami-komuro.com",
+          "url": "https://v2.tonami-komuro.com/"
+        }
+      ],
+      "look": "Watch the grey room: window shadows lie across the wall and the framed portrait slowly gains color.",
+      "judge": {
+        "learn": "'Portfolio equals self' becomes a spatial path from outside to inside, each layer with its own light and material, so the transitions tell the story. The lesson is restraint: mostly grey and white, color saved for the portrait and key moments.",
+        "new": "Narrative three.js portfolios aren't rare. New here is using light (window shadows, skylight) instead of particles for mood.",
+        "cliche": "Floating keywords on black at the end (curiosity, obsession) is the usual closer for this genre."
+      },
+      "note": "Original post is in Japanese, tagged #threejs #webgl #blender."
+    },
+    {
+      "id": "A4",
+      "title": "UIShelf achievement screen: a foil medal spins in, catches light as you tilt, flips to show rank",
+      "handle": "XasanovAkbarali",
+      "url": "https://x.com/XasanovAkbarali/status/2130748713236865030",
+      "links": [],
+      "look": "Watch the medal spin in: the highlight sweeps across the foil like real metal.",
+      "judge": {
+        "learn": "A reward moment deserves an object. A tiny Metal shader makes the foil react to tilt, turning a number into a medal in your hand. Used only here, not spread across the app.",
+        "new": "Gyro-lit cards are common lately; using them on a two-sided achievement medal is a neat new use.",
+        "cliche": "Orange-red gradient plus a streak flame is the stock palette of habit apps."
+      },
+      "note": "No public UIShelf page could be confirmed, so no product link."
+    },
+    {
+      "id": "B1",
+      "title": "Agent Investigation screen: every step of a multi-agent run, branching live",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2130590600647086522",
+      "links": [],
+      "look": "Watch the branching timeline: one colored track per agent; click a step and the right panel switches to its details.",
+      "judge": {
+        "learn": "Drawing a multi-agent run as a clickable branch map turns 'explain the process' into an interface: who waits on whom and which line is stuck, at a glance. Light and dark themes both shipped.",
+        "new": "Trace views are mature in observability tools. New is applying one cleanly to agent runs.",
+        "cliche": "Hairlines, greys and a few colored tags are now the default dev-tool skin."
+      },
+      "note": "The author has posted this agent UI set over several days; concept work, no public product."
+    },
+    {
+      "id": "B2",
+      "title": "Normal, depth and gloss maps from one product render, then Claude builds a cursor-as-light relighting tool",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2130580948429267011",
+      "links": [],
+      "look": "Watch the three layers stack and merge, then the cursor moves and the keycap highlights and shadows follow.",
+      "judge": {
+        "learn": "His replies spell it out: normal says which way each surface faces, brightening toward the cursor; depth says what blocks light, giving the moving shadow; gloss sets highlight sharpness. AI makes the maps, the interaction is per-pixel math. That's the reusable workflow.",
+        "new": "Normal and depth from a single image isn't new. Wiring it straight into a playable web relight is.",
+        "cliche": "A white mechanical keyboard in soft studio light is the safest subject in AI product renders."
+      },
+      "note": "The post says prompts and a live demo are in the replies; this run found the steps and prompts there but no demo link."
+    },
+    {
+      "id": "B3",
+      "title": "Meng To's 27-minute tutorial: building a 3D mac app with three.js and Opus 5.5",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2130548559766593564",
+      "links": [],
+      "look": "Watch the opening: a 3D cottage with a floor lamp, the camera pushes into a TV that shows the same house model.",
+      "judge": {
+        "learn": "A rare full-process recording: references (Mobbin), 3D assets, Blender skills and merged PRs are all on screen, so you see where AI helped and where the human decided.",
+        "new": "Tutorials aren't new; publishing the full skill and resource list is.",
+        "cliche": "Warm isometric cottages are a stock subject for 3D web demos."
+      },
+      "note": "The original runs 27 minutes; this clip is 5 seconds near the start. The tutorial lives in the post, so no separate product link."
+    },
+    {
+      "id": "B4",
+      "title": "De-slopping an AI-built e-commerce dashboard, step by step in one thread",
+      "handle": "dejvdesign",
+      "url": "https://x.com/dejvdesign/status/2130663773404819494",
+      "links": [],
+      "look": "Watch the KPI click: metrics aren't side-by-side cards but tabs above the chart, and the line redraws from the left.",
+      "judge": {
+        "learn": "The thread's rules are copyable: find 2-3 real products on Mobbin (Shopify, Plausible, Stripe) before code; Inter 13px/500 as base, nothing smaller; one accent color only for state, a grey ladder for hierarchy; black chrome, white content card; motion only for rare moments.",
+        "new": "Each rule is old common sense; new is packaging them as constraints for AI.",
+        "cliche": "Light-blue area chart plus a right-side detail drawer is the default SaaS dashboard face."
+      },
+      "note": "Points come from the author's follow-up posts in the same thread."
+    },
+    {
+      "id": "D1",
+      "title": "Liverpool FC rebrand (by Bulletproof)",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2130694155126952206",
+      "links": [],
+      "look": "Watch the letter carousel: big serif L, K, 7, 4 and repeated 'WALK ON' sit with kit red and ball texture as one system.",
+      "judge": {
+        "learn": "A system built for social: big serif letters, scores and player names can each lead the layout; content changes, the skeleton doesn't. Restraint comes from one red in many shades.",
+        "new": "A custom serif as the lead face feels more historic than the usual heavy sans, but it's not brand-new.",
+        "cliche": "'We're back' slogans and giant numbers are routine moves in sports rebrands."
+      },
+      "note": "Original work by Bulletproof (@BulletproofIntl), shared by rebrandgallery; client project, no product link."
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Snow shouldn't land under the roof: a sky depth map decides where it settles",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2130453032735220219",
+      "links": [],
+      "look": "Watch under the porch: with facing alone the ground under the eave turns white; add a depth map rendered from the sky and that patch stays clean.",
+      "judge": {
+        "learn": "The classic approach only checks how much a surface faces up (N·up); the author notes it knows surfaces, not occlusion, so he renders a height map from above: where the sky can't see, no snow falls. The threshold also drops over time from 0.97 to 0.42, so rails and benches whiten before roofs. The process looks right too.",
+        "new": "The method comes from Ohlsson and Seipel's 2004 paper, which the author credits; what's new is the explanation, one comparison makes it click.",
+        "cliche": "A low-poly cabin with pine trees is a stock Unity demo set."
+      },
+      "note": "Method credited by the author in a reply: Per Ohlsson and Stefan Seipel, Real-time rendering of accumulated snow, SIGRAD 2004."
+    }
+  ]
+}

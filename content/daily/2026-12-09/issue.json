@@ -1,0 +1,179 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "动画被打断时，接着走"
+    },
+    {
+      "id": "A2",
+      "text": "删除先等你五秒"
+    },
+    {
+      "id": "F1",
+      "text": "天看不见的地方不下雪"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A3",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Emil Kowalski 的 /interrupt-ui：让动画在半路被打断时顺着接住新输入",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2130408379206033658",
+      "links": [
+        {
+          "text": "Skill · aiforui.dev/skills/interrupt-ui",
+          "url": "https://aiforui.dev/skills/interrupt-ui"
+        }
+      ],
+      "look": "看文件列表那组左右对比：排序动画还没走完就再改一次，一边整排跳位重来，另一边从当前位置直接转向新顺序。",
+      "judge": {
+        "learn": "「可打断」是动效质量里最被低估的一项：用户的手永远比动画快。这里把它拆成可检查的行为——中途输入要从当前状态出发，不跳、不重播、不排队等。作者在回复里说他是把它当定期维护跑，而不是写功能时开着，这个用法本身也值得抄。",
+        "new": "道理不新（弹簧动画、Core Animation 早就讲过），新在把它写成一条 agent 能执行的检查规则。",
+        "cliche": "演示用的是最朴素的灰白列表，没有套路，反而让差别一眼可见。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "删除先变成带倒计时的撤销提示，鼠标悬停时倒计时暂停",
+      "handle": "BarelyDesigner",
+      "url": "https://x.com/BarelyDesigner/status/2130520311967940962",
+      "links": [
+        {
+          "text": "组件 · 21st.dev held-undo-toast",
+          "url": "https://21st.dev/@Barely-Designer/components/held-undo-toast"
+        }
+      ],
+      "look": "看点「Remove」之后：那一行没有消失，而是缩进底部的提示条；鼠标移上去，倒计时停住，点 Undo 这一行原位回来。",
+      "judge": {
+        "learn": "「悬停即暂停」是关键一笔：用户把鼠标移向提示，说明他在犹豫，这时系统就不该替他做决定。比确认弹窗少一步，又比直接删除多一层保险。",
+        "new": "撤销 toast 本身是 Gmail 时代的老模式，新在把倒计时和悬停意图绑在一起。",
+        "cliche": "黑底荧光黄标题加大号「Undo.」的演示片头，是这类组件展示的通用包装。"
+      },
+      "note": "作者注明是演示界面、假数据，用 GSAP 制作。"
+    },
+    {
+      "id": "A3",
+      "title": "Tonami Komuro 的作品集：从外墙往里潜，越往里越接近本人",
+      "handle": "TONASY99",
+      "url": "https://x.com/TONASY99/status/2130529458205679959",
+      "links": [
+        {
+          "text": "官网 · v2.tonami-komuro.com",
+          "url": "https://v2.tonami-komuro.com/"
+        }
+      ],
+      "look": "看那间灰色房间：窗格的影子斜铺在墙上，相框里的人像从灰阶慢慢染上颜色。",
+      "judge": {
+        "learn": "作者把「作品集＝自己」做成一条由外到内的空间路径，每一层换一种光和材质，转场本身就在讲故事。值得学的是克制：大部分画面是灰白，颜色只留给人像和关键时刻。",
+        "new": "three.js 叙事型作品集不少见，这里新在用光影（窗影、天光）而不是粒子来做情绪。",
+        "cliche": "结尾的黑底漂浮关键词（curiosity、obsession）是这类站点的常见收尾。"
+      },
+      "note": "原帖为日文，标签 #threejs #webgl #blender。"
+    },
+    {
+      "id": "A4",
+      "title": "UIShelf 的成就页：箔面奖章转进来，倾斜手机时反光，翻面露出名次",
+      "handle": "XasanovAkbarali",
+      "url": "https://x.com/XasanovAkbarali/status/2130748713236865030",
+      "links": [],
+      "look": "看奖章转进来那一下：箔面上的高光跟着转动扫过，像真的金属片。",
+      "judge": {
+        "learn": "奖励时刻值得给一个「物」：作者用一个很小的 Metal shader 做箔面，倾斜手机就反光，把屏幕上的数字变成手里的奖牌。只在这一刻用，不铺满整个 app。",
+        "new": "陀螺仪反光的卡片效果这两年常见，用在成就页里的奖章正反两面，算顺手的新用法。",
+        "cliche": "橙红渐变背景加连胜火焰，是习惯类 app 的标准配色。"
+      },
+      "note": "没有找到可公开确认的 UIShelf 页面，暂不放成品链接。"
+    },
+    {
+      "id": "B1",
+      "title": "Agent Investigation 界面：多 agent 运行的每一步按分支实时展开",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2130590600647086522",
+      "links": [],
+      "look": "看中间的分支时间线：每个 agent 一条彩色轨道，点开某一步，右侧面板换成那一步的详情。",
+      "judge": {
+        "learn": "把多 agent 的执行过程画成一张可点的分支图，就是把「流程讲清楚」做成了界面：一眼能看出谁在等谁、哪条线卡住了。深浅两套主题都给了。",
+        "new": "类似 trace 视图在可观测性工具里很成熟，新在把它用在 agent 运行上，并且排得很干净。",
+        "cliche": "细线、灰阶、少量彩色标签的 dev-tool 皮肤，已经是这一路设计的默认样式。"
+      },
+      "note": "作者这几天连续发同一套 agent 界面组件，概念稿，没有公开成品。"
+    },
+    {
+      "id": "B2",
+      "title": "一张产品渲染图拆出法线、深度、光泽三张图，再让 Claude 做成鼠标即光源的打光工具",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2130580948429267011",
+      "links": [],
+      "look": "看中段那三层图叠起来又合回去，之后鼠标一移，键帽上的高光和阴影跟着走。",
+      "judge": {
+        "learn": "作者在回复里把原理写得很清楚：法线决定每块面朝向、亮向光标，深度决定谁挡光、产生移动的影子，光泽决定高光锐利度。AI 只负责出图，交互是三张贴图逐像素算出来的，这才是能复用的工作流。",
+        "new": "用单张图生成法线／深度图不算新，新在把它直接接成可玩的网页打光。",
+        "cliche": "白色机械键盘加柔光棚拍，是 AI 产品渲染最安全的题材。"
+      },
+      "note": "原帖说提示词和在线演示在回复里；本次在作者回复中看到了步骤和提示词，但没有找到演示链接。"
+    },
+    {
+      "id": "B3",
+      "title": "Meng To 的 27 分钟教程：用 three.js 和 Opus 5.5 做一个 3D mac app",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2130548559766593564",
+      "links": [],
+      "look": "看开头那间亮着落地灯的 3D 小屋：镜头推进到电视屏幕，屏幕里又是同一栋房子的模型。",
+      "judge": {
+        "learn": "这是少见的从头到尾录完整过程的教程：参考（Mobbin）、3D 素材、Blender 技能、PR 合并都在片子里，能看到 AI 在哪一步帮了忙、人在哪一步拍板。",
+        "new": "教程形式不新，新在完整公开了技能和资源清单。",
+        "cliche": "暖色等距小屋是 3D 网页演示的常见题材。"
+      },
+      "note": "原片 27 分钟，这里只剪开头 5 秒；教程本身就在原帖里，所以不另放成品链接。"
+    },
+    {
+      "id": "B4",
+      "title": "给 AI 做的电商数据看板「去 AI 味」：一条讲清每一步改了什么",
+      "handle": "dejvdesign",
+      "url": "https://x.com/dejvdesign/status/2130663773404819494",
+      "links": [],
+      "look": "看点 KPI 的那一下：指标不是并排的卡片，而是图表上方的标签，点哪个，曲线就从左边重新画一次。",
+      "judge": {
+        "learn": "串推里的规则都能直接抄：先在 Mobbin 找 2–3 个真产品（Shopify、Plausible、Stripe）再写代码；Inter 13px/500 打底、不小于 13px；一个强调色只用于状态，灰阶阶梯做层级；黑色外框、白色内容卡；动效只给少数时刻。",
+        "new": "每条都是老常识，新在被整理成给 AI 用的约束清单。",
+        "cliche": "浅蓝面积图加右侧详情抽屉，是 SaaS 看板的默认长相。"
+      },
+      "note": "要点来自作者在同一串里的后续帖子。"
+    },
+    {
+      "id": "D1",
+      "title": "Liverpool FC 新品牌视觉（Bulletproof 设计）",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2130694155126952206",
+      "links": [],
+      "look": "看字母轮播那几格：L、K、7、4 这些大号衬线字和「WALK ON」重复排版，跟球衣红、球体纹理拼成一套。",
+      "judge": {
+        "learn": "一套为社交媒体而生的系统：大号衬线字母、比分数字、球员名都能当版式主角，换内容不换骨架。克制在只用一种红的深浅变化。",
+        "new": "俱乐部用定制衬线字体做主视觉，比常见的粗无衬线更有历史感，但不算全新。",
+        "cliche": "「我们回来了」式口号加大号数字，是体育品牌更新的常规动作。"
+      },
+      "note": "原作者为 Bulletproof（@BulletproofIntl），由 rebrandgallery 转介；客户项目，不放成品链接。"
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "雪不该落进屋檐下：用「天空深度图」决定哪里积雪",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2130453032735220219",
+      "links": [],
+      "look": "看门廊底下：只按朝向积雪时，屋檐下的地面也白了；加上从天上往下拍的深度图后，那一块干干净净。",
+      "judge": {
+        "learn": "经典做法只看面朝上的程度（N·up），作者指出它只懂表面、不懂遮挡，于是从上方渲一张高度图：天看不见的地方就不落雪。还让阈值随时间从 0.97 降到 0.42，扶手和长椅先白、屋顶后白，过程也对。",
+        "new": "方法出自 Ohlsson 与 Seipel 2004 年的论文，作者自己写明了出处；新在讲解方式，一张对比就让人看懂。",
+        "cliche": "低多边形小木屋加雪松，是 Unity 场景演示的常见布景。"
+      },
+      "note": "方法出处由作者在原帖回复中注明：Per Ohlsson、Stefan Seipel，Real-time rendering of accumulated snow，SIGRAD 2004。"
+    }
+  ]
+}
