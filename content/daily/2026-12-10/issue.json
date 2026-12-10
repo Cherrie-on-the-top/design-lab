@@ -1,0 +1,182 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "按得越重，波越大"
+    },
+    {
+      "id": "B3",
+      "text": "AI 跑偏了，先教它品味"
+    },
+    {
+      "id": "D2",
+      "text": "字母 F 长成一把登山扣"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Distortion Waves 屏幕过渡库加了按压力度感知：按得越重，扭曲波越强",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2131081509855723601",
+      "links": [
+        {
+          "text": "库 · libraries.dev/waves",
+          "url": "https://libraries.dev/waves"
+        }
+      ],
+      "look": "看状态切换的那一下：上传完成、付款发出时，彩色扭曲波扫过整张卡片，再收成成功的绿色光晕。",
+      "judge": {
+        "learn": "状态切换用一次性的物理波纹「盖章」，比数字直接跳变更像真的发生了一件事。新加的力度感知让波的强度和预备动作跟着按压轻重走：轻点是确认，重按是盖章。反馈和输入成正比，这是手感层面的诚实。",
+        "new": "扭曲波转场不新，新在把按压力度映射进强度和预备动画，并同时给 React、SwiftUI、React Native 三端。",
+        "cliche": "彩虹渐变光晕已经有点泛滥。放在付款成功这种低频关键时刻才配得上，放在每个按钮上就是噪音。"
+      },
+      "note": "作者说明可免费使用，已适配浅色模式。"
+    },
+    {
+      "id": "A2",
+      "title": "拖分隔条拖过头时，别让浏览器顺手把文字选中",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2131069642236211554",
+      "links": [],
+      "look": "看分隔条拖到最小宽度之后：指针还在往前走，一边的正文被选成一片蓝，另一边加了两行 CSS 就干干净净。",
+      "judge": {
+        "learn": "典型的边界状态：控件到了极限，指针没停，多出来的那段输入落到了别的元素身上。解法只有两行（user-select: none; touch-action: none），难的是先意识到问题发生在控件边界之外。",
+        "new": "不新，老知识。值得学的是用左右对比把一个小 bug 拍到一眼就懂。",
+        "cliche": "没有套路，灰白界面只是为了让蓝色选区足够刺眼。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "包裹追踪的「回放行程」：19 小时压成 3.4 秒，在哪儿等过，点就在哪儿停",
+      "handle": "ismine91",
+      "url": "https://x.com/ismine91/status/2130836194569445876",
+      "links": [],
+      "look": "看地图上那个点：路上一路走，到中转站停住，旁边的小时数往上加。",
+      "judge": {
+        "learn": "时间一压缩，等待最容易被抹掉。这里让点在中转站停住、小时数累加，把「卡在哪儿」变成看得见的停顿。用节奏编码数据，不必再加一张表。",
+        "new": "轨迹回放不新，新在停留时长用停顿加计数表达，而不是全程匀速。",
+        "cliche": "下半屏的追踪列表是标准模板，和地图动画没有联动，可惜。"
+      },
+      "note": "作者说明用 React Native Skia + Reanimated 制作；概念演示，未见公开成品。"
+    },
+    {
+      "id": "A4",
+      "title": "YouTube Recap 2026：每项数据变成一件纪念品，故事用 Rive 实时驱动",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2131082321059324357",
+      "links": [],
+      "look": "看手机屏一张张翻：观看节奏成了票根，兴趣成了水壶上的贴纸，不同阶段成了能翻页的日历。",
+      "judge": {
+        "learn": "统计数字换成实物隐喻，数据就有了可以收藏的形状。更值得学的是工程侧：真实观看记录直接流进 Rive 动画，不是预渲染视频；上一张卡里探索过的频道，下一张变成你的前五，状态在卡与卡之间延续。",
+        "new": "年度回顾是 Spotify Wrapped 开的套路；新在数据驱动的实时动画、卡间状态延续和可作答的翻牌。",
+        "cliche": "「纪念品盒」隐喻加高饱和色块，仍是 Wrapped 家族的标准配方。"
+      },
+      "note": "作品由 Antimatter 与 YouTube 设计团队制作，rive_app 转介。原片为上下分屏，上半是屏幕演示，下半是讲解人。"
+    },
+    {
+      "id": "B1",
+      "title": "Figma agent 和 MCP 做原型时可以用缓动、时长变量，动画能自动播放和循环",
+      "handle": "figma",
+      "url": "https://x.com/figma/status/2131071452292206726",
+      "links": [],
+      "look": "看右侧对话里一句指令之后：「Goal Reached」页的动画参数换成了变量，画面开始自动循环播放。",
+      "judge": {
+        "learn": "缓动和时长做成变量，动效才真正进了设计系统：agent 改动画时引用的是 token，不是每次手填 0.3s ease-out。要让 AI 做出来的动效前后一致，只能靠这一步。",
+        "new": "动效 token 在 Material、Carbon 里早有定义；新在 agent 和 MCP 能直接读写它们。",
+        "cliche": "「Goal Reached」加 3D 奖杯，是典型的发布会样板屏。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Meng To 用 Astra 6.2 在 three.js 里做了一部全代码动画短片，并开源背后 8 个 skill",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2130999483194564891",
+      "links": [
+        {
+          "text": "GitHub · MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills#what-the-hand-remembers"
+        }
+      ],
+      "look": "看机械手掠过水面那几秒：手的速度、镜头跟随和浪的节奏是一起编排的，每一帧都由代码生成。",
+      "judge": {
+        "learn": "值得学的是流程而不是模型：让 agent 在后台跑 7 天，用大量评分提示词反复打分筛选，再把可复用的部分抽成 skill 开源。这是把「品味」落成可执行检查的做法。",
+        "new": "three.js 做电影感镜头不新；新在整片由 agent 长时间迭代产出，并公开了方法。",
+        "cliche": "机械手、怀旧相框、雨夜巴士，情绪符号偏多，叙事靠意象堆叠。"
+      },
+      "note": "片名 What the Hand Remembers，原片约 1 分 52 秒；作者说明用 Codex 在后台跑了 7 天。"
+    },
+    {
+      "id": "B3",
+      "must": true,
+      "title": "FLORA 的 Ivy：从 Figma 里的品牌出发，在一块画布上做出样机、发布 deck 和 logo 动画",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2131088455060889942",
+      "links": [
+        {
+          "text": "产品 · FLORA（flora.ai）",
+          "url": "https://flora.ai/"
+        }
+      ],
+      "look": "看画布右侧：CAPISH 的圆形徽章在深色画框里一笔笔画出来，左边是同一块画布上先生成的样机。",
+      "judge": {
+        "learn": "真正的看点在作者的回复里：第一轮跑偏后，他没有换提示词碰运气，而是写下具体哪里不对（太颗粒、不是我的风格），再把 agent 指回自己的情绪板，第二轮就对了。品味要给参照物，不能只说一句「再高级一点」。",
+        "new": "品牌素材延展成样机和 deck 是老流程；新在全部发生在一块画布上，由 agent 串起来。",
+        "cliche": "「评论 Ivy 领链接」是增长套路；这是早期体验者的视角，不是中立评测。"
+      },
+      "note": "「第一轮跑偏、第二轮对了」的细节来自作者在原帖下的回复。"
+    },
+    {
+      "id": "B4",
+      "title": "开源图标设计 skill：照着 app 现有图标的风格画，或者从零画一整套",
+      "handle": "jaksen",
+      "url": "https://x.com/jaksen/status/2130857498949169598",
+      "links": [
+        {
+          "text": "GitHub · Jaksenc/icon-design",
+          "url": "https://github.com/Jaksenc/icon-design"
+        }
+      ],
+      "look": "看每个图标在网格上被画出来：先有辅助线，再落到统一的线宽和圆角，最后排成一整张图标表。",
+      "judge": {
+        "learn": "图标一致的本质是几条硬约束：网格、关键线、线宽、端点和圆角。把这些写进 skill，agent 画出来的图标才像一家人，而不是从不同图标库拼来的。",
+        "new": "图标网格和关键线是老规矩；新在打包成 Claude Code、Codex、Cursor 都能用的 skill。",
+        "cliche": "演示只给了最常见的系统图标（主页、复制、心形、扳手），复杂隐喻的图标没给看。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Red Antler 为金融应用 Albert 做的新视觉识别",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2130988591237025915",
+      "links": [],
+      "look": "看开头：巨大的「Albert」字标被裁出画面，再缩回网格里的一格，旁边是一整块纯蓝和一张卡片。",
+      "judge": {
+        "learn": "一个衬线字标加一块饱和蓝，就撑起整个系统；网格里每格只放一件事，靠克制而不是图形堆砌。金融品牌用衬线，传达的是稳重可信，这是选字的理由，不是装饰。",
+        "new": "不算新：衬线回潮、单一强色、模块网格，都是近两年 fintech 改版的主流。",
+        "cliche": "「Powered by Genius」模块和手持卡片样机是标准的品牌展示格式。"
+      },
+      "note": "原作者为 Red Antler（@redantler），由 rebrandgallery 转介；客户项目，不放成品链接。"
+    },
+    {
+      "id": "D2",
+      "title": "Founders Future 新识别：字母 F 画成一把登山扣，再造成真钢件挂在蓝绳上",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2131067033752354865",
+      "links": [],
+      "look": "看登山扣右下角那个向内折的台阶：那就是 f 的横笔，字母、框和登山扣是同一个形。",
+      "judge": {
+        "learn": "一个概念走到底：f 先变成框（F-frame），框变成登山扣，登山扣再做成实物。「引导抱负走向新高度」这句口号不用解释，物件自己会说。从字母到物件一条线，每一步都站得住。",
+        "new": "字母变图形不新；新在真的把它造出来、拍出来，品牌从屏幕走到手里。",
+        "cliche": "绿底大字口号版和渐变底产品照是常规排法。"
+      },
+      "note": "原作者为 anagram（帖中提及），由 abduzeedo 介绍；客户项目，不放成品链接。原帖只有图片，这里是静态图。"
+    }
+  ]
+}

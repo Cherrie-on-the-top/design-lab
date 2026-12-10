@@ -1,0 +1,182 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Press harder, bigger wave"
+    },
+    {
+      "id": "B3",
+      "text": "When AI misses, teach it taste"
+    },
+    {
+      "id": "D2",
+      "text": "The letter F becomes a carabiner"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Distortion Waves adds tap-pressure awareness: the harder you press, the stronger the wave",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2131081509855723601",
+      "links": [
+        {
+          "text": "Library · libraries.dev/waves",
+          "url": "https://libraries.dev/waves"
+        }
+      ],
+      "look": "Watch each state change: as the upload finishes and the payment goes out, a colour distortion wave sweeps the card, then settles into a green success glow.",
+      "judge": {
+        "learn": "A one-off physical ripple stamps the state change; it feels like something actually happened, unlike a number that just swaps. The new pressure option scales wave intensity and anticipation with how hard you tap: a light tap confirms, a hard press stamps. Feedback proportional to input is honesty at the level of feel.",
+        "new": "Distortion transitions are not new. What is new is mapping pressure into intensity and anticipation, shipped for React, SwiftUI and React Native at once.",
+        "cliche": "Rainbow gradient glows are getting overused. They earn their place on rare, high-stakes moments like a payment; on every button they are noise."
+      },
+      "note": "The author says it is free to use and now tuned for light mode."
+    },
+    {
+      "id": "A2",
+      "title": "When a divider is dragged past its limit, don't let the browser select the page text",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2131069642236211554",
+      "links": [],
+      "look": "Watch the divider hit its minimum width: the pointer keeps going, one side floods the text with blue selection, the other stays clean after two lines of CSS.",
+      "judge": {
+        "learn": "A classic edge state: the control hits its limit, the pointer doesn't, and the leftover input lands on something else. The fix is two lines (user-select: none; touch-action: none); the hard part is noticing the problem lives outside the control.",
+        "new": "Not new; old knowledge. What is worth learning is how a side-by-side clip makes a small bug obvious at a glance.",
+        "cliche": "No cliche. The grey UI is there so the blue selection screams."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Package tracking that replays the trip: 19 hours in 3.4 seconds, and the dot stops wherever the parcel waited",
+      "handle": "ismine91",
+      "url": "https://x.com/ismine91/status/2130836194569445876",
+      "links": [],
+      "look": "Watch the dot on the map: it travels, stops at each hub, and the hour count ticks up beside it.",
+      "judge": {
+        "learn": "Compress time and waiting is the first thing to vanish. Here the dot pauses at hubs while the hours count up, so where it got stuck becomes a visible pause. Rhythm encodes the data; no extra table needed.",
+        "new": "Route replays are not new. Encoding dwell time as a pause plus a counter, instead of constant speed, is.",
+        "cliche": "The tracking list below is a stock template and does not react to the map animation. A missed chance."
+      },
+      "note": "The author says it was built with React Native Skia + Reanimated; a concept demo with no public product found."
+    },
+    {
+      "id": "A4",
+      "title": "YouTube Recap 2026: every stat becomes a keepsake, with the stories driven live by Rive",
+      "handle": "rive_app",
+      "url": "https://x.com/rive_app/status/2131082321059324357",
+      "links": [],
+      "look": "Watch the phone screens flip: your daily rhythm becomes a ticket stub, your interests stickers on a water bottle, your eras a calendar you can page through.",
+      "judge": {
+        "learn": "Turning statistics into physical metaphors gives data a shape worth keeping. The engineering is the better lesson: real watch history flows straight into the Rive animation rather than a pre-rendered video, and the channels explored on one card become your top five on the next, so state carries across cards.",
+        "new": "Year-in-review is the Spotify Wrapped playbook. Data-driven live animation, state that persists across cards and answerable trivia flips are the new parts.",
+        "cliche": "The memory-box metaphor and saturated colour blocks are still standard Wrapped-family recipe."
+      },
+      "note": "Made by Antimatter and the YouTube Design Team, shared by rive_app. The original is a split screen: the demo on top, a presenter below."
+    },
+    {
+      "id": "B1",
+      "title": "Prototyping with the Figma agent or MCP can now use easing and timing variables, with autoplay and looping",
+      "handle": "figma",
+      "url": "https://x.com/figma/status/2131071452292206726",
+      "links": [],
+      "look": "Watch the chat panel on the right: after one instruction, the Goal Reached screen's animation values become variables and the motion starts looping on its own.",
+      "judge": {
+        "learn": "Once easing and duration are variables, motion finally enters the design system: the agent references tokens instead of typing 0.3s ease-out every time. It is the only way AI-made motion stays consistent.",
+        "new": "Motion tokens have existed in Material and Carbon for years. What is new is that the agent and MCP can read and write them directly.",
+        "cliche": "Goal Reached with a 3D trophy is a textbook launch-demo screen."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Meng To made an all-code animated short in three.js with Astra 6.2, and open-sourced the 8 skills behind it",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2130999483194564891",
+      "links": [
+        {
+          "text": "GitHub · MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills#what-the-hand-remembers"
+        }
+      ],
+      "look": "Watch the robot hand skim the water: the hand's speed, the camera follow and the rhythm of the waves are choreographed together, every frame generated in code.",
+      "judge": {
+        "learn": "The lesson is the process, not the model: let an agent run in the background for 7 days, score the output again and again with scoring prompts, then extract what is reusable into open skills. That is taste turned into executable checks.",
+        "new": "Cinematic shots in three.js are not new. A whole film iterated by an agent over days, with the method published, is.",
+        "cliche": "Robot hands, nostalgic photo frames, a rainy night bus: heavy on mood symbols, with the story carried by stacked imagery."
+      },
+      "note": "Titled What the Hand Remembers, about 1 min 52 s long; the author says Codex ran in the background for 7 days."
+    },
+    {
+      "id": "B3",
+      "must": true,
+      "title": "FLORA's Ivy: from a brand in Figma to mockups, a launch deck and a logo animation on one canvas",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2131088455060889942",
+      "links": [
+        {
+          "text": "Product · FLORA (flora.ai)",
+          "url": "https://flora.ai/"
+        }
+      ],
+      "look": "Watch the right side of the canvas: the round CAPISH badge draws itself in a dark frame, next to mockups generated earlier on the same canvas.",
+      "judge": {
+        "learn": "The real lesson is in the author's reply: when the first round missed, he did not reroll the prompt. He wrote down exactly what was off (too grainy, not his style) and pointed the agent back to his mood board, and round two landed. Taste needs a reference, not a vague ask to make it more premium.",
+        "new": "Extending brand assets into mockups and decks is an old workflow. Doing all of it on one canvas, chained by an agent, is new.",
+        "cliche": "Comment Ivy to get the link is a growth tactic, and this is an early-access tester's view, not a neutral review."
+      },
+      "note": "The first-round-missed detail comes from the author's replies under the post."
+    },
+    {
+      "id": "B4",
+      "title": "An open-source icon design skill: match your app's existing icons or draw a full set from scratch",
+      "handle": "jaksen",
+      "url": "https://x.com/jaksen/status/2130857498949169598",
+      "links": [
+        {
+          "text": "GitHub · Jaksenc/icon-design",
+          "url": "https://github.com/Jaksenc/icon-design"
+        }
+      ],
+      "look": "Watch each icon draw itself on the grid: guide lines first, then a consistent stroke and corner radius, then the full icon sheet.",
+      "judge": {
+        "learn": "Icon consistency comes down to a few hard constraints: grid, keylines, stroke weight, caps and corners. Put those in a skill and the agent's icons look like one family instead of a mix from different libraries.",
+        "new": "Icon grids and keylines are old rules. Packaging them as a skill for Claude Code, Codex and Cursor is new.",
+        "cliche": "The demo only shows the most common system icons (home, copy, heart, wrench); harder metaphor icons are not shown."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Red Antler's new visual identity for the finance app Albert",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2130988591237025915",
+      "links": [],
+      "look": "Watch the opening: a huge Albert wordmark is cropped off the frame, then shrinks back into one cell of the grid, beside a block of pure blue and a card.",
+      "judge": {
+        "learn": "One serif wordmark and one saturated blue carry the whole system; each grid cell holds a single thing, and restraint does the work instead of piled-up graphics. A serif for a finance brand signals steadiness and trust; that is the reason for the typeface, not decoration.",
+        "new": "Not really new: the serif revival, a single strong colour and modular grids have been the fintech rebrand mainstream for two years.",
+        "cliche": "The Powered by Genius module and the hand-held card mockup are standard brand-showcase formats."
+      },
+      "note": "Original work by Red Antler (@redantler), shared by rebrandgallery; client project, so no product link."
+    },
+    {
+      "id": "D2",
+      "title": "Founders Future's new identity: the letter F drawn as a carabiner, then made in real steel on blue rope",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2131067033752354865",
+      "links": [],
+      "look": "Look at the inward step in the carabiner's lower right: that is the crossbar of the f. Letter, frame and carabiner are one shape.",
+      "judge": {
+        "learn": "One idea carried all the way: the f becomes a frame (F-frame), the frame becomes a carabiner, and the carabiner becomes a real object. The tagline about guiding ambition to new horizons needs no explanation; the object says it. Every step from letter to object holds up.",
+        "new": "Letters turned into graphics are not new. Actually making it and photographing it, so the brand leaves the screen and lands in your hand, is.",
+        "cliche": "The big green tagline slide and the gradient product shot are conventional layouts."
+      },
+      "note": "Original work by anagram (mentioned in the post), introduced by abduzeedo; client project, so no product link. The post has only images, so this is a still."
+    }
+  ]
+}
