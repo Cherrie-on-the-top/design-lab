@@ -1,0 +1,182 @@
+{
+  "line": [
+    {
+      "id": "B1",
+      "text": "Details written into one skill"
+    },
+    {
+      "id": "A3",
+      "text": "A button pressed into sand"
+    },
+    {
+      "id": "B2",
+      "text": "A plan that is not a wall of text"
+    }
+  ],
+  "reel": [
+    "A3",
+    "B2",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "Music player: half a CD peeks out from behind the album cover",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2131414405262770492",
+      "links": [],
+      "look": "Watch the track change: as the cover slides away, the CD shows a corner first and then rolls out; the next cover enters with its own disc.",
+      "judge": {
+        "learn": "It borrows the sleeve-and-disc layering of a real record. A sliver of CD says 'this plays' without an icon. Hierarchy comes from overlap, not stacked shadows.",
+        "new": "The CD-in-sleeve metaphor is old; making it part of the track transition, with its own delay and rhythm, is the fresh part.",
+        "cliche": "The pale skeuomorphic card is common. Remove the CD and it is one more Dribbble player."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Zero-JS scroll edge fades that appear only when there is real overflow",
+      "handle": "kanodmnt",
+      "url": "https://x.com/kanodmnt/status/2131474618854650133",
+      "links": [],
+      "look": "Watch the top and bottom edges: the left list hard-clips, the right one fades only toward the side that still has content; at the top, the top fade disappears.",
+      "judge": {
+        "learn": "An edge fade is a signal that more content exists, so it belongs only on the overflowing side. CSS @property plus animation-timeline: scroll() wires scroll position straight into the mask, so the browser owns the state. The author adds: initialize both @property values to 0px or short lists keep a stuck haze.",
+        "new": "Scroll-driven animation is usable now, but applying it to conditional edge fades, with the short-list pitfall spelled out, is a rare practical write-up.",
+        "cliche": "No tricks. The plain before/after framing lets a 12px detail be seen."
+      },
+      "note": "The snippet is an image in the author's reply; there is no openable product link."
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "A Subscribe button set into sand: press it and the sand around it sinks",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2131481831472001173",
+      "links": [],
+      "look": "Watch the moment of the press: the button sinks, the surrounding sand ripples dip first, then slowly recover, leaving a faint ring.",
+      "judge": {
+        "learn": "The press feedback is not only on the button; the surrounding material responds, so pressing has weight. Beige sand, low contrast, state shown only through relief: one material across the whole surface makes the motion believable.",
+        "new": "Treating the button as part of the material rather than a sticker on top of it is new. Deforming the environment on press is far more convincing than the usual scale 0.97.",
+        "cliche": "Textured buttons easily slide into neumorphic soft plastic with no edges. Here motion defines the edge; the still frame is still weak."
+      },
+      "note": "The post text is only \"muad'div\", with no code or demo link."
+    },
+    {
+      "id": "A4",
+      "title": "A 'join the waitlist' button blurs briefly and expands into an email field",
+      "handle": "visualexplr",
+      "url": "https://x.com/visualexplr/status/2131376337935872120",
+      "links": [],
+      "look": "Watch the half second where button becomes field: the pill blurs, stretches inside the blur, and the submit arrow lands last.",
+      "judge": {
+        "learn": "Blur hides the in-between state. Text and size changing at once is where morphs look clumsy; blur it and the eye keeps only start and end. Button and field are one object, so focus never has to be found again.",
+        "new": "Button-to-input is a familiar pattern; the blur transition makes it one notch cleaner.",
+        "cliche": "A single component on a dark background is a common showcase; outside a real page it is hard to judge whether it is too slow."
+      },
+      "note": "Original design by @jesse_vermeulen, reposted by visualexplr. The source is only 3 seconds; the clip is 2.5 seconds."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Emil Kowalski's /emil-design-eng: a skill that turns interaction details into rules",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2131439559682777407",
+      "links": [
+        {
+          "text": "Skill · aiforui.dev/emil-design-eng",
+          "url": "https://aiforui.dev/skills/emil-design-eng"
+        }
+      ],
+      "look": "Watch each Before / After: the tab highlight slides via clip-path, drag has damping, and the second tooltip in a toolbar skips the delay.",
+      "judge": {
+        "learn": "It breaks 'why it feels good' into executable items: clip-path for active states, skip tooltip delay on consecutive hovers, damping on drag, the right transform-origin. Each has a before/after, so an AI following it gets it right. This is how taste becomes transferable.",
+        "new": "Most rules are things Emil has said before; the new part is packaging them as a skill an agent can call, with comparison videos as proof.",
+        "cliche": "He is also selling a course and the skill page funnels to it. Still, every comparison in the video is a real problem, not marketing."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "austere-axi: the coding agent hands you a clickable plan page instead of a wall of text",
+      "handle": "zed_kasat",
+      "url": "https://x.com/zed_kasat/status/2131484617752637567",
+      "links": [
+        {
+          "text": "GitHub · MandalorianBatman/austere-axi",
+          "url": "https://github.com/MandalorianBatman/austere-axi"
+        }
+      ],
+      "look": "Watch the Notes panel on the right: click a table cell or a diagram box, leave a note, and the agent changes only that part.",
+      "judge": {
+        "learn": "Feedback needs to point. The plan is split into cards, tables, diagrams and diffs, each an annotatable target, so the scope of change is fenced in by design. Same reason statecharts work: structure before prose.",
+        "new": "Agent output as an annotatable page, with a promise to touch only what you pointed at, is an interaction pattern worth copying.",
+        "cliche": "A standard dark developer UI with no visual surprise; the value is entirely in the interaction structure."
+      },
+      "note": "The author says it is built on OpenUI Lang for @openuidev's Burn The Chat, MIT licensed."
+    },
+    {
+      "id": "B3",
+      "title": "Figma prototypes now take easing and duration variables, settable by the Figma agent or MCP",
+      "handle": "ohren_ai",
+      "url": "https://x.com/ohren_ai/status/2131106850359894022",
+      "links": [],
+      "look": "Watch the animation panel on the right: the agent strings app frames into a prototype, picks easing and duration from variables, and the added screens match the existing transitions.",
+      "judge": {
+        "learn": "Once motion parameters live in variables they join the design system like color and spacing: defined once, consistent across the prototype, and callable by name by an agent instead of guessing 300ms every time.",
+        "new": "Motion variables, autoplay and looping in Figma prototypes, open to agents and MCP, is a genuine new capability.",
+        "cliche": "The green 'Goal Reached' celebration screen is a classic launch sample; do not treat it as a taste reference."
+      },
+      "note": "ohren_ai is an account summarizing Figma's update; the original announcement came from Figma. No official page was linked from this post."
+    },
+    {
+      "id": "B4",
+      "title": "Figcraft: diagrams live as code on disk, people see the picture, agents read the code",
+      "handle": "PowerBITips",
+      "url": "https://x.com/PowerBITips/status/2131456756408520886",
+      "links": [
+        {
+          "text": "Full video · YouTube",
+          "url": "https://www.youtube.com/watch?v=-mHiLwvLp60"
+        }
+      ],
+      "look": "Watch the small chart in the middle: 'Visual graphics → Agent → Code', one file read two ways.",
+      "judge": {
+        "learn": "Sending an agent a screenshot makes it guess; giving it a readable diagram source lets it edit. The diagram is both a picture for people and a structure for machines, the precondition for letting agents maintain flowcharts and statecharts.",
+        "new": "Diagrams as code is not new (Mermaid did it long ago); the new emphasis is letting the agent edit the same diagram inside the design tool through a CLI.",
+        "cliche": "The footage is a podcast cut with word-by-word captions and low density. Worth it for the idea, not the film."
+      },
+      "note": "The clip comes from a podcast cut; the footage is mostly interview."
+    },
+    {
+      "id": "D1",
+      "title": "Studio Koto's new identity for AWS: one line, '___ on AWS.', over a grid of images",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2131403828691898466",
+      "links": [],
+      "look": "Watch the bottom line: 'Secured / Stored / Deployed / Built on AWS.' As the verb changes, the square icon and the business word above flip in sync.",
+      "judge": {
+        "learn": "A slogan with a swappable verb is a layout system: 'X on AWS.' is the headline and the anchor of the grid, and imagery, icons and categories rotate around it. Extensibility is the hard part of a big B2B brand, and here language structure solves it.",
+        "new": "High-saturation abstract textures with black-and-white heavy sans is a clear turn for AWS, leaving the old 'tech blue' behind.",
+        "cliche": "Psychedelic gradient textures have been everywhere for two years; without the logo it is hard to tell whose brand this is. Recognition rests on the sentence, not the image."
+      },
+      "note": "The post credits @studiokoto and is reposted by rebrandgallery; no verifiable official case study page was found."
+    },
+    {
+      "id": "F1",
+      "title": "akella's Codevember day 28 'Hive': a fully procedural honeycomb in 63KB",
+      "handle": "akella",
+      "url": "https://x.com/akella/status/2131318233122963596",
+      "links": [
+        {
+          "text": "demo · Codevember 2026 / 28 Hive",
+          "url": "https://akella.github.io/codevember-2026/28/"
+        }
+      ],
+      "look": "Watch the camera move through the hive: orange-red points hang and glow like drops of honey, and the waxy walls show volume against the backlight.",
+      "judge": {
+        "learn": "No models or textures; the whole scene is computed by a raymarching shader, 63KB compressed. Light stands in for detail: warm subsurface glow makes 'wax' and 'honey' read, so the shapes can stay rough.",
+        "new": "The author replied that this is a classic shader with raymarching, no neural network; the new part is how full an atmosphere such a small file carries.",
+        "cliche": "Red-orange glow with depth of field is a familiar shader recipe; the stills blur into a mass and it only works in motion."
+      }
+    }
+  ]
+}

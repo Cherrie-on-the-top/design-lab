@@ -1,0 +1,182 @@
+{
+  "line": [
+    {
+      "id": "B1",
+      "text": "细节写进一份技能"
+    },
+    {
+      "id": "A3",
+      "text": "按钮压进沙里"
+    },
+    {
+      "id": "B2",
+      "text": "计划不再是一堵字墙"
+    }
+  ],
+  "reel": [
+    "A3",
+    "B2",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "音乐播放器：专辑封面后面探出半张 CD",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2131414405262770492",
+      "links": [],
+      "look": "看切歌那一下：封面滑走时，后面的 CD 先露出一角再跟着转出来，下一张封面带着自己的 CD 进场。",
+      "judge": {
+        "learn": "把实体唱片「封套 + 碟片」的层次搬进卡片：CD 只露一角，就把「这是可以播放的东西」讲清楚，不需要图标。层级靠前后遮挡，而不是靠阴影堆。",
+        "new": "CD 从封套里探出来是老隐喻，新在把它做成切歌转场的一部分，碟片有自己的延迟和节奏。",
+        "cliche": "浅灰拟物卡片本身很常见；去掉 CD，这张卡就只是又一个 Dribbble 播放器。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "零 JS 的滚动边缘渐隐：只有真的溢出才淡出",
+      "handle": "kanodmnt",
+      "url": "https://x.com/kanodmnt/status/2131474618854650133",
+      "links": [],
+      "look": "看列表上下边缘：左边硬切，右边内容滚到哪头，哪头才出现淡出；滚到顶，顶部的淡出自己消失。",
+      "judge": {
+        "learn": "渐隐不是装饰，是「还有内容」的信号，所以只该在有溢出的方向出现。用 CSS @property 加 animation-timeline: scroll() 把滚动位置直接接到遮罩上，状态由浏览器算，不会和 JS 不同步。作者补充：两个 @property 初始值设 0px，短列表才不会卡着一层雾。",
+        "new": "滚动驱动动画已经能用，但把它用在「有条件的边缘渐隐」上、并把短列表的坑一起讲出来，算少见的实用写法。",
+        "cliche": "没有套路。前后对比的拍法很朴素，正好让一个 12px 的细节被看见。"
+      },
+      "note": "代码片段在作者回复里（图片），没有可打开的成品链接。"
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "Subscribe 按钮像压在沙面上：按下去，周围的沙子跟着塌陷",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2131481831472001173",
+      "links": [],
+      "look": "看指针按下的那一刻：按钮下沉，四周的沙纹先凹下去，再慢慢回弹，外圈留一道浅浅的印子。",
+      "judge": {
+        "learn": "按压反馈不只发生在按钮本身，周围材质也在回应，所以「按下」有了重量。米色沙纹、低对比、只用起伏表达状态：整个界面只有一种材质，动效才可信。",
+        "new": "把按钮做成「材质的一部分」而不是浮在材质上的贴片，这是新的。按下时环境变形，比常见的 scale 0.97 有说服力得多。",
+        "cliche": "质感按钮很容易变成 Neumorphism 那种看不清边界的软塑料。这里靠运动交代了边界，静帧看依然偏弱。"
+      },
+      "note": "原帖文字只有「muad'div」，没有代码或 demo 链接。"
+    },
+    {
+      "id": "A4",
+      "title": "「加入等待名单」按钮虚焦一下，展开成邮箱输入框",
+      "handle": "visualexplr",
+      "url": "https://x.com/visualexplr/status/2131376337935872120",
+      "links": [],
+      "look": "看按钮变输入框的那半秒：药丸先模糊，再在模糊里拉长，提交箭头最后落位。",
+      "judge": {
+        "learn": "形变时用模糊盖住中间态：文字和尺寸同时变化最容易露怯，糊一下，眼睛只记住起点和终点。按钮和输入框是同一个物体，用户不用重新找焦点。",
+        "new": "按钮展开成输入框是熟套路，模糊过渡这一手让它干净了一档。",
+        "cliche": "深底单组件的展示方式太常见，离开真实页面很难判断它在节奏里是否太慢。"
+      },
+      "note": "原作者 @jesse_vermeulen，visualexplr 转载。原片只有 3 秒，片段 2.5 秒。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Emil Kowalski 的 /emil-design-eng：一份把交互细节写成规矩的技能",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2131439559682777407",
+      "links": [
+        {
+          "text": "技能 · aiforui.dev/emil-design-eng",
+          "url": "https://aiforui.dev/skills/emil-design-eng"
+        }
+      ],
+      "look": "看每组 Before / After：标签切换的高亮用 clip-path 滑过去，拖动有阻尼，工具栏连续悬停时第二个 tooltip 不再等延迟。",
+      "judge": {
+        "learn": "把「为什么感觉好」拆成可执行的条目：active 状态用 clip-path、tooltip 连续悬停跳过延迟、拖拽加阻尼、transform-origin 放对位置。每条都配了前后对比，AI 照着做也能做对。这才是品味能被传递的形式。",
+        "new": "规则本身多是 Emil 过去讲过的，新在打包成一个 agent 可直接调用的技能，并用对比视频证明效果。",
+        "cliche": "他同时在卖课，技能页有导流。但视频里的每个对比都是真问题，不是营销腔。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "austere-axi：让编程 agent 交一个可以点的计划页，而不是一堵字墙",
+      "handle": "zed_kasat",
+      "url": "https://x.com/zed_kasat/status/2131484617752637567",
+      "links": [
+        {
+          "text": "GitHub · MandalorianBatman/austere-axi",
+          "url": "https://github.com/MandalorianBatman/austere-axi"
+        }
+      ],
+      "look": "看右侧 Notes 栏：点中表格里的一个格子或图里的一个框，写一句意见，agent 只改被点中的那一块。",
+      "judge": {
+        "learn": "反馈要能「指着说」。计划被拆成卡片、表格、图和 diff，每一块都是可点的批注对象，修改范围天然被圈住。这和 statechart 把流程讲清楚是同一个道理：结构先于文字。",
+        "new": "agent 输出变成可批注的页面，并承诺只动被点中的部分，这个交互模式值得抄。",
+        "cliche": "暗色开发者界面很标准，视觉上没有惊喜；价值全在交互结构。"
+      },
+      "note": "作者说明基于 OpenUI Lang，为 @openuidev 的 Burn The Chat 活动而做，MIT 协议。"
+    },
+    {
+      "id": "B3",
+      "title": "Figma 原型可以用缓动和时长变量了，而且可以让 Figma agent 或 MCP 来设",
+      "handle": "ohren_ai",
+      "url": "https://x.com/ohren_ai/status/2131106850359894022",
+      "links": [],
+      "look": "看右侧动画面板：agent 把一组 App 画面串成原型，缓动和时长从变量里选，补出的几屏转场跟原来的保持一致。",
+      "judge": {
+        "learn": "动效参数进了变量，就和颜色、间距一样成为设计系统的一部分：一次定义，全原型一致，agent 也能按名字调用，而不是每次猜一个 300ms。",
+        "new": "Figma 原型支持动效变量、自动播放和循环，并对 agent 和 MCP 开放，是实打实的新能力。",
+        "cliche": "演示里「Goal Reached」的绿色庆祝屏是典型发布会样张，别把它当审美参考。"
+      },
+      "note": "ohren_ai 是转述 Figma 更新的账号，原始发布来自 Figma。没有找到这条帖子直接链接的官方页面。"
+    },
+    {
+      "id": "B4",
+      "title": "Figcraft：图形以代码形式存在磁盘上，人看图，agent 读代码",
+      "handle": "PowerBITips",
+      "url": "https://x.com/PowerBITips/status/2131456756408520886",
+      "links": [
+        {
+          "text": "完整视频 · YouTube",
+          "url": "https://www.youtube.com/watch?v=-mHiLwvLp60"
+        }
+      ],
+      "look": "看中间那张小图：「视觉图形 → Agent → 代码」三框一线，说的是同一份文件两种读法。",
+      "judge": {
+        "learn": "给 agent 发截图是让它猜，给它一份可读的图形源文件是让它改。图既是给人看的画面，也是给机器读的结构，这是把流程图、状态图交给 agent 维护的前提。",
+        "new": "「图即代码」不新（Mermaid 早就是），新在强调让 agent 用 CLI 直接在设计工具里改同一份图。",
+        "cliche": "画面是播客切片加逐字字幕，信息密度低。只值得看想法，不值得看片子。"
+      },
+      "note": "片段来自播客切片，画面以访谈为主。"
+    },
+    {
+      "id": "D1",
+      "title": "Studio Koto 为 AWS 做的新视觉：一句「___ on AWS.」配一格格图像系统",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2131403828691898466",
+      "links": [],
+      "look": "看底部那行字：「Secured / Stored / Deployed / Built on AWS.」动词在换，右侧的方块图标和上方的业务词跟着同步翻牌。",
+      "judge": {
+        "learn": "一句可替换动词的口号就是一套版式系统：「X on AWS.」既是标题、又是网格的锚点，图像、图标、业务分类都围着它换。大型 B2B 品牌最难的是可延展，这里用语言结构解决了。",
+        "new": "高饱和抽象纹理配黑白粗黑体，对 AWS 来说是明显的转向，放下了旧的「技术蓝」。",
+        "cliche": "迷幻渐变纹理近两年很常见，换掉 Logo 很难认出是谁。可识别度押在句式上，而不是画面上。"
+      },
+      "note": "原帖署名 @studiokoto，rebrandgallery 转载；未找到可核实的官方案例页。"
+    },
+    {
+      "id": "F1",
+      "title": "akella 的 Codevember 第 28 天「Hive」：全程序化蜂巢，63KB",
+      "handle": "akella",
+      "url": "https://x.com/akella/status/2131318233122963596",
+      "links": [
+        {
+          "text": "demo · Codevember 2026 / 28 Hive",
+          "url": "https://akella.github.io/codevember-2026/28/"
+        }
+      ],
+      "look": "看镜头穿过蜂巢时：橙红光点像蜜滴一样垂坠发亮，蜡质的壁面在背光里透出体积。",
+      "judge": {
+        "learn": "整个场景没有模型和贴图，全靠 raymarching 着色器算出来，压缩后 63KB。用光代替细节：暖色次表面透光让「蜡」和「蜜」成立，形状反而可以很粗。",
+        "new": "作者在回复里说这是经典着色器加 raymarching，没有用神经网络；新在用这么小的体积撑起这么完整的氛围。",
+        "cliche": "红橙辉光加景深是 shader 圈的熟悉配方，静帧容易糊成一团，动起来才成立。"
+      }
+    }
+  ]
+}
