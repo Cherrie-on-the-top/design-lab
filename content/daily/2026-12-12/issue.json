@@ -1,0 +1,169 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "一道光扫过整页"
+    },
+    {
+      "id": "D1",
+      "text": "括号拼成集装箱"
+    },
+    {
+      "id": "B1",
+      "text": "画布成了评审台"
+    }
+  ],
+  "reel": [
+    "A2",
+    "A1",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "骨架屏：整页只用一道光，而不是每条各扫各的",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2131747447324184676",
+      "links": [],
+      "look": "看上下两组卡片的高光：上面每条灰条各自一道光、快慢不一；下面整页是同一道光斜着扫过，所有灰条同步亮起。",
+      "judge": {
+        "learn": "问题出在渐变的尺寸参照：background-size 按每条元素算，长条扫得快、短条扫得慢，页面就乱闪。改成 100vw 宽加 background-attachment: fixed，渐变以视口为参照，所有骨架共享一道光。一个属性，把“很多个加载中”变成“一页在加载”。",
+        "new": "fixed 背景做同步高光不是新技巧，新在用前后对比把乱闪的原因讲清楚，代码短到能直接抄。",
+        "cliche": "暗色骨架卡片本身是标准件；值钱的只有那一道统一的光。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Agent Mailroom：邮件、聊天、工单自己分拣进队列",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2131763417388126712",
+      "links": [],
+      "look": "看中间的 Dispatcher 卡：条目先在里面显示“Reading…”，读完沿连线落进下面 Billing、Support、Sales 三列；点开一条，弹窗写着由谁分拣、为什么。",
+      "judge": {
+        "learn": "把 agent 的工作做成看得见的流水线：入口、调度、去向用连线串起来，状态用一个小标签（Sorting）表达，详情卡里有“Why”和“Sorted by”两栏，让自动决定可追问。右上角“You · When it isn't sure”给人留了位置。",
+        "new": "agent 界面多半是聊天框；这里把它画成分拣台，节点图和看板合在一页，少见。",
+        "cliche": "浅灰卡片、彩色小图标的 SaaS 风很常见，单看静帧不出彩，要看流动。"
+      },
+      "note": "概念组件，帖子里没有公开成品链接。"
+    },
+    {
+      "id": "A3",
+      "title": "虚拟试衣间：点一件夹克，它从货架飞到人身上",
+      "handle": "TrninhHuy1",
+      "url": "https://x.com/TrninhHuy1/status/2131777905000861758",
+      "links": [],
+      "look": "看底部三件夹克：手指一点，那件从格子里起飞，落到上方人物身上，原来那件同时退场。",
+      "judge": {
+        "learn": "反馈和结果是同一个动作：衣服飞过去的轨迹本身就在说“你选的这件现在穿上了”，不需要额外的勾选状态。",
+        "new": "选中即飞入的转场不新，新在把它用在 3D 角色换装上，路径从 2D 格子接到 3D 身体。",
+        "cliche": "霓虹配色和紫色按钮偏游戏商城套路；作者自称 100 天挑战第 5 天，更像练习而非成品。"
+      },
+      "note": "作者说用 React Native、Skia、SwiftUI、Compose 和 Flutter 各做了一版，原帖没有公开链接。"
+    },
+    {
+      "id": "A4",
+      "title": "FAQ 区：左边是问答折叠，右边直接问 AI",
+      "handle": "kevserctk",
+      "url": "https://x.com/kevserctk/status/2131683273365659860",
+      "links": [],
+      "look": "看右边蓝黄渐变里的小卡：问题打进去，回答一行行出来，底下还带“Ava is reading this aloud”的声波。",
+      "judge": {
+        "learn": "FAQ 的老问题是“我的问题不在列表里”。这版把兜底入口放在同屏右侧，而不是页尾的“联系我们”；左右比例让列表仍是主角，AI 是补位。",
+        "new": "FAQ 加 AI 问答不算新，但用声波提示把“语音助手”这一产品属性顺手演示出来，是个好细节。",
+        "cliche": "蓝黄渐变底和“Questions, answered.”标题都是当下落地页的标准配置。"
+      },
+      "note": "概念稿（虚构品牌 Altura），没有公开成品。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "tldraw office：让 agent 交稿、你在画布上逐屏评审",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2131730041344033212",
+      "links": [
+        {
+          "text": "产品 · office.tldraw.com",
+          "url": "https://office.tldraw.com"
+        },
+        {
+          "text": "提示词 · GitHub Gist",
+          "url": "https://gist.github.com/steveruizok/8904c8f188d386ae96fbeae10c92ecb0"
+        }
+      ],
+      "look": "看前面那个窗口：左栏是一个状态（Blank canvas）的描述和可连的动作，右边画布把屏幕按“Create file → Back to Files”连成流程；左下角有 Review 按钮。",
+      "judge": {
+        "learn": "把 agent 的产出从“一堆文件”变成“一张可评审的用户流程图”：每个状态一张屏、每个动作一条箭头，人只需沿箭头走一遍、在画布上批注。评审单位从页面变成状态转换，这正是看清流程的关键。",
+        "new": "作者自己的判断是“大家都在做给 agent 用的 InVision”；新在它把多人画布和 MCP 直接打包，给一段提示词就能让 agent 搭起来。",
+        "cliche": "截图本身是开发者工具的朴素样子，没有视觉包装，这里不扣分。"
+      },
+      "note": "Gist 是作者在回复里给的提示词：让 agent 用 tldraw office 搭一个映射 Figma 屏幕的本地用户流程应用。"
+    },
+    {
+      "id": "B2",
+      "title": "HeroUI Pro 1.1：从你的网站长出设计系统，再跟 agent 对话修改",
+      "handle": "hero_ui",
+      "url": "https://x.com/hero_ui/status/2131734709096910982",
+      "links": [
+        {
+          "text": "发布说明 · heroui.pro",
+          "url": "https://heroui.pro/docs/react/releases/v1-1-0"
+        }
+      ],
+      "look": "看“Review your brand”这一屏：输入网址后，它先把品牌拆成 Identity、Colors、Typography 几块给你确认，再生成组件和文档。",
+      "judge": {
+        "learn": "流程的顺序值得学：先“读”现有品牌、让人确认，再“生成”；而不是一上来就吐一套通用组件。确认页把颜色、字体摊开，等于把 design token 的来源讲清楚。",
+        "new": "从网址抽取品牌是近来常见的方向，新在接着就能发布团队文档站，并接入 Claude Code、Cursor、Codex。",
+        "cliche": "这是官方发布片，带营销口吻；生成出来的组件质量片段里看不出，要自己试。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "同一题对照：GPT-6.3 Astra 生成的仪表盘 vs 设计师重做",
+      "handle": "marcelkargul",
+      "url": "https://x.com/marcelkargul/status/2131811576302731384",
+      "links": [
+        {
+          "text": "设计工作室 · kargul.studio",
+          "url": "https://kargul.studio"
+        }
+      ],
+      "look": "上下对比同一个续约管理页：看顶部时间轴、标签和右栏数字的密度与颜色用量。",
+      "judge": {
+        "learn": "按帖子顺序，第一张是模型生成，第二张是作者工作室的版本。差别不在布局，在克制：橙色只留给真正要动作的地方，标签和边框减重，数字靠字号而不是色块撑场。AI 的默认是“每处都强调”，设计师的活是拿走。",
+        "new": "模型对照图天天有，这张的好处是同题、同内容，差别只剩手艺。",
+        "cliche": "“设计师不会被取代”的标题是常见流量句；图比标题有用。"
+      },
+      "note": "两张图哪张是谁，按原帖“Astra vs kargul.studio”的顺序判断，帖子里没有逐张标注。"
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Bedow 给 120ft 做的字标：括号重新排列，就是三只拼起来的集装箱",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2131838635255136277",
+      "links": [],
+      "look": "左图看字标的笔画端点，全是直角括号；右图看集装箱四角的白色括号，和字标是同一个零件。",
+      "judge": {
+        "learn": "一个零件（直角括号）同时是字母、是集装箱的角、是版面里的取景框，识别系统靠一个形状贯穿全部触点。名字“120ft”本身就是三只 40 英尺集装箱，形和意对上了。",
+        "new": "模块化字标不少，新在模块就是产品本身的物理单位（集装箱），不是装饰性的几何。",
+        "cliche": "无衬线加大量留白的工业科技风很常见，括号这个零件是它的全部区分度。"
+      },
+      "note": "转介者 abduzeedo，设计方 Bedow。项目文章在 abduzeedo.com，属报道，不列为成品链接。"
+    },
+    {
+      "id": "D2",
+      "title": "Principal 为 UQAT 做的品牌：一个字母配一套几何符号",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2131713376065630567",
+      "links": [],
+      "look": "看左下那格：大写字母 B、C、E、G…轮换，旁边的符号格和标题卡跟着换色换形，上面两行不动。",
+      "judge": {
+        "learn": "可变系统的示范：固定的骨架（上排图像、标志、标题）加一格轮换的变量，变量格每次只换字母、符号和底色。这样同一套模板能撑起很多院系和项目，又一眼认得出是 UQAT。",
+        "new": "字母加几何符号的教育机构品牌不罕见，用动态网格演示“哪里变、哪里不变”比静态手册清楚。",
+        "cliche": "橙红配深绿、粗衬线标题是近两年文化机构的常用配方。"
+      },
+      "note": "转介者 rebrandgallery，设计方 Principal。"
+    }
+  ]
+}

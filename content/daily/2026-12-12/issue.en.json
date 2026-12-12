@@ -1,0 +1,169 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "One sweep of light across the page"
+    },
+    {
+      "id": "D1",
+      "text": "Brackets that build containers"
+    },
+    {
+      "id": "B1",
+      "text": "The canvas becomes the review desk"
+    }
+  ],
+  "reel": [
+    "A2",
+    "A1",
+    "D2"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Skeletons: one shimmer for the whole page, not one per bar",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2131747447324184676",
+      "links": [],
+      "look": "Compare the highlights on the two card sets: above, every bar runs its own sweep at its own speed; below, a single diagonal sweep crosses the page and every bar lights up in step.",
+      "judge": {
+        "learn": "The bug is the gradient's frame of reference. With background-size set per element, long bars sweep fast and short ones slow, so the page flickers out of step. Size it to 100vw and set background-attachment: fixed, and every skeleton shares one light. One property turns many loaders into one loading page.",
+        "new": "Fixed backgrounds for synced shimmer is not a new trick. What is new is a before and after that makes the cause obvious, with code short enough to copy.",
+        "cliche": "Dark skeleton cards are standard parts. The only valuable thing here is the single sweep."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Agent Mailroom: mail, chats and tickets sort themselves into queues",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2131763417388126712",
+      "links": [],
+      "look": "Watch the Dispatcher card in the middle: an item shows Reading, then drops along the connector into Billing, Support or Sales. Open one and the detail card says who sorted it and why.",
+      "judge": {
+        "learn": "It turns agent work into a visible pipeline: intake, dispatch and destination joined by lines, state carried by one small Sorting tag, and a detail card with Why and Sorted by so an automatic decision can be questioned. The top right You column, for when it is not sure, keeps a seat for the human.",
+        "new": "Most agent interfaces are a chat box. Drawing it as a sorting desk, node graph and kanban on one page, is rare.",
+        "cliche": "Light grey cards with colourful app icons are common SaaS styling. A still frame says little; the flow is the point."
+      },
+      "note": "Concept component; no public product link in the post."
+    },
+    {
+      "id": "A3",
+      "title": "Avatar fitting room: tap a jacket and it flies off the shelf onto him",
+      "handle": "TrninhHuy1",
+      "url": "https://x.com/TrninhHuy1/status/2131777905000861758",
+      "links": [],
+      "look": "Watch the three jackets at the bottom: one tap and it lifts out of its cell, lands on the figure above, and the old one leaves at the same time.",
+      "judge": {
+        "learn": "Feedback and result are one motion. The flight path itself says this is what you are wearing now, so no extra selected state is needed.",
+        "new": "Fly-in on select is not new. Using it for dressing a 3D character, with a path from a 2D grid onto a 3D body, is.",
+        "cliche": "Neon colours and a purple button lean on game-store habits. The author calls it day 5 of a 100-day challenge, so read it as practice, not product."
+      },
+      "note": "The author says it was built in React Native, Skia, SwiftUI, Compose and Flutter; no public link in the post."
+    },
+    {
+      "id": "A4",
+      "title": "FAQ section: accordion on the left, ask the AI on the right",
+      "handle": "kevserctk",
+      "url": "https://x.com/kevserctk/status/2131683273365659860",
+      "links": [],
+      "look": "Watch the small card on the blue and yellow gradient: a question goes in, the answer streams out, with a waveform marked Ava is reading this aloud.",
+      "judge": {
+        "learn": "The old FAQ problem is that my question is not on the list. Here the fallback sits on the same screen instead of a contact link at the bottom, and the proportions keep the list as the lead with the AI as backup.",
+        "new": "FAQ plus AI chat is not new, but the waveform quietly demonstrates that the product is a voice agent. Good detail.",
+        "cliche": "A blue and yellow gradient and a Questions, answered headline are standard landing-page kit right now."
+      },
+      "note": "Concept for a fictional brand, Altura; no public product."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "tldraw office: the agent hands in work, you review it screen by screen on a canvas",
+      "handle": "steveruizok",
+      "url": "https://x.com/steveruizok/status/2131730041344033212",
+      "links": [
+        {
+          "text": "Product · office.tldraw.com",
+          "url": "https://office.tldraw.com"
+        },
+        {
+          "text": "Prompt · GitHub Gist",
+          "url": "https://gist.github.com/steveruizok/8904c8f188d386ae96fbeae10c92ecb0"
+        }
+      ],
+      "look": "Look at the front window: the left rail describes one state, Blank canvas, and its actions; the canvas links screens as Create file to Back to Files; a Review button sits bottom left.",
+      "judge": {
+        "learn": "Agent output stops being a pile of files and becomes a reviewable user flow: one screen per state, one arrow per action. You walk the arrows and annotate on the canvas. The unit of review moves from page to state transition, which is exactly what makes a flow legible.",
+        "new": "The author's own read is that everyone is building InVision for agents. What is new is multiplayer canvas and MCP in one package, set up by an agent from a single prompt.",
+        "cliche": "The screenshot is a plain developer tool with no visual dressing. No penalty for that here."
+      },
+      "note": "The Gist is the prompt the author shared in a reply: have an agent build a local user-flow mapping app with Figma screens in tldraw office."
+    },
+    {
+      "id": "B2",
+      "title": "HeroUI Pro 1.1: grow a design system from your website, then edit it by talking to an agent",
+      "handle": "hero_ui",
+      "url": "https://x.com/hero_ui/status/2131734709096910982",
+      "links": [
+        {
+          "text": "Release notes · heroui.pro",
+          "url": "https://heroui.pro/docs/react/releases/v1-1-0"
+        }
+      ],
+      "look": "Look at the Review your brand screen: after you paste a URL, it breaks the brand into Identity, Colors and Typography for you to confirm before it generates components and docs.",
+      "judge": {
+        "learn": "The order is the lesson: read the existing brand and let a person confirm it, then generate. Not a generic kit first. Laying colours and type out on a confirm screen makes the source of every design token explicit.",
+        "new": "Extracting a brand from a URL is a common direction lately. Publishing a team docs site right after, with Claude Code, Cursor and Codex hooked in, is the new part.",
+        "cliche": "This is an official launch film with a marketing voice. The clip does not show how good the generated components are; try it yourself."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Same brief: a GPT-6.3 Astra dashboard versus a designer's redo",
+      "handle": "marcelkargul",
+      "url": "https://x.com/marcelkargul/status/2131811576302731384",
+      "links": [
+        {
+          "text": "Design studio · kargul.studio",
+          "url": "https://kargul.studio"
+        }
+      ],
+      "look": "Compare the same renewals page top and bottom: the timeline, the tags, and how much colour the right column spends on numbers.",
+      "judge": {
+        "learn": "In post order, the first image is the model and the second is the author's studio. The difference is not layout but restraint: orange only where an action is needed, lighter tags and borders, numbers carried by size rather than colour blocks. The model's default is to stress everything; the designer's job is to take things away.",
+        "new": "Model comparisons appear daily. This one keeps brief and content identical, so only craft differs.",
+        "cliche": "Designers are not going anywhere is a familiar engagement line. The images are more useful than the caption."
+      },
+      "note": "Which image is which follows the post's Astra vs kargul.studio order; the images themselves are not labelled."
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Bedow's wordmark for 120ft: rearranged brackets that are three joined shipping containers",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2131838635255136277",
+      "links": [],
+      "look": "On the left, check the stroke ends of the wordmark: all right-angle brackets. On the right, the white brackets at the container's corners are the same part.",
+      "judge": {
+        "learn": "One part, a right-angle bracket, is a letterform, a container corner and a framing device in layouts. The whole identity runs on one shape. The name 120ft is three 40-foot containers, so form and meaning line up.",
+        "new": "Modular wordmarks are plentiful. Here the module is the product's own physical unit, the container, not decorative geometry.",
+        "cliche": "Sans serif plus lots of white space is a common industrial-tech look. The bracket is all of its distinctiveness."
+      },
+      "note": "Shared by abduzeedo; designed by Bedow. The project write-up on abduzeedo.com is coverage, so it is not listed as a product link."
+    },
+    {
+      "id": "D2",
+      "title": "Principal's identity for UQAT: one letter, one set of geometric symbols",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2131713376065630567",
+      "links": [],
+      "look": "Watch the bottom-left cell: capitals B, C, E, G rotate, the symbol cell and title card change colour and shape with them, and the top two rows stay put.",
+      "judge": {
+        "learn": "A clear demo of a variable system: a fixed skeleton of imagery, logo and headline, plus one rotating variable cell that swaps only letter, symbol and ground colour. One template can serve many faculties and programmes and still read as UQAT at a glance.",
+        "new": "Letters with geometric symbols are not rare for schools. Animating the grid to show what changes and what stays is clearer than a static guideline.",
+        "cliche": "Orange-red with deep green and a heavy serif headline is a common recipe for cultural institutions lately."
+      },
+      "note": "Shared by rebrandgallery; designed by Principal."
+    }
+  ]
+}
