@@ -1,0 +1,191 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Give the far card more time"
+    },
+    {
+      "id": "A2",
+      "text": "A page curl without 3D"
+    },
+    {
+      "id": "B1",
+      "text": "The canvas edits real components"
+    },
+    {
+      "id": "D1",
+      "text": "Redrawing a classic pose"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "B3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Duration by distance: far cards get more time, but not double",
+      "handle": "Nil_phy_dreamer",
+      "url": "https://x.com/Nil_phy_dreamer/status/2132065776316080432",
+      "links": [
+        {
+          "text": "Template · craftUI Team Section 06",
+          "url": "https://www.craftui.space/docs/templates/team-section-06"
+        }
+      ],
+      "look": "Watch the seconds on each photo: near ones take 0.56s, far ones 0.77s; the side panel shows distance, duration and actual photo speed.",
+      "judge": {
+        "learn": "One fixed duration makes far cards rush and near cards crawl. The author measures how far each photo travels, converts it with T = 0.7s × √(distance ÷ 400px), clamps it to 0.56–0.77s, and uses the same T to open and close. The square root is the point: double the distance, only about 40% more time, so perceived speed stays even without dragging.",
+        "new": "Duration-by-distance is an old Material principle; what is new is laying out the formula, the clamps and a live readout you can copy straight into code.",
+        "cliche": "A dark team page with black-and-white portraits is a stock template look; the value is the formula, not the picture."
+      },
+      "note": "Clip taken from the middle of the original video; the post quotes the author's Part 1."
+    },
+    {
+      "id": "A2",
+      "title": "marijanapav's sketchbook: HTML pages that curl, no three.js",
+      "handle": "rpavlini",
+      "url": "https://x.com/rpavlini/status/2132155604730818839",
+      "links": [
+        {
+          "text": "Work · marijanapav.com/sketchbook",
+          "url": "https://marijanapav.com/sketchbook"
+        }
+      ],
+      "look": "Watch the corner of the right page being dragged: the paper bends with light and shadow, then the whole book settles back on the desk.",
+      "judge": {
+        "learn": "The pages are plain HTML curled with html-in-canvas, and WebKit falls back to a flat fold: a great effect with a graceful exit. Because it is HTML, the book can be server-rendered already open; the bookmark ribbon can be pulled, the focus state is custom, and it follows the site color theme.",
+        "new": "Web page-turn effects are usually WebGL or image sequences; curling real DOM that can also be server-rendered is rare.",
+        "cliche": "Skeuomorphic page turns slip into gimmick easily; the hand-drawn content carries it here, a product catalog would not."
+      },
+      "note": "The post is about @marijanapav's personal site."
+    },
+    {
+      "id": "A3",
+      "title": "Three kinds of balance in CSS: headings, last lines, rows of items",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2132080138515075521",
+      "links": [],
+      "look": "Watch the purple labels switch: the heading lines even out, the last body line stops leaving one word, and the tags below split into two equal rows.",
+      "judge": {
+        "learn": "Keep the three apart: text-wrap: balance evens short headings; text-wrap: pretty only prevents a lone last word in body text; flex-wrap: balance splits a row of tags into equal lines. Use the wrong one and you get nothing, or waste work on long paragraphs.",
+        "new": "The first two have shipped for a while; flex-wrap: balance is still a proposal, so check browser support before using it.",
+        "cliche": "The demo is almost undesigned; the information is the whole value."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Smooth accordions: animate grid rows, not height: auto",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2132060462565175768",
+      "links": [],
+      "look": "Watch both columns open the same question: on the left the answer pops in, on the right it eases open from zero to its height.",
+      "judge": {
+        "learn": "height: auto has no numeric start, so it cannot transition. Wrap the content in a grid and transition grid-template-rows between 0fr and 1fr: any height opens smoothly with no JS measuring.",
+        "new": "Not new; this trick has circulated since 2023. It is here because the side-by-side demo is clean enough to use as a team reference.",
+        "cliche": "The FAQ accordion is the most common component there is; in new browsers interpolate-size solves the same problem."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Tempo: the canvas edits real components in your project, then opens a PR",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2132128423225299455",
+      "links": [
+        {
+          "text": "Product · tempo.new",
+          "url": "https://www.tempo.new"
+        }
+      ],
+      "look": "Watch the Designer cursor drag the Floor lamp slider: the canvas runs real components from the dev server, and the right panel shows their real props.",
+      "judge": {
+        "learn": "Each frame runs a real route or component; changing spacing, moving a component or editing a prop writes back to source, and code edits update the canvas. Designers work on their own branch and hand off a pull request. The handoff between mockup and code disappears.",
+        "new": "Design-as-code tools exist; the new part is two-way sync ending in a PR, plus component previews that check whether one change breaks another screen.",
+        "cliche": "The glassy smart-home panel in the promo is a Dribbble staple; the four-years claim comes from the team and cannot be verified."
+      },
+      "note": "The post is @cutetoxicguy's write-up of the @Tempo_Labs product."
+    },
+    {
+      "id": "B2",
+      "title": "630 animation styles for coding agents: a sample clip, a recipe and the source",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2132135958611145121",
+      "links": [],
+      "look": "Watch the thumbnails rolling across the sphere: each tile is a six-second sample of one style, and opening it shows that style's recipe.",
+      "judge": {
+        "learn": "Style is split into three things an agent can use: a clip you can see, a recipe that states the visual choices, and C++ source that runs. The agent gets a reusable implementation instead of adjectives, such as moving the wet-street reflection onto puddles on a pier.",
+        "new": "Style reference libraries are common but mostly images; pairing them with executable source for an agent to adapt is newer.",
+        "cliche": "The sphere gallery is showy; a grid would be easier to scan when picking a style."
+      },
+      "note": "The library is by @petergostev; the post text gives no repository link, so none is listed."
+    },
+    {
+      "id": "B3",
+      "title": "A Gemini team skill: one brief becomes a scrolling 2.5D story page",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2132143514654069065",
+      "links": [],
+      "look": "Watch the speed difference while scrolling: the wooden door in front, the house in the middle, the far mountains. All three are flat images; depth comes from parallax alone.",
+      "judge": {
+        "learn": "The pipeline is explicit: plan five or six scenes including a cover and a finale, generate a 4K background per scene, use it as reference for transparent foreground and midground cutouts, export WebP. Titles can sit between layers, partly hidden by a branch. The layering keeps the style consistent instead of collaged.",
+        "new": "Parallax scrolling is old; packaging scene planning, layered generation and alpha handling into one agent skill is new.",
+        "cliche": "Washi-paper illustration for a Japanese craft brand is a very safe aesthetic, and five or six scenes of the same move get repetitive."
+      },
+      "note": "The post text gives no repository link for the skill, so none is listed."
+    },
+    {
+      "id": "B4",
+      "title": "A Claude-to-Figma guide for designers: connect once, then build in your file",
+      "handle": "techboo_",
+      "url": "https://x.com/techboo_/status/2132200091679162496",
+      "links": [],
+      "look": "Watch Claude reply that it is building the recruiter dashboard with your AuxHR components while the sidebar and top bar get boxed in on the Figma side.",
+      "judge": {
+        "learn": "The flow is one line: write the prompt with a PRD and design system, connect the Figma connector in settings, authorize, return to the chat, and it builds pages from your own components in Figma. The edit is worth copying too: one action and one caption per step.",
+        "new": "Figma MCP is not new; the value is how clearly the authorization steps are recorded, good to hand to designers who do not code.",
+        "cliche": "The closing dashboard is still generic SaaS; the output's ceiling is set by the design system."
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Heisman brand: a classic pose redrawn clean, one system with clear tiers",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2132155839716728891",
+      "links": [
+        {
+          "text": "Case study · abduzeedo.com",
+          "url": "https://abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry/"
+        }
+      ],
+      "look": "Watch the logo system sheet: the same ball-carrier figure scales from the primary mark down to TROPHY and CLUB lockups, with a signature H and the numbers 89 and 90 at the bottom.",
+      "judge": {
+        "learn": "Touching the most famous pose is the riskiest move, and Sibling Rivalry only subtracts: cleaner lines, a clearer silhouette that still reads small. Three tiers, primary mark, sub-brand lockups and signature marks, make the structure obvious; dark leather and gold keep the weight of the award.",
+        "new": "Not a radical rebrand; the new part is turning a handwritten signature, an award ritual, into a usable graphic asset.",
+        "cliche": "Uppercase serif wordmark plus athlete silhouette is the standard sports formula; it wins on restraint and execution."
+      },
+      "note": "Designed by Sibling Rivalry; image is the first one in the post."
+    },
+    {
+      "id": "D2",
+      "title": "Northern Pasta Co. rebrand: a chunky wordmark and loud color-blocked packs",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2132075754196267230",
+      "links": [
+        {
+          "text": "Case study · roleplay.agency",
+          "url": "https://www.roleplay.agency/work/northern-pasta-co"
+        }
+      ],
+      "look": "Watch the center tile: the big letters N, O, R slide past and lock into the NORTHERN PASTA CO. wordmark while the pack colors rotate around it.",
+      "judge": {
+        "learn": "Two things hold the system: a sturdy bold wordmark and one saturated color per flavor. The wordmark breaks into single letters for motion, color separates flavors on the shelf, and illustration only adds mood at the edges.",
+        "new": "Retro bold type with clashing color has been a food-brand trend for years; not new, but the grid collage is paced well.",
+        "cliche": "A Pasta for the People slogan with plaid and hand drawing looks like many DTC food brands."
+      },
+      "note": "Designed by Roleplay; the case-study link is in the author's reply."
+    }
+  ]
+}

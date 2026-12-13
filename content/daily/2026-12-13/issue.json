@@ -1,0 +1,191 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "远的那张多给点时间"
+    },
+    {
+      "id": "A2",
+      "text": "书页卷起来不靠 3D"
+    },
+    {
+      "id": "B1",
+      "text": "画布直接改真组件"
+    },
+    {
+      "id": "D1",
+      "text": "老姿势重画一遍"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "B3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "动效时长按距离算：远的卡片多一点时间，但不翻倍",
+      "handle": "Nil_phy_dreamer",
+      "url": "https://x.com/Nil_phy_dreamer/status/2132065776316080432",
+      "links": [
+        {
+          "text": "模板 · craftUI Team Section 06",
+          "url": "https://www.craftui.space/docs/templates/team-section-06"
+        }
+      ],
+      "look": "看每张照片角上的秒数：离中心近的 0.56s，远的 0.77s；右侧面板同时显示距离、时长和照片实际速度。",
+      "judge": {
+        "learn": "统一时长会让远的卡片“冲”、近的卡片“磨”。作者先量照片要飞多远，再用 T = 0.7s × √(距离÷400px) 换算，夹在 0.56–0.77s 之间，开和关用同一个 T。平方根是关键：距离翻倍，时间只多四成，速度感接近一致又不拖沓。",
+        "new": "“时长随距离变”是 Material 的老原则，新在把公式、上下限和对照面板全摊开，能直接抄进代码。",
+        "cliche": "黑底黑白人像的团队页是常见模板皮；值钱的是那条公式，不是画面。"
+      },
+      "note": "片段截自原帖视频的中段；原帖引用了作者 Part 1 的帖子。"
+    },
+    {
+      "id": "A2",
+      "title": "marijanapav 的速写本：HTML 直接卷页，不用 three.js",
+      "handle": "rpavlini",
+      "url": "https://x.com/rpavlini/status/2132155604730818839",
+      "links": [
+        {
+          "text": "作品 · marijanapav.com/sketchbook",
+          "url": "https://marijanapav.com/sketchbook"
+        }
+      ],
+      "look": "看右页被拖起的那一角：纸面弯曲带着光影，翻过去后整本书缩回桌面。",
+      "judge": {
+        "learn": "页面本身就是 HTML，用 html-in-canvas 做卷曲，Safari 不支持就退成平翻——好效果加一条体面的退路。因为是 HTML，可以服务端渲染出“已经翻开”的书，书签丝带能拖，焦点态也自定义了，还跟随站点配色切换。",
+        "new": "网页翻书效果通常是 WebGL 或图片序列；拿真实 DOM 卷页、还能 SSR 的做法少见。",
+        "cliche": "拟物翻书本身容易变噱头，这里靠手绘内容撑住，换成产品目录就会显得多余。"
+      },
+      "note": "帖子介绍的是 @marijanapav 的个人网站作品。"
+    },
+    {
+      "id": "A3",
+      "title": "CSS 里的三种 balance：标题、末行、整行元素",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2132080138515075521",
+      "links": [],
+      "look": "看紫色标签切换时：标题行长变均匀、正文最后一行不再剩一个词、下方标签换行后两行一样多。",
+      "judge": {
+        "learn": "三件事分清：text-wrap: balance 管短标题的行长均衡；text-wrap: pretty 只防正文末行孤字；flex-wrap: balance 让一排标签分成等长的行。用错了要么没效果，要么在长段落上白费性能。",
+        "new": "前两个属性已上线一段时间；flex-wrap: balance 还是提案阶段，浏览器支持请先查再用。",
+        "cliche": "演示极简到几乎没有设计，信息就是全部价值。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "手风琴展开：动画 grid 行高，而不是 height: auto",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2132060462565175768",
+      "links": [],
+      "look": "看左右两列点开同一个问题：左边答案瞬间弹出，右边从 0 平滑撑开到内容高度。",
+      "judge": {
+        "learn": "height: auto 没有起点数值，过渡不了；把内容包进 grid，让 grid-template-rows 在 0fr 和 1fr 之间过渡，任意高度都能平滑展开，不用 JS 量高度。",
+        "new": "不新，这招 2023 年起就在流传；今天收它是因为对比演示干净，适合当团队规范的示例。",
+        "cliche": "FAQ 手风琴是最常见的组件；新浏览器里 interpolate-size 也能解决同一个问题。"
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Tempo：在画布上改的就是项目里的真组件，改完开 PR",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2132128423225299455",
+      "links": [
+        {
+          "text": "产品 · tempo.new",
+          "url": "https://www.tempo.new"
+        }
+      ],
+      "look": "看“Designer”光标拖动 Floor lamp 的滑块：画布里跑的是开发服务器上的真组件，右侧面板是它的真实属性。",
+      "judge": {
+        "learn": "每个画框都跑项目里的真实路由或组件，改间距、挪组件、改 prop 会写回源码，改代码画布也跟着变；设计师在自己的分支上改，最后以 PR 交给工程师。设计稿和代码之间那道“交接”被拿掉了。",
+        "new": "“设计即代码”的工具不少，新在双向同步加 PR 收口，以及按组件预览检查一处改动会不会把别处挤坏。",
+        "cliche": "宣传片的玻璃质感智能家居面板是 Dribbble 标准件；四年打磨的说法来自团队自述，没法核实。"
+      },
+      "note": "帖子是 @cutetoxicguy 对 @Tempo_Labs 产品的介绍。"
+    },
+    {
+      "id": "B2",
+      "title": "630 种动画风格库：给 coding agent 一段样片、配方和源码",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2132135958611145121",
+      "links": [],
+      "look": "看球面墙上滚动的缩略图：每格是一种风格的 6 秒样片，点开就是这种风格的配方。",
+      "judge": {
+        "learn": "把“风格”拆成三件 agent 能用的东西：看得见的样片、写清视觉选择的配方、能跑的 C++ 源码。给 agent 的不再是形容词，而是可复用的实现，比如把雨夜街道的反光手法搬到码头水洼上。",
+        "new": "风格参考库常见，但大多只给图；配上可执行源码、让 agent 直接改写的做法较新。",
+        "cliche": "球面画廊的展示方式偏炫，挑风格时其实不如网格好扫。"
+      },
+      "note": "风格库作者是 @petergostev；帖子正文没有给出仓库链接，未填。"
+    },
+    {
+      "id": "B3",
+      "title": "Gemini 团队的建站技能：一句需求生成可滚动的 2.5D 故事页",
+      "handle": "cutetoxicguy",
+      "url": "https://x.com/cutetoxicguy/status/2132143514654069065",
+      "links": [],
+      "look": "看滚动时前景木门、中景房屋、远山的速度差：三层都是平面图，景深全靠视差。",
+      "judge": {
+        "learn": "流程讲得清楚：先规划五六幕（含开场和结尾），每幕先生成一张 4K 背景，再以它为参照生成前景、中景的透明抠图，统一导出 WebP；标题可以夹在图层之间，被前景的树枝挡住一角。层级分工让画面风格统一、不拼贴。",
+        "new": "视差滚动是老技法，新在把分幕规划、分层生成、透明通道处理整条打包成 agent 技能。",
+        "cliche": "和纸插画配日式手作品牌，审美很安全；五六幕都是同一个套路，看多了会腻。"
+      },
+      "note": "帖子正文没有给出技能的仓库链接，未填。"
+    },
+    {
+      "id": "B4",
+      "title": "给设计师的 Claude 连 Figma 教程：连上后直接在文件里搭界面",
+      "handle": "techboo_",
+      "url": "https://x.com/techboo_/status/2132200091679162496",
+      "links": [],
+      "look": "看左边 Claude 回复“Building the recruiter dashboard with your AuxHR components”，右边 Figma 里的侧栏和顶栏一块块被框出来。",
+      "judge": {
+        "learn": "把流程讲成一条线：写提示、附 PRD 和设计系统 → 按提示去设置里连 Figma 连接器 → 授权 → 回到对话，它用你自己的组件在 Figma 里搭页面。教程片的剪法也值得学：每一步只留一个动作和一行字幕。",
+        "new": "Figma MCP 本身不新，这条的价值是把授权步骤录得清清楚楚，适合转给不写代码的设计师。",
+        "cliche": "结尾“Real screens. Your design system.”的仪表盘依旧是通用 SaaS 样貌，产出的审美上限还是设计系统给的。"
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Heisman 奖杯品牌：把经典姿势重画干净，一套标识分出主次",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2132155839716728891",
+      "links": [
+        {
+          "text": "案例 · abduzeedo.com",
+          "url": "https://abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry/"
+        }
+      ],
+      "look": "看标识系统表：同一个持球人形从主标识缩到 TROPHY、CLUB 的小标，最下面是手写签名式的 H 和 89、90 编号。",
+      "judge": {
+        "learn": "动最有名的姿势风险最大，Sibling Rivalry 只做减法：线条更干净、剪影更清楚，小尺寸也认得出。标识分三层——主标、子品牌锁定组合、签名标——结构一目了然；配深色皮革和金色，延续奖项的分量。",
+        "new": "不是颠覆式改版，新在签名标把“手写签名”这种奖项仪式感做成可用的图形资产。",
+        "cliche": "衬线大写字标配运动员剪影是体育品牌的常规配方；赢在克制和执行。"
+      },
+      "note": "品牌由 Sibling Rivalry 设计；图片取自原帖第一张。"
+    },
+    {
+      "id": "D2",
+      "title": "Northern Pasta Co. 改版：粗字标配高饱和撞色包装",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2132075754196267230",
+      "links": [
+        {
+          "text": "案例 · roleplay.agency",
+          "url": "https://www.roleplay.agency/work/northern-pasta-co"
+        }
+      ],
+      "look": "看中间那格：大字母 N、O、R 一个个划过，最后锁成“NORTHERN PASTA CO.”字标，周围的包装颜色同时轮换。",
+      "judge": {
+        "learn": "系统靠两件事撑：一个敦实的粗体字标，和一组每个口味一种的高饱和色。字标能拆成单个字母做动态，颜色负责在货架上区分口味，插画只在侧边补情绪。",
+        "new": "复古粗字配撞色是近几年食品品牌的流行路线，算不上新，胜在格子拼贴的展示节奏利落。",
+        "cliche": "“Pasta for the People”式口号加格纹、手绘，和很多 DTC 食品品牌长得像。"
+      },
+      "note": "改版由 Roleplay 设计；原帖附案例链接在作者回复里。"
+    }
+  ]
+}
