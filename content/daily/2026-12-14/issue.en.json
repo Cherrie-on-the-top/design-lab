@@ -1,0 +1,162 @@
+{
+  "reel": [
+    "A1",
+    "A3",
+    "F1"
+  ],
+  "line": [
+    {
+      "id": "A1",
+      "text": "Text that glows like light"
+    },
+    {
+      "id": "A4",
+      "text": "The animation is the progress"
+    },
+    {
+      "id": "B2",
+      "text": "Let the agent see its own UI"
+    },
+    {
+      "id": "F1",
+      "text": "An order book grows into a city"
+    }
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Text on colored backgrounds: plus-lighter instead of opacity",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2132510977698783668",
+      "links": [],
+      "look": "Compare the same white line top and bottom: opacity 0.5 on top turns grey and muddy; plus-lighter below seems to shine out of the blue.",
+      "judge": {
+        "learn": "Opacity averages text and background, so the more saturated the background, the muddier the text. mix-blend-mode: plus-lighter adds the text color to the background, turning the text into light. Use it only on colored or gradient backgrounds; one line of CSS and the reading gets clean. The author says in a reply it is not worth applying everywhere.",
+        "new": "The property is not new; the framing is: averaging versus adding explains the muddiness at a glance.",
+        "cliche": "Blue gradient plus big headline is a stock landing-page skin. The value is the blend mode."
+      },
+      "note": "The original video stacks opacity and plus-lighter top and bottom; the clip is its first 5 seconds."
+    },
+    {
+      "id": "A2",
+      "title": "Slide to confirm as peeling off a protective film",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2132422853207511359",
+      "links": [],
+      "look": "Watch where the handle passes: the pale blue film lifts, curls at the edge with a soft shadow, and the bar turns solid when released.",
+      "judge": {
+        "learn": "The hard part of slide to confirm is showing where it counts. Drawing progress as a film being peeled makes the curled edge the boundary between done and not done, so progress gets a physical meaning and a little tactile pleasure.",
+        "new": "An old component reframed with an everyday gesture; the metaphor fits and stays quiet.",
+        "cliche": "A concept demo: no failure snap-back or accessible alternative shown yet."
+      },
+      "note": "Concept; no public product."
+    },
+    {
+      "id": "A3",
+      "title": "Details from Interfaces magazine: dot-matrix icons, text edit states, flipping cards",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2132523093251801537",
+      "links": [
+        {
+          "text": "Site · interfaces.dev",
+          "url": "https://interfaces.dev/"
+        }
+      ],
+      "look": "Watch the dot-matrix icons light up cell by cell, then the stack of translucent cards flip into a heart.",
+      "judge": {
+        "learn": "The whole site speaks one visual language of dots and hairlines: icons, cards and the heart are built from the same grid, so many animations still feel unified. The headline turns the editing selection box and cursor into decoration, fitting a design engineering magazine.",
+        "new": "Dot-matrix style is not new; using one dot system for icons, illustration and transitions is.",
+        "cliche": "Light grey with a bright blue accent is the default palette of the design engineering scene."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Robot Wi-Fi setup: three signal arcs for three real steps",
+      "handle": "shaatirrr",
+      "url": "https://x.com/shaatirrr/status/2132424096541790660",
+      "links": [],
+      "look": "Watch the three arcs above NEO: each one lights as its card below ticks, and all turn green at the end.",
+      "judge": {
+        "learn": "The animation is not decoration, it is the progress: sending the password, joining the network, reaching the server each own one arc, synced with the checklist. Users see where it is stuck without reading.",
+        "new": "Splitting the Wi-Fi glyph into a step indicator: small and precise.",
+        "cliche": "The layout is a standard centered icon plus checklist; the sync carries it."
+      },
+      "note": "Few likes on the original; picked for craft."
+    },
+    {
+      "id": "B1",
+      "title": "Claude builds a mood board in Figma before the layout, directed by the designer",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2132523881869222222",
+      "links": [],
+      "look": "Watch the canvas order: references and a mood board appear first, then the dark portfolio page with big type.",
+      "judge": {
+        "learn": "The author stresses it was not one prompt: he set every detail, Claude assembled a mood board in Figma, then the layout, then revisions. The lesson is the order of work: let the AI gather and align tone before touching layout.",
+        "new": "The AI works on the Figma canvas and leaves editable layers, closer to a real design process than generated screenshots.",
+        "cliche": "Dark portfolio with a big portrait and red accents is a common template; the image is not the point."
+      },
+      "note": "The original quotes another post by the author; work in progress."
+    },
+    {
+      "id": "B2",
+      "title": "Letting a coding agent see the UI it builds: Storybook + Chromatic MCP",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2132395178556117478",
+      "links": [
+        {
+          "text": "Article · Codrops",
+          "url": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/"
+        }
+      ],
+      "look": "Watch the agent chat on the left: it reads the visual regression results, then fixes the page on the right.",
+      "judge": {
+        "learn": "Agents cannot see the interface, so fixing one thing breaks another. winkerVSbecks writes Storybook stories for every theme, viewport and state; Chromatic runs visual and accessibility checks; the agent reads results through MCP and fixes itself. It gives the AI screenshot-diff eyes and turns review into a pipeline.",
+        "new": "Visual regression testing is old; wiring it into an agent feedback loop is new.",
+        "cliche": "A tutorial with Chromatic product placement: take the method, not the brand."
+      },
+      "note": "Original author winkerVSbecks, shared by Codrops."
+    },
+    {
+      "id": "B3",
+      "title": "A personal house style kit: designed in Paper, shipped as zero-dependency React",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2132471530097393765",
+      "links": [],
+      "look": "Watch the Tray docs page: right under the title it states the gzipped import cost, followed by preview, code and accessibility notes.",
+      "judge": {
+        "learn": "When every tool keeps its own copy of the buttons, they drift. The author moved shared parts into one private package. The craft is in the details: native dialog for dialogs, popover and the top layer for menus and tooltips, motion with CSS transitions, starting-style, scroll timelines and WAAPI, no dependencies besides React, and CI checks the gzipped cost of every part.",
+        "new": "Replacing headless UI libraries with native browser features is the 2026 way to build this.",
+        "cliche": "The dark docs site looks ordinary; read it for the engineering tradeoffs."
+      },
+      "note": "Private package; no public product."
+    },
+    {
+      "id": "B4",
+      "title": "Name it and the AI can build it: six gestures and their names",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2132467030947234208",
+      "links": [],
+      "look": "Watch each demo: swipe a row to archive or delete, pull to refresh, long press for a menu, rubber banding past the end, swipe a photo away.",
+      "judge": {
+        "learn": "Make it feel like an iPhone carries no information; add Swipe Actions is a clear instruction. Treat interaction vocabulary as a design language for AI: Swipe Actions, Pull to Refresh, Long Press, Pinch to Zoom, Rubber Banding, Swipe to Dismiss.",
+        "new": "The content is basics; the new part is positioning it as prompt vocabulary.",
+        "cliche": "A save-for-later list post with limited depth, saved by a demo for each item."
+      }
+    },
+    {
+      "id": "F1",
+      "title": "A Hyperliquid order book drawn as a sci-fi city",
+      "handle": "rightclcksaveas",
+      "url": "https://x.com/rightclcksaveas/status/2132526743596535913",
+      "links": [],
+      "look": "Watch the stacked pink platforms in the middle: they grow and shrink with the orders, surrounded by dense towers.",
+      "judge": {
+        "learn": "Data visualization need not be a chart: order depth becomes building height, and a crowded city reads as a crowded market. The palette is only cyan, pink and neon green on cream, so layers stay readable even when dense.",
+        "new": "Turning financial data into a city you can explore tells a stronger story than candlesticks.",
+        "cliche": "Cyberpunk cities are a creative coding staple; it still needs a legend to be readable as data."
+      },
+      "note": "The author says more is coming; no public product yet."
+    }
+  ]
+}

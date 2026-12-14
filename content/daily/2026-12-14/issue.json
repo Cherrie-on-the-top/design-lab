@@ -1,0 +1,162 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "字要像光一样亮"
+    },
+    {
+      "id": "A4",
+      "text": "动画就是进度"
+    },
+    {
+      "id": "B2",
+      "text": "让 agent 看见自己的界面"
+    },
+    {
+      "id": "F1",
+      "text": "订单簿长成城市"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A3",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "文字压在彩色底上：用 plus-lighter 代替透明度",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2132510977698783668",
+      "links": [],
+      "look": "上下对照看同一行白字：上半 opacity: 0.5，字发灰发脏；下半 plus-lighter，字像从蓝色底里亮出来。",
+      "judge": {
+        "learn": "opacity 是把字色和底色平均，底越饱和字越浑；mix-blend-mode: plus-lighter 是把字色加到底色上，等于让字变成光。只在彩色、渐变底上用，一行 CSS，读感立刻干净。作者在回复里也说：不是全站都要上，只在底色有颜色时才值得。",
+        "new": "属性本身不新，新在把“为什么透明度会脏”讲成加法和平均的区别，一看就记住。",
+        "cliche": "蓝色渐变 + 大标题是常见的落地页皮，值钱的是那一行混合模式。"
+      },
+      "note": "原帖视频是 opacity 与 plus-lighter 的上下对照；片段取开头 5 秒。"
+    },
+    {
+      "id": "A2",
+      "title": "滑动确认做成“撕保护膜”",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2132422853207511359",
+      "links": [],
+      "look": "看滑块经过的地方：浅蓝的膜被拉起、卷边、带一点投影，松手后整条变成实色。",
+      "judge": {
+        "learn": "滑动确认最大的问题是“滑到哪算数”说不清。把进度画成被撕起的膜，已完成和未完成的边界就是那道卷边，进度有了物理意义，也有了一点手感上的爽。",
+        "new": "slide to confirm 是老组件，用“撕膜”这个日常动作重新包装，隐喻贴切且不吵。",
+        "cliche": "概念演示，没有讲失败回弹和无障碍替代，落地前要补。"
+      },
+      "note": "概念稿，没有公开成品。"
+    },
+    {
+      "id": "A3",
+      "title": "Interfaces 杂志的一组细节：点阵图标、文字编辑态、可翻的卡片",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2132523093251801537",
+      "links": [
+        {
+          "text": "站点 · interfaces.dev",
+          "url": "https://interfaces.dev/"
+        }
+      ],
+      "look": "看点阵图标逐格亮起，再看那叠半透明卡片翻转后变成一颗心。",
+      "judge": {
+        "learn": "整站统一用点阵和细描边做视觉语言：图标、卡片、心形都由同一套网点构成，所以动效再多也不散。标题区把“正在编辑”的选框和光标直接做成装饰，契合“设计工程杂志”的身份。",
+        "new": "点阵风不新，新在一套点阵同时承担图标、插图和转场，系统感很强。",
+        "cliche": "浅灰底 + 亮蓝强调色是近年设计工程圈的标配色。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "机器人配网：三道信号弧对应三个真实步骤",
+      "handle": "shaatirrr",
+      "url": "https://x.com/shaatirrr/status/2132424096541790660",
+      "links": [],
+      "look": "看 NEO 头顶的三道弧：每亮一道，下面对应的那张卡片同时打勾，全部完成后一起变绿。",
+      "judge": {
+        "learn": "动画不是装饰，而是进度本身：发送密码、加入网络、连上服务器，各占一道弧，和卡片清单同步。用户既能一眼看出卡在哪一步，也不用读字。",
+        "new": "把 Wi‑Fi 图标拆成步骤指示器，小而准。",
+        "cliche": "版式是标准的居中图标 + 清单，靠的是同步那一下。"
+      },
+      "note": "原帖点赞很少，按手艺入选。"
+    },
+    {
+      "id": "B1",
+      "title": "Claude 在 Figma 里先做情绪板再排版，设计师全程指挥",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2132523881869222222",
+      "links": [],
+      "look": "看画布上的顺序：先出现一堆参考图和情绪板，然后才长出黑底大字的个人主页。",
+      "judge": {
+        "learn": "作者强调不是“一句提示就完事”：每个细节由他定方向，Claude 先在 Figma 里搭情绪板，再排版，再逐处改。值得学的是工作顺序——先让 AI 收集和对齐调性，再动布局。",
+        "new": "AI 直接在 Figma 画布里工作、产出可编辑图层，比生成截图更接近真实设计流程。",
+        "cliche": "黑底大头像、红色点缀的作品集模板很常见；画面本身不是重点。"
+      },
+      "note": "原帖引用了作者另一条帖子；作品仍在进行中。"
+    },
+    {
+      "id": "B2",
+      "title": "让编程 agent 看见自己做的 UI：Storybook + Chromatic MCP",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2132395178556117478",
+      "links": [
+        {
+          "text": "文章 · Codrops",
+          "url": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/"
+        }
+      ],
+      "look": "看左边 agent 的对话：它读到视觉回归结果，再去改右边的页面。",
+      "judge": {
+        "learn": "agent 看不见界面，所以改完一处坏了另一处。作者 winkerVSbecks 为每个主题、视口、状态写 Storybook story，Chromatic 跑视觉和无障碍检查，agent 通过 MCP 读结果再自修。本质是给 AI 一双“截图对比”的眼睛，验收从人工变成流程。",
+        "new": "视觉回归测试是老工具，把它接成 agent 的反馈回路是新的用法。",
+        "cliche": "教程类文章，带 Chromatic 产品露出，取方法不取品牌。"
+      },
+      "note": "原作者 winkerVSbecks，Codrops 转介绍。"
+    },
+    {
+      "id": "B3",
+      "title": "个人“家用组件库”：先在 Paper 设计，再打包成零依赖 React",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2132471530097393765",
+      "links": [],
+      "look": "看 Tray 组件的文档页：标题下一行直接写明 gzip 后的导入体积，下面是预览、代码和无障碍说明。",
+      "judge": {
+        "learn": "每个工具各抄一份按钮，迟早走样；作者把共用部件收成一个私有包。手艺在细节：对话框用原生 dialog，菜单和提示用 popover 与 top layer，动效用 CSS transition、starting-style、scroll timeline 和 WAAPI，除 React 外零依赖，CI 检查每个部件的 gzip 体积。",
+        "new": "大量用浏览器原生能力替代 headless UI 库，是 2026 年的新写法。",
+        "cliche": "深色文档站外观很普通，看的是那段工程取舍。"
+      },
+      "note": "私有包，没有公开成品。"
+    },
+    {
+      "id": "B4",
+      "title": "叫得出名字，AI 才做得出来：6 个手势的标准名",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2132467030947234208",
+      "links": [],
+      "look": "看每格演示：左滑出现归档和删除、下拉刷新、长按浮起菜单、越界回弹、甩走图片。",
+      "judge": {
+        "learn": "“做得像 iPhone”给不出任何信息，“加 Swipe Actions”就是一条明确指令。把交互词汇表当作给 AI 的设计语言：Swipe Actions、Pull to Refresh、Long Press、Pinch to Zoom、Rubber Banding、Swipe to Dismiss。",
+        "new": "内容是基础常识，新在把它定位成提示词词汇。",
+        "cliche": "“收藏备用”式清单帖，深度有限，胜在每个都有演示。"
+      }
+    },
+    {
+      "id": "F1",
+      "title": "把 Hyperliquid 订单簿画成一座科幻城市",
+      "handle": "rightclcksaveas",
+      "url": "https://x.com/rightclcksaveas/status/2132526743596535913",
+      "links": [],
+      "look": "看中央那层层叠起的粉色平台：它们随挂单涨落生长，周围是密密麻麻的楼群。",
+      "judge": {
+        "learn": "数据可视化不一定是图表：把买卖盘深度变成建筑层高，城市的拥挤就是市场的拥挤。配色只用青、粉、荧光绿三色加奶白底，再密也分得清层次。",
+        "new": "把金融数据做成可游览的城市，叙事感比 K 线强得多。",
+        "cliche": "赛博朋克城市是创意编程的常客，读数还得配图例才算可用。"
+      },
+      "note": "作者说后续还会更新，暂无公开成品。"
+    }
+  ]
+}
