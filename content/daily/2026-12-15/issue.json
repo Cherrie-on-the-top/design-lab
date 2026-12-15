@@ -1,0 +1,183 @@
+{
+  "line": [
+    {
+      "id": "A2",
+      "text": "字母会被风吹软"
+    },
+    {
+      "id": "B2",
+      "text": "让 agent 把系统画成图"
+    },
+    {
+      "id": "B3",
+      "text": "设计跑偏，先修流程"
+    }
+  ],
+  "reel": [
+    "A2",
+    "B2",
+    "A1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "DialKit 3.0：调动效的参数面板，改完直接存回代码",
+      "handle": "joshpuckett",
+      "url": "https://x.com/joshpuckett/status/2132840248061358099",
+      "links": [
+        {
+          "text": "产品 · dialkit.dev",
+          "url": "https://www.dialkit.dev/"
+        }
+      ],
+      "look": "看底部深色面板：拖 Rotation 旋钮，药瓶跟着转；后面 Copies 从 1 加到 5，卡片一张张摊开。",
+      "judge": {
+        "learn": "每个参数一个控件，值一变，画面立刻兑现。作者说改好的值能直接存回代码，不用再写提示。调动效不该靠猜数字、刷新、再猜。",
+        "new": "3.0 新增 9 种控件，加上随机、重置、路径编辑。",
+        "cliche": "深色圆角浮层面板是常见长相；值钱的是“值→画面”之间没有延迟。"
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "页脚字标：光标扫过像一阵风，字母变软变暖再平复",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2132841796921409654",
+      "links": [],
+      "look": "看光标扫过「Grain」：碰到的字母变软、发暖，然后慢慢冷却；背后近处沙丘移得最多，远山几乎不动。",
+      "judge": {
+        "learn": "作者用一张深度图驱动视差：近沙丘动得最多，山几乎不动，天空不动。一张图就有了纵深。页脚是最没人看的地方，一个小动作就能把人留住。",
+        "new": "把“风吹过”的意象落到字标上，变软、升温、再冷却，交互有呼吸，不是一次性的特效。",
+        "cliche": "大字压风景图的页脚并不新，新在字母对光标的反应。"
+      },
+      "note": "作者说这是正在做的页脚，原帖没有公开链接。"
+    },
+    {
+      "id": "A3",
+      "title": "Workflow Monitor：看 agent 在浏览器里操作，每次点击实时记进时间线",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2132873463753023974",
+      "links": [],
+      "look": "看上半部 agent 在表单里点选，下半部的事件轨道同步记下每一次点击。",
+      "judge": {
+        "learn": "agent 的操作人看不见，作者把它变成一条能读的日志轨道，画面和记录上下对齐。人能核对它点了哪里，信任来自可追溯。",
+        "new": "浏览器画面配事件轨道，像剪辑软件的时间线，也给了深色版。",
+        "cliche": "时间线组件本身不新。"
+      },
+      "note": "原帖没有给出组件链接。"
+    },
+    {
+      "id": "A4",
+      "title": "Horizon：专注计时器，动效、颜色、声音一起设计",
+      "handle": "_bruwilliam",
+      "url": "https://x.com/_bruwilliam/status/2132566163276366312",
+      "links": [
+        {
+          "text": "案例与原型 · bruwilliam.com",
+          "url": "https://bruwilliam.com/project/horizon"
+        }
+      ],
+      "look": "看数字：在 25、15、45 分钟之间切换时数字怎么换，开始后倒计时一秒一跳。",
+      "judge": {
+        "learn": "范围小，做得深：一个计时器，同时琢磨动效、颜色、声音。Figma 设计，Rive 实装，交出来的是能玩的原型，不是静帧。",
+        "new": "作者把声音也当作设计变量（片段无声，看不到这一层）。",
+        "cliche": "番茄钟是练手常客，淡紫粉渐变也常见。"
+      },
+      "note": "原帖点赞很少，按手艺入选。"
+    },
+    {
+      "id": "B1",
+      "title": "Paper 组件：跑真代码的设计组件，改完同步回代码",
+      "handle": "stephenhaney",
+      "url": "https://x.com/stephenhaney/status/2132886764851462572",
+      "links": [
+        {
+          "text": "产品 · paper.design",
+          "url": "https://paper.design"
+        }
+      ],
+      "look": "看 Mint 卡片和右侧代码面板：画布上一改，代码跟着变，“Sync back to code”。",
+      "judge": {
+        "learn": "设计稿和代码是同一份源：组件跑真代码，变体不用 detach，改完同步回代码。作者在回复里说，组件能带上文件名、导出名甚至提交号，agent 能顺着找到出处。",
+        "new": "为 agent 重做的组件：slots、overrides、代码同步。",
+        "cliche": "绿植主题的宣传片是常规 demo；作者回复说目前改组件还要通过 agent，画布上直接编辑以后再加。"
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Cursor 里的 agent 读完代码库，在 tldraw 画布上画出整条流程",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2132869306639859825",
+      "links": [],
+      "look": "看聊天窗口里长出的那张图：上传、存储、转码三块区域，箭头连起每一步。",
+      "judge": {
+        "learn": "先读代码，再画图，一次画了 54 个形状，图就在聊天里，能直接改。这正是“把流程讲清楚”的做法：让 agent 把系统画成分区流程图，人一眼看懂结构。",
+        "new": "产出是可编辑的 tldraw 画布，不是一张死图片。",
+        "cliche": "默认的粉紫绿色块，连线交叉多、字小，拿去汇报还得人整理。"
+      },
+      "note": "原帖说用的是 tldraw MCP，没有给链接。"
+    },
+    {
+      "id": "B3",
+      "title": "AI 设计越改越走样？先给所有 agent 定一套设计核心和流程",
+      "handle": "putrikarunian",
+      "url": "https://x.com/putrikarunian/status/2132596765929181502",
+      "links": [],
+      "look": "看同一个提示交给 opus：上面只有代码库，出来的是通用蓝色 SaaS 页；下面加了设计核心，直接用上了自家真实的 demo。",
+      "judge": {
+        "learn": "跑偏的根子在流程：一个 agent 自创了样式，其他 agent 跟着抄，抄着抄着就走了样。作者的办法是先定一套设计核心和流程，所有 agent 写代码前都要过一遍。她拿同一个请求测了 opus、sonnet、codex。",
+        "new": "设计系统不只是一堆文件，还得是必经的流程：代码库里有组件和 md，没有批准过的流程，每个 agent 照样各解各的。",
+        "cliche": "前后对比图是常见的说服手法，测试细节以原帖为准。"
+      },
+      "note": "原帖 3 张图，网站只放第 1 张（opus）。"
+    },
+    {
+      "id": "B4",
+      "title": "Miniature Atlas：把旅行记忆变成可交互微缩旅程的 Agent Skill",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2132687090034811178",
+      "links": [
+        {
+          "text": "GitHub · RongleCat/miniature-atlas",
+          "url": "https://github.com/RongleCat/miniature-atlas"
+        }
+      ],
+      "look": "看小火车过桥，镜头顺着一条路线推到瀑布；后面切到夜里，湖面上一串萤火。",
+      "judge": {
+        "learn": "skill 封装的是叙事结构，不只是画风：一条连续路线，沿途有能摸的细节和能改变结局的选择。仓库里还带了场景模板和视觉校准工具。",
+        "new": "skill 交出的是可交互的微缩场景，不是一张图。",
+        "cliche": "移轴微缩加秋色是老套路，景深模糊也用得太重。"
+      },
+      "note": "发帖人 dextune 介绍的是别人的项目，原作者是 GitHub 用户 RongleCat。"
+    },
+    {
+      "id": "D1",
+      "title": "UNNO 山地车品牌识别：字标出自车架几何，菱形点阵切开照片",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2132925190887952464",
+      "links": [],
+      "look": "看橙黑菱形点阵：它从照片边缘长出来，把车手和车架切成像素。",
+      "judge": {
+        "learn": "字标早年就照车架的几何画出来，这次整套识别围着它展开。菱形图形把“精密工程”翻成画面语言，一个亮橙色撑起整个系统。",
+        "new": "用位图菱形切开运动照片，数字感靠图形，不靠渐变。",
+        "cliche": "黑白照片配一枚强调色，是运动品牌的常规打法。"
+      },
+      "note": "识别由 Mucho 设计，帖子是 abduzeedo 转介；介绍文章在 abduzeedo.com。"
+    },
+    {
+      "id": "F1",
+      "title": "Moho 的 2D 角色放进 Blender 的 3D 夜景",
+      "handle": "ikatsuhayashi",
+      "url": "https://x.com/ikatsuhayashi/status/2132909314268348801",
+      "links": [],
+      "look": "看人物身上的平涂和背后楼里流动的灯光：人是 Moho 做的 2D，楼是 Blender 的 3D。",
+      "judge": {
+        "learn": "2D 进 3D，难在统一光色。两层都压在同一套深蓝夜色里，3D 的体积感没有吃掉 2D 的线条。",
+        "new": "混合工作流的小试验，不新，但做得干净。",
+        "cliche": "原片只有 3 秒，看不出镜头一动两层会不会穿帮。"
+      },
+      "note": "原片 3 秒，网站放全片。"
+    }
+  ]
+}

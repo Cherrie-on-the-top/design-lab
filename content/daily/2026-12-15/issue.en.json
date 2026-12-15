@@ -1,0 +1,183 @@
+{
+  "line": [
+    {
+      "id": "A2",
+      "text": "Letters the wind can soften"
+    },
+    {
+      "id": "B2",
+      "text": "Let the agent draw the system"
+    },
+    {
+      "id": "B3",
+      "text": "Drifting design? Fix the process"
+    }
+  ],
+  "reel": [
+    "A2",
+    "B2",
+    "A1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "DialKit 3.0: a tuning panel for motion that saves values straight to code",
+      "handle": "joshpuckett",
+      "url": "https://x.com/joshpuckett/status/2132840248061358099",
+      "links": [
+        {
+          "text": "Product · dialkit.dev",
+          "url": "https://www.dialkit.dev/"
+        }
+      ],
+      "look": "Watch the dark panel: drag the Rotation dial and the bottle turns; then Copies goes from 1 to 5 and the cards fan out.",
+      "judge": {
+        "learn": "One control per parameter, and every change lands on screen instantly. The author says tuned values save back to code with no prompt. Tuning motion should not be guess, reload, guess again.",
+        "new": "3.0 adds 9 control types, plus shuffle, reset and path editing.",
+        "cliche": "A dark rounded floating panel is a familiar look; the value is zero lag between number and picture."
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "A footer wordmark: the cursor moves like a gust, letters soften, warm up, then settle",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2132841796921409654",
+      "links": [],
+      "look": "Watch the cursor cross the word Grain: touched letters soften and glow warmer, then cool down; the near dunes shift most, the far mountains barely move.",
+      "judge": {
+        "learn": "A single depth map drives the parallax: near dunes move most, mountains barely, the sky stays put. One image, real depth. The footer is the least-read spot on a page, and one small gesture keeps people there.",
+        "new": "The idea of a gust is mapped onto the wordmark itself: soften, warm, cool down. It breathes instead of firing once.",
+        "cliche": "Big type over a landscape is not new; the response to the cursor is."
+      },
+      "note": "The author says this footer is still in progress; no public link in the post."
+    },
+    {
+      "id": "A3",
+      "title": "Workflow Monitor: watch an agent work in its browser, every click logged live on a timeline",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2132873463753023974",
+      "links": [],
+      "look": "Watch the agent click through a form up top while the event track below logs each click in sync.",
+      "judge": {
+        "learn": "Agent actions are invisible to people, so the author turns them into a readable log track aligned with the screen. You can check where it clicked; trust comes from traceability.",
+        "new": "Browser view plus event track, like an editing timeline, with a dark version too.",
+        "cliche": "The timeline component itself is not new."
+      },
+      "note": "The post gives no link to the component."
+    },
+    {
+      "id": "A4",
+      "title": "Horizon: a focus timer where motion, colour and sound are designed together",
+      "handle": "_bruwilliam",
+      "url": "https://x.com/_bruwilliam/status/2132566163276366312",
+      "links": [
+        {
+          "text": "Case study and prototype · bruwilliam.com",
+          "url": "https://bruwilliam.com/project/horizon"
+        }
+      ],
+      "look": "Watch the digits: how they change between 25, 15 and 45 minutes, then tick down second by second.",
+      "judge": {
+        "learn": "Small scope, deep work: one timer, with motion, colour and sound considered together. Designed in Figma, built in Rive, delivered as a playable prototype rather than stills.",
+        "new": "The author treats sound as a design variable (the clip is silent, so that layer is not visible here).",
+        "cliche": "Pomodoro timers are a standard exercise, and the lilac-to-pink gradient is common."
+      },
+      "note": "Few likes on the post; picked for craft."
+    },
+    {
+      "id": "B1",
+      "title": "Paper components: design components that run real code and sync back to it",
+      "handle": "stephenhaney",
+      "url": "https://x.com/stephenhaney/status/2132886764851462572",
+      "links": [
+        {
+          "text": "Product · paper.design",
+          "url": "https://paper.design"
+        }
+      ],
+      "look": "Watch the Mint card and the code panel on the right: change it on the canvas and the code follows, Sync back to code.",
+      "judge": {
+        "learn": "Design and code share one source: components run real code, variants need no detaching, and edits sync back. In replies the author says a component can carry its file name, export name, even the commit, so an agent can trace where it came from.",
+        "new": "Components rebuilt for agents: slots, overrides, code sync.",
+        "cliche": "A plant-themed launch video is a standard demo; per the author's replies, editing still goes through the agent for now, with simple on-canvas edits coming later."
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "An agent in Cursor reads a codebase and draws the whole flow on a tldraw canvas",
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2132869306639859825",
+      "links": [],
+      "look": "Watch the diagram grow inside the chat: upload, storage and transcode zones, with arrows linking each step.",
+      "judge": {
+        "learn": "Read the code first, then draw: 54 shapes in one go, right in the chat, and still editable. This is how to make a process legible: have the agent draw the system as a zoned flow chart so people see the structure at a glance.",
+        "new": "The output is an editable tldraw canvas, not a dead image.",
+        "cliche": "Default pink, purple and green blocks, crossing lines, tiny text; it still needs a human pass before it goes in a report."
+      },
+      "note": "The post says it uses the tldraw MCP; no link given."
+    },
+    {
+      "id": "B3",
+      "title": "AI design drifting further with each build? Give every agent one design core and process first",
+      "handle": "putrikarunian",
+      "url": "https://x.com/putrikarunian/status/2132596765929181502",
+      "links": [],
+      "look": "Same prompt to opus: with only the codebase it produces a generic blue SaaS page; with the design core it uses the team's real demo.",
+      "judge": {
+        "learn": "The drift starts in the process: one agent invents a style, the others copy it, and copies of copies wander off. The author's fix is a design core and process that every agent runs through before writing code. She tested the same request on opus, sonnet and codex.",
+        "new": "A design system is not just files, it has to be a required step: the codebase had components and md files, yet without an approved process each agent read them differently.",
+        "cliche": "Before and after images are a familiar persuasion device; see the original post for test details."
+      },
+      "note": "The post has 3 images; the site shows only the first (opus)."
+    },
+    {
+      "id": "B4",
+      "title": "Miniature Atlas: an Agent Skill that turns travel memories into interactive miniature journeys",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2132687090034811178",
+      "links": [
+        {
+          "text": "GitHub · RongleCat/miniature-atlas",
+          "url": "https://github.com/RongleCat/miniature-atlas"
+        }
+      ],
+      "look": "Watch the little train cross the bridge as the camera follows a route to the waterfall, then cut to night and a line of fireflies over the lake.",
+      "judge": {
+        "learn": "The skill packages narrative structure, not just a style: one continuous route, touchable details along the way, choices that change the ending. The repo also ships scene templates and a visual calibration tool.",
+        "new": "The skill outputs an explorable miniature scene, not a single image.",
+        "cliche": "Tilt-shift miniatures in autumn colours are an old trick, and the depth-of-field blur is heavy."
+      },
+      "note": "dextune is sharing someone else's project; the author is GitHub user RongleCat."
+    },
+    {
+      "id": "D1",
+      "title": "UNNO mountain bike identity: a logotype drawn from frame geometry, diamond pixels cutting through photos",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2132925190887952464",
+      "links": [],
+      "look": "Watch the orange and black diamond pattern grow from the photo edges, cutting rider and frame into pixels.",
+      "judge": {
+        "learn": "The logotype was drawn from the bike frame geometry years ago, and the full identity now grows around it. The diamond graphics translate precision engineering into a visual language, and one bright orange holds the system together.",
+        "new": "Bitmap diamonds slice action photos, so the digital feel comes from graphics, not gradients.",
+        "cliche": "Black and white photos plus one accent colour is the standard sports brand move."
+      },
+      "note": "Identity by Mucho, shared by abduzeedo; the write-up is on abduzeedo.com."
+    },
+    {
+      "id": "F1",
+      "title": "A 2D Moho character placed in a 3D Blender night scene",
+      "handle": "ikatsuhayashi",
+      "url": "https://x.com/ikatsuhayashi/status/2132909314268348801",
+      "links": [],
+      "look": "Watch the flat-shaded figure against the moving lights in the building behind: the figure is 2D from Moho, the building 3D from Blender.",
+      "judge": {
+        "learn": "Putting 2D into 3D is hard because the light and colour must match. Both layers sit in the same deep blue night, and the 3D volume does not swallow the 2D linework.",
+        "new": "A small hybrid workflow test: not new, but clean.",
+        "cliche": "The clip is only 3 seconds, so you cannot tell whether the layers hold up once the camera moves."
+      },
+      "note": "The original is 3 seconds; the site shows all of it."
+    }
+  ]
+}
