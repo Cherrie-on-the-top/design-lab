@@ -1,0 +1,175 @@
+{
+  "line": [
+    {
+      "id": "A4",
+      "text": "Closing should be faster than opening"
+    },
+    {
+      "id": "B1",
+      "text": "One sentence makes a word jump"
+    },
+    {
+      "id": "D2",
+      "text": "An edition number hidden in a beach ball"
+    }
+  ],
+  "reel": [
+    "A4",
+    "B1",
+    "A3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "Staggered list entrance, capped at the sixth item",
+      "links": [],
+      "look": "Watch the list cascade top to bottom: the first rows wait their turn, the rest stop queuing and land with the sixth.",
+      "judge": {
+        "learn": "One line of CSS: transition-delay: calc(min(sibling-index(), 6) * 40ms). Uncapped, row 30 waits 1.2s; with min() any list is in by 540ms. A stagger guides the eye, it should not make people wait in line.",
+        "new": "The index comes from CSS sibling-index(), no JS variables per row. The function is new, so check browser support before shipping.",
+        "cliche": "Staggered entrances are old. The cap is the only new move."
+      },
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2133261952277443055"
+    },
+    {
+      "id": "A2",
+      "title": "Deploy progress card: gradients and fine dots carry the progress",
+      "links": [],
+      "look": "Watch the top of the card: the status word moves from preparing to building, deploying, going live while the dot grid and lilac gradient drift behind it; below, each dotted spinner turns into a green check.",
+      "judge": {
+        "learn": "The headline changes one word; the sense of progress lives in the gradient and dots. No progress bar, yet you can tell it is moving. Finished steps swap dots for a green check, so hierarchy is instant.",
+        "new": "A dot grid as the texture of progress adds depth a plain spinner lacks.",
+        "cliche": "White rounded card plus step list is the classic deploy screen layout."
+      },
+      "note": "No public link in the post.",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2133219066382827598"
+    },
+    {
+      "id": "A3",
+      "title": "Motion Pieces 055: draw a line and it grows feet and walks off",
+      "links": [
+        {
+          "text": "demo · Finds Its Feet",
+          "url": "https://motion-pieces.pages.dev/finds-its-feet/"
+        }
+      ],
+      "look": "Watch the freshly drawn line: once the stroke ends it grows a face and feet; wide shapes walk on four legs, tall ones on two.",
+      "judge": {
+        "learn": "One rule, per the author: aspect ratio decides the number of legs. A careless stroke goes in, a character comes out. Generative interaction is fun when the rule is that legible.",
+        "new": "The user's own stroke becomes the body, instead of picking a stock character.",
+        "cliche": "Hand-drawn line work on yellow is a common creative-coding look."
+      },
+      "handle": "TONASY99",
+      "url": "https://x.com/TONASY99/status/2133186674796478538"
+    },
+    {
+      "id": "A4",
+      "must": true,
+      "title": "Exit animations should be faster than entrances: why, and by how much",
+      "links": [],
+      "look": "Watch the two modals side by side: same click, same moment, the right one is gone first; captions list three fixes: about 20% shorter, ease-out, fade and shrink 2%.",
+      "judge": {
+        "learn": "On the way in your eyes follow it, so it gets time; on the way out you have already decided, and every extra moment is drag. Three moves: 250ms in, 200ms out; ease-out so it leaves the moment you click; a smaller move, fade plus 2% shrink, no slide back.",
+        "new": "The idea is not new. The side-by-side breakdown of why is what makes it stick.",
+        "cliche": "Dark UI with timing labels is a familiar tutorial format."
+      },
+      "note": "The craftui.space link in the post is the author's paid component library, not this tip, so it is not listed.",
+      "handle": "Nil_phy_dreamer",
+      "url": "https://x.com/Nil_phy_dreamer/status/2133228355629498485"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Cinetic v3: a motion design skill for Codex and Claude Code",
+      "links": [
+        {
+          "text": "GitHub · Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ],
+      "look": "Watch the prompt Make the word jump: the word hops, blue and orange ink bursts, then spreads into a river-textured layout; later ink switches from Cobalt to Coral and the color follows.",
+      "judge": {
+        "learn": "The author says this launch film was made with Cinetic: give an agent a prompt or brief and get a film written in code. The lesson is the editable examples (examples/jump) the agent can adapt, instead of describing motion from scratch each time.",
+        "new": "Motion moves from timeline software into code, with parameters you edit directly, like ink = \"Coral\".",
+        "cliche": "Big type, fast cuts, planets, a spinning card wall: standard launch-film rhythm. A collage reel hides how it holds up inside a real product UI."
+      },
+      "handle": "LexnLin",
+      "url": "https://x.com/LexnLin/status/2133244776971698626"
+    },
+    {
+      "id": "B2",
+      "title": "Bin of parts: Caleb Porzio's favorite AI design workflow",
+      "links": [],
+      "look": "Watch the canvas in the screen recording: small components laid out in a grid, then the author selects a few and assembles a new version.",
+      "judge": {
+        "learn": "The author calls it a bin of parts. From the footage: lay out a pile of candidate pieces first, then pick and assemble, which is easier to steer than asking AI for a whole page. Details are in the original video.",
+        "new": "AI produces parts, not pages, and the human keeps the editing call.",
+        "cliche": "Talking head plus screen recording tutorial format."
+      },
+      "note": "The post runs about 2 minutes; the clip comes from the screen recording. No public link.",
+      "handle": "calebporzio",
+      "url": "https://x.com/calebporzio/status/2133233093347525083"
+    },
+    {
+      "id": "B3",
+      "title": "Figma design system guidelines: edit in the editor, ask the agent, or change via MCP",
+      "links": [],
+      "look": "Watch the prompt Update the design system guidelines for empty states..., then the agent writes the empty-state rules into the guidelines doc.",
+      "judge": {
+        "learn": "The system's rules (anti-patterns, primary color use, empty states) live as md files an agent can read, shared by people and agents. Guidelines go from a PDF to an executable input.",
+        "new": "Figma makes guidelines an object you can add, edit or remove through MCP.",
+        "cliche": "The colorful wave transitions are launch-video packaging."
+      },
+      "handle": "figma",
+      "url": "https://x.com/figma/status/2133283033239396511"
+    },
+    {
+      "id": "B4",
+      "title": "tldraw Mermaid mindmaps: nodes without brackets land as plain text",
+      "links": [
+        {
+          "text": "Product · tldraw.com",
+          "url": "https://www.tldraw.com/"
+        }
+      ],
+      "look": "Watch Before to After: every node used to sit in a box; now only the central weekend node and a few branches keep boxes, leaves become colored plain text, and lines connect straight to the words.",
+      "judge": {
+        "learn": "Hierarchy comes from box or no box: trunk boxed, leaves just text. The map loosens up and the reading order gets clear. The same rule works when you have an agent draw flows or mindmaps.",
+        "new": "Brackets in the Mermaid syntax map directly to boxes, so syntax becomes visual hierarchy.",
+        "cliche": "A small change; mindmaps themselves are nothing new."
+      },
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2133171047319150617"
+    },
+    {
+      "id": "D1",
+      "title": "MOKA brand identity exploration: a round, retro wordmark",
+      "links": [],
+      "look": "Watch the wordmark go from hollow outline to solid dark coffee on a cream ground.",
+      "judge": {
+        "learn": "Two colors only, cream and coffee brown, matching the name. Fat round strokes and letters squeezed together like melting foam: name and shape say the same thing.",
+        "new": "Not new: chunky 70s lettering is a current coffee-brand trend.",
+        "cliche": "Bubble type plus cream is a stock coffee-shop identity. Study how the letters interlock, not the overall mood."
+      },
+      "note": "The post has 2 images and 2 videos; the clip is from the first video.",
+      "handle": "ui_jaymez",
+      "url": "https://x.com/ui_jaymez/status/2133102328412823961"
+    },
+    {
+      "id": "D2",
+      "title": "Festival d'ete de Quebec, 58th edition: a squished beach ball",
+      "links": [],
+      "look": "Watch the ball on the poster: 5 stripes on top, 8 below, together 58; the ball is squashed and stretched as if squeezed.",
+      "judge": {
+        "learn": "The edition number hides in the stripe count (5 over 8, per the post), and the No 5 8 strip at the top repeats it. One object carries both summer and which edition.",
+        "new": "The number becomes the object's structure, not a figure in the corner.",
+        "cliche": "Hot pink and orange clashes are standard summer event palettes."
+      },
+      "note": "Work by Baillat Studio; the post is abduzeedo's write-up. Images only, so a still is shown.",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2133061179463586081"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "line": [
+    {
+      "id": "A4",
+      "text": "关门要比开门快"
+    },
+    {
+      "id": "B1",
+      "text": "一句话让字跳起来"
+    },
+    {
+      "id": "D2",
+      "text": "把届数藏进沙滩球"
+    }
+  ],
+  "reel": [
+    "A4",
+    "B1",
+    "A3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "列表错开入场：延迟封顶在第 6 项",
+      "links": [],
+      "look": "看列表从上往下错开出现：前几行一行等一行，后面的不再排队，跟着第六行一起落下。",
+      "judge": {
+        "learn": "一行 CSS：transition-delay: calc(min(sibling-index(), 6) * 40ms)。不封顶，第 30 行要等 1.2 秒；min() 封顶后，任何长度的列表 540ms 内出齐。错开是为了带视线，不是让人排队。",
+        "new": "序号直接用 CSS 的 sibling-index() 取，不用 JS 给每行写变量。这个函数还新，上线前先查浏览器支持。",
+        "cliche": "错开入场是老招，新的只有封顶这一刀。"
+      },
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2133261952277443055"
+    },
+    {
+      "id": "A2",
+      "title": "部署进度卡：用渐变和细点阵表现进度",
+      "links": [],
+      "look": "看卡片顶部：状态词从 preparing 换到 building、deploying、going live，背后的点阵和淡紫渐变跟着流动；下面四步的虚点 spinner 一个个变成绿勾。",
+      "judge": {
+        "learn": "标题只换一个词，进度感交给背景的渐变和点阵。不放进度条，也看得出它在走。每步完成时，虚点换成绿勾，主次一眼分清。",
+        "new": "把点阵当进度的底纹，比单纯转圈多了一层纵深。",
+        "cliche": "白底圆角卡加步骤清单，是部署界面的老格局。"
+      },
+      "note": "原帖没有公开链接。",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2133219066382827598"
+    },
+    {
+      "id": "A3",
+      "title": "Motion Pieces 055：画一条线，它长出脚走开",
+      "links": [
+        {
+          "text": "demo · Finds Its Feet",
+          "url": "https://motion-pieces.pages.dev/finds-its-feet/"
+        }
+      ],
+      "look": "看刚画出的那根线：收笔后长出脸和脚，横长的用四条腿走，竖长的用两条腿走。",
+      "judge": {
+        "learn": "规则只有一条：长宽比决定几条腿（作者原话）。输入是随手一笔，输出却有了性格。生成式交互好玩，靠的是一条说得清的规则。",
+        "new": "用户的笔迹就是角色的身体，不是从现成角色里挑。",
+        "cliche": "黄底线描的手绘感创意编码小品很常见。"
+      },
+      "handle": "TONASY99",
+      "url": "https://x.com/TONASY99/status/2133186674796478538"
+    },
+    {
+      "id": "A4",
+      "must": true,
+      "title": "退场动画要比入场快：为什么、快多少",
+      "links": [],
+      "look": "看并排的两个弹窗：同一时刻点关闭，右边那个先消失；字幕依次给出三条改法：短约 20%、ease-out、只淡出缩 2%。",
+      "judge": {
+        "learn": "入场时眼睛要跟着它，所以给时间；关掉时你已经做完决定，它多留一刻都是拖累。三条做法：250ms 进、200ms 出；用 ease-out，点下就开始走；动作更小，淡出加缩 2%，不往回滑。",
+        "new": "道理不新，新在把为什么拆成并排对照，一次讲透。",
+        "cliche": "深色界面加时长标注的教学片格式常见。"
+      },
+      "note": "原帖附的 craftui.space 是作者的付费组件库，不是这条技巧的成品，没放进链接。",
+      "handle": "Nil_phy_dreamer",
+      "url": "https://x.com/Nil_phy_dreamer/status/2133228355629498485"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Cinetic v3：给 Codex / Claude Code 用的动效设计 skill",
+      "links": [
+        {
+          "text": "GitHub · Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ],
+      "look": "看打字框里的「Make the word jump」：字跳起来，蓝橙墨迹炸开，接着铺成河道纹理的版面；后面 ink 从 Cobalt 改成 Coral，颜色跟着换。",
+      "judge": {
+        "learn": "作者说这支发布片就是用 Cinetic 做的：给 agent 一句提示或一份简报，出来的是用代码写的片子。值得学的是它附了可改的示例（examples/jump），agent 照着改，不用每次从零描述动效。",
+        "new": "动效从时间线软件挪进代码，参数可以像 ink = \"Coral\" 这样直接改。",
+        "cliche": "大字、快切、星球、旋转卡墙，是 launch 片的常见节奏。拼贴式展示看不出它放进真实产品界面时的质量。"
+      },
+      "handle": "LexnLin",
+      "url": "https://x.com/LexnLin/status/2133244776971698626"
+    },
+    {
+      "id": "B2",
+      "title": "「零件箱」：Caleb Porzio 最常用的 AI 设计流程",
+      "links": [],
+      "look": "看录屏里的画布：一格格小部件排成网格，作者框选其中几块，拿去拼新的一版。",
+      "judge": {
+        "learn": "作者把这套叫 bin of parts（零件箱）。从画面看，是先铺出一堆可选的小部件，再挑、再拼，比让 AI 一次吐整页好控。细节以原视频讲解为准。",
+        "new": "AI 不直接出整页，而是出零件给人挑，人保住取舍权。",
+        "cliche": "对镜讲解加录屏的教程格式。"
+      },
+      "note": "原帖约 2 分钟，片段截自录屏部分；没有公开链接。",
+      "handle": "calebporzio",
+      "url": "https://x.com/calebporzio/status/2133233093347525083"
+    },
+    {
+      "id": "B3",
+      "title": "Figma 设计系统规范：编辑器里改、让 agent 改、经 MCP 增删",
+      "links": [],
+      "look": "看提示框里输入 Update the design system guidelines for empty states...，agent 随后把空状态的规范写进 guidelines 文档。",
+      "judge": {
+        "learn": "设计系统的规矩（反面案例、主色用法、空状态）写成 agent 读得懂的 md 文件，人和 agent 用同一份。规范从一份 PDF 变成可以执行的输入。",
+        "new": "官方把 guidelines 做成能经 MCP 增删的对象。",
+        "cliche": "彩色波浪转场是官方发布片的营销包装。"
+      },
+      "handle": "figma",
+      "url": "https://x.com/figma/status/2133283033239396511"
+    },
+    {
+      "id": "B4",
+      "title": "tldraw 导入 Mermaid 思维导图：不带括号的节点落成纯文字",
+      "links": [
+        {
+          "text": "产品 · tldraw.com",
+          "url": "https://www.tldraw.com/"
+        }
+      ],
+      "look": "看 Before 到 After：之前每个节点都套着框；之后只有中心的 weekend 和几个分支还有框，叶子节点变成彩色纯文字，连线直接接到字上。",
+      "judge": {
+        "learn": "层级靠有没有框来分：主干有框，叶子只是字。图一下子松了，读的顺序也清楚。让 agent 画流程图、导图时，同样的规则可以直接用。",
+        "new": "Mermaid 写法里有没有括号，直接对应有没有框，语法就是视觉层级。",
+        "cliche": "改动很小，思维导图本身没新意。"
+      },
+      "handle": "tldraw",
+      "url": "https://x.com/tldraw/status/2133171047319150617"
+    },
+    {
+      "id": "D1",
+      "title": "MOKA 品牌识别探索：圆胖的复古字标",
+      "links": [],
+      "look": "看字标从空心描边一下填满深咖色，底是奶油色。",
+      "judge": {
+        "learn": "只用两色：奶油底、咖啡棕，跟名字摩卡对上。笔画肥圆，字母互相挤着，像化开的奶泡，名字和形状说的是同一件事。",
+        "new": "不新：70 年代式圆胖字是近年咖啡品牌的流行做法。",
+        "cliche": "泡泡字加奶油色是咖啡店识别的高频套路。看它字母怎么咬合，别抄整体调子。"
+      },
+      "note": "原帖有 2 张图、2 段视频，片段取第 1 段视频。",
+      "handle": "ui_jaymez",
+      "url": "https://x.com/ui_jaymez/status/2133102328412823961"
+    },
+    {
+      "id": "D2",
+      "title": "魁北克夏季音乐节第 58 届：一只被挤扁的沙滩球",
+      "links": [],
+      "look": "看海报上的球：上半 5 条色带、下半 8 条，合起来是 58；球被压扁、拉长，像被人捏着。",
+      "judge": {
+        "learn": "届数藏进沙滩球的条纹数（上 5 下 8，据原帖说明），顶上一排 Nº 5 8 再说一遍。一个物件同时担了夏天和第几届两件事。",
+        "new": "编号做成物件的结构，不是贴在角落的数字。",
+        "cliche": "粉橙高饱和撞色是夏日活动海报的常见配色。"
+      },
+      "note": "作品出自 Baillat Studio，帖子是 abduzeedo 的介绍；原帖只有图片，这里放静态图。",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2133061179463586081"
+    }
+  ]
+}
