@@ -1,0 +1,167 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "窗口顺着漏斗流进 Dock"
+    },
+    {
+      "id": "B2",
+      "text": "人画四个字母，AI 补完一套字"
+    },
+    {
+      "id": "A2",
+      "text": "键盘弹起，布局让路"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "A4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Genie 弹窗 v2：用 WebGL + HTML-in-canvas 复刻 macOS 神灯缩放",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2133655627071148449",
+      "links": [],
+      "look": "看弹窗收回 Dock 的那一下：窗口不是整体缩小，而是被一只固定的漏斗吸进去，上半部还是完整的界面。",
+      "judge": {
+        "learn": "作者在画面里写明了规则：漏斗弯成窗口的形状，窗口整块往下滑、不拉伸，漏斗本身不动，窗口从中流过。把一个「感觉对」的动效拆成三条物理约束，才复刻得像。他还逐帧对照 macOS 的录屏来校准。",
+        "new": "用 html-in-canvas 让真实 DOM 进入 WebGL 变形，弹窗里的文字和控件在变形时依然是活的界面，不是截图贴图。",
+        "cliche": "Genie 效果是 2001 年的 Mac 老梗，新在实现方式，不在创意。"
+      },
+      "note": "原帖引用了作者早先的 v1 实验，没有公开 demo 链接。"
+    },
+    {
+      "id": "A2",
+      "title": "一行 meta：屏幕键盘弹起时不再挡住布局",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2133321581694980197",
+      "links": [],
+      "look": "看左右两部手机：左边键盘一出，整页被顶上去、顶部消息出画；右边视口直接变矮，输入框贴着键盘，顶栏还在。",
+      "judge": {
+        "learn": "<meta name=\"viewport\" content=\"interactive-widget=resizes-content\">。默认行为是键盘盖在页面上再把页面推走；改成 resizes-content 后，键盘占掉的高度直接从视口里扣，sticky 底栏和 100dvh 布局都按新高度排。聊天、表单这类底部有输入框的页面最受益。",
+        "new": "并排对照 + 手写批注，把一个属性的效果讲清楚，不用读规范。",
+        "cliche": "「一行代码解决 X」的教学帖格式。上线前先查目标浏览器支持，iOS Safari 的行为要单独测。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Shelf：一摞自己滚动的书，颜色取自封面",
+      "handle": "ebiowei_",
+      "url": "https://x.com/ebiowei_/status/2133484938653487215",
+      "links": [
+        {
+          "text": "demo · shelf-day5.vercel.app",
+          "url": "https://shelf-day5.vercel.app"
+        }
+      ],
+      "look": "看书脊从远处一本本翻到眼前：越近越大、越近越平，像书从书架顶上滑到你手边。",
+      "judge": {
+        "learn": "作者原话：滚动或拖动可以推快、拉回，松手后它缓回自己的速度。自动播放的东西给用户一点手感，又不夺走它的节奏，这比纯轮播耐看。每本书的色块取自封面，配色不用设计师一本本挑。",
+        "new": "用透视拉出的书脊堆叠代替卡片轮播，列表有了物件感。",
+        "cliche": "「交互设计挑战 Day N」的系列帖很多；这一期的物件隐喻比多数做得扎实。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Game of Life + 3D 方块的落地页",
+      "handle": "kaolti",
+      "url": "https://x.com/kaolti/status/2133532922120454607",
+      "links": [],
+      "look": "看滚动时那团方块：从散落的灰白体素聚成一只蓝色环、一摞红色体，每一屏换一个形状和底色，标题始终压在左下。",
+      "judge": {
+        "learn": "一个视觉母题（体素）撑完整页叙事：每节只换形状和颜色，排版骨架不动。读者记住的是一个系统，而不是一堆插图。",
+        "new": "把生命游戏的格子规则放进 3D 体素，让背景有自己的生长逻辑。",
+        "cliche": "大号 3D 主视觉 + 小号标题的落地页格局很常见；体素也容易变成炫技，信息密度低。"
+      },
+      "note": "画面里的产品名为 Forma，原帖没有给出链接，无法确认是否是真实上线的产品。"
+    },
+    {
+      "id": "B1",
+      "title": "Emil Kowalski 的新技能 /ui-research：先研究别人怎么做，再决定做什么",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2133541558259515411",
+      "links": [
+        {
+          "text": "技能页 · aiforui.dev/skills/ui-research",
+          "url": "https://aiforui.dev/skills/ui-research"
+        }
+      ],
+      "look": "看同一句需求的前后对照：没有技能时，回答是一句「常见做法」；加了技能，列出几种方案，每条注明来源和取舍。",
+      "judge": {
+        "learn": "技能页写得清楚：看 4–6 个参考，其中一个跨行业、一个开源实现；每个都按同一张清单过（状态、键盘、触屏、动效、文案）；标明结论是从源码读的还是截图看的；最后只给一个推荐，可选地写给下一个 agent 的交接 prompt。固定清单 + 标注证据来源，是让 AI 调研不空泛的关键。",
+        "new": "把「做什么」而不是「怎么写」交给 agent，这在设计类技能里还少见。",
+        "cliche": "技能页底部在卖课程，这部分不用看。"
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Mittel Grotesk：在 Paper 里人画关键字母，Claude 通过 MCP 补完一套可变字体",
+      "handle": "crnacura",
+      "url": "https://x.com/crnacura/status/2133602787665600874",
+      "links": [
+        {
+          "text": "文章 · Codrops：Mittel Grotesk variable font",
+          "url": "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/"
+        }
+      ],
+      "look": "看 Weight 滑块拖动时「Mittel」从细到粗：直角的肩、平切的收笔一直不变，变的只有笔画粗细。",
+      "judge": {
+        "learn": "文章里最值得抄的是分工：先把字体度量（UPM 1000、大写高 717、x 高 521、主干 95）做成 Paper 里的命名 token；每个字形一张画板、按字符命名；人只画 H、O、n、o 四个控制字母，其余由 Claude 照着画，人负责改。命名和 token 就是给 agent 的接口。",
+        "new": "第一次看到完整走通「画板 → agent → Glyphs → 可用字体文件」的公开案例，作者写明每款最终 482 个字形。",
+        "cliche": "展示页的黑黄配色、大字号加滑块是字体发布的标准动作。"
+      },
+      "note": "原帖由 Codrops 发布，文章作者为 Federico Valla（@ffmfed）。"
+    },
+    {
+      "id": "B3",
+      "title": "Magpie：作者自己做的灵感板工具，用来整理 Agent Mascots 项目的参考",
+      "handle": "Rudra_Kalsariya",
+      "url": "https://x.com/Rudra_Kalsariya/status/2133491272635867229",
+      "links": [
+        {
+          "text": "产品 · magpie-library.vercel.app",
+          "url": "https://magpie-library.vercel.app/"
+        }
+      ],
+      "look": "看深色画布上的参考图：按「Agent Mascots」一个项目归组，顶部一排标签切换分类。",
+      "judge": {
+        "learn": "做角色系列之前先把参考收成一个板，同一屏横向比较造型、配色和表情密度，比在文件夹里翻截图更容易看出共性。",
+        "new": "新意有限；可看的是作者拿自己的工具服务自己的项目。",
+        "cliche": "深色瀑布流灵感板，是 Are.na、Cosmos 一路的常见形态。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Arch Brew Works 精酿品牌：一个粗体字标撑满罐身、海报和招牌",
+      "handle": "brandarchivexyz",
+      "url": "https://x.com/brandarchivexyz/status/2133551320707527148",
+      "links": [],
+      "look": "看拼贴格里同一个「ARCH」：在黑底标志上、在易拉罐上、在海边照片里，字标被放大到出血，几乎当成图形用。",
+      "judge": {
+        "learn": "系统靠一套粗体字标和一组纯色条：每款酒换一个色，标志不变。字标被裁切、放大到出血也认得出，说明字形足够有个性。",
+        "new": "不新；海边、棕榈、复古照片是加州精酿的常规气质。",
+        "cliche": "大字裁切加纯色色块的精酿罐设计非常多。"
+      },
+      "note": "原帖为品牌存档账号转发，设计方为 Onfire Design；没有找到公开的项目页链接。"
+    },
+    {
+      "id": "F1",
+      "title": "kuba 为 paypath 做的图像探索：手托一座发光的房子",
+      "handle": "kubadesign",
+      "url": "https://x.com/kubadesign/status/2133512780216930564",
+      "links": [],
+      "look": "看那只手：几乎没入黑暗，只有掌心被房子的红光照亮，房子本身像半透明的树脂。",
+      "judge": {
+        "learn": "图里只有一个光源，而且就是主体本身：手、房子、背景三层只靠红光的衰减拉开距离。金融品牌的「家」被做成会发光的实物，比图标式的房子更有温度。",
+        "new": "把抽象的产品价值做成一个可以拿在手里的物件，这个视角比常见的 3D 图标好。",
+        "cliche": "深色底加单色霓虹光的 3D 渲染已经很多，系列化之后容易同质。"
+      },
+      "note": "原帖共 6 张图，这里取第一张；这是客户项目的探索稿，没有公开成品。"
+    }
+  ]
+}

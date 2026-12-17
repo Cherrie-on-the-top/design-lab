@@ -1,0 +1,167 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A window flows through a funnel into the Dock"
+    },
+    {
+      "id": "B2",
+      "text": "Draw four letters, let AI finish the font"
+    },
+    {
+      "id": "A2",
+      "text": "The keyboard opens, the layout makes room"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "A4"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Genie dialog v2: the macOS genie effect rebuilt with WebGL + HTML-in-canvas",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2133655627071148449",
+      "links": [],
+      "look": "Watch the dialog fold back into the Dock: it doesn't shrink as a whole; a fixed funnel pulls it in while the top half stays a full interface.",
+      "judge": {
+        "learn": "The author wrote the rules on screen: the funnel bends to the window's shape, the window slides down it whole without stretching, the funnel never moves and the window flows through it. Turning a motion that 'feels right' into three physical constraints is what makes it convincing. He also calibrated it frame by frame against macOS screen recordings.",
+        "new": "html-in-canvas brings real DOM into the WebGL warp, so the text and controls stay a live interface while bending, not a screenshot texture.",
+        "cliche": "Genie is a 2001 Mac trick. The news is the implementation, not the idea."
+      },
+      "note": "The post quotes the author's earlier v1 experiment; no public demo link."
+    },
+    {
+      "id": "A2",
+      "title": "One meta tag stops the on-screen keyboard from covering your layout",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2133321581694980197",
+      "links": [],
+      "look": "Compare the two phones: on the left the keyboard pushes the whole page up and the top messages leave the screen; on the right the viewport just gets shorter, the input sits on the keyboard and the header stays.",
+      "judge": {
+        "learn": "<meta name=\"viewport\" content=\"interactive-widget=resizes-content\">. By default the keyboard overlays the page and then shoves it. With resizes-content the keyboard height comes out of the viewport, so sticky footers and 100dvh layouts reflow to the new height. Chat and form screens with a bottom input benefit most.",
+        "new": "A side-by-side with handwritten notes explains one attribute without reading the spec.",
+        "cliche": "The 'one line of code fixes X' tutorial format. Check browser support first; test iOS Safari separately."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Shelf: a self-scrolling stack of books, each colored from its cover",
+      "handle": "ebiowei_",
+      "url": "https://x.com/ebiowei_/status/2133484938653487215",
+      "links": [
+        {
+          "text": "demo · shelf-day5.vercel.app",
+          "url": "https://shelf-day5.vercel.app"
+        }
+      ],
+      "look": "Watch the spines come forward one by one: bigger and flatter as they near, like books sliding off the top of a shelf into your hand.",
+      "judge": {
+        "learn": "In the author's words: scroll or drag to push it faster or pull it back, and it eases back to its own pace. Giving people a handle on something that autoplays, without taking its rhythm away, wears better than a plain carousel. Each band takes its color from the cover, so nobody hand-picks a palette per book.",
+        "new": "A perspective stack of spines replaces a card carousel and gives the list a sense of objects.",
+        "cliche": "'Interaction challenge day N' series are everywhere; this one's object metaphor is more solid than most."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "A landing page built on Game of Life and 3D blocks",
+      "handle": "kaolti",
+      "url": "https://x.com/kaolti/status/2133532922120454607",
+      "links": [],
+      "look": "Watch the block mass as you scroll: scattered grey voxels gather into a blue ring, then a red stack; each section swaps shape and background while the headline stays bottom left.",
+      "judge": {
+        "learn": "One visual motif (voxels) carries the whole page: each section changes only shape and color, the layout skeleton never moves. Readers remember a system, not a pile of illustrations.",
+        "new": "Putting Game of Life grid rules into 3D voxels gives the background its own growth logic.",
+        "cliche": "Big 3D hero plus small headline is a common landing pattern; voxels easily become a show-off with little information."
+      },
+      "note": "The product on screen is called Forma. The post gives no link, so whether it is a shipped product can't be confirmed."
+    },
+    {
+      "id": "B1",
+      "title": "Emil Kowalski's new /ui-research skill: study how others solved it before deciding what to build",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2133541558259515411",
+      "links": [
+        {
+          "text": "Skill page · aiforui.dev/skills/ui-research",
+          "url": "https://aiforui.dev/skills/ui-research"
+        }
+      ],
+      "look": "Compare the same request before and after: without the skill the answer is one line about the common pattern; with it, several approaches, each with its source and tradeoffs.",
+      "judge": {
+        "learn": "The skill page is explicit: look at 4 to 6 references, one outside your category and one open-source implementation; run each through the same checklist (states, keyboard, touch, motion, copy); say whether a finding came from source code or a screenshot; end with one recommendation and optionally a handoff prompt for another agent. A fixed checklist plus labeled evidence is what keeps AI research from going vague.",
+        "new": "Handing the agent 'what to build' rather than 'how to code it' is still rare among design skills.",
+        "cliche": "The bottom of the skill page sells a course; skip that part."
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Mittel Grotesk: key letters drawn by hand in Paper, Claude finishes a variable font over MCP",
+      "handle": "crnacura",
+      "url": "https://x.com/crnacura/status/2133602787665600874",
+      "links": [
+        {
+          "text": "Article · Codrops: Mittel Grotesk variable font",
+          "url": "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/"
+        }
+      ],
+      "look": "Watch 'Mittel' go from thin to bold as the Weight slider moves: the square shoulders and flat terminals hold, only stroke weight changes.",
+      "judge": {
+        "learn": "The part worth copying is the division of labor: font metrics (UPM 1000, cap height 717, x-height 521, stem 95) set up as named tokens in Paper; one artboard per glyph, named after its character; humans draw only the control letters H, O, n, o, Claude draws the rest, humans correct. Naming and tokens are the agent's interface.",
+        "new": "The first public case we've seen that runs the whole path from artboard to agent to Glyphs to a working font file; the author reports 482 glyphs per font.",
+        "cliche": "Black and yellow, big type and a slider is the standard type specimen move."
+      },
+      "note": "Posted by Codrops; the article is by Federico Valla (@ffmfed)."
+    },
+    {
+      "id": "B3",
+      "title": "Magpie: the author's own moodboard tool, used to gather references for an Agent Mascots project",
+      "handle": "Rudra_Kalsariya",
+      "url": "https://x.com/Rudra_Kalsariya/status/2133491272635867229",
+      "links": [
+        {
+          "text": "Product · magpie-library.vercel.app",
+          "url": "https://magpie-library.vercel.app/"
+        }
+      ],
+      "look": "Look at the references on the dark canvas: grouped under one project, Agent Mascots, with a row of tags on top to switch categories.",
+      "judge": {
+        "learn": "Before drawing a character series, collect references on one board and compare silhouette, color and expression density on a single screen. Shared traits show up faster than in a folder of screenshots.",
+        "new": "Not much is new; the interesting part is the author using his own tool for his own project.",
+        "cliche": "A dark masonry moodboard, in the line of Are.na and Cosmos."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Arch Brew Works: one bold wordmark carries cans, posters and signage",
+      "handle": "brandarchivexyz",
+      "url": "https://x.com/brandarchivexyz/status/2133551320707527148",
+      "links": [],
+      "look": "Find the same 'ARCH' across the collage grid: on the black logo tile, on the cans, in the beach photos. The wordmark is blown up to bleed and used almost as a graphic.",
+      "judge": {
+        "learn": "The system is one bold wordmark plus a set of flat color bars: each beer gets a color, the mark stays. It is still recognizable when cropped and bled off the edge, which means the letterforms have enough character.",
+        "new": "Not new; beach, palms and retro photos are the usual California craft beer mood.",
+        "cliche": "Cropped big type with flat color blocks is everywhere in craft beer cans."
+      },
+      "note": "Reposted by a brand archive account; designed by Onfire Design. No public project page found."
+    },
+    {
+      "id": "F1",
+      "title": "kuba's imagery exploration for paypath: a hand holding a glowing house",
+      "handle": "kubadesign",
+      "url": "https://x.com/kubadesign/status/2133512780216930564",
+      "links": [],
+      "look": "Look at the hand: almost lost in the dark, only the palm lit by the house's red glow, the house itself like translucent resin.",
+      "judge": {
+        "learn": "There is one light source and it is the subject: hand, house and background separate only through the falloff of the red light. Making a finance brand's 'home' a glowing object you can hold is warmer than an icon of a house.",
+        "new": "Turning an abstract product value into a physical object you can hold is a better angle than the usual 3D icon.",
+        "cliche": "Dark backgrounds with a single neon glow are common in 3D renders and turn samey in a series."
+      },
+      "note": "The post has 6 images; this is the first. It is exploration for a client project with no public outcome."
+    }
+  ]
+}
