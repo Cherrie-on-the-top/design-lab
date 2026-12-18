@@ -1,0 +1,198 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "弹窗顺着漏斗滑下去，不是被硬拉变形"
+    },
+    {
+      "id": "B3",
+      "text": "AI 直接在屏幕上画红线批间距"
+    },
+    {
+      "id": "D1",
+      "text": "光学漩涡塞进九宫格里一起转"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B3",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "WebGL 网格对比：弹窗最小化时「顺着漏斗滑入」与「硬拉变形」的差别",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2133909826623181186",
+      "links": [],
+      "look": "盯住左右两边的蓝色线框网格：左边 before 底部先往下拽、顶部滞后，把整个面板拉成橡皮筋；右边 after 每一行同步下移并逐行收窄，弹窗像穿过漏斗一样干净滑进底栏图标。",
+      "judge": {
+        "learn": "做复杂形变动效时把线框网格叠出来自检，肉眼立刻能抓到顶点位移的节奏问题，而不是盲调缓动曲线。",
+        "new": "用同一组 WebGL 网格做左右 before/after 对照，把 macOS 神奇效果背后「逐行收窄而非拉长」的几何机制讲透了。",
+        "cliche": "不少前端复刻系统级动效只套个 CSS scale 或斜切就交差，一放慢立刻露馅。"
+      },
+      "note": "概念实验，作者在评论区补充说明了网格逐行收窄的实现思路，无公开独立 demo 链接。"
+    },
+    {
+      "id": "A2",
+      "title": "语音驱动论文阅读原型：边聊边自动滚动到对应插图并高亮图注",
+      "handle": "askalphaxiv",
+      "url": "https://x.com/askalphaxiv/status/2133669311818633303",
+      "links": [],
+      "look": "看底部字幕问到 Transformer 架构图时，页面立刻翻到第三页的 Figure 1，同时用黄色高亮条精准框住图注，整套动作跟着对话节奏走，不用手找页码。",
+      "judge": {
+        "learn": "把语音交互的反馈直接落在文档视口本身（滚动 + 局部高亮），比在侧边栏堆一堆聊天泡泡省力得多。",
+        "new": "用对话控制阅读器的空间定位，让长 PDF 从被动翻页变成「你说哪段、画面带你去哪段」。",
+        "cliche": "目前仍是早期原型，遇到多栏公式或频繁打断时高亮会不会乱跳，演示里看不出来。"
+      },
+      "note": "alphaXiv 基于 Thinking Machines 新交互模型做的早期原型，尚未公开发布对应功能页。"
+    },
+    {
+      "id": "A3",
+      "title": "胶囊按钮快捷支付微交互：从选卡、加载到绿色完成态一气呵成",
+      "handle": "nitishkmrk",
+      "url": "https://x.com/nitishkmrk/status/2133819563728916776",
+      "links": [],
+      "look": "看白色胶囊里的黑色 Pay 按钮被点击后，先原地切出加载动画，再由整颗胶囊收拢变形为绿色「✓ Done」，宽度、圆角和颜色切换没有多余跳动。",
+      "judge": {
+        "learn": "把支付确认的四个状态（选卡、触发、等待、完成）全压在同一颗容器的尺寸形变里，视线从头到尾不用离开按钮。",
+        "new": "节奏克制、状态衔接顺滑，但微交互本身属于成熟范式，胜在手艺干净而非新发明。",
+        "cliche": "孤立在白底上的组件演示容易显得太理想，真实结账页还要处理失败回退、卡号过长和二次确认。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "DHL 快递追踪 App 重设计：把藏在多层标签里的物流状态一屏拉直",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2133929789392289951",
+      "links": [],
+      "look": "看结尾的左右擦除对比：左边原版被大块红黄顶栏、广告横幅和重复按钮切得支离破碎；拉过分割线后，右边直接把搜索框、地图位置和今日送达时间提成清晰的单列卡片。",
+      "judge": {
+        "learn": "做工具类 App 改版先砍信息层级再谈视觉：用户打开快递软件 90% 只想知道「包裹几点到」，把这一件事放到第一视觉焦点就赢了一半。",
+        "new": "没有硬套深色玻璃拟态，保留了 DHL 标志性的黄白识别色，但把饱和度和噪音压下来了。",
+        "cliche": "概念改版老毛病：没考虑商业入口、多包裹并排和异常清关状态，真实产品很难全删干净。"
+      },
+      "note": "个人改版系列第一期（概念稿），无公开产品链接。"
+    },
+    {
+      "id": "B1",
+      "title": "Fuser MCP：人类与 AI Agent 共用同一张创意画布，随时互相接力",
+      "handle": "fuserstudio",
+      "url": "https://x.com/fuserstudio/status/2133680200638673030",
+      "links": [
+        {
+          "text": "产品 · fuser.studio/mcp",
+          "url": "https://fuser.studio/mcp"
+        },
+        {
+          "text": "幕后文章 · Substack",
+          "url": "https://fuserstudio.substack.com/p/introducing-fuser-mcp"
+        }
+      ],
+      "look": "看手机对话框里发出一句「yeah, use Fuser」后，卫衣印花、演出海报、滑板板面成对生成在同一个画布上下文里，手机端提方向、画布端继续改资产不断线。",
+      "judge": {
+        "learn": "把 MCP 接到共享画布而不是单次生图接口，创意方向（对话）和资产生产（画布）终于能在同一个工作区来回切换。",
+        "new": "官方自称整支发布片就是由 Agent 调用 Fuser MCP 在一天内做完的，直接用成品验证工作流闭环。",
+        "cliche": "宣传片剪辑节奏很酷，但真正落地时画布图层控制、版本回溯和精细排版能做到多细，还得上手试过才知道。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Framer 进驻 ChatGPT 与 Codex：把 PDF 简报直接变成可发布的线上页面",
+      "handle": "framer",
+      "url": "https://x.com/framer/status/2133974001601130939",
+      "links": [
+        {
+          "text": "插件 · ChatGPT Plugin",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac3c5787b388191a9fad3e356d1bd3f"
+        },
+        {
+          "text": "官方说明 · framer.com",
+          "url": "https://www.framer.com/blog/framer-chatgpt-plugin/"
+        }
+      ],
+      "look": "看用户把冷萃新品的 PDF 简报拖进对话框后，右侧 Framer 预览直接换掉首屏主标并补齐摩卡、焦糖两款新品罐子卡片，最后点一下 Publish 就能上线。",
+      "judge": {
+        "learn": "把设计工具做成对话里的原生插件，省掉在聊天窗口和编辑器之间来回复制文案与配图的摩擦。",
+        "new": "不消耗 Framer Agent 额度，直接在 ChatGPT 和 Codex 里走完「读简报 → 改版面 → 发布线上链接」整条链路。",
+        "cliche": "演示用的是结构非常规整的饮品落地页模板，一旦涉及复杂自定义排版或品牌细节微调，最后多半还得切回编辑器精修。"
+      }
+    },
+    {
+      "id": "B3",
+      "must": true,
+      "title": "Prototyper Desktop：把整个 Mac 屏幕变成 AI 批注画布，指哪问哪直接画红线",
+      "handle": "ThijsVerreck",
+      "url": "https://x.com/ThijsVerreck/status/2133986791640240559",
+      "links": [
+        {
+          "text": "开源仓库 · GitHub",
+          "url": "https://github.com/PrototyperAI/prototyper-desktop"
+        }
+      ],
+      "look": "看用户对着浏览器里的台灯落地页问「Why does this feel off?」，小幽灵光标立刻在真实网页上拉出蓝色选框和红线标注「Too far apart → Try 24 px」，把设计评审直接画在画面上。",
+      "judge": {
+        "learn": "设计反馈本来就是空间语言：直接在原画面上框出元素并标出具体像素建议，比吐出五百字文字评审有用十倍。",
+        "new": "跳出浏览器插件和单一设计软件的围墙，用桌面透明覆层把整块屏幕变成可对话、可画批注、还能顺手出改版对比的画布，并且开源。",
+        "cliche": "屏幕覆层工具最怕误遮挡和识别偏差，遇到密集表格或复杂视觉层级时，红线标得准不准决定了它是神器还是玩具。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Paper Components + MCP：一条指令把漂移多年的线上产品同步回 HTML/CSS 设计画布",
+      "handle": "zakitype",
+      "url": "https://x.com/zakitype/status/2133864649476968666",
+      "links": [
+        {
+          "text": "工具 · paper.design",
+          "url": "https://paper.design/"
+        }
+      ],
+      "look": "看画布先特写品牌色板、字号体系与组件，随后一路缩放到整片画板，几十个线上页面的组件结构完整铺在 Paper 的 HTML/CSS 原生画布上。",
+      "judge": {
+        "learn": "设计稿与线上代码长期脱节是老痛点；画布底层若直接是 HTML/CSS，Agent 读和写的翻译损耗会比私有矢量格式小得多。",
+        "new": "作者实测用 Paper MCP 睡前跑一条提示词就把整个线上应用逆向同步回组件库，借此把团队流程从 code-first 翻回 design-first。",
+        "cliche": "作者喊出「完全不需要 Figma」明显带情绪，复杂多人协作、设计评审与交付生态不是靠组件同步一招就能替代的。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Vucko 为 Spotify Wrapped 2026 打造的动态品牌视觉系统",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2133902797175156847",
+      "links": [
+        {
+          "text": "完整案例 · vucko.co",
+          "url": "https://vucko.co/work/wrapped2026"
+        }
+      ],
+      "look": "盯住九宫格里的多格联动：光学同心圆漩涡、镭射绸带、高饱和渐变与「2026 WRAPPED」动态字标在各自格子里同步呼吸，节奏像唱片机转盘一样咬合。",
+      "judge": {
+        "learn": "大型活动视觉要撑住从手机卡片到户外大屏的全媒介延展，靠的不是单张海报好看，而是把「旋转、脉冲、色散」抽成一套可复用的动态语法。",
+        "new": "把九宫格本身做成动态品牌规范的展示容器，几秒内就能看清字体、图形、材质和节奏怎么协同工作。",
+        "cliche": "高饱和霓虹渐变配迷幻漩涡近几年用得很密，单看这一套手艺极稳，但整体调性仍在 Spotify 熟悉的舒适区里。"
+      },
+      "note": "动态设计团队为 Vucko，由 @rebrandgallery 整理发布。"
+    },
+    {
+      "id": "D2",
+      "title": "LG2 为 Ateko 打造的云与自动化品牌视觉识别",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2133955644101157338",
+      "links": [
+        {
+          "text": "完整案例 · lg2.com",
+          "url": "https://lg2.com/projet/ateko/"
+        }
+      ],
+      "look": "看中右那格白底上的黑色几何图形连续变形，同时呼应左侧极光色块的柔和流动与黑底「ateko」厚重字标，在一冷一暖、一刚一柔之间拉出品牌张力。",
+      "judge": {
+        "learn": "B2B 科技品牌容易做得冰冷无聊，这里用沉稳的深色字标压住阵脚，再把氛围和动态放进可变的极光色块与几何符号里，克制但有记忆点。",
+        "new": "符号不是死抠一个静态 logo，而是把「连接与流转」做成一组连续切换的几何字形语言。",
+        "cliche": "弥散极光渐变加极简无衬线仍是科技重塑的高频配方，真正拉开档次的是字标比例和版面留白的拿捏。"
+      },
+      "note": "品牌设计机构为 @lg2_agency，由 @rebrandgallery 整理发布。"
+    }
+  ]
+}

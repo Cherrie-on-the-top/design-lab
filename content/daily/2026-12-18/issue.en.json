@@ -1,0 +1,198 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A dialog slides through a funnel instead of stretching"
+    },
+    {
+      "id": "B3",
+      "text": "AI draws spacing redlines right on your screen"
+    },
+    {
+      "id": "D1",
+      "text": "Optical spirals locked inside a live bento grid"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B3",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "WebGL mesh comparison: a dialog sliding through a funnel vs. stretching into one",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2133909826623181186",
+      "links": [],
+      "look": "Watch the blue wireframe grids side by side: on the left (before), the bottom rows pull ahead while the top lags, stretching the dialog like rubber; on the right (after), rows descend together and taper as they go, sliding cleanly into the dock icon.",
+      "judge": {
+        "learn": "Overlay the wireframe mesh when tuning deformation motion so you can inspect vertex timing directly instead of guessing easing curves.",
+        "new": "A crisp before/after WebGL grid comparison that exposes the exact geometry behind macOS-style genie minimization.",
+        "cliche": "Too many web recreations fake this with a plain CSS scale or skew that falls apart the moment you slow it down."
+      },
+      "note": "Concept study; the author explained the row-tapering mesh logic in the replies, with no standalone public demo URL."
+    },
+    {
+      "id": "A2",
+      "title": "Voice-driven paper reader prototype: auto-scrolls to figures and highlights captions live",
+      "handle": "askalphaxiv",
+      "url": "https://x.com/askalphaxiv/status/2133669311818633303",
+      "links": [],
+      "look": "As the bottom caption asks for the Transformer architecture diagram, the viewport jumps straight to Figure 1 on page three and sweeps a yellow highlight across the caption in sync with the voice response.",
+      "judge": {
+        "learn": "Anchor voice feedback directly inside the document viewport (scroll plus targeted highlight) instead of dumping answers into a detached chat sidebar.",
+        "new": "Turns a static PDF into a spatially steered reading surface where speech drives navigation and focus.",
+        "cliche": "Still an early prototype; it is unclear how gracefully the highlighting holds up on dense multi-column equations or rapid interruptions."
+      },
+      "note": "Early prototype by alphaXiv powered by Thinking Machines' Interaction Model; not yet publicly shipped."
+    },
+    {
+      "id": "A3",
+      "title": "Pill-button quick purchase micro-interaction: card picker to spinner to green Done",
+      "handle": "nitishkmrk",
+      "url": "https://x.com/nitishkmrk/status/2133819563728916776",
+      "links": [],
+      "look": "Watch the black Pay button inside the white pill: on click it swaps in-place to a spinner, then the whole pill contracts into a green 'Done' badge with zero layout jitter.",
+      "judge": {
+        "learn": "Collapsing four checkout states (card preview, trigger, loading, confirmation) into one morphing container keeps the user's eye locked on a single focal point.",
+        "new": "Clean craft and disciplined timing, though the pattern itself is well-trodden—its merit is execution, not invention.",
+        "cliche": "Isolated white-canvas demos hide the messy edge cases of real checkout: payment failures, long card names, and confirmation safeguards."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "DHL parcel tracking app redesign: flattening nested tabs into one scannable arrival card",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2133929789392289951",
+      "links": [],
+      "look": "Watch the before/after wipe near the end: the cluttered red-and-yellow original with competing banners gives way to a calm single-column layout putting search, live map, and today's delivery window up front.",
+      "judge": {
+        "learn": "Utility redesigns start with hierarchy cuts, not decoration: 90% of parcel app opens only ask 'when does it arrive?', and making that the first read solves half the problem.",
+        "new": "Keeps DHL's recognizable yellow-and-white identity while dialing back visual noise instead of slapping on generic dark glassmorphism.",
+        "cliche": "Classic concept-redesign blind spot: commercial placements, multi-parcel queues, and customs exceptions rarely disappear in production."
+      },
+      "note": "First episode of an independent app redesign concept series; no public product link."
+    },
+    {
+      "id": "B1",
+      "title": "Fuser MCP: humans and AI agents sharing one creative canvas with seamless handoffs",
+      "handle": "fuserstudio",
+      "url": "https://x.com/fuserstudio/status/2133680200638673030",
+      "links": [
+        {
+          "text": "Product · fuser.studio/mcp",
+          "url": "https://fuser.studio/mcp"
+        },
+        {
+          "text": "Behind the launch · Substack",
+          "url": "https://fuserstudio.substack.com/p/introducing-fuser-mcp"
+        }
+      ],
+      "look": "Watch the phone chat send 'yeah, use Fuser' and immediately spawn paired streetwear jerseys, gig posters, and skateboard decks inside the shared canvas context so direction and production stay linked.",
+      "judge": {
+        "learn": "Wiring MCP into a persistent shared canvas rather than one-off image calls bridges creative direction in chat and asset iteration on a board.",
+        "new": "The team says the launch film itself was produced in under a day by an agent driving Fuser MCP—dogfooding the workflow end to end.",
+        "cliche": "A slick launch edit does not prove layer precision, version rollback, or typographic control under real studio deadlines."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Framer inside ChatGPT and Codex: turning a PDF brief straight into a live published page",
+      "handle": "framer",
+      "url": "https://x.com/framer/status/2133974001601130939",
+      "links": [
+        {
+          "text": "Plugin · ChatGPT Plugin",
+          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac3c5787b388191a9fad3e356d1bd3f"
+        },
+        {
+          "text": "Announcement · framer.com",
+          "url": "https://www.framer.com/blog/framer-chatgpt-plugin/"
+        }
+      ],
+      "look": "Watch the user drop a cold-brew flavor launch PDF into chat: the Framer preview updates the hero headline, adds Mocha and Caramel Latte product cards, and finishes with a one-click Publish.",
+      "judge": {
+        "learn": "Embedding the site builder directly inside the chat surface removes the copy-paste tax between brief discussion and layout assembly.",
+        "new": "Runs end to end from brief to live URL inside ChatGPT and Codex without burning Framer Agent credits.",
+        "cliche": "The demo leans on a neat beverage template; bespoke editorial grids and finicky brand details will still pull you back into the full editor."
+      }
+    },
+    {
+      "id": "B3",
+      "must": true,
+      "title": "Prototyper Desktop: turning your Mac screen into an AI canvas that draws design critiques live",
+      "handle": "ThijsVerreck",
+      "url": "https://x.com/ThijsVerreck/status/2133986791640240559",
+      "links": [
+        {
+          "text": "Open-source repo · GitHub",
+          "url": "https://github.com/PrototyperAI/prototyper-desktop"
+        }
+      ],
+      "look": "Watch the user ask 'Why does this feel off?' over a live lamp landing page: a tiny cursor inspects the layout, draws blue bounds and a red callout reading 'Too far apart -> Try 24 px' right on top of the browser.",
+      "judge": {
+        "learn": "Design critique is spatial: drawing bounding boxes and exact pixel calls directly on the interface beats a five-paragraph text review every time.",
+        "new": "Breaks out of browser extensions and single-app plugins with an open-source desktop overlay that annotates any window and spins up visual alternatives.",
+        "cliche": "Screen-overlay tools live or die by hit-testing accuracy; if callouts drift on dense tables or complex hierarchies, the magic wears off fast."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Paper Components + MCP: syncing a drifted production app back into an HTML/CSS design canvas",
+      "handle": "zakitype",
+      "url": "https://x.com/zakitype/status/2133864649476968666",
+      "links": [
+        {
+          "text": "Tool · paper.design",
+          "url": "https://paper.design/"
+        }
+      ],
+      "look": "Watch the canvas pull back from close-ups of brand tokens, type scales, and components to reveal dozens of synced production screens laid out directly on Paper's HTML/CSS surface.",
+      "judge": {
+        "learn": "Design-code drift is a chronic tax; when the canvas primitive itself is HTML/CSS, agents translate between design and code with far less loss.",
+        "new": "The author synced years of drifted app UI back into reusable components overnight with one Paper MCP prompt, flipping their team back to design-first.",
+        "cliche": "'Zero reasons to be on Figma' is classic X hyperbole—multiplayer review, org governance, and handoff ecosystems are not replaced by component sync alone."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Spotify Wrapped 2026 motion identity system by Vucko",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2133902797175156847",
+      "links": [
+        {
+          "text": "Case study · vucko.co",
+          "url": "https://vucko.co/work/wrapped2026"
+        }
+      ],
+      "look": "Watch the multi-tile grid move as one instrument: optical concentric spirals, iridescent ribbons, and kinetic '2026 WRAPPED' type lock into a shared turntable rhythm across every panel.",
+      "judge": {
+        "learn": "Campaign identities that stretch from phone cards to billboards work because they distill motion into a repeatable grammar—spin, pulse, dispersion—rather than one hero poster.",
+        "new": "Uses the bento showcase itself as a live motion-spec sheet, proving how type, texture, and timing cohere in under six seconds.",
+        "cliche": "High-saturation neon gradients and psychedelic spirals are heavily trafficked territory; the execution is sharp, even if the mood stays safely inside Spotify's comfort zone."
+      },
+      "note": "Motion identity by Vucko; curated and posted by @rebrandgallery."
+    },
+    {
+      "id": "D2",
+      "title": "Ateko visual identity system by LG2",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2133955644101157338",
+      "links": [
+        {
+          "text": "Case study · lg2.com",
+          "url": "https://lg2.com/projet/ateko/"
+        }
+      ],
+      "look": "Watch the black geometric mark on the middle-right white tile morph through modular glyphs while aurora gradients drift on the left against the heavy dark 'ateko' wordmark.",
+      "judge": {
+        "learn": "B2B tech identities easily turn sterile; anchoring the system with a weighty wordmark lets the ambient gradients and kinetic symbol carry warmth without losing authority.",
+        "new": "Treats the brand mark as a shifting geometric glyph vocabulary for flow and connection rather than a frozen stamp.",
+        "cliche": "Diffused aurora gradients paired with clean sans type remain a crowded tech-rebrand recipe—what elevates this one is proportion and restraint."
+      },
+      "note": "Brand identity by @lg2_agency; curated and posted by @rebrandgallery."
+    }
+  ]
+}
