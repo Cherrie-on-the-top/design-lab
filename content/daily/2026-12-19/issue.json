@@ -1,0 +1,201 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "沙丘按钮一按震波抹平沙画"
+    },
+    {
+      "id": "A3",
+      "text": "活的 DOM 实时碎成字符灌进漏斗"
+    },
+    {
+      "id": "B1",
+      "text": "语义缓存省了多少直接流成粒子图"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A3",
+    "B1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "jh3yy 沙丘重击器交互实验：沙面涂鸦、震波擦除与沉沙复位",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2134050179883864378",
+      "links": [],
+      "look": "盯住沙面上的手写划痕和中央深色按钮：按下后一圈沙浪从按钮外扩，笔迹在波峰扫过时被物理抹平，随后按钮下沉回沙里。",
+      "judge": {
+        "learn": "把「清空/提交」这种干瘪动作翻译成带声画反馈的物理事件（敲击→扩散波→重置），交互记忆点立刻拉满。",
+        "new": "用实时沙粒场做可涂鸦再震波清空的微交互，材质颗粒和波前衰减配合得极其克制。",
+        "cliche": "纯概念炫技，直接照搬进业务表单就是灾难；可复用的是「局部波前清空」的状态反馈节奏，不是整屏沙漠。"
+      },
+      "note": "概念实验，作者未放出公开独立 Demo 链接。"
+    },
+    {
+      "id": "A2",
+      "title": "diegohaz 对比同耗时与同速度：变长列表滚动的体感失真",
+      "handle": "diegohaz",
+      "url": "https://x.com/diegohaz/status/2134117069759410607",
+      "links": [],
+      "look": "上下两排并排看：左边红标 Same duration 里长标题飙得飞快、短标题慢吞吞；右边绿标 Same speed 用恒定像素/秒，长短行滑起来节奏完全一致。",
+      "judge": {
+        "learn": "凡是位移距离不固定的跑马灯、抽屉或列表展开，都要按「距离 ÷ 速度」动态算 duration，别把固定秒数写死在 CSS 里。",
+        "new": "不是新发明，但用双栏对照把 CSS 缺 `animation-speed: px/s` 这个老痛点讲得一眼看懂，极具说服力。",
+        "cliche": "90% 前端组件库还在给所有抽屉和走马灯写死 `300ms` 或 `4s`，结果内容一长动画就显得急躁失控。"
+      },
+      "note": "CSS 动效提案演示，无独立公开页面。"
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "edo_lunardi 拆解实时 DOM 像素采样：卡片碎成字符倾泻进漏斗",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2134295736191766743",
+      "links": [],
+      "look": "看白色 Market Data 卡片随滚动被扫描线切开：每一格实时取活 DOM 的像素颜色替换成货币字符，再顺着蓝色光晕漏斗汇到底部文案。",
+      "judge": {
+        "learn": "把黑盒特效拆成「切格→缩绘采样→求均值→取差值→换字符→入漏斗」六步可视教学，既露手艺又证明它不是预渲染视频。",
+        "new": "不靠预烤素材，任何最终落成像素的活元素（DOM、Canvas、Lottie、Rive、SVG）都能直接喂进这套实时字符漏斗。",
+        "cliche": "ASCII / 字符粒子特效本身早被用滥了，多数人拿静态图或视频糊弄；这里赢在活 DOM 采样和丝滑的滚动扫描过渡。"
+      },
+      "note": "技术拆解帖，无独立公开 Demo 链接。"
+    },
+    {
+      "id": "A4",
+      "title": "WateryJS v0.7.0：浏览器内可实时交互的 Three.js 水体、碎浪与冰面",
+      "handle": "maxliebscher",
+      "url": "https://x.com/maxliebscher/status/2134047844617138404",
+      "links": [
+        {
+          "text": "在线 Demo · WateryJS",
+          "url": "https://maxliebscher.github.io/WateryJS/"
+        },
+        {
+          "text": "GitHub · maxliebscher/WateryJS",
+          "url": "https://github.com/maxliebscher/WateryJS"
+        }
+      ],
+      "look": "连续看船尾白沫、溪流卵石折射、卷浪泡沫和靴子踩裂薄冰四个镜头：岸线泡沫衰减和水下焦散在同一套 Three.js 水体里连贯切换。",
+      "judge": {
+        "learn": "把河流、波浪、水下焦散和结冰裂纹做成一套 MIT 开源模块，做三维叙事站或产品地形页时能直接拿来拆 Shader 参数。",
+        "new": "在 WebGL 里同时兼顾卷浪泡沫、溪流浅滩和水面碎冰，且浏览器帧率流畅、直接给在线 Demo 可验。",
+        "cliche": "WebGL 写实水面的老坑是只顾镜面反射、一到岸边就露硬边；这里岸线泡沫和浅水折射压得比较干净。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "flohoeller Cache Flow 组件：用粒子流图实时量化语义缓存节省",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2134235807477325955",
+      "links": [
+        {
+          "text": "组件页 · AffectUI Cache Flow",
+          "url": "https://www.affectui.com/components/cache-flow"
+        }
+      ],
+      "look": "盯住中间几道垂直分流节点和亮色粒子：请求从左侧进入后，命中的直走上方 Cache hit、未命中的下沉给大小模型，切到暗色模式后流向与悬停提示依然清清楚楚。",
+      "judge": {
+        "learn": "解释 AI 路由、缓存命中和模型降级，不要再画死板的静态桑基图；用带速度和密度的轻量粒子流加单行悬停卡，一眼读懂吞吐和省下的钱。",
+        "new": "把 AI 工程里的语义缓存监控做成高审美可交互组件，明暗双主题都保持了极克制的对比度和留白。",
+        "cliche": "很多 AI 仪表盘喜欢把流程图做成霓虹赛博蜘蛛网，线粗字杂；这套赢在极细的轨迹线、节制的高亮色和精准的信息层级。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "MengTo 7 天多工具联做等距 ARPG：视频转 Three.js 法术特效与开源 Skills",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2134258391199690925",
+      "links": [
+        {
+          "text": "GitHub · MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills#alderford-game-skills"
+        }
+      ],
+      "look": "看林间小路上的火球爆裂与冰霜新星两次施法：AI 视频生成的特效被转译进 Three.js 实时等距场景，和 Tripo3D 角色、暗调 HUD 咬合在一起。",
+      "judge": {
+        "learn": "别指望单一模型包打天下——用视频模型出 VFX 视觉参考、Tripo3D 出角色、Coding Agent 拼 Three.js 运行时，再把套路沉淀成可复用的 Skill。",
+        "new": "完整跑通了「生成式视频 → 实时 WebGL 特效」的跨模态资产管线，并直接开源整套游戏 Skills 供拆解。",
+        "cliche": "全 AI 拼装场景常见通病是美术风格和光照不统一，拉近看仍有轻微拼贴感，但作为 7 天单人原型已经把管线边界推得很远。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Archify：让 Coding Agent 从代码库直出交互式离线 HTML 架构图谱",
+      "handle": "techNmak",
+      "url": "https://x.com/techNmak/status/2134300208930644323",
+      "links": [
+        {
+          "text": "GitHub · tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify"
+        }
+      ],
+      "look": "看画面从环形依赖弦图切到三维节点拓扑：Agent 先输出受校验的结构化 JSON，再渲染成可离线打开、可点击排查循环依赖的独立 HTML。",
+      "judge": {
+        "learn": "「Agent 生成结构化 JSON → 确定性渲染器画图」比让大模型直接吐 SVG/HTML 稳得多，是做技术图谱和 statechart 类工具的正解架构。",
+        "new": "支持 10 种架构图且产物为单文件离线 HTML，正好填补了读陌生代码库和评审 PR 架构变更的可视化空缺。",
+        "cliche": "原帖标题带了营销味很重的 star 数话术（忽略它）；真正值得看的是 JSON 校验 + 离线交互渲染这套工程设计。"
+      },
+      "note": "转发介绍开源项目 tt-a1i/archify，原作者非发帖人。"
+    },
+    {
+      "id": "B4",
+      "title": "heyyashd 反 AI 味动效 Skill：给 Agent 注入克制的节奏与状态衔接",
+      "handle": "heyyashd",
+      "url": "https://x.com/heyyashd/status/2134015879147126787",
+      "links": [
+        {
+          "text": "Skill 页 · heyyashd-skills.pages.dev",
+          "url": "https://heyyashd-skills.pages.dev/"
+        }
+      ],
+      "look": "盯住连续打卡卡片里的天数图标和底部黑色按钮：图标依次轻弹点亮后，Claim 按钮干脆地翻成绿色 Claimed，没有多余发光、拖尾或乱晃。",
+      "judge": {
+        "learn": "AI 写动效最大的毛病不是不会动，而是爱加多余的发光、过长缓动和无意义的弹跳；把「什么不能做」写进 Skill 约束比泛泛说「做好看点」有效十倍。",
+        "new": "直接以可安装 Skill 形式打包动效克制规则，并用多个真实 UI 组件录屏对照验收，拿来就能对照自己的动效规范改。",
+        "cliche": "打卡卡片本身的微交互是成熟范式，并无发明创造；值钱的是把反 AI 味动效经验结构化成可复用的 Agent 约束。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Together Agency 操刀 Sphere 品牌重塑：放射球标、橄榄绿与编辑式网格",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2134318030607827270",
+      "links": [
+        {
+          "text": "案例页 · Together Agency",
+          "url": "https://together.agency/work/sphere/"
+        }
+      ],
+      "look": "看整面 Bento 网格如何靠三件事锁住统一感：中央放射线球形标志、左下角随百分比同步旋转的放射刻度，以及米白底压深橄榄绿的克制色盘。",
+      "judge": {
+        "learn": "让图形标志的几何母题（放射细线）自然长进数据可视化和仪表刻度里，品牌识别就不再是贴在角落的 Logo，而是贯穿整套界面的语法。",
+        "new": "金融/合规科技常陷进冷冰冰的蓝紫渐变，这套用暖米白、深苔绿配杂志感摄影，把严肃业务做出了安静的质感。",
+        "cliche": "Bento 拼格展示方式本身已经非常常见，但每个格子的比例节奏和色彩配比收得很稳，没有为了热闹塞满特效。"
+      },
+      "note": "由 @rebrandgallery 收录展示，原设计团队为 Together Agency（@agency_together）。"
+    },
+    {
+      "id": "D2",
+      "title": "Bedow 操刀 120ft 品牌视觉：模数变形字标与安全橙取景框系统",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2134250081809219892",
+      "links": [
+        {
+          "text": "案例页 · Bedow",
+          "url": "https://www.bedow.se/work/120ft/"
+        }
+      ],
+      "look": "盯住正中央的 `120ft` 字标和四周的四角取景框：字标笔画按同一套圆角折线模数动态切换，安全橙、灰绿与暖灰的色块把冷硬机器人照片稳稳托住。",
+      "judge": {
+        "learn": "硬件/机器人品牌想避开廉价科幻感，可以借「工业标尺、取景框、安全橙」这套真实世界的工程符号，再用极简模数字体拉高设计精度。",
+        "new": "字标本身就是动态模块系统，既能静止成识别度极高的工业字符，又能在屏幕和装置里自然变形呼吸。",
+        "cliche": "四角裁切框在科技品牌里不算稀奇，但 Bedow 把它和字标的转角半径、网格留白锁在同一个尺度上，整体感远超普通拼贴。"
+      },
+      "note": "由 @rebrandgallery 收录展示，原设计团队为 Bedow。"
+    }
+  ]
+}

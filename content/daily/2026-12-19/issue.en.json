@@ -1,0 +1,201 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A Dune thumper wipes hand-drawn sand with a shockwave"
+    },
+    {
+      "id": "A3",
+      "text": "Live DOM dissolves into glyphs and pours into a funnel"
+    },
+    {
+      "id": "B1",
+      "text": "Semantic cache savings rendered as a live particle flow"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A3",
+    "B1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "jh3yy's Dune thumper study: draw in sand, wipe with a shockwave, sink back in",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2134050179883864378",
+      "links": [],
+      "look": "Watch the hand-drawn strokes around the dark center pill: clicking fires a physical sand ripple outward that erases the drawing along the wavefront before the button settles back beneath the sand.",
+      "judge": {
+        "learn": "Turning a dry 'clear' or 'submit' action into a tactile physical sequence (tap → wavefront → reset) makes a micro-interaction unforgettable.",
+        "new": "Combines freehand sand sketching with a shockwave erase pass where grain texture and wave falloff feel genuinely restrained.",
+        "cliche": "Pure concept showpiece—dropping a desert into a business form would be absurd; what transfers is the local wavefront-reset pacing."
+      },
+      "note": "Concept experiment with no standalone public demo URL."
+    },
+    {
+      "id": "A2",
+      "title": "diegohaz on same duration vs. same speed: why fixed CSS timers break variable-length motion",
+      "handle": "diegohaz",
+      "url": "https://x.com/diegohaz/status/2134117069759410607",
+      "links": [],
+      "look": "Compare the two columns side by side: under red 'Same duration', long titles race past while short ones crawl; under green 'Same speed', every row glides at a consistent px/s pace.",
+      "judge": {
+        "learn": "Whenever travel distance varies—marquees, drawers, expanding rows—derive duration from distance divided by velocity instead of hard-coding milliseconds.",
+        "new": "Not a new principle, but a crystal-clear side-by-side proof of why CSS misses an `animation-speed: px/s` primitive.",
+        "cliche": "Most UI kits still hard-code `300ms` or `4s` across dynamic content lengths, making long items feel frantic."
+      },
+      "note": "CSS motion proposal demo; no standalone public URL."
+    },
+    {
+      "id": "A3",
+      "must": true,
+      "title": "edo_lunardi's live DOM pixel-sampling breakdown: card cells swap into glyphs and pour into a funnel",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2134295736191766743",
+      "links": [],
+      "look": "Watch the scroll scan slice across the white Market Data card: each grid cell samples the live DOM pixel color, swaps into a currency glyph, and pours through a glowing blue funnel into the next headline.",
+      "judge": {
+        "learn": "Breaking a complex shader/DOM trick into six visible stages (grid → tiny redraw → cell average → diff → glyph swap → funnel) teaches the craft and proves nothing was pre-rendered.",
+        "new": "Works on anything that resolves to pixels—live DOM, Canvas, Lottie, Rive, video, or SVG—without pre-baked assets.",
+        "cliche": "ASCII particle transitions are well-worn territory; this stands out for sampling live DOM cleanly and tying the scan directly to scroll."
+      },
+      "note": "Interactive technique breakdown; no standalone public demo URL."
+    },
+    {
+      "id": "A4",
+      "title": "WateryJS v0.7.0: real-time Three.js rivers, breaking waves, caustics, and cracking ice in the browser",
+      "handle": "maxliebscher",
+      "url": "https://x.com/maxliebscher/status/2134047844617138404",
+      "links": [
+        {
+          "text": "Live Demo · WateryJS",
+          "url": "https://maxliebscher.github.io/WateryJS/"
+        },
+        {
+          "text": "GitHub · maxliebscher/WateryJS",
+          "url": "https://github.com/maxliebscher/WateryJS"
+        }
+      ],
+      "look": "Watch the sequence across boat wake foam, shallow pebble refraction, curling surf, and ice fracturing under a boot—shoreline foam falloff and underwater caustics hold together smoothly in WebGL.",
+      "judge": {
+        "learn": "Packaging rivers, waves, caustics, and ice fractures into an MIT Three.js module gives web designers real shader parameters to study for 3D editorial or product terrain pages.",
+        "new": "Handles surf foam, shallow refraction, and cracking ice in one browser-smooth library with a live demo to inspect.",
+        "cliche": "WebGL water demos often obsess over mirror reflections while leaving harsh shorelines; here shallow refraction and foam feathering stay believable."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "flohoeller's Cache Flow component: visualizing semantic cache savings as a live particle flow",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2134235807477325955",
+      "links": [
+        {
+          "text": "Component · AffectUI Cache Flow",
+          "url": "https://www.affectui.com/components/cache-flow"
+        }
+      ],
+      "look": "Follow the particles splitting at the vertical routing gates: cache hits bypass straight to the top track while misses drop to fast or large models, staying razor-sharp through the light-to-dark theme switch.",
+      "judge": {
+        "learn": "When explaining AI routing, cache hits, and model fallback, replace heavy static Sankey diagrams with lightweight particle velocity and a single clean hover tooltip.",
+        "new": "Elevates semantic-cache observability into a restrained, dual-theme UI component with disciplined contrast and whitespace.",
+        "cliche": "Too many AI observability dashboards drown in neon cyberpunk webs; this wins through hairline paths and tight typographic hierarchy."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "MengTo's 7-day multi-AI isometric ARPG pipeline: video-to-Three.js spell VFX and open-sourced skills",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2134258391199690925",
+      "links": [
+        {
+          "text": "GitHub · MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills#alderford-game-skills"
+        }
+      ],
+      "look": "Watch the fireburst and frost nova spells along the forest path: VFX drafted in an AI video model are translated into real-time Three.js alongside Tripo3D characters and a dark RPG HUD.",
+      "judge": {
+        "learn": "Don't force one model to do everything—pair video models for VFX look-dev, Tripo3D for characters, and coding agents for the Three.js runtime, then codify the workflow as reusable skills.",
+        "new": "Closes the loop from generative video straight into real-time WebGL spell effects and open-sources the skill pack for inspection.",
+        "cliche": "All-AI scenes still show slight lighting and style seams up close, yet pushing a solo 7-day isometric prototype this far is a strong pipeline reference."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Archify: open-source agent skill that turns codebases into interactive offline HTML architecture maps",
+      "handle": "techNmak",
+      "url": "https://x.com/techNmak/status/2134300208930644323",
+      "links": [
+        {
+          "text": "GitHub · tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify"
+        }
+      ],
+      "look": "Watch the radial dependency chord view switch into an interactive 3D node graph—the agent emits validated JSON and Archify renders a standalone offline HTML explorer.",
+      "judge": {
+        "learn": "Having the agent output schema-validated JSON for a deterministic renderer beats asking an LLM to hand-code raw SVG or HTML every time.",
+        "new": "Covers 10 diagram types in self-contained offline HTML files, practical for onboarding onto unfamiliar repos or reviewing structural PR diffs.",
+        "cliche": "Ignore the hypey star-count hook in the post copy; the real craft lesson is the JSON-validation plus offline interactive renderer architecture."
+      },
+      "note": "Repost showcasing open-source repo tt-a1i/archify; original author is not the poster."
+    },
+    {
+      "id": "B4",
+      "title": "heyyashd's anti-AI-slop motion skill: teaching coding agents restrained timing and state transitions",
+      "handle": "heyyashd",
+      "url": "https://x.com/heyyashd/status/2134015879147126787",
+      "links": [
+        {
+          "text": "Skill · heyyashd-skills.pages.dev",
+          "url": "https://heyyashd-skills.pages.dev/"
+        }
+      ],
+      "look": "Watch the streak card's day icons stagger-light one by one before the black Claim button flips cleanly into a green Claimed pill—zero gratuitous glow, overshoot, or jitter.",
+      "judge": {
+        "learn": "AI motion fails from excess—unnecessary glows, sluggish easings, and floaty bounces. Encoding explicit 'don't' constraints into a skill beats vague taste prompts.",
+        "new": "Packages motion restraint into a directly installable skill backed by concrete component demos you can benchmark against your own UI rules.",
+        "cliche": "The streak-claim micro-interaction itself is familiar; the value lies in turning anti-slop motion judgment into repeatable agent constraints."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Sphere rebrand by Together Agency: radial mark, muted olive palette, and editorial bento grid",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2134318030607827270",
+      "links": [
+        {
+          "text": "Case Study · Together Agency",
+          "url": "https://together.agency/work/sphere/"
+        }
+      ],
+      "look": "Notice how three elements lock the entire bento reel together: the radial sphere mark, the bottom-left radial percentage dial echoing its strokes, and the calm cream-and-olive palette.",
+      "judge": {
+        "learn": "When a logo's geometric motif (fine radial ticks) extends naturally into data dials and UI widgets, identity becomes a visual grammar rather than a corner stamp.",
+        "new": "Sidesteps the usual cold blue-purple fintech cliché with warm cream, deep moss green, and editorial photography.",
+        "cliche": "Bento showcase reels are ubiquitous now, yet the grid proportions and color restraint keep every frame composed."
+      },
+      "note": "Featured by @rebrandgallery; identity designed by Together Agency (@agency_together)."
+    },
+    {
+      "id": "D2",
+      "title": "120ft visual identity by Bedow: modular morphing wordmark and safety-orange viewfinder system",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2134250081809219892",
+      "links": [
+        {
+          "text": "Case Study · Bedow",
+          "url": "https://www.bedow.se/work/120ft/"
+        }
+      ],
+      "look": "Focus on the center `120ft` wordmark and corner crop brackets: the letterforms morph along a shared rounded-elbow module while safety orange, sage, and warm gray ground the robotics photography.",
+      "judge": {
+        "learn": "Hardware and robotics brands avoid cheap sci-fi tropes by borrowing real engineering cues—calibration brackets, safety orange, modular lettering—and tightening the grid.",
+        "new": "The wordmark acts as a living modular system that reads crisply static yet breathes naturally in motion.",
+        "cliche": "Corner viewfinder brackets are familiar in tech branding, but Bedow locks their stroke weight and radius to the wordmark geometry so the whole system clicks."
+      },
+      "note": "Featured by @rebrandgallery; identity designed by Bedow."
+    }
+  ]
+}
