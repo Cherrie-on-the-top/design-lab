@@ -1,0 +1,194 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "加载图标把光学重心调顺了"
+    },
+    {
+      "id": "B1",
+      "text": "给 Agent 装上设计系统动效尺"
+    },
+    {
+      "id": "D1",
+      "text": "北面支线用高反差雪山切出冷峻感"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Loading 新版：28 个加载指示器，把光学重心和节奏抠细",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2134680753569243398",
+      "links": [
+        {
+          "text": "产品 · loading.dev",
+          "url": "https://loading.dev/"
+        }
+      ],
+      "look": "盯住 3×3 点阵矩阵：每一格的亮灭相位错开半拍，几何形体在原位无抖动切换。",
+      "judge": {
+        "learn": "加载器不是几何居中就够了——圆弧缺口、点阵密度和亮度衰减一起调，才不会转起来发飘。",
+        "new": "不靠花哨配色，单靠黑白灰阶与像素级相位差撑出 28 套辨识度。",
+        "cliche": "极简深色底展示组件库已是标配，容易让不同指示器的适用场景混在一起。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Flighty 护照年度回顾：球体、航线折线与印章卡的顺滑切页",
+      "handle": "60fpsdesign",
+      "url": "https://x.com/60fpsdesign/status/2134696368744874114",
+      "links": [
+        {
+          "text": "产品 · flighty.com",
+          "url": "https://flighty.com/"
+        }
+      ],
+      "look": "看第 1–4 秒横滑切换：玻璃光晕地球刚退场，折线航路和椭圆印章卡顺着同一惯性接上。",
+      "judge": {
+        "learn": "年度回顾最怕做成 PPT 翻页——把每张卡的图形轮廓做差异化（圆、折线、方卡），滑动本身就有节奏。",
+        "new": "信息密度极低但视觉钩子密集，每一页只讲一个飞行记忆点。",
+        "cliche": "紫蓝霓虹渐变配 iPhone 外框的年末 Wrapped 套路已经很熟，全靠手感拉高一档。"
+      },
+      "note": "原作品为 Flighty iOS 护照回顾动效，由 60fpsdesign 录屏整理。"
+    },
+    {
+      "id": "A3",
+      "title": "航班状态横幅：色板、等距小图与下方改动字段三处联动",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2134597180493038008",
+      "links": [],
+      "look": "看横幅从琥珀黄切到淡紫再切淡绿时，底部 D14、10:40、10:15 同步泛起同色底纹。",
+      "judge": {
+        "learn": "状态横幅不只换个背景色——把右侧线框等距小图和底部受影响的那个具体字段绑成同一组高亮，扫一眼就懂改了哪儿。",
+        "new": "用极轻的局部底纹代替刺眼红黄感叹号，信息层级克制。",
+        "cliche": "航空登机牌卡片是 UI 设计师的经典命题，不新，但这套联动细节足够干净。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Agent 任务卡片：折叠态与展开态的子步骤树实时推进",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2134730808380313666",
+      "links": [],
+      "look": "点开顶栏后，左侧竖线按子步骤逐条亮起，顶部多段进度条与下方模型标签同步收放。",
+      "judge": {
+        "learn": "AI 任务执行动辄十几秒，把子步骤做成可随时折叠的一张卡，既交待进度又不占满整屏。",
+        "new": "进度条分段着色配合运行计时器，比千篇一律的旋转圈更能传达阶段感。",
+        "cliche": "圆角白卡配微小彩色图标仍是当下 AI SaaS 的标准语言，辨识度全靠展开收起的阻尼。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Transitions-dev Design System Skill：扫描组件库并按动效规则微调",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2134676447864459376",
+      "links": [
+        {
+          "text": "Skill · transitions.dev",
+          "url": "https://transitions.dev/skill.html"
+        }
+      ],
+      "look": "看按钮 Publish 缩成加载圈再变对勾，下方计数器、铃铛角标与开关同屏展示统一弹性曲线。",
+      "judge": {
+        "learn": "别再对 Agent 喊「加点丝滑动画」——把时长、缓动、中断规则写进可扫描组件库的 Skill，动效才不会各跳各的。",
+        "new": "把动效库直接做成设计系统审计型 Skill，从「抄代码片段」转向「按规则体检」。",
+        "cliche": "示例里仍是按钮、开关、分页这些基础件，真实复杂业务流里的状态冲突还得看落地深度。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Muse Video 2 → Three.js：视频生成驱动暗黑风地牢战斗与 Boss 动效",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2134596906563280927",
+      "links": [
+        {
+          "text": "GitHub · MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills#rain-hollow"
+        }
+      ],
+      "look": "盯住斜射体积光里的白狼 Boss 战：受击火光、冲锋姿态与地面阴影在 Three.js 里实时跑通。",
+      "judge": {
+        "learn": "用视频生成模型先解出战斗特效与骨骼动作参考，再转译进 Three.js 并沉淀成开源 Skill，是一条可复用的跨媒介管线。",
+        "new": "把视频模型从「出宣传片」拉进「给 3D 实时场景供动作和特效」的工程环节。",
+        "cliche": "暗黑破坏神式斜视角地牢美术风格本身不新，实际可玩性与帧率稳定性仍需拉源码实测。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Cinetic v3 开源动效 Skill：写一段简报，让 Agent 输出 60fps 发布片与源码",
+      "handle": "ohren_ai",
+      "url": "https://x.com/ohren_ai/status/2134525690804589043",
+      "links": [
+        {
+          "text": "GitHub · Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ],
+      "look": "看单词 jump 弹起后炸出钴蓝与橙色墨迹，顺势切进河流地形图与编辑式版面，全程踩点。",
+      "judge": {
+        "learn": "代码化动态影像最大的价值不是省 AE，而是能像改变量一样改色板、镜头和节奏（原片演示改一词即把蓝墨换成珊瑚色）。",
+        "new": "把脚本、画面、踩点剪辑与导出自检打包进一个开源 Agent Skill，闭环完整。",
+        "cliche": "高饱和墨迹转场配快切文字是典型科技发布片语法，若不重写视觉指令，很容易越出越像同一家代理商。"
+      },
+      "note": "开源作者为 Leonxlnx，由 ohren_ai 介绍。"
+    },
+    {
+      "id": "B4",
+      "title": "pixelbanana-skills：在 Claude Code 里把 AI 像素图无损重建成 1x 精灵表",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2134710434116595963",
+      "links": [
+        {
+          "text": "GitHub · pkid9212/pixelbanana-skills",
+          "url": "https://github.com/pkid9212/pixelbanana-skills"
+        }
+      ],
+      "look": "看长廊里的 GRID-LOCK 相框：16×16 与 32×32 的角色与长弓边缘锐利，没有 AI 常见的模糊混色像素。",
+      "judge": {
+        "learn": "AI 画像素画最大的死穴是「假像素」（格子对不齐、缩图发糊）；按棋盘格逐格采样重建成真正 1x PNG，直击痛点。",
+        "new": "把图像后处理规矩封装进 Claude Code Skill，顺手接上逐帧精灵动画导出。",
+        "cliche": "复古地下城展廊演示方式中规中矩，但工程解法非常务实。"
+      },
+      "note": "开源作者为 pkid9212，由 dextune 介绍。"
+    },
+    {
+      "id": "D1",
+      "title": "THE NORTH FACE LAB SERIES：三帧重影、高反差雪山遮罩与极简机能叙事",
+      "handle": "tndhjm",
+      "url": "https://x.com/tndhjm/status/2134641092159263075",
+      "links": [],
+      "look": "看第 3 秒起从纯白棚拍突然切进黑白雪山粗颗粒纹理，人物被框进竖条取景窗里大步走过。",
+      "judge": {
+        "learn": "高端支线的视觉克制体现在「只用两套极端反差」——冷白棚拍交代面料体积，黑白高反差山影交代户外基因，不堆特效。",
+        "new": "把人物轮廓当成动态版式里的活动遮罩，平面海报感和动态短片是同一套骨相。",
+        "cliche": "棚拍旋转加多重曝光在机能服饰片里常见，胜在剪辑干脆、字标留白极狠。"
+      }
+    },
+    {
+      "id": "D2",
+      "title": "Studio Justified 操刀 Brightfield 品牌重塑：3D 积木块、高饱和橙与深色界面板",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2134612468575949283",
+      "links": [
+        {
+          "text": "案例 · justified.studio",
+          "url": "https://www.justified.studio/work/brightfield"
+        }
+      ],
+      "look": "看左上角橙、紫、黑三色 3D 积木翻滚聚散，与中央极简黑白字标、下方深色数据卡拼成同一张 Bento 展板。",
+      "judge": {
+        "learn": "B2B 品牌想摆脱沉闷，不必把字标做复杂——守住稳健无衬线字标，把活泼度全部交给辅助 3D 模块和高饱和橙色点缀。",
+        "new": "动态模块与静态数据卡片的色值比例控制精准，白底黑底切换不散架。",
+        "cliche": "Bento 宫格总览加 3D 几何体是近两年科技重塑的高频模板，看点在比例与质感而非结构创新。"
+      },
+      "note": "品牌重塑由 Studio Justified（@studiojustified）操刀，由 rebrandgallery 收录。"
+    }
+  ]
+}

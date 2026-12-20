@@ -1,0 +1,194 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Loading indicators finally nailed optical balance"
+    },
+    {
+      "id": "B1",
+      "text": "A motion-rule Skill that audits your design system"
+    },
+    {
+      "id": "D1",
+      "text": "TNF Lab Series cuts cold minimalism with alpine masks"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Loading update: 28 new indicators tuned for optical balance and performance",
+      "handle": "jakubkrehel",
+      "url": "https://x.com/jakubkrehel/status/2134680753569243398",
+      "links": [
+        {
+          "text": "Product · loading.dev",
+          "url": "https://loading.dev/"
+        }
+      ],
+      "look": "Watch the 3x3 dot-matrix grid: staggered phase offsets morph clean geometric forms in place without jitter.",
+      "judge": {
+        "learn": "Mathematical centering is not enough for loaders — tuning arc gaps, dot density, and luminance decay together stops them from feeling wobbly.",
+        "new": "Carves 28 distinct personalities out of pure monochrome grayscale and pixel-tight phase timing.",
+        "cliche": "Minimal dark-canvas component showcases are standard issue now, which can blur which loader fits which context."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Flighty Passport review: seamless swipes across globe, snake route, and stamp cards",
+      "handle": "60fpsdesign",
+      "url": "https://x.com/60fpsdesign/status/2134696368744874114",
+      "links": [
+        {
+          "text": "Product · flighty.com",
+          "url": "https://flighty.com/"
+        }
+      ],
+      "look": "Watch seconds 1-4 as the horizontal swipe carries the halo globe straight into the winding route path and oval stamp card on one momentum curve.",
+      "judge": {
+        "learn": "Year-in-review flows die when they feel like slide decks — giving each card a distinct silhouette (circle, winding path, square) gives the swipe its own rhythm.",
+        "new": "Keeps text density ultra-low while packing every frame with a single tactile flight memory.",
+        "cliche": "Violet-blue gradients inside an iPhone mockup are well-worn Wrapped territory; the feel is what lifts it."
+      },
+      "note": "Original iOS passport review motion by Flighty, screen-recorded by 60fpsdesign."
+    },
+    {
+      "id": "A3",
+      "title": "Cleaner flight banners: tint, isometric icon, and affected field move in lockstep",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2134597180493038008",
+      "links": [],
+      "look": "As the banner shifts from amber to lavender to mint, watch D14, 10:40, and 10:15 pick up a matching soft pill below.",
+      "judge": {
+        "learn": "Good status banners do more than swap background color — binding the right-hand isometric mini-graphic and the exact changed field below lets you parse the update in one glance.",
+        "new": "Replaces screaming red/yellow alert triangles with restrained local tinting.",
+        "cliche": "Boarding-pass UI is a classic designer exercise — not new, just unusually disciplined in its state coupling."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Agent task card: collapsible subtask tree with live step progression",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2134730808380313666",
+      "links": [],
+      "look": "Once the header expands, follow the vertical rail lighting up step by step while the segmented progress bar and model chips fold cleanly.",
+      "judge": {
+        "learn": "Agent runs take tens of seconds — packing subtasks into a single collapsible card communicates progress without hijacking the whole viewport.",
+        "new": "Color-segmented progress plus a live runtime counter beats a generic spinner for conveying stage transitions.",
+        "cliche": "Rounded white cards with tiny colored badges are peak current AI SaaS grammar; the polish lives in the expand/collapse damping."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Transitions-dev Design System Skill: scans components and applies motion rules",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2134676447864459376",
+      "links": [
+        {
+          "text": "Skill · transitions.dev",
+          "url": "https://transitions.dev/skill.html"
+        }
+      ],
+      "look": "Watch Publish compress into a spinner and resolve into a check while the stepper, notification badge, and toggle share one snappy spring curve.",
+      "judge": {
+        "learn": "Stop prompting agents to 'make it smooth' — encoding duration, easing, and interruption rules into a Skill that scans your system keeps every component on the same tempo.",
+        "new": "Shifts motion libraries from copy-paste snippets to an automated design-system audit Skill.",
+        "cliche": "The demo focuses on atomic controls (buttons, toggles, pagination); complex multi-state conflicts in real apps still need verification."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Muse Video 2 to Three.js: video-driven combat VFX and boss rigging in a browser dungeon",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2134596906563280927",
+      "links": [
+        {
+          "text": "GitHub · MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills#rain-hollow"
+        }
+      ],
+      "look": "Watch the white-wolf boss encounter under angled god rays: hit flashes, lunge timing, and ground shadows running live in Three.js.",
+      "judge": {
+        "learn": "Using a video model to solve combat VFX and boss motion first, then translating it into Three.js and packaging the workflow as open-source Skills, is a repeatable cross-medium pipeline.",
+        "new": "Moves video generation out of promo reels and into real-time 3D motion and VFX production.",
+        "cliche": "Isometric Diablo-style dungeon art is familiar ground; real frame-rate stability and gameplay feel still require pulling the repo."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Cinetic v3 open-source motion Skill: turn a short brief into a 60fps launch film with editable code",
+      "handle": "ohren_ai",
+      "url": "https://x.com/ohren_ai/status/2134525690804589043",
+      "links": [
+        {
+          "text": "GitHub · Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic"
+        }
+      ],
+      "look": "Watch the word 'jump' spring up, burst into cobalt-and-orange ink, and cut cleanly into a river map and editorial layout on the beat.",
+      "judge": {
+        "learn": "The real leverage of code-driven motion is parametric iteration — swapping one token changes the palette or timing without rebuilding a timeline (the full clip swaps cobalt ink to coral with one word).",
+        "new": "Bundles scripting, artwork animation, beat-synced cutting, and export checks into one open-source agent Skill.",
+        "cliche": "High-saturation ink bursts with fast-cut type are familiar tech-launch syntax; without custom art-direction rules, outputs risk looking like the same agency."
+      },
+      "note": "Open-source project by Leonxlnx, featured by ohren_ai."
+    },
+    {
+      "id": "B4",
+      "title": "pixelbanana-skills: rebuild AI pixel art into crisp 1x sprite sheets inside Claude Code",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2134710434116595963",
+      "links": [
+        {
+          "text": "GitHub · pkid9212/pixelbanana-skills",
+          "url": "https://github.com/pkid9212/pixelbanana-skills"
+        }
+      ],
+      "look": "Check the GRID-LOCK frames along the corridor: 16x16 and 32x32 characters and bows stay razor-sharp with none of the smeared 'mixels' AI usually outputs.",
+      "judge": {
+        "learn": "AI pixel art usually fails on misaligned grids and blurry downscaling — sampling each checkerboard cell back into true 1x PNG pixels solves the root defect.",
+        "new": "Wraps deterministic pixel-grid cleanup and frame-by-frame sprite animation into a Claude Code Skill.",
+        "cliche": "The torchlit dungeon gallery presentation is straightforward, but the engineering fix is genuinely practical."
+      },
+      "note": "Open-source project by pkid9212, featured by dextune."
+    },
+    {
+      "id": "D1",
+      "title": "THE NORTH FACE LAB SERIES: triple exposure, high-contrast alpine masks, and cold technical minimalism",
+      "handle": "tndhjm",
+      "url": "https://x.com/tndhjm/status/2134641092159263075",
+      "links": [],
+      "look": "Watch second 3 snap from crisp white studio photography into coarse B&W alpine mountain grain, framing the striding figure inside a tall vertical cutout.",
+      "judge": {
+        "learn": "Sub-brand restraint comes from committing to two extreme contrasts — sterile white studio lighting sells garment volume, while stark monochrome mountain grain anchors outdoor DNA.",
+        "new": "Treats the moving figure as a live layout mask, keeping poster typography and motion film on the exact same bone structure.",
+        "cliche": "Studio spins and multi-exposure trails are common in techwear films; what elevates it is the dry pacing and ruthless whitespace."
+      }
+    },
+    {
+      "id": "D2",
+      "title": "Brightfield rebrand by Studio Justified: tumbling 3D blocks, high-chroma orange, and dark UI panels",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2134612468575949283",
+      "links": [
+        {
+          "text": "Case study · justified.studio",
+          "url": "https://www.justified.studio/work/brightfield"
+        }
+      ],
+      "look": "Watch the orange, lilac, and black 3D blocks tumble top-left while anchoring a stark black-on-white wordmark and dark data cards in one tight bento board.",
+      "judge": {
+        "learn": "B2B brands don't need a loud logo to feel alive — keep the sans wordmark grounded and hand all the kinetic energy to modular 3D blocks and sharp orange accents.",
+        "new": "Tight ratio control between playful color blocks and dark UI surfaces keeps light and dark applications cohesive.",
+        "cliche": "Bento identity boards paired with floating 3D primitives are a staple of recent tech rebrands; the craft is in proportion rather than novelty."
+      },
+      "note": "Rebrand by Studio Justified (@studiojustified), curated by rebrandgallery."
+    }
+  ]
+}
