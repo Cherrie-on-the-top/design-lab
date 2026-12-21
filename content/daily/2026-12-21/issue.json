@@ -1,0 +1,182 @@
+{
+  "line": [
+    {
+      "id": "B1",
+      "text": "HTML 画布把 Coding Agent 拉进同一张桌"
+    },
+    {
+      "id": "A4",
+      "text": "WebGL 做出能随视角换画的光栅片"
+    },
+    {
+      "id": "D1",
+      "text": "Norti 用建筑网格把字标拧成空间"
+    }
+  ],
+  "reel": [
+    "B1",
+    "A4",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "input:user-invalid：等用户输入完离开焦点再报错",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2134959564516913285",
+      "links": [],
+      "look": "盯左右两个邮箱框：左边刚敲到 @ 就立刻爆红，右边安静等到失焦才亮错误态。",
+      "judge": {
+        "learn": "表单校验的礼貌不在文案，在时机——用原生 :user-invalid 替代 :invalid，省掉一堆 JS 失焦状态机。",
+        "new": "不新，但九成线上表单至今还在用户刚打第一个字母时就拿红框羞辱人。",
+        "cliche": "白底居中双栏 Before/After 教学卡片，标准 Design Engineering 极简模版。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "SVG 旋转缩放加 transform-box: fill-box 绕自身中心转",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2135033176061886920",
+      "links": [],
+      "look": "看画面里的图标旋转对比：默认绕整张 viewBox 大甩尾，加上 fill-box 后稳稳原地自转。",
+      "judge": {
+        "learn": "做微图标动效先写 transform-box: fill-box，别再去算什么硬编码坐标偏移。",
+        "new": "把一个常被写脏的 CSS 底层坑用 6 秒直给画面讲透，比千字文档管用。",
+        "cliche": "浅灰画布加代码胶囊的技巧短视频，形式中规中矩。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "按钮按压 scale(0.97)：三行 CSS 区分死板、清脆与发软",
+      "handle": "eliakuratli",
+      "url": "https://x.com/eliakuratli/status/2134979003333407104",
+      "links": [
+        {
+          "text": "组件库 · uiarc.dev",
+          "url": "https://uiarc.dev/"
+        }
+      ],
+      "look": "盯蓝色 Deploy 按钮和左下角刻度盘：1.00 毫无反馈，0.97 像机械微动，0.90 立刻显软塌。",
+      "judge": {
+        "learn": "微交互的触感全在 3% 的克制里——按压反馈不是越大幅越高级，而是刚好让眼睛确认「按进去了」。",
+        "new": "把主观手感量化成 1.00 / 0.97 / 0.90 三档并配实时仪表盘对照，一眼立判。",
+        "cliche": "深蓝渐变背景配高亮主按钮，典型 SaaS 组件库宣传片调性。"
+      }
+    },
+    {
+      "id": "A4",
+      "must": true,
+      "title": "用 WebGL 与 Three.js 复刻随视角切换画面的光栅画",
+      "handle": "antaratripathi_",
+      "url": "https://x.com/antaratripathi_/status/2135001722468892765",
+      "links": [],
+      "look": "镜头从左向右扫过木框画作：竖向光栅棱条把一幅印象派风景无缝折成另一幅。",
+      "judge": {
+        "learn": "好 shader 的迷人之处不是炫粒子，是把现实世界里极微妙的光学物理机制搬进浏览器。",
+        "new": "在 3D 展示墙里用视差与柱面光栅采样做双画切换，比常规卡片翻转有实体温度得多。",
+        "cliche": "暗室画廊打聚光灯的 WebGL 实验惯用舞台，好在主体够强撑住了。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Sheet：Rust 原生开源 HTML/CSS 画布，Coding Agent 经 MCP 同桌改稿",
+      "handle": "dipxsyy",
+      "url": "https://x.com/dipxsyy/status/2135035062349660358",
+      "links": [
+        {
+          "text": "官网 · sheet.dipxsy.app",
+          "url": "https://sheet.dipxsy.app/"
+        },
+        {
+          "text": "GitHub · DeepanshuMishraa/sheet",
+          "url": "https://github.com/DeepanshuMishraa/sheet"
+        }
+      ],
+      "look": "盯 Dolomites 封面图上的批注框：指派 Claude Code 改冬景后，画布直接弹出左右滑块让你比对原稿与草稿再点 Apply。",
+      "judge": {
+        "learn": "AI 协作画布最关键的不是「一键生成」，而是像代码 diff 一样可局部批注、可左右比对、可随时回退的草稿流。",
+        "new": "扔掉 Electron 用 Rust 原生跑真实 HTML/CSS，让设计师和 Coding Agent 共用同一套 DOM 与 MCP 通道，直接导出 React/HTML。",
+        "cliche": "快节奏白底产品发布片配风景 Hero 演示，Linear/Paper 系的经典宣传语法。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "LatentFlow：开源节点式 AI 模型训练工作台，实时看每个节点跑数",
+      "handle": "Alissonerdx",
+      "url": "https://x.com/Alissonerdx/status/2134782170187133237",
+      "links": [],
+      "look": "看深色画布里的节点连线：训练跑起来时，当前执行节点依次亮起橙色边框，状态和曲线就在图里实时反馈。",
+      "judge": {
+        "learn": "把黑盒命令行拆成可见的数据流节点图，让「哪一步在跑、卡在哪」变成空间直觉，复杂工具设计就该这样降认知负担。",
+        "new": "把原本全靠手写 PyTorch 脚本的模型训练管线做成纯开源节点画布，兼顾可视化和参数可编辑。",
+        "cliche": "深黑底配细线霓虹节点图，ComfyUI 以来 AI 工程工具几乎统一长这样。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "80% AI 提示词 + 20% 画布精修：用 DESIGN.md 驱动 Figma Agent 再手工调间距",
+      "handle": "AdhamDannaway",
+      "url": "https://x.com/AdhamDannaway/status/2135035067588108448",
+      "links": [],
+      "look": "看 Step 4 切回 Figma 画布后：AI 搭完集成设置页骨架，设计师直接拖选区块手工把留白和层级拉顺。",
+      "judge": {
+        "learn": "先喂现有设计系统和 DESIGN.md 约束 AI 出 80% 初稿，最后 20% 留给眼睛在画布上亲手微调——这才是能进真实产线的分工。",
+        "new": "反驳「提示词消灭画布」的务实示范，把完整四步录屏摊开给你看边界在哪。",
+        "cliche": "纯文字黑底胶囊配屏幕录屏的教程体，节奏偏平，但干货扎实。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "FashionCraft：左侧 2D 纸样板、右侧 3D GPU 布料垂坠模拟的开源服装工具",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2134801270938714516",
+      "links": [],
+      "look": "看整张信息图的三段流：01 纸样尺寸 → 02 缝纫针距 → 03 人台 3D 垂坠，右侧把立体马甲长裤和 2D 展开片并排对照。",
+      "judge": {
+        "learn": "垂直行业设计工具的界面架构典范：永远把「抽象二维编辑面」和「真实三维结果面」同屏联动，减少脑内空间换算。",
+        "new": "开源且支持 DXF-AAMA/ASTM 工业纸样标准，把原本封闭高价的服装 CAD 流程搬进轻量 GPU 模拟。",
+        "cliche": "纯白棚拍风 01/02/03 步骤卡片配粉紫细线，产品总览图略带概念宣传味。"
+      },
+      "note": "原帖为静态总览图，无视频演示。"
+    },
+    {
+      "id": "D1",
+      "title": "Anti 操刀 Norti 视觉识别：建筑网格字标、深梅紫与杏桃色的空间叙事",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2134740816547532825",
+      "links": [
+        {
+          "text": "案例 · byanti.com",
+          "url": "https://www.byanti.com/portfolio-collections/portfolio/norti"
+        }
+      ],
+      "look": "盯前两秒 NORTI 字标从制图网格退远，紧接着切换成深梅紫、淡薰衣草紫与暖杏色块，再切进动感无衬线标题。",
+      "judge": {
+        "learn": "做居住/地产类品牌不必一味性冷淡灰白——用高识别度的深梅紫压住基底，再靠暖杏色拉回人的温度，记忆点立刻出来。",
+        "new": "把字母 N 的折角和建筑屋檐/门廊意象自然扣合，动效节奏干脆利落不拖泥带水。",
+        "cliche": "品牌案例片常见的「网格建构→色板竖条→动态排版」三板斧，胜在色彩和字体细节够稳。"
+      },
+      "note": "原帖为 Rebrand Gallery 转发，设计团队为挪威工作室 Anti。"
+    },
+    {
+      "id": "D2",
+      "title": "Studio Santo 操刀 Google Photos Recap '26 视觉识别：高饱和波普拼贴网格",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2135003885102092393",
+      "links": [
+        {
+          "text": "案例 · studio-santo.com",
+          "url": "https://www.studio-santo.com/projects/google-photos-recap"
+        }
+      ],
+      "look": "看整屏多格 Bento 画面同时跳动：荧光绿、电光粉、天蓝卡片被粗黑网点边框死死框住，丝毫不散。",
+      "judge": {
+        "learn": "年度回顾这类高饱和、多照片的嘈杂场景，全靠强对比黑色几何边框和统一倾斜字标把混乱锁成「有秩序的热闹」。",
+        "new": "把大厂原本偏圆润温和的相册视觉，一年一度松绑成街头杂志拼贴风，情绪张力拉满。",
+        "cliche": "Spotify Wrapped 掀起的年度报告波普拼贴语言如今已成固定流派，好在执行密度和配色控制在线。"
+      },
+      "note": "原帖为 Rebrand Gallery 转发，设计团队为 Studio Santo。"
+    }
+  ]
+}

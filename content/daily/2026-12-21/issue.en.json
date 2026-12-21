@@ -1,0 +1,182 @@
+{
+  "line": [
+    {
+      "id": "B1",
+      "text": "A native HTML canvas puts your coding agent at the same desk"
+    },
+    {
+      "id": "A4",
+      "text": "WebGL turns a framed painting into a working lenticular print"
+    },
+    {
+      "id": "D1",
+      "text": "Norti locks architectural grids into a warm plum identity"
+    }
+  ],
+  "reel": [
+    "B1",
+    "A4",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "input:user-invalid: let people finish typing before flagging an error",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2134959564516913285",
+      "links": [],
+      "look": "Watch the two email fields side by side: the left turns red mid-keystroke at '@', while the right stays calm until blur.",
+      "judge": {
+        "learn": "Polite form validation is about timing, not friendlier copy — native :user-invalid replaces a pile of blur-tracking JS state.",
+        "new": "Not new, yet nine out of ten production forms still scold users on the first character.",
+        "cliche": "Centered white Before/After comparison card — textbook minimalist design-engineering clip."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "SVG transform-box: fill-box so shapes rotate around their own center",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2135033176061886920",
+      "links": [],
+      "look": "Watch the SVG icon rotation comparison: default swings around the entire viewBox, while fill-box spins cleanly in place.",
+      "judge": {
+        "learn": "Reach for transform-box: fill-box before hacking hardcoded coordinate offsets on SVG micro-animations.",
+        "new": "Explains a classic CSS gotcha in six visual seconds better than a thousand-word spec note.",
+        "cliche": "Light-gray canvas with floating code pills — familiar tip-video packaging."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Buttons press at scale(0.97): three lines of CSS between dead, crisp, and mushy",
+      "handle": "eliakuratli",
+      "url": "https://x.com/eliakuratli/status/2134979003333407104",
+      "links": [
+        {
+          "text": "Components · uiarc.dev",
+          "url": "https://uiarc.dev/"
+        }
+      ],
+      "look": "Watch the blue Deploy button and the dial below it: 1.00 feels lifeless, 0.97 clicks like a microswitch, 0.90 immediately feels spongy.",
+      "judge": {
+        "learn": "Tactile feel lives in a restrained 3% drop — good press feedback confirms the click without turning the button into jelly.",
+        "new": "Turns subjective feel into a side-by-side 1.00 / 0.97 / 0.90 gauge that makes the sweet spot obvious.",
+        "cliche": "Deep-blue gradient stage with a glowing primary CTA — classic SaaS component-library promo."
+      }
+    },
+    {
+      "id": "A4",
+      "must": true,
+      "title": "Recreating a lenticular painting in WebGL and Three.js",
+      "handle": "antaratripathi_",
+      "url": "https://x.com/antaratripathi_/status/2135001722468892765",
+      "links": [],
+      "look": "Follow the camera pan across the wooden frame: vertical lenticular ridges fold one Impressionist landscape smoothly into another.",
+      "judge": {
+        "learn": "Great shaders skip gratuitous particles and translate subtle real-world optics into the browser.",
+        "new": "Parallax ridge sampling across a framed canvas brings genuine physical warmth that flat card flips never touch.",
+        "cliche": "Dark-room gallery spotlight staging for a WebGL demo, saved by the strength of the optical piece itself."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Sheet: native Rust open-source HTML/CSS canvas with MCP coding-agent drafts",
+      "handle": "dipxsyy",
+      "url": "https://x.com/dipxsyy/status/2135035062349660358",
+      "links": [
+        {
+          "text": "Site · sheet.dipxsy.app",
+          "url": "https://sheet.dipxsy.app/"
+        },
+        {
+          "text": "GitHub · DeepanshuMishraa/sheet",
+          "url": "https://github.com/DeepanshuMishraa/sheet"
+        }
+      ],
+      "look": "Watch the pin comment on the Dolomites hero: assign 'Try a winter cover' to Claude Code, then drag the split-screen Original vs. Draft slider before hitting Apply.",
+      "judge": {
+        "learn": "The real unlock for AI design canvases is not one-shot generation — it is diffable, localized drafts you can inspect and revert like code.",
+        "new": "Ditches Electron for native Rust rendering real HTML/CSS so designers and MCP coding agents work on the same DOM and export straight to React or HTML.",
+        "cliche": "Snappy white-canvas launch reel with a scenic mountain hero — straight out of the Linear/Paper playbook."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "LatentFlow: open-source node-based studio for visual AI model training",
+      "handle": "Alissonerdx",
+      "url": "https://x.com/Alissonerdx/status/2134782170187133237",
+      "links": [],
+      "look": "Watch the dark node graph during a live run: each active training node lights up with an orange border as data and curves update inline.",
+      "judge": {
+        "learn": "Turning opaque CLI scripts into a spatial node graph makes pipeline state legible at a glance — the right way to cut cognitive load in power tools.",
+        "new": "Wraps pure PyTorch model training into an open-source visual graph without locking away editable parameters.",
+        "cliche": "Jet-black canvas with thin glowing wires — now the default uniform for post-ComfyUI AI tooling."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "80% AI prompts, 20% canvas tweaks: driving Figma Agent with DESIGN.md then refining spacing",
+      "handle": "AdhamDannaway",
+      "url": "https://x.com/AdhamDannaway/status/2135035067588108448",
+      "links": [],
+      "look": "Watch Step 4 back on the Figma canvas: after the agent builds the settings layout, the designer directly grabs layers to tighten spacing and hierarchy.",
+      "judge": {
+        "learn": "Ground the agent with your real design system and DESIGN.md for the first 80%, then keep the final 20% on the canvas where your eye actually rules.",
+        "new": "A grounded pushback against 'prompts replace the canvas' hype, walking through the exact handoff boundary.",
+        "cliche": "Black caption pills over a standard screen recording — plain pacing, solid craft lesson."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "FashionCraft: open-source garment tool pairing a 2D pattern board with 3D GPU cloth simulation",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2134801270938714516",
+      "links": [],
+      "look": "Scan the three-step flow (01 Pattern -> 02 Sew -> 03 Simulate) beside the draped 3D mannequin and flat 2D pattern pieces.",
+      "judge": {
+        "learn": "A textbook domain-tool layout: keep the abstract 2D editing plane and the physical 3D result side by side so users stop doing mental geometry.",
+        "new": "Open-source with DXF-AAMA and DXF-ASTM pattern support, bringing locked-up garment CAD into lightweight GPU draping.",
+        "cliche": "Clean white studio overview card with 01/02/03 steps and magenta hairlines — reads slightly like a concept sheet."
+      },
+      "note": "Original post is a static overview image with no video demo."
+    },
+    {
+      "id": "D1",
+      "title": "Norti visual identity by Anti: architectural wordmark grid, deep plum, and warm apricot",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2134740816547532825",
+      "links": [
+        {
+          "text": "Case study · byanti.com",
+          "url": "https://www.byanti.com/portfolio-collections/portfolio/norti"
+        }
+      ],
+      "look": "Watch the first two seconds pull back from the NORTI construction grid into deep plum, lavender, and apricot blocks before snapping into kinetic headlines.",
+      "judge": {
+        "learn": "Housing and living brands do not have to default to sterile beige — anchoring with deep plum and warming it with apricot builds instant recall.",
+        "new": "Folds architectural roof and doorway geometry cleanly into the N wordmark with crisp, zero-fluff motion cuts.",
+        "cliche": "The classic brand-reel trio of grid reveal, color bars, and kinetic type, carried by disciplined color and type craft."
+      },
+      "note": "Shared by Rebrand Gallery; identity designed by Norwegian studio Anti."
+    },
+    {
+      "id": "D2",
+      "title": "Google Photos Recap '26 visual identity by Studio Santo: high-voltage pop collage grid",
+      "handle": "rebrandgallery",
+      "url": "https://x.com/rebrandgallery/status/2135003885102092393",
+      "links": [
+        {
+          "text": "Case study · studio-santo.com",
+          "url": "https://www.studio-santo.com/projects/google-photos-recap"
+        }
+      ],
+      "look": "Watch the multi-tile bento grid pulse in sync: acid green, electric pink, and cyan cards stay locked together by heavy black halftone frames.",
+      "judge": {
+        "learn": "High-saturation photo collages only work when a heavy structural frame and a consistent tilted display lockup keep the chaos organized.",
+        "new": "Lets a normally soft, friendly big-tech photo product cut loose once a year into zine-grade visual energy.",
+        "cliche": "Post-Spotify Wrapped pop-collage recap language is a known genre by now, though the density and palette control hold up well."
+      },
+      "note": "Shared by Rebrand Gallery; identity designed by Studio Santo."
+    }
+  ]
+}
