@@ -1,0 +1,179 @@
+{
+  "line": [
+    {
+      "id": "B1",
+      "text": "Agent 自己逛博物馆给你铺灵感墙"
+    },
+    {
+      "id": "A1",
+      "text": "X 把 Liquid Glass 端上 iOS 底部栏"
+    },
+    {
+      "id": "D1",
+      "text": "一张 CD 托盘把反转藏在光盘下面"
+    }
+  ],
+  "reel": [
+    "B1",
+    "A1",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "X iOS 全量上线 Liquid Glass：底部导航与输入态连贯变形",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2135119188708741519",
+      "links": [],
+      "look": "盯屏幕最底部的胶囊导航条：从实时比分浮条切进 Grok 问询栏再切到私信输入框，玻璃折射和胶囊宽度一气呵成。",
+      "judge": {
+        "learn": "底部工具栏别再做硬切 Tab，把临时浮条、搜索与输入统一收进同一套可变形玻璃胶囊体系里。",
+        "new": "把 Apple Liquid Glass 从概念视频真正搬进亿级日活信息流，多态悬浮胶囊的衔接比常规原生适配激进。",
+        "cliche": "暗黑底色加高光玻璃拟态本身已是今年 iOS 的标准时装，容易显得浮夸。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "有状态操作按钮：Update 胶囊一路变形为进度条与完成钩",
+      "handle": "nitishkmrk",
+      "url": "https://x.com/nitishkmrk/status/2135261553804956000",
+      "links": [],
+      "look": "看点击后胶囊的形状演变：按钮先压扁拉长成细进度条并带滚字百分比，跑满后收拢成黑圆打钩，再弹回原按钮。",
+      "judge": {
+        "learn": "把「触发—进行中—完成」三个状态锁在原地做形变，比额外弹窗或跳 Toast 干净十倍，视线不用离开指尖。",
+        "new": "节奏掐得准——进度条细度、数字滚动与收尾圆钩的停顿比例经得起反复看，没有多余晃动。",
+        "cliche": "纯白底居中单组件演示，标准 Design Engineering 极简实验室摆拍。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "SwiftUI 过阻尼弹簧：bounce 设负值做出无回弹减速落位",
+      "handle": "pakashiro",
+      "url": "https://x.com/pakashiro/status/2135412740546252932",
+      "links": [],
+      "look": "对照上下两排风景卡片的横滑停顿：上方 bounce: 0 干脆刹车，下方 bounce: -0.4 像滑进厚油里一样慢速贴边。",
+      "judge": {
+        "learn": "不是所有弹簧都要弹跳；需要沉稳、克制的落位时，直接把 SwiftUI .spring() 的 bounce 推到负数区间。",
+        "new": "多数人把弹簧当成 Q 弹特效，这条把过阻尼的物理意义用上下同速对比一次讲透。",
+        "cliche": "上下分屏卡片横滑对比是动效参数教学的常规套路，但够直接。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "余额卡多币种国旗微交互：悬停扇形展开的小触感",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2135367559667192193",
+      "links": [],
+      "look": "看余额数字下方叠在一起的三枚小国旗：鼠标掠过时像纸牌一样微微扇形错开并带倾角，移开立即收拢。",
+      "judge": {
+        "learn": "金融卡片容易死板，把装饰性的小图标群做成带物理角度的轻反馈，既不抢数字层级，又能让人记住质感。",
+        "new": "不新，但胜在克制——只动这一处小簇，其余数字和按钮纹丝不动，没有满屏乱跳。",
+        "cliche": "白底圆角金融卡配悬浮微交互，属于典型高完成度作品集小品。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "find-references 技能：Agent 按好恶搜博物馆与图库铺满本地画布",
+      "handle": "Ibelick",
+      "url": "https://x.com/Ibelick/status/2135395773697179782",
+      "links": [
+        {
+          "text": "GitHub · ibelick/skills",
+          "url": "https://github.com/ibelick/skills"
+        }
+      ],
+      "look": "看画布不断自动补进天文图、岩层纹理与版画，点开一张能看大图与来源，随时告诉 Agent 喜欢或讨厌哪类继续搜。",
+      "judge": {
+        "learn": "别让 AI 直接替你出成品图，先让它当视觉研究员去博物馆、维基和应用商店翻一手档案，把审美筛选权留在本地画布上。",
+        "new": "把「找参考」做成带品味反馈闭环的 Agent Skill，且素材全部落本地可二次编排，直击设计工作流真正痛点。",
+        "cliche": "无限瀑布流情绪板界面本身很传统，但背后驱动它长出来的机制是新的。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "主 Agent 与子 Agent 编组组件：头像胶囊展开成实时任务栈",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2135311889299025926",
+      "links": [],
+      "look": "看画面中央那颗叠着几个小图标的胶囊：点开顺滑撑成一张任务清单卡，列出主控与 6 个子 Agent 的分工进度，底部滚播最新一句汇报。",
+      "judge": {
+        "learn": "多 Agent 并发最怕把聊天流刷成日志墙；用「折叠态胶囊 + 展开态清单 + 底部单行心跳」三层信息密度收口，极干净。",
+        "new": "专门针对 Lead Agent + Subagents 层级设计的可复用 UI 范式，亮暗两套状态都打磨到位。",
+        "cliche": "极简圆角弹出卡片加打钩列表，视觉语言走的是 Linear/Vercel 安全区。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Pilot 双向视觉编辑：Agent 定位元素、人手改样式、自动回传代码",
+      "handle": "guerriero_se",
+      "url": "https://x.com/guerriero_se/status/2135402230882672996",
+      "links": [
+        {
+          "text": "GitHub · sebastiano-guerriero/pilot",
+          "url": "https://github.com/sebastiano-guerriero/pilot"
+        }
+      ],
+      "look": "看右侧属性面板直接在运行中的 Tokyo 卡片旁弹开：人手调尺寸与样式，不用去 Figma 重画也不用翻代码找 DOM，改完直接喂回 Agent。",
+      "judge": {
+        "learn": "跟 AI 磨十句「左边距再小一点」不如直接拖一下；让 Agent 负责找元素、人负责视觉微调，各干擅长的事。",
+        "new": "把视觉属性检查器嵌进真实运行的应用里并反向同步给编码 Agent，打通了「说不清」和「改不到」之间的断层。",
+        "cliche": "暗色悬浮属性面板长得像浏览器 DevTools 拼 Figma Inspector，初看略显工程味。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "uispace 开源动效组件库：真实弹簧物理、六框架通吃并内置 MCP",
+      "handle": "zernonia",
+      "url": "https://x.com/zernonia/status/2135390562991931826",
+      "links": [
+        {
+          "text": "官网 · uispace.dev",
+          "url": "https://uispace.dev"
+        },
+        {
+          "text": "GitHub · zernonia/uispace",
+          "url": "https://github.com/zernonia/uispace"
+        }
+      ],
+      "look": "看演示片里 02 组件、03 动效卡片栈与翻页时钟、04 绘线图表的切换节奏，整套库用纯 CSS 变量驱动且直接带 MCP 与 Agent Skill。",
+      "judge": {
+        "learn": "新一代组件库不能只给人抄代码，还得把 MCP 和 Agent Skill 当成一等公民打包进去，让 AI 调出来的动效不带廉价缓动味。",
+        "new": "不绑 Tailwind、横跨 React/Vue/Svelte 等六套框架还带 WebGL 场景和 Agent 接入，工程野心和发布片编排都在线。",
+        "cliche": "大字号编号章节（01、02、03）配快切演示是近年开发者工具发布片的标配节奏。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Grade 2 实体 CD 包装设计：高反差齿印封面与光盘下的红黑藏字",
+      "handle": "permanentglue",
+      "url": "https://x.com/permanentglue/status/2135131025915408802",
+      "links": [],
+      "look": "看他翻开纸盒、捏起光盘的那两秒：碟片拿走后，底层暗黑托盘突然露出鲜红的 GRADE 2 字样，与光盘反光形成强烈材质反差。",
+      "judge": {
+        "learn": "实体包装的高级感靠「分层揭示」——每一层打开都该有一次视觉回报，而不是把所有图形平铺在封面一次喊完。",
+        "new": "粗颗粒黑白人像摄影配高饱和工业红点题，朋克劲头足但不脏乱，折叠内页排版密度也稳。",
+        "cliche": "俯拍桌面双手开箱配机械键盘背景，是独立平面设计师发实拍的常规机位。"
+      }
+    },
+    {
+      "id": "D2",
+      "title": "Kseniya Artman 粗野主义字体系统：安全橙配 12 栏瑞士货运网格",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2135225914850238723",
+      "links": [
+        {
+          "text": "案例 · abduzeedo.com",
+          "url": "https://abduzeedo.com/brutalist-typography-sl24-kseniya-artman"
+        }
+      ],
+      "look": "盯海报中右那块高饱和安全橙色块「024」：上面压极粗无衬线大标题，左侧塞进条形码与货单参数，整张版面像一张放大十倍的工业货运标。",
+      "judge": {
+        "learn": "信息极密却不乱的秘诀在于死守网格骨架和极端字号对比——主标题与大数字稳住第一眼，细小等宽数据退成肌理。",
+        "new": "把数据双年展包装成冷硬的「合成物流单据」，概念与版式语言严丝合缝，没有多余插画抢戏。",
+        "cliche": "安全橙 + 黑白条形码 + 瑞士粗野主义近年被潮牌和科技大会用得很频，容易落入风格化套路。"
+      },
+      "note": "原帖为设计媒体 Abduzeedo 转发介绍，作品原作者为柏林设计师 Kseniya Artman；原帖仅含静态海报图。"
+    }
+  ]
+}

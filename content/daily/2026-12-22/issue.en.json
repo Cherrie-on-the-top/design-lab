@@ -1,0 +1,179 @@
+{
+  "line": [
+    {
+      "id": "B1",
+      "text": "An agent scours museums to tile your moodboard"
+    },
+    {
+      "id": "A1",
+      "text": "X brings Liquid Glass to its iOS bottom bar"
+    },
+    {
+      "id": "D1",
+      "text": "A CD tray hides its punchline under the disc"
+    }
+  ],
+  "reel": [
+    "B1",
+    "A1",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "X ships Liquid Glass on iOS: continuous morphing across nav and input pills",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2135119188708741519",
+      "links": [],
+      "look": "Watch the bottom pill dock: live sports score morphs into the Grok prompt bar and then into DM compose, keeping glass refraction and pill geometry continuous.",
+      "judge": {
+        "learn": "Stop hard-cutting bottom bars between modes; unify floating status, search, and input inside one morphing glass capsule grammar.",
+        "new": "Pushes Apple's Liquid Glass from concept reels into a massive daily feed, with bolder multi-state capsule transitions than standard adoption.",
+        "cliche": "Dark surfaces with glossy glass refraction are already this year's default iOS uniform and risk feeling showy."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Stateful action button: Update pill morphs into progress bar and checkmark",
+      "handle": "nitishkmrk",
+      "url": "https://x.com/nitishkmrk/status/2135261553804956000",
+      "links": [],
+      "look": "Follow the pill in place: click flattens it into a thin progress bar with rolling digits, collapses to a black checkmark circle, then springs back to Update.",
+      "judge": {
+        "learn": "Lock trigger, progress, and completion into one in-place morph; it beats spawning modals or toasts because the user's eye never leaves the pointer.",
+        "new": "Impeccable pacing—the bar thickness, rolling numbers, and beat before the checkmark hold up on loop with zero excess wobble.",
+        "cliche": "Centered single component on stark white is textbook design-engineering lab staging."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Overdamped SwiftUI springs: negative bounce for zero-overshoot settle",
+      "handle": "pakashiro",
+      "url": "https://x.com/pakashiro/status/2135412740546252932",
+      "links": [],
+      "look": "Compare the two stacked photo carousels: top (bounce: 0) brakes crisp, while bottom (bounce: -0.4) glides into place like moving through thick oil.",
+      "judge": {
+        "learn": "Not every spring should bounce; when an interface calls for calm, weighted deceleration, push SwiftUI's .spring() bounce below zero.",
+        "new": "Most developers treat springs as bouncy toys—this side-by-side comparison makes overdamped physics instantly legible.",
+        "cliche": "Split-screen carousel comparison is a familiar motion-tutorial format, though cleanly executed."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Currency flag cluster micro-interaction: subtle fan-out on hover",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2135367559667192193",
+      "links": [],
+      "look": "Watch the three stacked circular flags beneath the balance figure: on hover they fan apart like playing cards with a slight tilt, then tuck cleanly back.",
+      "judge": {
+        "learn": "Fintech cards turn sterile fast; giving one secondary icon cluster a tactile physical response adds memory without fighting the balance hierarchy.",
+        "new": "Not new, but disciplined—only that small cluster moves while figures and buttons stay anchored.",
+        "cliche": "White rounded balance card with hover polish is classic design-engineer portfolio territory."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "find-references skill: agent scouts museums and archives onto a local canvas",
+      "handle": "Ibelick",
+      "url": "https://x.com/Ibelick/status/2135395773697179782",
+      "links": [
+        {
+          "text": "GitHub · ibelick/skills",
+          "url": "https://github.com/ibelick/skills"
+        }
+      ],
+      "look": "Watch astronomical diagrams, rock textures, and engravings stream onto the masonry wall; clicking opens source details, and taste feedback steers the next search.",
+      "judge": {
+        "learn": "Don't ask AI to jump straight to final pixels—use it as a visual researcher pulling primary archives from museums and Wikipedia onto a local board you curate.",
+        "new": "Turns reference hunting into a taste-driven Agent Skill with local files you can remix, solving a real upstream design bottleneck.",
+        "cliche": "Masonry moodboard UI itself is familiar; the novelty is the agent loop feeding it."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Lead-and-subagent group component: avatar pill expands into live task stack",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2135311889299025926",
+      "links": [],
+      "look": "Track the tiny stacked-icon pill at center: one click expands it into a structured card listing the lead agent, six subagents with checkmarks, and a single live status ticker at bottom.",
+      "judge": {
+        "learn": "Multi-agent runs easily drown users in log spam; compressing them into pill, expandable checklist, and one-line heartbeat keeps density under control.",
+        "new": "A purpose-built UI primitive for lead-plus-subagent hierarchies, thoughtfully finished in both light and dark themes.",
+        "cliche": "Rounded status popover with checkmarks sits squarely in the Linear/Vercel visual comfort zone."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Pilot visual loop: agent locates the element, human tweaks UI, edits sync back",
+      "handle": "guerriero_se",
+      "url": "https://x.com/guerriero_se/status/2135402230882672996",
+      "links": [
+        {
+          "text": "GitHub · sebastiano-guerriero/pilot",
+          "url": "https://github.com/sebastiano-guerriero/pilot"
+        }
+      ],
+      "look": "Watch the dark inspector open right beside the live Tokyo card: adjust spacing and styling visually without redrawing in Figma or hunting DOM nodes, then send diffs straight back to the agent.",
+      "judge": {
+        "learn": "One visual drag beats ten prompts arguing over padding; let the agent locate code and let the human nudge pixels.",
+        "new": "Embeds a visual property editor inside the running app and pipes edits back to the coding agent, closing the gap between describing and tweaking.",
+        "cliche": "Dark floating property inspector reads like DevTools crossed with Figma—functional, still a bit engineer-heavy."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "uispace open-source motion library: real springs, six frameworks, built-in MCP",
+      "handle": "zernonia",
+      "url": "https://x.com/zernonia/status/2135390562991931826",
+      "links": [
+        {
+          "text": "Site · uispace.dev",
+          "url": "https://uispace.dev"
+        },
+        {
+          "text": "GitHub · zernonia/uispace",
+          "url": "https://github.com/zernonia/uispace"
+        }
+      ],
+      "look": "Watch the numbered chapters cut across 02 Components, 03 Motion spring card stacks and flip clocks, and 04 self-drawing Charts—plain CSS variables under the hood, plus MCP and an Agent Skill.",
+      "judge": {
+        "learn": "Modern component libraries need to ship MCP servers and Agent Skills alongside copy-paste code so AI-assembled interfaces inherit real spring physics instead of generic easings.",
+        "new": "Framework-agnostic across React, Vue, Svelte, Solid, Angular, and Web Components without forcing Tailwind, paired with tight launch-film pacing.",
+        "cliche": "Oversized numbered chapters (01, 02, 03) on clean white have become the standard dev-tool launch reel template."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Grade 2 physical CD packaging: high-contrast bite cover and hidden tray print",
+      "handle": "permanentglue",
+      "url": "https://x.com/permanentglue/status/2135131025915408802",
+      "links": [],
+      "look": "Watch the moment the disc lifts out of the digipak: beneath the metallic CD sits a stark black tray stamped with punchy red GRADE 2 lettering.",
+      "judge": {
+        "learn": "Physical packaging earns its keep through layered reveal—each fold and lifted surface should deliver a fresh visual beat instead of shouting everything on the front cover.",
+        "new": "Gritty monochrome photography paired with surgical industrial red keeps punk energy tight rather than messy, and the fold-out lyric sheet holds strong grid density.",
+        "cliche": "Overhead hands unboxing over a dark desk and mechanical keyboard is standard indie-designer showcase framing."
+      }
+    },
+    {
+      "id": "D2",
+      "title": "Kseniya Artman brutalist type system: safety orange on a 12-column Swiss freight grid",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2135225914850238723",
+      "links": [
+        {
+          "text": "Feature · abduzeedo.com",
+          "url": "https://abduzeedo.com/brutalist-typography-sl24-kseniya-artman"
+        }
+      ],
+      "look": "Lock onto the safety-orange 024 block on the right: heavy condensed display type anchors the top while barcodes, waveforms, and cargo metadata pack the 12-column grid like an oversized shipping manifest.",
+      "judge": {
+        "learn": "Extreme density stays readable when you obey a strict grid and brutal scale contrast—giant type holds the room while tiny mono metadata recedes into texture.",
+        "new": "Framing a data biennale as industrial freight documentation makes concept and typography click together without decorative illustration.",
+        "cliche": "Safety orange plus barcodes and Swiss neo-brutalism has been heavily recycled across streetwear and tech conferences."
+      },
+      "note": "Shared by design publication Abduzeedo; original system by Berlin designer Kseniya Artman. Source post contains static poster imagery only."
+    }
+  ]
+}
