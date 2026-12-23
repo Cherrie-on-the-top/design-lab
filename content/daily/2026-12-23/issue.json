@@ -1,0 +1,201 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "拖出第二个窗口才能通电亮灯"
+    },
+    {
+      "id": "B1",
+      "text": "主副 Agent 进了泳道"
+    },
+    {
+      "id": "F1",
+      "text": "彩绘玻璃动物把折射算进了浏览器"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "跨窗口「浏览器延长线」：拖近副窗口才给圣诞灯串通电",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2135513405997941087",
+      "links": [
+        {
+          "text": "demo · jhey.dev",
+          "url": "https://www.jhey.dev/prototypes/2026/christmas-circuit/"
+        }
+      ],
+      "look": "盯住右下角那个小窗口：拖近主窗口边缘时，电线跨出边框接上插座，主页面顶部的彩灯瞬间通电亮起并跟着晃动。",
+      "judge": {
+        "learn": "把浏览器窗口本身当成物理部件来设计交互，而不是只在一个矩形视口里做开关；状态切换有了空间因果，情绪价值直接拉满。",
+        "new": "多窗口通信不新鲜，但用「插延长线才开灯」这个日常动作把浅色模式包装成实体电路，切入点极巧。",
+        "cliche": "圣诞彩灯和暗色个人主页都是常见节日小品外壳，且依赖特定 Chromium 窗口坐标能力，偏实验展示。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "轻拟物 UI 质感拆解：微渐变、1px 凹槽与受光层层叠加",
+      "handle": "pakashiro",
+      "url": "https://x.com/pakashiro/status/2135703309864628697",
+      "links": [],
+      "look": "看底部滑块在 Flat 和 Realistic 之间来回拖：六键媒体面板从一块平板，逐层浮出顶部柔光、1px 暗线配亮边的凹槽和压印字感。",
+      "judge": {
+        "learn": "高级轻拟物靠的不是大阴影，而是「单独看几乎察觉不到、拿掉却立刻变廉价」的 1px 高光凹槽与极轻受光渐变。",
+        "new": "原理是老手艺，但用同一组媒体键做逐层开关和连续滑块对照，把每 1px 的贡献讲得比长篇大论清楚得多。",
+        "cliche": "苹果风灰白媒体控制键是拟物教学的经典靶子，视觉上稳但无惊喜。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "隔空磁铁操控网页：端侧小模型把磁场位移转成手势",
+      "handle": "Jakubantalik",
+      "url": "https://x.com/Jakubantalik/status/2135779717638725937",
+      "links": [
+        {
+          "text": "工具 · libraries.dev",
+          "url": "https://libraries.dev/"
+        }
+      ],
+      "look": "看右手捏着的那块小黑磁铁：全程不碰手机屏幕，只在边框外靠近、拨动，页面导航就跟着翻开并切换条目。",
+      "judge": {
+        "learn": "交互输入不必死守触控和鼠标；把手机现成的磁力计数据交给极小端侧模型，就能做出零接触的物理外设手感。",
+        "new": "网页端结合端侧手势模型读磁铁轨迹，比纯看传感器原始数值稳得多，思路很有启发。",
+        "cliche": "页面本身是极简黑底列表，明显只是验证手势的壳子，视觉和反馈动画还很素。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Lines per Season：WebGL 四隅指针驱动的四季等高线切换",
+      "handle": "TONASY99",
+      "url": "https://x.com/TONASY99/status/2135692025546854769",
+      "links": [
+        {
+          "text": "demo · Lines per Season",
+          "url": "https://motion-pieces.pages.dev/lines-per-season/"
+        }
+      ],
+      "look": "看画面里的窗与树干在八月、十一月、二月间切换时：不是生硬淡入淡出，而是一束流动的弧形线条扫过整幅照片并同步换掉衬线标题。",
+      "judge": {
+        "learn": "把四季放进画布四个角落，用指针位置直接当连续切换器，省掉多余的 Tab 栏；转场线条贴合画面光影节奏，不喧宾夺主。",
+        "new": "空间四角导航配 GLSL 线条擦除，把枯燥的画廊切换做出了翻阅画册的呼吸感。",
+        "cliche": "日系极简摄影配细衬线大字是作品集高频审美，胜在细节收敛、帧率干净。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Agent 泳道卡片组件：把主 Agent 与 Subagents 的协作画成时间轴",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2135661345726947384",
+      "links": [
+        {
+          "text": "组件 · affectui.com",
+          "url": "https://www.affectui.com/components/agent-swimlane-card"
+        }
+      ],
+      "look": "看卡片从一行摘要丝滑展开：Orchestrator、Plan issue、Build、Compare design 各自占一条彩色泳道，交接点和步数一目了然，随后一键切进深色模式。",
+      "judge": {
+        "learn": "多 Agent 并行最怕日志刷屏；用紧凑泳道把层级、耗时、handoff 次数压进一张可折叠卡片，既能一眼扫进度，又不淹没主界面。",
+        "new": "终于有人认真设计「Agent 带 Subagents」的专用信息结构，而不是把聊天框越拉越长。",
+        "cliche": "圆角白/黑双色卡片加彩色胶囊标签是典型的 Linear 系组件气质，但在这里信息密度恰到好处。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "把 Blender 嵌进 Toolcraft 画布：Eevee 预览与 Cycles 终渲同台配 AI",
+      "handle": "alex_barashkov",
+      "url": "https://x.com/alex_barashkov/status/2135788273293201521",
+      "links": [],
+      "look": "盯住后半段中间那条分割线扫过画面：左边面板调参数时实时走 Eevee 预览，切到 Cycles 后，草坡与球体的真实光影和暗部立刻拉出质变。",
+      "judge": {
+        "learn": "AI 生成管线里最缺可控的三维底图；把传统 3D 渲染器的快速预览与物理终渲直接塞进同一个工作台，能大幅减少来回导文件的摩擦。",
+        "new": "不靠纯提示词赌光线，而是让 Blender 成为 AI 创意画布里的原生节点，工作流方向很对。",
+        "cliche": "单球配草地是 3D 渲染器展示的常见测试场景，画面本身偏演示性质。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "VØLUND：浏览器里的参数化标志与北欧几何纹样生成器",
+      "handle": "stackedlol",
+      "url": "https://x.com/stackedlol/status/2135531131537924229",
+      "links": [
+        {
+          "text": "工具 · volund.design",
+          "url": "https://www.volund.design/"
+        }
+      ],
+      "look": "看左右分屏的联动：左侧黑底线框实时展示结构拓扑，右侧白底里的几何符号瞬间挤出 3D 等轴体，再一键铺成 3×3 网格和连续纹样。",
+      "judge": {
+        "learn": "把「2D 网格起稿 → 3D 挤出 → 连续纹样延展」做成轻量网页工具，给品牌图形前期发散提供极快的结构试错。",
+        "new": "界面克制干净，黑白分屏把结构逻辑和视觉成品并置，不像一般免费生成器那样堆满滑块。",
+        "cliche": "等轴几何标志和黑白网格排版是近年独立设计工具的常见门面，真正价值看导出格式够不够进生产流程。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Three.js 白模接 Figma Weave：用可控 3D 镜头管住 AI 视频生成",
+      "handle": "rourke_heath",
+      "url": "https://x.com/rourke_heath/status/2135756131691601937",
+      "links": [
+        {
+          "text": "流程 · Figma Weave",
+          "url": "https://lm.genhq.io/figma-weave?src=ig"
+        }
+      ],
+      "look": "对照上下两格画面：上方是极简低模 Three.js 场景锁死运镜、车位和恐龙走位，下方经 Figma Weave 节点转成完整光影的电影感画面。",
+      "judge": {
+        "learn": "AI 视频最大痛点是镜头不听话；先用免费 Three.js 搭极简白模定构图和运动轨迹，再喂给生成节点，比死磕提示词靠谱十倍。",
+        "new": "把代码写的轻量 3D 预演直接接进节点式创意画布，让前端和设计工具真正合流。",
+        "cliche": "整支原片后半段带常见教程口播和对比字幕，视觉包装略吵，但核心方法论扎实。"
+      }
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Three.js 彩绘玻璃动物：教堂光影、色散折射与地面焦散全开源",
+      "handle": "techartist_",
+      "url": "https://x.com/techartist_/status/2135467909359222945",
+      "links": [
+        {
+          "text": "demo · Stained Glass Animals",
+          "url": "https://iamtechartist.github.io/threejs-stained-glass-animals/"
+        },
+        {
+          "text": "GitHub · iamtechartist/threejs-stained-glass-animals",
+          "url": "https://github.com/iamtechartist/threejs-stained-glass-animals"
+        }
+      ],
+      "look": "盯住彩绘玻璃狐狸走过石板地的那几秒：它不是简单贴彩色纹理，而是整只身躯透光并把彩色光斑投射到湿润地面，连飞鸟和雄鹿都带着统一的透射色温。",
+      "judge": {
+        "learn": "实时 3D 想做出工艺感，关键在「主体材质与环境光斑彼此呼应」；而且代码和在线 demo 全开源，可直接拆解着色器写法。",
+        "new": "把彩绘玻璃这种静态建筑语言做成会跑会飞的实时 WebGL 生物群，题材与技术结合得极好。",
+        "cliche": "残垣教堂配夕阳与彩光容易滑向高饱和奇幻壁纸，略收一点色度会更耐看。"
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Unity 曲面网格滚 UV：让 3D 空间里的油画笔触真正流动起来",
+      "handle": "jettelly",
+      "url": "https://x.com/jettelly/status/2135631499474960428",
+      "links": [
+        {
+          "text": "拆解 · ArtStation（@nibillii）",
+          "url": "https://nibilli.artstation.com/projects/ArYlym"
+        }
+      ],
+      "look": "盯住漩涡外圈的洋红与青色笔触：每一道宽刷痕都贴着弯曲的立体网格持续滑行，围着中心暖光旋转却丝毫不显硬边穿帮。",
+      "judge": {
+        "learn": "非写实风格化 3D 不必硬算流体模拟；用多层曲面网格配滚动 UV 笔触贴图，低开销就能做出呼吸感极强的手绘动势。",
+        "new": "技巧本身是游戏 VFX 老办法，但把概念原画的油画质感保真度做到这个程度，很值得拿来学图层拆分。",
+        "cliche": "原帖是转发拆解顺带宣传自家着色器书，真正干货在 ArtStation 原作者的分层过程。"
+      },
+      "note": "原作者为 @nibillii，概念原画来自 @sarahcarmody，本帖由 @jettelly 转发拆解。"
+    }
+  ]
+}
