@@ -1,0 +1,176 @@
+{
+  "line": [
+    {
+      "id": "B2",
+      "text": "A kitchen scale presses out font weight"
+    },
+    {
+      "id": "A3",
+      "text": "A zero-JS ligature icon font"
+    },
+    {
+      "id": "F1",
+      "text": "Real volumetric fire and smoke in Three.js"
+    }
+  ],
+  "reel": [
+    "B2",
+    "F1",
+    "A3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "One CSS pseudo-element to seal the bottom gap on pulled-up sheets",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2136046727052362048",
+      "links": [],
+      "look": "Watch the bottom edge of both phones: dragging the left sheet up exposes a grey gap, while adding ::after { top: 100%; height: 200% } on the right keeps the backing seamless.",
+      "judge": {
+        "learn": "Spring overshoot always betrays a bottom sheet at its lower edge; extending the background downward with a pseudo-element hides the seam at zero runtime cost.",
+        "new": "The trick itself is classic CSS, but the side-by-side slow-motion framing makes an invisible craft detail immediately obvious.",
+        "cliche": "Extending a flat background only works for flush sheets; floating rounded cards with drop shadows need a different fix."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Open-source SwiftUI + Metal UI effects: electric arcs inside a glass orb",
+      "handle": "itshan",
+      "url": "https://x.com/itshan/status/2136052237147468242",
+      "links": [
+        {
+          "text": "GitHub · tddworks/premiere-effects",
+          "url": "https://github.com/tddworks/premiere-effects"
+        }
+      ],
+      "look": "Watch the inner rim of the dark glass sphere: fine blue-white lightning arcs crackle along the curvature and decay cleanly while the outer refraction stays restrained.",
+      "judge": {
+        "learn": "Packaging Metal shaders as reusable, open-source SwiftUI modifiers is far more useful than posting another closed Dribbble render.",
+        "new": "Shipping a growing, runnable SwiftUI + Metal repo lets designers and engineers inspect how GPU effects wire into native views.",
+        "cliche": "Glowing glass orbs with lightning are familiar sci-fi fare and easily overpower everyday product UI."
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Emote Mono: a 119 KB OpenType ligature font that turns shortcodes into icons",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2136100922829013411",
+      "links": [
+        {
+          "text": "Site · emote-mono.sanyam.sh",
+          "url": "https://emote-mono.sanyam.sh/"
+        }
+      ],
+      "look": "Watch the center stage: typing :fire: folds straight into a flame icon, yet copying 'ship it 🚀' and pasting below still yields plain text :rocket:.",
+      "judge": {
+        "learn": "Pushing icon rendering into OpenType ligatures keeps the underlying data pure text with zero JavaScript, working across terminals and editors alike.",
+        "new": "Packing 304 gitmoji shortcodes into a 119 KB Geist Mono derivative is a clever use of typography as a lightweight UI layer.",
+        "cliche": "Dark-mode terminal typing demos are standard dev-tool packaging, and colored glyphs still need contrast checks on light themes."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Luminous rounded square morphing into a confirmation orb",
+      "handle": "alexgilev",
+      "url": "https://x.com/alexgilev/status/2135843141613764788",
+      "links": [],
+      "look": "Watch the glowing frame in the center: it morphs smoothly from the rounded square ('Create a 4-digit PIN') into a circular ring, then flips from blue to emerald green on success.",
+      "judge": {
+        "learn": "Letting one geometry carry entry, confirmation, and success states through synchronized shape and hue shifts eliminates extra modals and banners.",
+        "new": "Treating a routine PIN check with the fluid pacing of a voice-UI orb keeps the transition cohesive without hard cuts.",
+        "cliche": "Neon glowing rings on dark backgrounds have become ubiquitous in AI voice interfaces and rarely survive light mode."
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Ideogram Canvas: node-based multimodal graph where one edit reruns every branch",
+      "handle": "ideogram_ai",
+      "url": "https://x.com/ideogram_ai/status/2135828440565662108",
+      "links": [
+        {
+          "text": "Site · ideogram.ai",
+          "url": "https://ideogram.ai"
+        }
+      ],
+      "look": "Watch the upstream prompt node: changing 'camel' to 'ivory' and hitting Run cascades updates across every branched lookbook image and video node downstream.",
+      "judge": {
+        "learn": "Turning one-off prompting into a reusable directed graph—change one upstream variable, refresh an entire asset tree—is what makes generative media viable for real production.",
+        "new": "Chaining text, image, 3D, and video models on one clean light canvas cuts much of ComfyUI's visual clutter.",
+        "cliche": "Node-based AI canvases (Weavy, Flora, Krea) are crowding the same lane; downstream consistency and batch cost will decide who lasts."
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Driving variable font weight with a kitchen scale: heavier objects make bolder type",
+      "handle": "AmirMushich",
+      "url": "https://x.com/AmirMushich/status/2135850995636728037",
+      "links": [],
+      "look": "Watch the split screen: lifting the tub off the scale snaps the pink 'W' from ultra-black to hairline, then pouring water into the measuring cup smoothly fattens red 'font' gram by gram.",
+      "judge": {
+        "learn": "Mapping physical weight directly onto a font's weight axis makes variable typography visceral without a single slider or inspector.",
+        "new": "Using AI to wire real-world hardware readings into kinetic typography breaks cleanly out of screen-bound parameter dragging.",
+        "cliche": "High-saturation kinetic type posters are familiar motion-design showpieces, better as a conceptual spark than a daily layout tool."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "1:1 SwiftUI-to-HTML design canvas with compiler checks that block agent UI crimes",
+      "handle": "jjpcodes",
+      "url": "https://x.com/jjpcodes/status/2135895920357126455",
+      "links": [],
+      "look": "Check the top pill bar and screen map: compiled real SwiftUI screens lay out with flow arrows, live Components and Checks counters, and press-C comments that feed back to the agent.",
+      "judge": {
+        "learn": "Instead of begging an agent with longer prompts, encoding design-system rules into deterministic linters and the compiler makes off-spec UI impossible to ship while keeping every screen visible.",
+        "new": "Closing the loop between live compiled screens, compile-time UI gates, and canvas comments hits the exact failure mode of AI frontend coding.",
+        "cliche": "Floating pill toolbars over a light-grey infinite canvas echo Figma and Paper, and it is still an unreleased personal experiment."
+      },
+      "note": "No video in the original post; static canvas screenshot."
+    },
+    {
+      "id": "B4",
+      "title": "Three-model race component: live speed curves above, one-click Keep below",
+      "handle": "eliakuratli",
+      "url": "https://x.com/eliakuratli/status/2136104883782820226",
+      "links": [],
+      "look": "Watch top and bottom together: as three models stream side by side, the translucent area chart traces each run's speed until clicking Keep locks the winning answer.",
+      "judge": {
+        "learn": "Side-by-side LLM outputs quickly become a wall of text; abstracting latency into a shared area chart lets you weigh speed against quality at a glance.",
+        "new": "Distilling multi-model evaluation into a compact selection widget ready to drop into everyday AI apps.",
+        "cliche": "Dark dashboards with blue, green, and amber lines are standard dev-tool styling, and three columns tighten fast on longer replies."
+      }
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Volumetric GPU fire and smoke for Three.js with lighting and shadows",
+      "handle": "sea3dformat",
+      "url": "https://x.com/sea3dformat/status/2135841553537232896",
+      "links": [
+        {
+          "text": "GitHub · three.js PR #36137",
+          "url": "https://github.com/mrdoob/three.js/pull/36137"
+        }
+      ],
+      "look": "Watch the center pedestal burst: sparks erupt into a dense dark volumetric smoke cloud spreading across the floor while neighboring tornadoes and lit plumes hold crisp shading and shadows.",
+      "judge": {
+        "learn": "When AI defaults to flat sprite sheets for fire, building real lit, shadow-casting GPU volumetric particles—and opening an upstream Three.js PR—shows real graphics craft.",
+        "new": "Running lit volumetric fire and smoke across both WebGPU and WebGL 2 in the browser brings offline-grade atmosphere to the web.",
+        "cliche": "Dark grid testbeds with circular pedestals are standard engine showcases, and performance tuning is still ahead."
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Four-season stylized Japanese maple shaders in Three.js GLSL",
+      "handle": "hungv76",
+      "url": "https://x.com/hungv76/status/2136122481819980122",
+      "links": [],
+      "look": "Watch the frosted-glass inspector switch seasons: clicking from Autumn to Summer and Spring shifts canopy shading, leaf clusters, wind sway, and ground shadows in real time.",
+      "judge": {
+        "learn": "Spending half a city project's time on trees pays off—in stylized 3D, foliage massing and wind rhythm decide whether a scene feels alive.",
+        "new": "Driving four seasonal palettes and leaf behaviors on one GLSL tree rig in the browser with a clean, restrained control panel.",
+        "cliche": "Ghibli-adjacent stylized trees are common in Three.js showcases; the win here is polish rather than conceptual surprise."
+      }
+    }
+  ]
+}

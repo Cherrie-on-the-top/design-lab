@@ -1,0 +1,176 @@
+{
+  "line": [
+    {
+      "id": "B2",
+      "text": "厨房秤直接压出字重"
+    },
+    {
+      "id": "A3",
+      "text": "不写一行 JS 的连字图标字体"
+    },
+    {
+      "id": "F1",
+      "text": "Three.js 长出真体积烟火"
+    }
+  ],
+  "reel": [
+    "B2",
+    "F1",
+    "A3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "title": "一行 CSS 伪元素封死底部抽屉上拉露底缝",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2136046727052362048",
+      "links": [],
+      "look": "盯住左右两部手机的底部边缘：左侧上拉抽屉立刻露出一道灰缝，右侧加了 ::after { top: 100%; height: 200% } 后底色严丝合缝跟着往上延展。",
+      "judge": {
+        "learn": "阻尼回弹最容易露馅的地方就是容器底边，用伪元素把背景往下铺两倍高度，零运行时开销就能兜住过冲。",
+        "new": "做法本身很老派，但把问题拍成左右同屏慢放对比，一眼就把「为什么精致的移动端抽屉不露馅」讲透了。",
+        "cliche": "只靠背景延伸挡缝，抽屉底部若带阴影或圆角浮层卡片就得另找解法。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "SwiftUI + Metal 开源交互特效库：玻璃球内电弧放电",
+      "handle": "itshan",
+      "url": "https://x.com/itshan/status/2136052237147468242",
+      "links": [
+        {
+          "text": "GitHub · tddworks/premiere-effects",
+          "url": "https://github.com/tddworks/premiere-effects"
+        }
+      ],
+      "look": "看深色玻璃球内圈边缘：细碎的蓝白电弧沿着球面曲率瞬间击穿、衰减，同时外圈玻璃折射保持克制不糊成一团。",
+      "judge": {
+        "learn": "把 Metal 着色器直接封装成 SwiftUI 可复用特效组件并开源，比只录一段炫技视频更有工程落地价值。",
+        "new": "亮点在于开放了真实可跑的 SwiftUI + Metal 源码合集，方便拆解 GPU 效果怎么接进原生视图树。",
+        "cliche": "发光玻璃球配闪电是科技感老熟人，日常产品里用不好极易显得过重。"
+      }
+    },
+    {
+      "id": "A3",
+      "title": "Emote Mono：119 KB 纯 OpenType 连字字体，打短码秒变图标",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2136100922829013411",
+      "links": [
+        {
+          "text": "官网 · emote-mono.sanyam.sh",
+          "url": "https://emote-mono.sanyam.sh/"
+        }
+      ],
+      "look": "看中间演示区：敲完 :fire: 立刻折成火焰图标，但选中「ship it 🚀」复制粘贴到下一行，底层仍是纯文本 :rocket:。",
+      "judge": {
+        "learn": "把「渲染层变图标、数据层保纯文本」压进字体连字表里，零 JavaScript 就能在终端和编辑器里通用，思路非常干净。",
+        "new": "在 Geist Mono 上塞进 304 个 gitmoji 短码连字且控制在 119 KB，把字体当成轻量 UI 渲染层来用很巧。",
+        "cliche": "终端与等宽字体配黑底打字机演示是开发者工具常见套路，彩色图标在浅色主题下对比度也需实测。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "发光圆角方框变身圆形光环：状态与色彩同步收敛的验证 UI",
+      "handle": "alexgilev",
+      "url": "https://x.com/alexgilev/status/2135843141613764788",
+      "links": [],
+      "look": "盯住画面正中的光环轮廓：从「Create a 4-digit PIN」的圆角方框平滑收圆成确认环，验证通过瞬间整片蓝光翻成祖母绿。",
+      "judge": {
+        "learn": "用一个几何体同时承担「输入态—确认态—成功态」三段反馈，形状收敛和色相切换同步走，省掉了多余弹窗和提示条。",
+        "new": "把原本生硬的 PIN 验证流程揉进语音光环式的有机形变里，节奏稳、过渡没有硬切。",
+        "cliche": "深色背景配霓虹光晕圆环这两年在 AI 语音界面里泛滥成灾，离了暗黑模式很难成立。"
+      }
+    },
+    {
+      "id": "B1",
+      "title": "Ideogram Canvas：节点式多模态画布，改一个词全链路重跑",
+      "handle": "ideogram_ai",
+      "url": "https://x.com/ideogram_ai/status/2135828440565662108",
+      "links": [
+        {
+          "text": "官网 · ideogram.ai",
+          "url": "https://ideogram.ai"
+        }
+      ],
+      "look": "看上游 Prompt 节点：把「camel」改成「ivory」点运行，下游分叉出去的多组试穿图与视频节点整条链路跟着批量刷新。",
+      "judge": {
+        "learn": "把一次性抽卡变成可复用的有向图管线——上游改一个变量，下游多模态资产整批联动，这才是商业设计能接得住的 AI 工作流。",
+        "new": "把文本、图像、3D 和视频模型串进同一块极简浅色节点画布，视觉负担比 ComfyUI 轻得多。",
+        "cliche": "节点连线画布（Weavy、Flora、Krea）今年扎堆出现，真正决定胜负的是下游一致性与批量成本。"
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "用厨房电子秤控制可变字体：实物越重，字形越粗",
+      "handle": "AmirMushich",
+      "url": "https://x.com/AmirMushich/status/2135850995636728037",
+      "links": [],
+      "look": "看左右分屏：左侧把罐子从电子秤拿开，右侧粉色「W」瞬间抽成极细线；随后往量杯倒水，红色「font」随克数增加一帧帧变厚。",
+      "judge": {
+        "learn": "把物理世界最直觉的「重量」直接映射到字体的 weight 轴，不靠滑块和参数表就让人秒懂可变字体，交互隐喻一击命中。",
+        "new": "用 AI 快速把真实硬件传感（厨房秤读数）接进动态排版工具，跳出了屏幕里拖滑块的思维定式。",
+        "cliche": "高饱和大字海报拼贴是动态字体演示的惯用包装，离日常实用排版还有距离，但作为概念原型极有启发。"
+      }
+    },
+    {
+      "id": "B3",
+      "title": "SwiftUI 代码 1:1 编成 HTML 设计画布，用编译器拦住 Agent 乱画 UI",
+      "handle": "jjpcodes",
+      "url": "https://x.com/jjpcodes/status/2135895920357126455",
+      "links": [],
+      "look": "看画布顶部工具栏与连线：编译出的真 SwiftUI 页面按流程自动排开，顶部直接挂着 Components、Checks 校验计数，还能按 C 留评喂回给 Agent。",
+      "judge": {
+        "learn": "不靠写更长的 prompt 祈祷 Agent 守规矩，而是把设计系统约束写进确定性 linter 和编译器——违规代码直接编不过，同时把全量页面摊在画布上防漏页。",
+        "new": "把「代码即画布」「编译期 UI 门禁」「画布批注回流 Agent」三件事拧成一个闭环，直击当下 AI 写前端最痛的失控问题。",
+        "cliche": "顶栏胶囊切换器配浅灰无限画布是典型 Figma/Paper 视觉语言，目前仍是个人实验，未见公开代码。"
+      },
+      "note": "原帖无视频，放实拍画布截图。"
+    },
+    {
+      "id": "B4",
+      "title": "三模型同场竞速组件：上方实时画速度曲线，下方一键留优",
+      "handle": "eliakuratli",
+      "url": "https://x.com/eliakuratli/status/2136104883782820226",
+      "links": [],
+      "look": "看卡片上下联动：三个模型同步流式输出时，上方半透明面积图实时拉出各自耗时曲线，跑完后点右下角 Keep 锁定胜出答案。",
+      "judge": {
+        "learn": "多模型对比最怕满屏文字看得眼花，把延迟和吐字速度抽象成顶部的同轴面积图，视觉一眼就能权衡「快」和「好」。",
+        "new": "把评测工具里常见的多模型并行对比，收敛成一个能直接嵌进日常 AI 产品里的轻量选择组件。",
+        "cliche": "黑底蓝绿橙三色折线是开发者仪表盘标配，文案稍长时三列并排会迅速挤窄。"
+      }
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Three.js GPU 粒子体积烟火：受光、投射阴影、WebGPU + WebGL 2 双端可跑",
+      "handle": "sea3dformat",
+      "url": "https://x.com/sea3dformat/status/2135841553537232896",
+      "links": [
+        {
+          "text": "GitHub · three.js PR #36137",
+          "url": "https://github.com/mrdoob/three.js/pull/36137"
+        }
+      ],
+      "look": "盯住圆台中央的爆裂瞬间：火星炸开后卷成厚重的深灰体积烟团向四周铺散，旁边龙卷风与彩色烟柱同时保持清晰的受光面和地面投影。",
+      "judge": {
+        "learn": "AI 默认爱用廉价贴图精灵糊弄烟火，作者直接上 GPU 粒子做可受光、可投射阴影的真体积感，并提交成 Three.js 官方 PR，手艺扎实。",
+        "new": "在浏览器里同时兼容 WebGPU 和 WebGL 2 跑出带光照层次的体积烟火，不再是离线渲染器专利。",
+        "cliche": "深灰棋盘格网格配圆台摆特效样品是引擎测试标准场景，目前还在性能优化阶段。"
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Three.js 日本街景树木四季着色器：GLSL 控风摆与树冠渐变",
+      "handle": "hungv76",
+      "url": "https://x.com/hungv76/status/2136122481819980122",
+      "links": [],
+      "look": "看右侧毛玻璃面板切换季节：从红枫切到盛夏绿再到浅春绿，树冠体块光影、叶簇风动和地面投影都实时重算，没有塑料感。",
+      "judge": {
+        "learn": "作者花了一半以上项目时间死磕树——风格化 3D 场景里，植被的受光团块和风摆节奏决定了整座城市是不是「活」的。",
+        "new": "用纯 GLSL 在浏览器里把同一套树模型做出四季色阶与落叶状态切换，调参面板也克制清爽。",
+        "cliche": "吉卜力/日式街景风格化树冠在 Three.js 社区并不少见，强在完成度而非概念奇袭。"
+      }
+    }
+  ]
+}
