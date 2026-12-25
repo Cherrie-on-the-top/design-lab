@@ -1,0 +1,190 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Real refraction vs fake blur in Liquid Glass"
+    },
+    {
+      "id": "A2",
+      "text": "Tearing open a 3D cassette wrap in the browser"
+    },
+    {
+      "id": "B1",
+      "text": "Annotating live React UI directly for your coding agent"
+    },
+    {
+      "id": "F2",
+      "text": "Real-time GLSL volumetric clouds over alpine ridges"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "B1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Open-source Liquid Glass v4: true light bending vs fake blur side by side",
+      "handle": "bilalgursen777",
+      "url": "https://x.com/bilalgursen777/status/2136492166897889546",
+      "links": [
+        {
+          "text": "Demo · liquidglass.onemorethink.dev",
+          "url": "https://liquidglass.onemorethink.dev/"
+        },
+        {
+          "text": "GitHub · bilalgursen/liquid-glass",
+          "url": "https://github.com/bilalgursen/liquid-glass"
+        }
+      ],
+      "look": "Watch the two glass lenses sliding over the clock face, soccer ball, and life buoy: A on the left merely blurs the backdrop, while B's rim visibly bends straight lines and color edges.",
+      "judge": {
+        "learn": "Side-by-side A/B proof over high-contrast geometric targets is the cleanest way to sell material craft; standard backdrop-filter cannot hide next to real refraction.",
+        "new": "Packages physical light-bending glass as reusable React components on shadcn / uisdk, holding sharp rim dispersion and highlights instead of cheap Gaussian blur.",
+        "cliche": "Liquid glass demos are everywhere this year, and loud targets make the optics pop here, yet the same effect can easily look noisy over quiet real-world UI."
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "A 4M-polygon 3D music room in the browser with cloth-solved cassette unwrapping",
+      "handle": "Jangtrinhvn",
+      "url": "https://x.com/Jangtrinhvn/status/2136239212588630477",
+      "links": [],
+      "look": "Watch the white cassette on the sunlit wooden desk: pulling the red tear strip peels back a translucent plastic wrap with real soft-body wrinkles.",
+      "judge": {
+        "learn": "Projecting baked Blender Cycles lighting into Three.js and spending real-time compute on one tactile peak — unwrapping the tape — is smart budget allocation.",
+        "new": "Replaces a standard audio playlist with physical cassette unwrapping, procedural tearing audio, and warm desktop lighting inside a live web page.",
+        "cliche": "Skeuomorphic 3D rooms are classic joyful overbuilding: heavy load budgets and awkward mobile ergonomics limit them to personal portfolios rather than everyday products."
+      },
+      "note": "The 'Desktop' link at the end of the original post resolves to the video itself; no public live page URL was found."
+    },
+    {
+      "id": "A3",
+      "title": "3D spring folder picker: bottom-hinged frosted flap and staggered card fan-out",
+      "handle": "XFRONTROW",
+      "url": "https://x.com/XFRONTROW/status/2136283283038343547",
+      "links": [],
+      "look": "Watch the frosted cobalt flap tip open along its bottom edge: three file cards fan out left-to-right on a 0.1s stagger, and clicking the center card morphs it straight into a preview.",
+      "judge": {
+        "learn": "Tactile believability comes from hinge placement and stagger: anchoring the flap on its bottom edge in 3D perspective and offsetting each card's spring makes pixels feel like paper sliding out.",
+        "new": "Publishes the full choreography numbers (perspective 1100px, rotateX -33deg, stiffness and damping pairs) as a reproducible spec instead of just a teaser clip.",
+        "cliche": "Hover-to-fan folder interactions are familiar design-engineering territory, and the fan layout quickly crowds once a folder holds more than three or four files."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Interactive ASCII Christmas tree built entirely from live text characters",
+      "handle": "Eelvanpsd",
+      "url": "https://x.com/Eelvanpsd/status/2136143357726626301",
+      "links": [
+        {
+          "text": "Component · asciianything.dev",
+          "url": "https://www.asciianything.dev/components/ascii-christmas-tree"
+        }
+      ],
+      "look": "Watch the camera punch deep into the foliage: what reads as lit pixel ornaments from afar resolves into live colored monospace characters.",
+      "judge": {
+        "learn": "Pairing glyph density with foreground color carries both volume and lighting without textures; exposing cursor rotation and needle color as props makes reuse effortless.",
+        "new": "Turns a seasonal novelty into a lightweight, copy-paste React component with genuine tactile play instead of a static banner or heavy canvas.",
+        "cliche": "ASCII aesthetics are well-worn in developer circles and rarely transfer cleanly outside holiday microsites or playful studio pages."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Retouches: tweak React props on a timeline, sketch on UI, and hand one prompt to your agent",
+      "handle": "orevogabe",
+      "url": "https://x.com/orevogabe/status/2136327677590098253",
+      "links": [
+        {
+          "text": "Product · retouches.dev",
+          "url": "https://retouches.dev/"
+        }
+      ],
+      "look": "Watch the dark studio workflow over a live React card: dragging color pickers, nudging timeline bars, circling an element in red, and bundling the edits into a single agent prompt.",
+      "judge": {
+        "learn": "Cuts out the translation tax between visual taste and code edits — color values, spacing, and easing curves should never require paragraphs of prose.",
+        "new": "Instead of another one-shot page generator, it sits as a direct-manipulation polish layer over real React components and bridges visual tweaks back to coding agents.",
+        "cliche": "The angled dark showcase looks slick, yet whether one bundled prompt reliably edits complex stateful components without regressions remains unproven in the clip."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Multi-agent task card UI: replacing raw log streams with compact progress states",
+      "handle": "btr1pathi",
+      "url": "https://x.com/btr1pathi/status/2136336750330949938",
+      "links": [
+        {
+          "text": "Demo · idiom.buddhsen.com",
+          "url": "https://idiom.buddhsen.com/id/agent-task-card"
+        }
+      ],
+      "look": "Watch the compact dark checklist and agent pills at the bottom: each sub-task transitions smoothly to green while the top progress bar closes out, with zero raw terminal scrolling.",
+      "judge": {
+        "learn": "The first discipline of multi-agent UX is hiding raw debug logs; folding runs into step checklists, percentage bars, and role pills doubles scannability immediately.",
+        "new": "Ships both a live demo and reusable React code with tight information density and clean spacing, ready to serve as a real status primitive.",
+        "cliche": "Neat for 4–5 linear steps, yet once parallel branches fail or need human intervention, the card still needs a clear drill-down layer."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Pushing Figma MCP with Astra 6.3: 96 references, 111 explorations, and 44 site variations",
+      "handle": "durrana16",
+      "url": "https://x.com/durrana16/status/2136191629929099290",
+      "links": [
+        {
+          "text": "Live site · sxgt.org",
+          "url": "https://www.sxgt.org/"
+        }
+      ],
+      "look": "Watch the camera sweep across a massive Figma canvas packed with over a hundred explorations before landing on the restrained dark tower hero: 'Big ideas start here.'",
+      "judge": {
+        "learn": "The real leverage of agent + Figma MCP workflows isn't one-shot perfection — it's laying a hundred directions on one board so a human editor can ruthlessly subtract down to one.",
+        "new": "Rarely do people show the full 1.5B-token canvas alongside the shipped site while honestly noting that heavy manual realignment was still required.",
+        "cliche": "Volume alone never equals taste; many intermediate frames look visibly templated, and the final craft still came from human restraint."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Native iMessage generative UI study: asking for ETA spawns a live map card inline",
+      "handle": "minwookshin_",
+      "url": "https://x.com/minwookshin_/status/2136150027148087727",
+      "links": [],
+      "look": "Watch right after 'How far away are you?' arrives: without leaving the thread, a dark live map card with route, ETA, and 'Share until arrival' grows directly alongside the blue bubbles.",
+      "judge": {
+        "learn": "The most natural home for generative UI isn't a new chatbot wrapper — it's upgrading a routine chat intent into a focused micro-widget right at the moment spatial data helps.",
+        "new": "Respects native iOS typography, corner radii, and action hierarchy so closely that the generated map feels like a first-party system feature.",
+        "cliche": "Still a single-path concept prototype; shipping inside real messaging raises thorny questions around location consent, false triggers, and group-chat clutter."
+      }
+    },
+    {
+      "id": "F1",
+      "title": "High-saturation geometric motion graphics: 12/25 holiday beat and rack-focus cuts",
+      "handle": "Pinckus102xz",
+      "url": "https://x.com/Pinckus102xz/status/2136317184855216498",
+      "links": [],
+      "look": "Watch the neon green, magenta, and cobalt beats against crisp white: isometric 12/25 frames snap from heavy blur into razor-sharp geometry on beat.",
+      "judge": {
+        "learn": "Fluorescent palettes on white easily tip into tacky, yet hairline rules, disciplined geometric cropping, and snappy blur-to-sharp timing keep every frame controlled.",
+        "new": "Ditches the predictable warm red-and-gold Christmas cliché for bold graphic-poster motion language with instant visual recall.",
+        "cliche": "Purely visual rhythm exercise with minimal narrative load — best studied for palette discipline, pacing, and kinetic transitions."
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Real-time Three.js + GLSL volumetric clouds reacting to alpine valley topology",
+      "handle": "sasha41567676",
+      "url": "https://x.com/sasha41567676/status/2136510609294282856",
+      "links": [],
+      "look": "Watch the cumulonimbus billowing behind the dark alpine ridge: low valley mist hugs the saddle while towering clouds shift from cool daylight to sunset orange and violet without losing shadow depth.",
+      "judge": {
+        "learn": "Believable volumetric clouds depend on terrain coupling and multi-scattering color temperature — separating valley fog from sunlit anvil tops locks in atmospheric scale.",
+        "new": "Achieves near-offline-renderer cloud weight and sunset lighting transitions in real-time browser Three.js + GLSL raymarching.",
+        "cliche": "Raymarched volumetrics eat GPU fill-rate fast; stunning from a locked scenic camera, but integrating them into interactive multi-object web apps forces heavy downsampling."
+      }
+    }
+  ]
+}
