@@ -1,0 +1,180 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Hide the scrollbar, keep the scroll"
+    },
+    {
+      "id": "A2",
+      "text": "One gold square, drawn 3,000 times"
+    },
+    {
+      "id": "F1",
+      "text": "A Weta paper turned into a foam solver"
+    },
+    {
+      "id": "B1",
+      "text": "Eight skills to remember a design system"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Design engineering tip: a sideways-scrolling filter row with no scrollbar under it",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2136771504989962492",
+      "links": [],
+      "look": "Two panels side by side: on the left, Before, a grey scrollbar drags under the filter chips; on the right, After, it still scrolls sideways, but the bar is gone and the chip row sits cleanly on the list.",
+      "judge": {
+        "learn": "One line, scrollbar-width: none, removes system noise that came with the control. In the replies the author adds the key second half: leave half a chip or a white fade at the edge so people know it scrolls. That is the full fix.",
+        "new": "Not new. An old trick. What works is the Before/After shown face to face, so you see at once what was removed.",
+        "cliche": "Hiding the bar without a scroll hint turns it into a hidden feature for desktop mouse users. Do not copy only the first half."
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "Né Pour Briller: one scroll and a gold ball scatters into 3,000 flakes, telling Dembélé's story in the opening",
+      "handle": "WebGL_WebGPU",
+      "url": "https://x.com/WebGL_WebGPU/status/2136825165409382776",
+      "links": [
+        {
+          "text": "Site · ousmaneballondor.fr",
+          "url": "https://www.ousmaneballondor.fr/"
+        },
+        {
+          "text": "Case page · webgpu.com",
+          "url": "https://webgpu.com/showcase/ne-pour-briller-ousmane-dembele/"
+        }
+      ],
+      "look": "Watch the gold ball on the cream page: as the cursor scrolls, the surface breaks into gold flakes drifting outward, and only then does the next screen cut to the jersey chapters.",
+      "judge": {
+        "learn": "The whole ball is one flat gold square instanced 3,000 times in Three.js (1,000 on a phone). The budget goes into the single moment of breaking: the cheapest geometry buys the richest texture.",
+        "new": "The Ballon d'Or itself becomes an opening object you take apart by scrolling, instead of a trophy photo. Story and interaction are the same gesture.",
+        "cliche": "The jersey chapters later on are a familiar Webflow scrollytelling pattern, and scattering particles is already a common WebGL showcase opener."
+      },
+      "note": "The posting account curates showcases. Per the post's credits, the work is by FLOT NOIR studio with Thomas Carre and guicolombel, built in Webflow."
+    },
+    {
+      "id": "A3",
+      "title": "A fork twirls spaghetti into a Christmas tree: procedural WebGL with no textures and no models",
+      "handle": "yhd1004",
+      "url": "https://x.com/yhd1004/status/2136825121876914254",
+      "links": [],
+      "look": "Watch the cobalt willow-pattern plate: one twirl of the fork, the noodles wind into a cone, and the whole frame snaps from monochrome pencil hatching to a red and green Fair Isle knit.",
+      "judge": {
+        "learn": "All Three.js plus hand-written GLSL: scattered pencil edges and diagonal hatching make real-time 3D read like a hand-drawn illustration. The style lives in the shader, not in textures.",
+        "new": "The snap from monochrome to knit pattern works as a story beat, and it ships with a scrubbable timeline and orbit inspection.",
+        "cliche": "A seasonal piece. The theme is holiday filler; the value is in the shading, not the idea."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "How Come: a website where you ski, cook and get dragged by a huge dog, with up to five friends",
+      "handle": "howcomefyi",
+      "url": "https://x.com/howcomefyi/status/2136775321466921234",
+      "links": [
+        {
+          "text": "Site · howcome.fyi",
+          "url": "https://howcome.fyi"
+        }
+      ],
+      "look": "In the vertical cut every second is a new verb: ski, chop, get pulled by a dog, dive, each with a big yellow caption, one beat per second.",
+      "judge": {
+        "learn": "Learn from the trailer edit: one verb per shot, captions reduced to the verb, squeezing everything you can do in a browser into 17 seconds.",
+        "new": "The site's own title is a 3D explainer of how everyday things are made. Turning an explainer into a small world you can explore with friends is a rare direction.",
+        "cliche": "Low-poly cartoon characters and bright skyboxes are the default look of Three.js mini games. Nothing new in the picture itself."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Design system upkeep split into 8 Claude skills, from writing the rules to a client report",
+      "handle": "llsbetdigital",
+      "url": "https://x.com/llsbetdigital/status/2136762385125814447",
+      "links": [],
+      "look": "Read the eight tiles: Set up, Clients, Ready, Check, Impact, Decide, Digest, Report. Top left to bottom right is one maintenance pipeline.",
+      "judge": {
+        "learn": "It gets the core of a design system right: it is memory. Rules, changes, who said yes. Check (where Figma and code disagree) and Decide (write down why) are the two to build first.",
+        "new": "Ready scores whether an agent can follow the system. The reader of a design system shifts from people to agents. That angle is new.",
+        "cliche": "The graphic is a standard grid of rounded cards: clear, but without character. Skill lists as content are also everywhere now."
+      },
+      "note": "The post has one explainer image and no video; it quotes an earlier post by the author."
+    },
+    {
+      "id": "B2",
+      "title": "Vibe-designing a 35mm rangefinder film camera from scratch with Claude, ready to order the parts",
+      "handle": "lysandrou_",
+      "url": "https://x.com/lysandrou_/status/2136636194997834028",
+      "links": [],
+      "look": "Look at the body proportions: a silver top plate over black leatherette, viewfinder window top right, speed dial top left, and an open mount showing the shutter.",
+      "judge": {
+        "learn": "AI iterates form and structure, the critical parts are borrowed from proven ones (a Nikon shutter, Canon P rangefinder optics), and parts are drawn for what SendCutSend can cut. Constraints come before form.",
+        "new": "Vibe design moves from web pages to physical industrial design, aiming at upload, order, assemble. A rare pipeline.",
+        "cliche": "The form is a straight classic rangefinder revival (Leica and Canon P vocabulary). No new aesthetic proposal."
+      },
+      "note": "The post shows renders only; not produced yet, no public product."
+    },
+    {
+      "id": "B3",
+      "title": "From one photo to a full drawing set in 40 minutes: a Revit agent tool by a former civil engineer",
+      "handle": "one_dyor",
+      "url": "https://x.com/one_dyor/status/2136791357104730219",
+      "links": [],
+      "look": "Watch the windows light up blue one by one on the white axonometric model: the agent makes a batch edit, the system reads back elements and warnings, then zooms in to check the elevation.",
+      "judge": {
+        "learn": "In the replies the author explains the mechanism: batches run inside one Revit TransactionGroup in trial mode, read back, then roll back. The MCP server exposes only 22 tools, one of which finds the right commands among 649 from a task description. Few tools and hard checks make the agent reliable.",
+        "new": "Trial runs with whole-batch rollback lock agent uncertainty inside a transaction. The idea transfers directly to agents in design tools.",
+        "cliche": "One image to a full set is a clickbait framing; the author admits it cannot be stamped for permits, it only gets from a blank file to a first draft."
+      },
+      "note": "No public link to Archi Agent found yet."
+    },
+    {
+      "id": "B4",
+      "title": "A snowboarding bear game built with Claude Opus 5.6 and the Rive CLI: seven mountains and a dress-up panel",
+      "handle": "aloisdeniel",
+      "url": "https://x.com/aloisdeniel/status/2136552182510162053",
+      "links": [],
+      "look": "Watch the Your bear panel: pick a hat, scarf and color swatches on the left, the bear on the right updates live, then cut back to the slope.",
+      "judge": {
+        "learn": "The agent generates and drives state machines through the Rive CLI instead of hand-writing animation frames. AI handles logic and assembly; art assets stay controllable inside Rive state machines.",
+        "new": "With a CLI, an agent can touch .riv assets directly. A concrete case of a design tool opening up to agents.",
+        "cliche": "Named levels, a start countdown and dress-up are casual game staples."
+      },
+      "note": "The post says the link is in a reply below, but this run found no link in the author's replies, so it is left empty."
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "A homemade Houdini foam solver, rebuilding wet foam from a Weta FX paper",
+      "handle": "cdvr_szf",
+      "url": "https://x.com/cdvr_szf/status/2136675314831184077",
+      "links": [],
+      "look": "Watch the ring of white foam at the foot of the rock as the wave pulls back: the foam is not a texture layer but clumps of bubbles with volume, stretched, gathered and split by the flow.",
+      "judge": {
+        "learn": "The Weta paper Guided Bubbles and Wet Foam turned into a personal solver, rendered in Octane and composited in Nuke. The later frames show grey passes, so each layer does its own job.",
+        "new": "One person taking a paper straight to a production-grade foam solver, with film-level density and wetness on the water. Rare.",
+        "cliche": "Waves on rocks are the classic water-sim exam. The framing itself adds nothing."
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Houdini Vellum × Microfreak synth × Octane: turning a knob inflates a 3D soft body",
+      "handle": "jamesfwalton",
+      "url": "https://x.com/jamesfwalton/status/2136905723099713713",
+      "links": [],
+      "look": "Watch the hand turn the synth knob in the lower half: the black soft body inside the orange and white straps swells with the value, and the counter jumps from 0 past 100.",
+      "judge": {
+        "learn": "The hardware knob's signal is mapped to Vellum pressure, and the split screen makes cause and effect obvious. A good example of visualising a parameter.",
+        "new": "A physical synth driving a physics sim makes a stronger demo than a finished render alone.",
+        "cliche": "Grey backdrop, orange straps and a black inflatable are the trending 3D motion recipe of the last two years."
+      }
+    }
+  ]
+}

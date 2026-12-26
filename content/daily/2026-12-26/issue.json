@@ -1,0 +1,180 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "滚动条藏起来，滚动留着"
+    },
+    {
+      "id": "A2",
+      "text": "一块金色方片画三千遍"
+    },
+    {
+      "id": "F1",
+      "text": "把维塔论文写成泡沫解算器"
+    },
+    {
+      "id": "B1",
+      "text": "设计系统的记性交给八个技能"
+    }
+  ],
+  "reel": [
+    "A1",
+    "A2",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "设计工程小技巧：横向滚动的筛选条去掉滚动条，滚动照旧",
+      "handle": "andreaskruszaki",
+      "url": "https://x.com/andreaskruszaki/status/2136771504989962492",
+      "links": [],
+      "look": "左右两块对照：左边 Before 筛选标签下面拖着一条灰色滚动条，右边 After 同样能横滑，但那条杠消失了，标签行干净地贴着列表。",
+      "judge": {
+        "learn": "一行 scrollbar-width: none 就把「控件附带的系统噪音」拿掉；作者在回复里补了关键一步——末端留半个标签或白色渐隐，暗示还能滑，这才是完整解法。",
+        "new": "不新，老技巧。好在 Before/After 同屏贴脸对照，一眼看懂省掉了什么。",
+        "cliche": "只藏滚动条不给可滑提示，在桌面端鼠标用户那里就是隐藏功能；别只抄前半句。"
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "Né Pour Briller：滚动一下，金球散成 3000 片金箔，开场就讲完登贝莱的故事",
+      "handle": "WebGL_WebGPU",
+      "url": "https://x.com/WebGL_WebGPU/status/2136825165409382776",
+      "links": [
+        {
+          "text": "官网 · ousmaneballondor.fr",
+          "url": "https://www.ousmaneballondor.fr/"
+        },
+        {
+          "text": "案例页 · webgpu.com",
+          "url": "https://webgpu.com/showcase/ne-pour-briller-ousmane-dembele/"
+        }
+      ],
+      "look": "盯住奶白底上的金色圆球：光标一滚，球面碎成一片片金箔向外飘散，下一屏才切进球衣章节。",
+      "judge": {
+        "learn": "整颗球只是一块平面金色方片用 Three.js 实例化画 3000 次（手机降到 1000），算力花在「碎」这一下，用最便宜的几何换最贵的质感。",
+        "new": "把金球奖本身做成可以被滚动拆解的开场物件，而不是放一张奖杯图，叙事和交互是同一个动作。",
+        "cliche": "后半段的球衣章节是常见的 Webflow 叙事滚动站套路；碎片散开也已是 WebGL 展示站的常见开场。"
+      },
+      "note": "发帖账号是案例整理号，作品作者为 FLOT NOIR 工作室与 Thomas Carre、guicolombel（据原帖署名），做在 Webflow 上。"
+    },
+    {
+      "id": "A3",
+      "title": "一叉子把意面卷成圣诞树：零贴图、零模型的程序化 WebGL 小片",
+      "handle": "yhd1004",
+      "url": "https://x.com/yhd1004/status/2136825121876914254",
+      "links": [],
+      "look": "看钴蓝青花盘里叉子一卷，面条拧成锥形的一瞬，整张画面从单色彩铅排线直接跳成红绿费尔岛毛衣纹。",
+      "judge": {
+        "learn": "全部用 Three.js + 自写 GLSL：彩铅边缘散点和斜向排线让实时 3D 读起来像手绘插画，风格靠着色器而不是贴图。",
+        "new": "同一场景里单色到针织纹的瞬切做成了叙事转折，并配了可拖动时间轴和 3D 环绕检查。",
+        "cliche": "节日题材的小品，主题本身是应景套路，价值在着色手法而不是创意。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "How Come：一个能滑雪、做饭、被大狗拖着跑的网页，最多带五个朋友",
+      "handle": "howcomefyi",
+      "url": "https://x.com/howcomefyi/status/2136775321466921234",
+      "links": [
+        {
+          "text": "网站 · howcome.fyi",
+          "url": "https://howcome.fyi"
+        }
+      ],
+      "look": "竖屏里每一秒换一个动作：滑雪、劈柴、被大狗拽走、跳水，每个动作配一个黄字大标题，节奏是一秒一拍。",
+      "judge": {
+        "learn": "宣传片的剪法值得学：一个动词一个镜头，字幕只留动词，把「浏览器里能玩这么多」压成 17 秒。",
+        "new": "站点本身标题是「日常物品如何制造的 3D 讲解」，把讲解站做成可多人逛的小世界，这个方向少见。",
+        "cliche": "低多边形卡通角色和明亮天空盒是 Three.js 小游戏的默认审美，画面本身没有新东西。"
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "把设计系统维护拆成 8 个 Claude 技能：从写规则到给客户的周报",
+      "handle": "llsbetdigital",
+      "url": "https://x.com/llsbetdigital/status/2136762385125814447",
+      "links": [],
+      "look": "看这张八宫格：Set up、Clients、Ready、Check、Impact、Decide、Digest、Report，从左上到右下正好是一条维护流水线。",
+      "judge": {
+        "learn": "抓到了设计系统的本质是「记性」：规则、变更、谁拍的板；其中 Check（Figma 与代码对不上）和 Decide（记下为什么）是最该先做的两个。",
+        "new": "Ready——给设计系统打分「Agent 能不能照着用」，把设计系统的读者从人换成了 Agent，这个视角新。",
+        "cliche": "图本身是标准的圆角卡片八宫格，信息清楚但毫无个性；技能名单式内容也正在泛滥。"
+      },
+      "note": "原帖只有一张说明图，无视频；原帖引用了作者更早的一条帖子。"
+    },
+    {
+      "id": "B2",
+      "title": "用 Claude 从零「氛围设计」一台 35mm 旁轴胶片相机，准备直接下单加工",
+      "handle": "lysandrou_",
+      "url": "https://x.com/lysandrou_/status/2136636194997834028",
+      "links": [],
+      "look": "看机身的比例：银色顶盖压着黑色蒙皮，右上角取景窗、左上角速度盘，镜头卡口还空着能看到快门帘。",
+      "judge": {
+        "learn": "AI 负责外形与结构迭代，关键部件借成熟件（尼康快门、佳能 P 的测距光学），零件按 SendCutSend 能加工的方式设计——约束先于造型。",
+        "new": "把 vibe-design 从网页推到实体工业设计，目标是上传零件、下单、组装，这条链路以前少见。",
+        "cliche": "造型完全是经典旁轴复刻（徕卡/佳能 P 语汇），审美上没有新提案。"
+      },
+      "note": "原帖只有渲染图，尚未生产，无公开成品。"
+    },
+    {
+      "id": "B3",
+      "title": "一张照片 40 分钟出整套施工图：前土木工程师做的 Revit Agent 工具",
+      "handle": "one_dyor",
+      "url": "https://x.com/one_dyor/status/2136791357104730219",
+      "links": [],
+      "look": "看白底轴测模型上蓝色高亮一扇扇窗：Agent 一次批量改动，系统读回构件和警告，再拉近到立面核对。",
+      "judge": {
+        "learn": "作者在回复里讲清了机制：批量操作包在一个 Revit TransactionGroup 里试跑、读回、回滚；MCP 只暴露 22 个工具，由一个工具按任务描述去找 649 条命令——工具少、检查硬，Agent 才可靠。",
+        "new": "「试运行 + 整批回滚」把 Agent 的不确定性关进事务里，这个思路可以直接搬到设计工具的 Agent 上。",
+        "cliche": "「一张图出全套」是标题党说法，作者自己也承认不能盖章报批，只是从空白文件到初稿。"
+      },
+      "note": "Archi Agent 尚未见公开链接。"
+    },
+    {
+      "id": "B4",
+      "title": "Claude Opus 5.6 + Rive CLI 做的滑雪小熊游戏：七座雪山与换装面板",
+      "handle": "aloisdeniel",
+      "url": "https://x.com/aloisdeniel/status/2136552182510162053",
+      "links": [],
+      "look": "看「Your bear」换装面板：左侧选帽子、围巾和颜色色块，右边那只熊同步换上，再切回雪道。",
+      "judge": {
+        "learn": "让 Agent 通过 Rive CLI 生成和驱动状态机，而不是手写动画帧——AI 管逻辑和装配，美术资产仍在 Rive 的状态机里可控。",
+        "new": "Rive 有了 CLI 之后，Agent 能直接动 .riv 资产，这是设计工具开放给 Agent 的一个具体样本。",
+        "cliche": "关卡命名、开场倒计时、换装都是休闲游戏标配。"
+      },
+      "note": "原帖说链接在下方回复，但本次没有查到作者回复中的链接，暂不填。"
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "自写 Houdini 泡沫解算器：照着维塔数码的论文复现湿泡沫",
+      "handle": "cdvr_szf",
+      "url": "https://x.com/cdvr_szf/status/2136675314831184077",
+      "links": [],
+      "look": "看浪退下去时礁石脚下那圈白沫：泡沫不是一层贴图，而是一团团有厚度的气泡被水流拖着拉长、聚散。",
+      "judge": {
+        "learn": "把维塔「Guided Bubbles and Wet Foam」论文做成自己的解算器，Octane 渲染、Nuke 合成；后面几帧还亮出白模分层，说明每层各管各的。",
+        "new": "个人从论文直接落地生产级泡沫解算，水面细节的密度和湿感接近影视级，少见。",
+        "cliche": "礁石海浪是水模拟的经典考题，镜头构图本身没新意。"
+      }
+    },
+    {
+      "id": "F2",
+      "title": "Houdini Vellum × Microfreak 合成器 × Octane：拧旋钮让 3D 软体膨胀",
+      "handle": "jamesfwalton",
+      "url": "https://x.com/jamesfwalton/status/2136905723099713713",
+      "links": [],
+      "look": "看下半屏手拧合成器旋钮的那一下：上半屏橙白绑带里的黑色软体随数值鼓起，左下角数字从 0 跳到一百多。",
+      "judge": {
+        "learn": "把硬件旋钮的信号映射成 Vellum 布料的压力参数，上下分屏让因果一眼可见——参数可视化的好示范。",
+        "new": "实体合成器直接驱动物理模拟，演示方式比单纯放成片更有说服力。",
+        "cliche": "灰底、橙色绑带、黑色充气体是近两年 3D 动态的流行配方。"
+      }
+    }
+  ]
+}
