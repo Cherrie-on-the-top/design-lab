@@ -1,0 +1,194 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Pull the map pin and the page opens like a blind onto a Kyoto street"
+    },
+    {
+      "id": "A2",
+      "text": "Grid lines become six strings you can pluck"
+    },
+    {
+      "id": "B1",
+      "text": "A design tool launch shot as a horror short"
+    },
+    {
+      "id": "F1",
+      "text": "A whole planet eroding in real time in the browser"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Codrops experiment: drag the location pin down and the page opens like a window blind onto a Kyoto street with live weather",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2137155574462648789",
+      "links": [
+        {
+          "text": "demo · Location Blinds (tympanus.net)",
+          "url": "https://tympanus.net/Demos/LocationBlinds/"
+        }
+      ],
+      "look": "Watch the small red pin at top right: as it is dragged down, the cream page slices into horizontal slats that flip open onto a Kyoto street of wooden townhouses and umbrellas.",
+      "judge": {
+        "learn": "The dullest piece of information, an address, becomes an object you can pull, and the pull and the blind metaphor are the same gesture; horizontal slats speak the same language as the vertical Japanese name layout.",
+        "new": "A location pin usually just links out to a map; here it takes you to the place, with real weather, so information and atmosphere merge.",
+        "cliche": "WebGL mask transitions are classic Codrops craft; the designer portfolio is fictional, so this is a concept demo, not a shipped site."
+      },
+      "note": "The post says the designer is made up. The demo page sits behind a Cloudflare check and returned 403 to our fetch; its title confirms it is Codrops' Location Blinds."
+    },
+    {
+      "id": "A2",
+      "title": "Six guitar strings stretched between portfolio grid columns: Shift+G to show, mouse to pluck, letters vibrate too",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2137181908152824259",
+      "links": [
+        {
+          "text": "Portfolio · edoardolunardi.dev",
+          "url": "https://www.edoardolunardi.dev/"
+        }
+      ],
+      "look": "Watch the vertical grid lines on the right: as the cursor sweeps across, they wobble like strings and the text sitting on them trembles.",
+      "judge": {
+        "learn": "Clean technical choices: no library, Canvas draws the letters, the CSS Highlight API hides the real ones so the text stays selectable; the sound is six open strings from the University of Iowa instrument samples with a small room in Web Audio.",
+        "new": "It turns the show-grid debug key every designer presses into an easter egg; the author says he simply borrowed the vertical rhythm of the debug grid.",
+        "cliche": "Portfolio easter eggs easily become showing off; this one works because it hides behind Shift+G and never gets in the way of reading."
+      },
+      "note": "Portfolio link taken from the author's X profile; the post quotes an earlier post by the author."
+    },
+    {
+      "id": "A3",
+      "title": "Agent task log component: a kanban card that shows, line by line, what the agent is doing right now",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2137161711660454211",
+      "links": [],
+      "look": "Watch the small grey line under each In Progress card: it changes with every step the agent takes while tags and metadata stay put; later it switches to dark mode and still holds.",
+      "judge": {
+        "learn": "The agent's process log is compressed into one rolling subtitle: enough to follow, never louder than the title; the metadata row stays fixed, so the hierarchy is steady.",
+        "new": "AI-at-work is usually a spinner or a wall of logs; this shows only the latest step, like a person reporting progress.",
+        "cliche": "Light and dark themes, rounded cards and coloured tags are standard Linear-style parts; the form itself is not new."
+      },
+      "note": "Concept component; no public link in the post."
+    },
+    {
+      "id": "A4",
+      "title": "A tattoo booking flow as a closed loop: fix the skateboard, ink it on the arm, then an ink bottle breaks it back to screen one",
+      "handle": "TrninhHuy1",
+      "url": "https://x.com/TrninhHuy1/status/2137200414621929913",
+      "links": [
+        {
+          "text": "Product · nativecook.dev",
+          "url": "https://nativecook.dev"
+        }
+      ],
+      "look": "Watch the clenched forearm in the middle: hold a finger down and purple ink creeps over the skateboard design, then a swipe wipes it away.",
+      "judge": {
+        "learn": "Every step follows the finger: push the halves together, turn the arm, hold to ink, swipe to wipe; the author says it is one Skia canvas and three shaders. The gesture is the story.",
+        "new": "The last step of the booking breaks and loops back to the start, turning a conversion funnel into a loop; a clever way to present it.",
+        "cliche": "Black and orange with retro cartoon stickers is a common tone for mobile concept shots; per the post, the UI is based on a tattoo app design by Humbleteam."
+      },
+      "note": "React Native with Skia and Reanimated; in a reply the poster says this is one of Native Cook's mobile UI blocks, with a prompt you can hand to a coding agent."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Sheet: an open-source alternative to Figma and Paper, design with your AI agent on one infinite canvas, local MCP built in",
+      "handle": "dipxsyy",
+      "url": "https://x.com/dipxsyy/status/2137209393959637296",
+      "links": [
+        {
+          "text": "Site · sheet.dipxsy.app",
+          "url": "https://sheet.dipxsy.app"
+        }
+      ],
+      "look": "Watch the red NIGHT SHIFT poster on the canvas: one line to the design agent, make two more versions, and blue and cream variants appear beside it.",
+      "judge": {
+        "learn": "The launch film's story is precise: first the pain of running out of MCP calls and a stamped subscription bill, then a drop of blood cuts to the product, and the closing line Design shouldn't bleed you dry packs the pitch into one sentence.",
+        "new": "The product is an HTML and CSS canvas with a local MCP server and Git versioning, so the design is code an agent can edit directly; no account, no subscription.",
+        "cliche": "Open-source Figma alternative is a slogan many have used; how good the canvas is only shows in hands-on use, and a good film is not a good tool."
+      },
+      "note": "The post says the launch film was made with bloodshot by @anomalyco."
+    },
+    {
+      "id": "B2",
+      "title": "A portfolio deck built in a normal Figma file by Claude through the Figma MCP, then prototyped and given motion",
+      "handle": "actionist_real",
+      "url": "https://x.com/actionist_real/status/2136979214155067665",
+      "links": [],
+      "look": "Watch the second page: the big name on red exits and the frame lands in a small isometric room with a contents list on the right, like opening a product rather than a PDF.",
+      "judge": {
+        "learn": "Clear division of labour: Claude lays out pages through MCP, the human does prototyping and motion; a normal Figma file instead of Figma Slides keeps full component and prototype power.",
+        "new": "The claim that the deck feels like a product, not a PDF, holds up: each page is a scene with depth, and pages relate to each other in space.",
+        "cliche": "Warm orange gradients plus isometric room illustrations are a frequent portfolio recipe of the past two years; dark laptop close-ups too."
+      },
+      "note": "The post quotes an earlier post by the author; no public link found."
+    },
+    {
+      "id": "B3",
+      "title": "A desk turned into a tactical shooter level, built with GPT Astra 6.3 in Codex in six prompts, played on iPhone",
+      "handle": "AmirMushich",
+      "url": "https://x.com/AmirMushich/status/2136932909579923839",
+      "links": [],
+      "look": "Watch the cluster of tiny soldiers by the keyboard: each hit bursts into smoke and fire that sits in the real desk light.",
+      "judge": {
+        "learn": "A real filmed desk as the level and a custom Three.js engine for effects; the AI writes code, the human picks the scene and pacing. Six prompts work because the goal is extremely narrow.",
+        "new": "A real-world-to-AI experience: instead of modelling the environment, the phone's real view is the stage.",
+        "cliche": "Explosions and smoke are the easiest effects to sell; playability and interaction detail cannot be judged from the clip."
+      },
+      "note": "The author credits @mr_igor_sanz as inspiration and says in a reply it may drop that day; no public link found."
+    },
+    {
+      "id": "B4",
+      "title": "Ask the agent about performance before it builds a 3D footer: the author shows her laggy pond footer, before and after",
+      "handle": "putrikarunian",
+      "url": "https://x.com/putrikarunian/status/2136930441567551947",
+      "links": [],
+      "look": "Watch the Before and After rows of Daylight pages on the canvas: the author lays the footer before and after the fix side by side.",
+      "judge": {
+        "learn": "The lesson is worth more than the piece: when an agent builds 3D decoration, put a performance budget in the prompt instead of checking afterwards; the comparison is honest about the problem.",
+        "new": "Not new, but few people show their own work's performance failure in public.",
+        "cliche": "The screen recording has low information density and frame-rate differences are hard to see; what exactly was changed is not in the post."
+      },
+      "note": "The post quotes the author's earlier post that launched the pond footer."
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Little Planet: terrain generation through erosion all computed in real time; change the seed, reshape mountains, raise oceans, fly a jet around it",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2137198484705157315",
+      "links": [
+        {
+          "text": "demo · Little Planet (karimbeyrouti.github.io)",
+          "url": "https://karimbeyrouti.github.io/26/12/27/little-planet"
+        }
+      ],
+      "look": "Watch the dive from the clouds onto the island: gullies on the ridges and the turquoise shallows along the coast come from real-time erosion, not textures.",
+      "judge": {
+        "learn": "An offline planet generator moved to real time: erosion gives mountains age and the turquoise shallows make the coast believable; realism comes from process, not piled-on detail.",
+        "new": "Tweakable parameters plus free flight turn procedural terrain from a screenshot into something you can play.",
+        "cliche": "Cloud seas, sunset backlight and jet afterburners are the stock shots of procedural planet demos."
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Promenaden shopping street identity: custom type drawn from old engraved lettering on Kongens gate in Oslo",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2136932368145653796",
+      "links": [],
+      "look": "Look at the rippling script monogram at the bottom, then the narrow serifs in the alphabet above: the same engraved DNA, one formal and one let loose.",
+      "judge": {
+        "learn": "The type grows out of the street's own old lettering, so the brand carries an address; matching circled numerals and arrows let wayfinding reuse the same letterforms.",
+        "new": "No novelty graphics; the brand is told through the street's history, which suits a place brand like a shopping street.",
+        "cliche": "Upmarket district plus serif plus script monogram is the safe card of luxury retail; distinctiveness rests on that rippling monogram."
+      },
+      "note": "Identity by Snøhetta with type by Smuss Studio, per the post's credits; the poster is the design publication abduzeedo, whose post links to its own article, which per the rules is not listed."
+    }
+  ]
+}

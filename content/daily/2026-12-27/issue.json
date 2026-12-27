@@ -1,0 +1,194 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "定位图钉一拉，网页卷帘拉开见京都的街"
+    },
+    {
+      "id": "A2",
+      "text": "网格线变成六根能拨的弦"
+    },
+    {
+      "id": "B1",
+      "text": "设计工具的发布片拍成恐怖短片"
+    },
+    {
+      "id": "F1",
+      "text": "整颗星球的侵蚀在浏览器里实时算"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Codrops 实验：把网页上的定位图钉往下一拉，页面像百叶卷帘一样打开，露出那条京都街道和实时天气",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2137155574462648789",
+      "links": [
+        {
+          "text": "demo · Location Blinds（tympanus.net）",
+          "url": "https://tympanus.net/Demos/LocationBlinds/"
+        }
+      ],
+      "look": "盯住右上角那个小红图钉：拖下来那一刻，整页奶白底被切成横条，一条条翻开，后面是撑伞行人的京都町屋街景。",
+      "judge": {
+        "learn": "把「地址」这个最无聊的信息变成一个可以拉的物件，拉的动作和卷帘的隐喻是同一件事；转场用横向切条，和竖排「北村奈央」的日式版面同一套语法。",
+        "new": "定位图钉通常只是外链到地图，这里让它把人「带到现场」，并接入真实天气，信息和氛围合一。",
+        "cliche": "WebGL 遮罩转场本身是 Codrops 的老手艺；设计师主页是虚构的，属于概念 demo，不是上线作品。"
+      },
+      "note": "原帖说明页面人物是虚构的京都设计师；demo 页有 Cloudflare 验证，本次抓取返回 403，标题确认是 Codrops 的 Location Blinds。"
+    },
+    {
+      "id": "A2",
+      "title": "作品集的网格列之间拉上六根吉他弦：Shift+G 显示，鼠标一拨，字母跟着震",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2137181908152824259",
+      "links": [
+        {
+          "text": "作品集 · edoardolunardi.dev",
+          "url": "https://www.edoardolunardi.dev/"
+        }
+      ],
+      "look": "看列表右侧那几条竖向网格线：光标横扫过去，线像弦一样抖，压在上面的文字也跟着颤。",
+      "judge": {
+        "learn": "技术选择干净：不用库，Canvas 画字，CSS Highlight API 把真实文字藏起来，所以文本仍可选可读；音色用爱荷华大学乐器采样库的六根空弦，再在 Web Audio 里加一点房间混响。",
+        "new": "把设计师人人都会按的「显示网格」调试键变成彩蛋——网格本来就是竖线，作者在回复里说只是借了调试网格的竖向节奏。",
+        "cliche": "作品集彩蛋容易沦为炫技；这条成立是因为它藏在 Shift+G 后面，不打扰正常阅读。"
+      },
+      "note": "作品集链接取自作者 X 主页网址栏；原帖引用了作者更早的一条帖子。"
+    },
+    {
+      "id": "A3",
+      "title": "Agent 任务日志组件：看板卡片里实时滚动 agent 正在做什么",
+      "handle": "flohoeller",
+      "url": "https://x.com/flohoeller/status/2137161711660454211",
+      "links": [],
+      "look": "看「In Progress」两张卡片下方那一行灰色小字：agent 每做一步就换一句，标签和元数据行不动；后半段切到深色模式同样成立。",
+      "judge": {
+        "learn": "把 agent 的过程日志压成一行会滚动的副标题，信息够看又不抢主标题；标签、负责人、时长的元数据行保持不动，层级很稳。",
+        "new": "「AI 正在工作」通常用转圈或整段日志，这里只给最新一步，像人在汇报进度。",
+        "cliche": "浅/深两套配色、圆角卡片、彩色标签都是 Linear 系的标准件，形态本身不新。"
+      },
+      "note": "概念组件，原帖无公开链接。"
+    },
+    {
+      "id": "A4",
+      "title": "纹身预约流程做成一个闭环小剧场：修好滑板、纹到手臂上，再被墨水瓶打碎回到第一屏",
+      "handle": "TrninhHuy1",
+      "url": "https://x.com/TrninhHuy1/status/2137200414621929913",
+      "links": [
+        {
+          "text": "产品 · nativecook.dev",
+          "url": "https://nativecook.dev"
+        }
+      ],
+      "look": "看中段那只握拳的手臂：手指按住不放，紫色墨迹一点点爬满滑板图案，松手再一抹就擦掉。",
+      "judge": {
+        "learn": "每个操作都跟着手指走——把两半推合、转动手臂、按住上墨、滑动擦除，作者说用的是一个 Skia 画布加三个着色器；手势就是叙事。",
+        "new": "预约流程最后一步「被打碎」回到起点，把转化漏斗做成循环，展示用的心机很巧。",
+        "cliche": "黑底橙色、复古卡通贴纸风是现在移动端概念稿的常见调性；UI 本身据原帖是基于 Humbleteam 的一份纹身 app 设计。"
+      },
+      "note": "React Native + Skia + Reanimated；发帖方在回复里说明这是 Native Cook 的移动端 UI 区块之一，可复制提示词交给 coding agent 搭建。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Sheet：开源的 Figma/Paper 替代品，在一张无限画布上和自己的 AI agent 一起做设计，自带本地 MCP",
+      "handle": "dipxsyy",
+      "url": "https://x.com/dipxsyy/status/2137209393959637296",
+      "links": [
+        {
+          "text": "官网 · sheet.dipxsy.app",
+          "url": "https://sheet.dipxsy.app"
+        }
+      ],
+      "look": "看画布里那张红色「NIGHT SHIFT」海报：对 Design agent 说一句「再做两版」，旁边就多出蓝色和米色两张变体。",
+      "judge": {
+        "learn": "发布片的叙事很准：先演「MCP 调用次数用完、订阅单子盖章」的痛，再用一滴血转场到产品，最后一句「Design shouldn't bleed you dry」把卖点压成一句。",
+        "new": "产品形态是 HTML/CSS 画布 + 本地 MCP + Git 版本，设计稿就是代码，agent 能直接改；不用账号、不订阅。",
+        "cliche": "「开源替代 Figma」这句口号已经被很多人喊过；画布能力要自己上手才知道，片子好不等于工具好。"
+      },
+      "note": "原帖称发布片用 @anomalyco 的 bloodshot 制作。"
+    },
+    {
+      "id": "B2",
+      "title": "在普通 Figma 文件里让 Claude 通过 Figma MCP 搭出一份作品集 deck，再原型连线加动效",
+      "handle": "actionist_real",
+      "url": "https://x.com/actionist_real/status/2136979214155067665",
+      "links": [],
+      "look": "看第二页：红底大字名字退场后，画面落进一间等距小房间，右侧是目录，像翻开一本产品而不是 PDF。",
+      "judge": {
+        "learn": "分工清楚：Claude 经 MCP 搭版，人来做原型和动效；用普通 Figma 文件而不是 Figma Slides，换来完整的组件和原型能力。",
+        "new": "「deck 像产品不像 PDF」这个判断对——每页是一个有景深的场景，页与页之间有空间关系。",
+        "cliche": "暖橙渐变 + 等距房间插画是近两年作品集的高频配方；暗色笔电特写也很常见。"
+      },
+      "note": "原帖引用了作者更早的一条帖子；未查到公开链接。"
+    },
+    {
+      "id": "B3",
+      "title": "把桌面变成战术射击关卡：用 GPT Astra 6.3 在 Codex 里六轮提示做出来，iPhone 上开枪",
+      "handle": "AmirMushich",
+      "url": "https://x.com/AmirMushich/status/2136932909579923839",
+      "links": [],
+      "look": "看键盘前的那堆小兵：子弹打中立刻炸出烟团和火光，烟雾压在真实桌面的光线里。",
+      "judge": {
+        "learn": "真实拍摄的桌面当关卡、Three.js 自写引擎叠特效，AI 负责代码，人负责选场景和节奏——六轮提示能成，靠的是目标极窄。",
+        "new": "「现实世界变成 AI 体验」的做法：不建模环境，直接把手机里的真实画面当舞台。",
+        "cliche": "爆炸、烟雾是最容易出效果的那一类；可玩性和交互细节片子里看不出来，拿不到。"
+      },
+      "note": "作者说灵感来自 @mr_igor_sanz；作者在回复里说可能当天放出，本次未查到公开链接。"
+    },
+    {
+      "id": "B4",
+      "title": "让 agent 写 3D 页脚之前先提性能：作者自曝池塘页脚卡顿，修复前后对照",
+      "handle": "putrikarunian",
+      "url": "https://x.com/putrikarunian/status/2136930441567551947",
+      "links": [],
+      "look": "看画布上的 Before / After 两组「Daylight」长图：作者把修复前后的页脚并排放在同一块画布上对照。",
+      "judge": {
+        "learn": "教训比作品更值钱：让 agent 做 3D 装饰时，把「性能预算」写进提示，而不是做完才查；前后对照把问题说得很诚实。",
+        "new": "不新，但少有人肯公开自己作品的性能翻车。",
+        "cliche": "录屏本身信息密度低，帧率差异肉眼不易看出；具体改了什么原帖没写，拿不到。"
+      },
+      "note": "原帖引用了作者更早发布池塘页脚的那条帖子。"
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "Little Planet：地形生成到侵蚀全部实时计算，换种子、捏山、涨海，还能开喷气机绕着飞",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2137198484705157315",
+      "links": [
+        {
+          "text": "demo · Little Planet（karimbeyrouti.github.io）",
+          "url": "https://karimbeyrouti.github.io/26/12/27/little-planet"
+        }
+      ],
+      "look": "看镜头从云层俯冲到岛上那一段：山脊上的冲沟、海岸的浅滩色带都是实时侵蚀算出来的，不是贴图。",
+      "judge": {
+        "learn": "把原本离线生成的星球搬到实时：侵蚀让山「有年纪」，浅滩的青绿渐变让海岸可信——真实感来自过程，而不是细节堆料。",
+        "new": "参数可调（种子、山形、海平面）+ 可飞行，程序化地形从截图变成可玩的东西。",
+        "cliche": "云海、日落逆光、喷气机尾焰是程序化星球演示的标配镜头。"
+      }
+    },
+    {
+      "id": "D1",
+      "title": "Promenaden 商业街品牌：定制字体取自奥斯陆 Kongens gate 老建筑上的雕刻字",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2136932368145653796",
+      "links": [],
+      "look": "看底部那组像涟漪一样回旋的花体组合字，再看上方字母表里收得很窄的衬线——同一套刻字基因，一个端庄一个放开。",
+      "judge": {
+        "learn": "字体从街道本身的老刻字里长出来，品牌就有了地址感；配套的圆圈数字和箭头让导视系统直接沿用同一字形。",
+        "new": "不靠新奇图形，靠「这条街的历史」讲品牌，对商业街这种空间品牌很对路。",
+        "cliche": "高端街区 + 衬线 + 花体组合字是奢侈零售的安全牌，辨识度要靠那个回旋组合字撑。"
+      },
+      "note": "品牌由 Snøhetta 设计、字体由 Smuss Studio 制作（据原帖署名）；发帖账号是设计媒体 abduzeedo，原帖链接到其站内文章，按规则不放报道链接。"
+    }
+  ]
+}
