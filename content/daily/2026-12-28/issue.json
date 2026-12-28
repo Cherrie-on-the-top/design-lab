@@ -1,0 +1,197 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "一张椅子用铅笔线自己画出来"
+    },
+    {
+      "id": "B2",
+      "text": "设计软件的订阅费被拍成一部流血短片"
+    },
+    {
+      "id": "D1",
+      "text": "一个字体会打瞌睡"
+    },
+    {
+      "id": "A2",
+      "text": "订阅账单排成一条会呼吸的日历"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Benji Taylor 的工作室网站：家具和衣物全用一笔一笔的铅笔线稿呈现，线条自己画出、又自己擦掉",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2137328844587864286",
+      "links": [
+        {
+          "text": "官网 · studio.benji.org",
+          "url": "https://studio.benji.org"
+        }
+      ],
+      "look": "盯住那把椅子：先只有椅背的几根线，接着椅腿和侧板被画出来，再补上排线阴影，最后又退回到最初那几笔。",
+      "judge": {
+        "learn": "做实物作品集，最常见的做法是堆产品照。这里反过来，把「画草图」本身当展示方式：线条有轻重、会抖，带着手的痕迹，访客看到的是物件怎么被想出来的。留白占了画面九成，作品才是主角。",
+        "new": "把「线条生长」的动画用在物件作品集上，而且画完还会倒放擦掉，像翻速写本，不像产品陈列。",
+        "cliche": "线稿描边动画本身不新；成立是因为它和作者的手作身份对得上，换成 SaaS 官网就是装饰。"
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Subtrackt 订阅记账 app：订阅图标像气泡堆起来，点进单个订阅整屏变成品牌色，账单排成一条日历时间线",
+      "handle": "iamnitinr",
+      "url": "https://x.com/iamnitinr/status/2137398136381510097",
+      "links": [
+        {
+          "text": "安卓内测 · Subtrackt（Google Play）",
+          "url": "https://play.google.com/apps/testing/com.nitinranganath.subtrackt"
+        }
+      ],
+      "look": "看 Netflix 那一屏：顶部整块变成 Netflix 红，金额用大号数字，下面一句话直接告诉你「已付 13 次、共 $234、占全部订阅 11%」；接着切到图标选择和月历。",
+      "judge": {
+        "learn": "每个订阅详情页直接借用该品牌的主色当整屏底色，一眼就知道在看哪一笔，不用读标题；数字永远最大，解释用一句完整的话，不用一堆小标签。",
+        "new": "作者自己说是故意不抄当下爆款的订阅交互：把账单画成一条横向时间线，每月的扣款像珠子串在线上，比列表更像「钱在流走」。",
+        "cliche": "深色模式和设置页里那排硬币选择器偏花哨；目前只有安卓内测，实际手感无法验证。"
+      },
+      "note": "内测链接取自作者在原帖下的回复；作者在回复里还逐条拆了 10 段交互（引导、找订阅、滑动添加、取消等）。"
+    },
+    {
+      "id": "A3",
+      "title": "Codrops 实验页：照片、墙纸、贴纸、封面都能用鼠标一角一角撕下来",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2137515879914971235",
+      "links": [
+        {
+          "text": "demo · Peel Off Effects（tympanus.net）",
+          "url": "https://tympanus.net/Demos/PeelOffEffects/"
+        }
+      ],
+      "look": "看绿色墙纸那一张：右上角被掀起，背面是纯白纸面，折角的阴影跟着撕的方向走。",
+      "judge": {
+        "learn": "撕的时候背面是白纸、正面图案留在原处，卷起的部分带投影，三个细节让「这是一张纸」成立；同一套撕纸手法分别套在照片、墙纸、贴纸、海报上，各自给了不同的形状和质感。",
+        "new": "「撕」作为一种揭开内容的交互，比点击展开多了一点手的快感，适合做彩蛋或活动页。",
+        "cliche": "WebGL + GSAP 的纸张卷曲是 Codrops 的熟手艺，不算新；正经产品里少用，只适合需要被玩的页面。"
+      },
+      "note": "demo 页有 Cloudflare 验证，本次抓取返回 403，链接取自原帖正文。"
+    },
+    {
+      "id": "A4",
+      "title": "Voice Dust：开源的语音输入组件，说话时字符、点阵或方块像沙子一样堆起来，说完散成一句文字",
+      "handle": "linziyan0410",
+      "url": "https://x.com/linziyan0410/status/2137587936107659718",
+      "links": [
+        {
+          "text": "demo · Voice Dust（GitHub Pages）",
+          "url": "https://linziyan0410-crypto.github.io/voice-dust/"
+        }
+      ],
+      "look": "看输入框下方那堆「沙丘」：边说话边往上堆，顶部有颗粒飘起来；切到 Tile 模式颗粒变成小方块，最后句子完整出现时沙丘塌平。",
+      "judge": {
+        "learn": "把「正在听」的状态做成物质：声音越多堆得越高，说完就散，比一条波形更直观。Glyph、Dot、Tile 三种颗粒加 5 组配色，示范了一个组件怎么留出风格旋钮。",
+        "new": "语音输入的反馈大多是波形或呼吸圆，这里把转写过程本身可视化成沙子沉积，有一种「话落下来」的感觉。",
+        "cliche": "颗粒效果一多就吵；用在占屏面积大的地方会抢正文。作者注明灵感来自小红书上的 @Koee_Design，原创性要算在对方。"
+      },
+      "note": "作者说明这是复刻，原始灵感来自 @Koee_Design（小红书），原帖引用了作者更早一条帖子。"
+    },
+    {
+      "id": "B1",
+      "title": "给 AI 下指令先学叫名字：一张表格组件词汇表，冻结列、批量操作栏、可展开行、行内编辑、分面筛选、保存视图",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2137549634079801446",
+      "links": [],
+      "look": "看那几个小表格依次演示：滚动时第一列不动、勾选几行后底部冒出一条黑色操作栏、点击单元格直接改值。",
+      "judge": {
+        "learn": "作者的论点很朴素：「做个表格」只能换来行和列，说「加一个 Bulk Action Bar」AI 就知道你要什么。设计词汇就是对 AI 的提示词，懂行话的人能把需求说准。",
+        "new": "不是新组件，是把组件名做成一张会动的对照卡，适合存下来当给 agent 写需求时的词典。",
+        "cliche": "这些模式都是成熟后台的标配；内容价值在「命名」而不在视觉。"
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "开源设计工具 Sheet 的发布片：纸片人设计师被 Figma 和 Paper 的订阅费放血，最后用本地 MCP 让 agent 一起改海报",
+      "handle": "Yaaaati_M1",
+      "url": "https://x.com/Yaaaati_M1/status/2137451881261941151",
+      "links": [
+        {
+          "text": "官网 · usesheet.xyz",
+          "url": "https://usesheet.xyz"
+        }
+      ],
+      "look": "看后半段的产品画面：输入「Make two more versions」，一张红色 NIGHT SHIFT 海报旁边立刻长出蓝、米两版；之后片尾一行「Design shouldn't bleed you dry」。",
+      "judge": {
+        "learn": "发布片先讲痛点再给解法：深夜办公室、Limit reached 弹窗、盖着 PAID 章的订阅清单、esc 键流血——整段不说一个功能名，观众已经知道它要解决什么；产品演示只给一个动作：让 agent 出两个变体。",
+        "new": "工具本身的卖点是开源、本地 MCP、能打开 .fig、用 Git 管版本，不需要账号；把「agent 和你一起改设计稿」放在本地而不是云端订阅里。",
+        "cliche": "恐怖片式的发布片最近不少（昨天的日报就有一条）；工具成熟度未验证，只看了官网和片子。"
+      },
+      "note": "原帖链接 sheet.dipxsy.app 会跳转到 usesheet.xyz（页面标题：Sheet | Open-source UI design with your coding agent）；发帖人是否为 Sheet 的作者，原帖未写明。"
+    },
+    {
+      "id": "B3",
+      "title": "一句话让 AI 写出能接 Blender 和 Houdini 的 GPU 卡通渲染器，角色在面板里实时调",
+      "handle": "Kezzardrix",
+      "url": "https://x.com/Kezzardrix/status/2137494003688071358",
+      "links": [],
+      "look": "看右侧参数面板一拖，左边光头角色的描边粗细和明暗分界立刻跟着变，色块始终是平涂的两三阶。",
+      "judge": {
+        "learn": "卡通渲染好不好看，靠的是描边粗细和阴影分阶这两个参数；把它们做成实时滑杆，美术就能自己调到想要的线条感，不用每次等渲染。",
+        "new": "作者说是一时冲动让 AI 写的，同时适配 Blender 和 Houdini，说明「定制一个只给自己用的渲染器」的门槛已经很低。",
+        "cliche": "成品的配色和角色是常见游戏卡通风；原帖没说用的是哪个模型，也没给代码，无法验证质量。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "免费的 app 界面参考库 OpenUI：收录 2100+ 个 app 的截图和流程，可通过 MCP 接进 Claude Code、Cursor、Codex 和 Figma",
+      "handle": "Leviwoyun",
+      "url": "https://x.com/Leviwoyun/status/2137520941198668149",
+      "links": [
+        {
+          "text": "产品 · openui.lol",
+          "url": "https://openui.lol"
+        }
+      ],
+      "look": "看页面顶部的 Screens / Apps / Flows / UI Kits 切换，点进 Spotify 后整页按屏幕排开。",
+      "judge": {
+        "learn": "对设计 bot 来说，参考库能直接被 agent 调用比收藏夹有用：让 agent 先查真实 app 的同类页面，再动手，能少很多凭空捏造的界面。",
+        "new": "对标 Mobbin，但把 MCP 接口当卖点；按原帖说法，MCP 需要 Plus 或 Pro 付费。",
+        "cliche": "界面本身就是 Mobbin 的布局；截图版权与更新频率未知，打开网站显示登录页。"
+      },
+      "note": "发帖人是转介绍，原帖没有写出 OpenUI 的开发者；我们已接 Mobbin，这条只作对照。"
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "BALM 的定制字体：从一笔红色手绘曲线，长成圆滚滚的整套字母，还会闭眼打瞌睡",
+      "handle": "jimmyalps",
+      "url": "https://x.com/jimmyalps/status/2137534138554962115",
+      "links": [],
+      "look": "看 B 的诞生：红线先画出一个歪歪的 B，接着拉出贝塞尔手柄调曲线，BA、BALM 依次出现，最后从空心描边一下子填成实心墨绿。",
+      "judge": {
+        "learn": "字形没有一条直线，所有转角都是软的，配墨绿和米白两个颜色就足够撑起品牌；把造字过程本身剪成品牌片，比直接展示字母表更能让人记住「这套字是画出来的」。",
+        "new": "给字母 B 加上闭着的眼睛和 zzz，让字体本身有了性格，名字 BALM（香膏）和「安静、柔软」的形状对上了。",
+        "cliche": "胖圆字体最近很多；能否撑住长文本没展示，只看到标题和品牌字。"
+      },
+      "note": "作者在回复里说是在 Figma 里用矢量画的，并说会再放出矢量稿。"
+    },
+    {
+      "id": "D2",
+      "title": "ruelle 的动态标志：四段弧线从画面外飞进来拼成一颗星形图标，再把字标推出来",
+      "handle": "m_strba",
+      "url": "https://x.com/m_strba/status/2137558186592964956",
+      "links": [],
+      "look": "看开头 1 秒：四段白色弧线分别从不同方向飞入，在中心咬合成星形，然后「ruelle」从右侧滑出。",
+      "judge": {
+        "learn": "图标本身由四段相同的弧组成，动画就是把它拆开再拼回去——动效不是另加的特效，而是从图形结构里长出来的。作者的论点：动态应从一开始就属于识别系统。",
+        "new": "后面几段把同一组字标放在深色、暖杏渐变、白底上，展示了动态标志在不同背景下的落版。",
+        "cliche": "拆开再拼合是标志动画的常见套路；原帖没说 ruelle 是什么品牌、是否为客户项目。"
+      },
+      "note": "原帖共 4 段视频，这里只剪第一段。"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "A chair draws itself in pencil"
+    },
+    {
+      "id": "B2",
+      "text": "A design tool launch shot as a bleeding horror short"
+    },
+    {
+      "id": "D1",
+      "text": "A typeface that dozes off"
+    },
+    {
+      "id": "A2",
+      "text": "Subscription bills strung on a breathing calendar"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B2",
+    "D1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Benji Taylor's studio site: furniture and clothing shown as pencil sketches that draw themselves and erase again",
+      "handle": "benjitaylor",
+      "url": "https://x.com/benjitaylor/status/2137328844587864286",
+      "links": [
+        {
+          "text": "Site · studio.benji.org",
+          "url": "https://studio.benji.org"
+        }
+      ],
+      "look": "Watch the chair: first a few strokes of the backrest, then the legs and side panels, then hatched shading, then it rewinds to the first strokes.",
+      "judge": {
+        "learn": "Object portfolios usually pile on product shots. This one flips it and makes sketching the display format: the lines have weight and wobble, so visitors see how the object was thought up. Whitespace takes nine tenths of the frame and the work stays the hero.",
+        "new": "Line-growth animation applied to an object portfolio, and it rewinds after drawing, like flipping a sketchbook rather than a product showcase.",
+        "cliche": "Stroke-draw animation is not new; it works because it matches the maker's handmade identity. On a SaaS site it would be decoration."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Subtrackt, a subscription tracker: icons pile up like bubbles, each subscription detail turns the whole screen into the brand color, and bills sit on a calendar timeline",
+      "handle": "iamnitinr",
+      "url": "https://x.com/iamnitinr/status/2137398136381510097",
+      "links": [
+        {
+          "text": "Android beta · Subtrackt (Google Play)",
+          "url": "https://play.google.com/apps/testing/com.nitinranganath.subtrackt"
+        }
+      ],
+      "look": "Watch the Netflix screen: the top block goes Netflix red, the amount is set huge, and one sentence says paid 13 times, $234 total, 11% of all subscriptions; then it cuts to the icon picker and the month view.",
+      "judge": {
+        "learn": "Each detail page borrows the brand's own color as the full background, so you know which bill you are on without reading. Numbers are always the largest element and explanations are full sentences, not a pile of small labels.",
+        "new": "The author says he deliberately avoided copying the viral subscription interaction: bills are drawn as a horizontal timeline with each charge strung like a bead, which feels more like money flowing out than a list does.",
+        "cliche": "The dark mode and the coin picker in settings lean busy; it is only in Android closed testing, so the real feel cannot be verified."
+      },
+      "note": "Beta link taken from the author's reply under the post; in replies the author also breaks down 10 interactions (onboarding, finding subscriptions, swipe to add, cancelling, and more)."
+    },
+    {
+      "id": "A3",
+      "title": "Codrops experiment: photos, wallpaper, stickers and covers you can peel off corner by corner",
+      "handle": "codrops",
+      "url": "https://x.com/codrops/status/2137515879914971235",
+      "links": [
+        {
+          "text": "demo · Peel Off Effects (tympanus.net)",
+          "url": "https://tympanus.net/Demos/PeelOffEffects/"
+        }
+      ],
+      "look": "Watch the green wallpaper: the top right corner lifts, the back is plain white paper, and the fold shadow follows the direction of the peel.",
+      "judge": {
+        "learn": "White paper on the back, pattern staying on the front, and a cast shadow on the curl: three details make it read as paper. The same peel technique is applied to a photo, wallpaper, stickers and a poster, each with its own shape and texture.",
+        "new": "Peeling as a way to reveal content gives more hand pleasure than click to expand; good for easter eggs or campaign pages.",
+        "cliche": "WebGL plus GSAP paper curl is familiar Codrops craft, not new; rarely right for serious products, only for pages meant to be played with."
+      },
+      "note": "The demo page sits behind a Cloudflare check and returned 403 on our fetch; the link comes from the post text."
+    },
+    {
+      "id": "A4",
+      "title": "Voice Dust: an open-source voice input component where glyphs, dots or tiles pile up like sand while you talk, then settle into a sentence",
+      "handle": "linziyan0410",
+      "url": "https://x.com/linziyan0410/status/2137587936107659718",
+      "links": [
+        {
+          "text": "demo · Voice Dust (GitHub Pages)",
+          "url": "https://linziyan0410-crypto.github.io/voice-dust/"
+        }
+      ],
+      "look": "Watch the dune under the input: it grows as you speak with grains drifting off the top; in Tile mode the grains become squares, and the dune flattens when the full sentence lands.",
+      "judge": {
+        "learn": "It turns the listening state into matter: more sound, higher pile, and it dissolves when you stop, which reads faster than a waveform. Glyph, Dot and Tile plus 5 palettes show how a component can expose style knobs.",
+        "new": "Voice input feedback is usually a waveform or a breathing circle; here transcription itself is visualized as sediment, words falling into place.",
+        "cliche": "Particles get noisy fast and would fight body text in a large area. The author credits @Koee_Design on Rednote as the original inspiration."
+      },
+      "note": "The author calls this a re-creation inspired by @Koee_Design on Rednote; the post quotes an earlier post by the author."
+    },
+    {
+      "id": "B1",
+      "title": "Learn the names before prompting: a table pattern glossary with frozen column, bulk action bar, expandable row, inline edit, faceted filter and saved views",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2137549634079801446",
+      "links": [],
+      "look": "Watch the small tables in turn: the first column stays put while scrolling, a black action bar rises after ticking rows, and a cell is edited in place.",
+      "judge": {
+        "learn": "The point is plain: make me a table gets rows and columns, add a Bulk Action Bar tells the AI exactly what you mean. Design vocabulary is the prompt, and people who know the terms can state requirements precisely.",
+        "new": "Not new components, but the names turned into a moving reference card, worth saving as a dictionary for briefing agents.",
+        "cliche": "These are standard admin patterns; the value is in the naming, not the visuals."
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Launch film for the open-source design tool Sheet: a paper-stack designer bleeds on Figma and Paper subscription fees, then uses a local MCP agent to iterate a poster",
+      "handle": "Yaaaati_M1",
+      "url": "https://x.com/Yaaaati_M1/status/2137451881261941151",
+      "links": [
+        {
+          "text": "Site · usesheet.xyz",
+          "url": "https://usesheet.xyz"
+        }
+      ],
+      "look": "Watch the product shot late in the film: type Make two more versions and a blue and a cream version grow beside the red NIGHT SHIFT poster; the end card reads Design shouldn't bleed you dry.",
+      "judge": {
+        "learn": "The film sells the pain before the fix: a late-night office, a Limit reached modal, a subscription list stamped PAID, a bleeding esc key. No feature names, yet viewers already know the problem; the demo shows one action only, ask the agent for two variants.",
+        "new": "The tool pitches open source, a local MCP, opening .fig files and Git versioning with no account, keeping the agent that edits with you local instead of in a cloud subscription.",
+        "cliche": "Horror-style launch films are piling up (yesterday's issue had one); tool maturity is unverified, we only saw the site and the film."
+      },
+      "note": "The post link sheet.dipxsy.app redirects to usesheet.xyz (page title: Sheet | Open-source UI design with your coding agent); the post does not say whether the poster built Sheet."
+    },
+    {
+      "id": "B3",
+      "title": "One prompt, and AI writes a GPU toon renderer that plugs into Blender and Houdini, with the character tuned live in a panel",
+      "handle": "Kezzardrix",
+      "url": "https://x.com/Kezzardrix/status/2137494003688071358",
+      "links": [],
+      "look": "Watch the right panel: drag a slider and the bald character's outline weight and shadow terminator change at once, while the fills stay flat in two or three steps.",
+      "judge": {
+        "learn": "Toon rendering lives or dies on outline weight and shadow banding; exposing both as live sliders lets an artist tune the line feel without waiting on renders.",
+        "new": "The author says he asked for it on impulse and it works with both Blender and Houdini, which shows how low the bar now is for a renderer built just for yourself.",
+        "cliche": "The palette and character are standard game toon style; the post names no model and shares no code, so quality cannot be verified."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "OpenUI, a free app interface reference library: screens and flows from 2,100+ apps, reachable over MCP from Claude Code, Cursor, Codex and Figma",
+      "handle": "Leviwoyun",
+      "url": "https://x.com/Leviwoyun/status/2137520941198668149",
+      "links": [
+        {
+          "text": "Product · openui.lol",
+          "url": "https://openui.lol"
+        }
+      ],
+      "look": "Watch the Screens, Apps, Flows and UI Kits switch at the top, then Spotify opening into a full grid of screens.",
+      "judge": {
+        "learn": "For a design bot, a reference library an agent can call beats a bookmarks folder: have the agent look up real screens of the same kind before drawing, and far fewer invented interfaces come out.",
+        "new": "Positioned against Mobbin with MCP as the hook; per the post, MCP needs a Plus or Pro plan.",
+        "cliche": "The interface is Mobbin's layout; screenshot rights and update cadence are unknown, and the site opens on a sign-in page."
+      },
+      "note": "The poster is sharing someone else's tool and does not name the OpenUI developer; we already have Mobbin connected, so this is for comparison."
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "BALM's custom typeface: from one red hand-drawn curve to a full set of plump letters, and a B that falls asleep",
+      "handle": "jimmyalps",
+      "url": "https://x.com/jimmyalps/status/2137534138554962115",
+      "links": [],
+      "look": "Watch the B being born: a red line sketches a wobbly B, bezier handles pull the curve, BA then BALM appear, and the outline snaps to solid dark green.",
+      "judge": {
+        "learn": "No straight line anywhere and every corner is soft; dark green and off-white alone carry the brand. Cutting the drawing process into the brand film makes people remember the letters were drawn, better than showing an alphabet.",
+        "new": "Giving the B closed eyes and a zzz gives the typeface a personality, and the name BALM matches the calm, soft shapes.",
+        "cliche": "Chunky round type is everywhere right now; long text setting is not shown, only headlines and the wordmark."
+      },
+      "note": "In a reply the author says it was drawn with vectors in Figma and that the vector boards will be shown next."
+    },
+    {
+      "id": "D2",
+      "title": "Motion logo for ruelle: four arcs fly in from off frame, lock into a star mark, then push out the wordmark",
+      "handle": "m_strba",
+      "url": "https://x.com/m_strba/status/2137558186592964956",
+      "links": [],
+      "look": "Watch the first second: four white arcs fly in from different directions, interlock into a star at the center, then ruelle slides out from the right.",
+      "judge": {
+        "learn": "The mark is built from four identical arcs, and the animation simply takes it apart and puts it back: motion grows from the shape's structure rather than being an added effect. The author's point: motion should belong to the identity from the start.",
+        "new": "The later clips set the same lockup on dark, warm apricot gradient and white grounds, showing how the motion mark resolves on different backgrounds.",
+        "cliche": "Break apart and reassemble is a common logo animation move; the post does not say what ruelle is or whether it is client work."
+      },
+      "note": "The post has 4 videos; only the first one is clipped here."
+    }
+  ]
+}
