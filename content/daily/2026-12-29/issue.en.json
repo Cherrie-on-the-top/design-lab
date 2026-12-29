@@ -1,0 +1,177 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Options trading made calm"
+    },
+    {
+      "id": "B1",
+      "text": "Drag a component, hand the edit to the agent"
+    },
+    {
+      "id": "A4",
+      "text": "One overflow line breaks sticky"
+    },
+    {
+      "id": "F1",
+      "text": "A planet grown in the browser"
+    }
+  ],
+  "reel": [
+    "A1",
+    "B1",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Elia Kuratli's options chain component: expiry x strike as one blue heatmap; click a cell and the whole contract reads out",
+      "handle": "eliakuratli",
+      "url": "https://x.com/eliakuratli/status/2137938723455345096",
+      "links": [
+        {
+          "text": "Component library · uiarc.dev",
+          "url": "https://uiarc.dev"
+        }
+      ],
+      "look": "Watch the cursor land on the 210 column: the column and the Jan '28 row darken together, while the payoff curve and Price / Delta / Theta / Vega update below. The second half switches to dark mode without losing hierarchy.",
+      "judge": {
+        "learn": "An options chain is usually a dense table. Here a single blue scale carries implied volatility and every number retreats to one bottom row. One hero per page: the grid, with everything else as its readout. Restrained mono colour calms the decision more than a wall of red and green, which is exactly the calm in the title.",
+        "new": "Stacking the heatmap and the payoff chart on one shared strike axis, so a single hover answers both, is rare in trading UI.",
+        "cliche": "Heatmap, rounded card, Inter: the standard face of component libraries today. The novelty is in the information structure, not the skin."
+      }
+    },
+    {
+      "id": "A2",
+      "title": "Gabriel's early generative-interface explorations: frosted cards float on a desktop, and one opens into a full music player",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2137919006653010429",
+      "links": [],
+      "look": "Watch the centre card grow from notification size into a player with cover, progress bar and controls, without breaking its corner radius, while the other cards blur back.",
+      "judge": {
+        "learn": "The hard part of generative UI is making interface that appears from nowhere feel native. The answer here: every component grows out of a small card of the same material. Material, radius and shadow stay constant, so the eye reads a transformation, not a new popup.",
+        "new": "Treating AI-generated components as the expanded state of a card, not as attachments in a chat, is a clear formal hypothesis for generative UI.",
+        "cliche": "Frosted glass, soft-light backdrop and a macOS menu bar are familiar staging; the author calls it very early."
+      },
+      "note": "Described by the author as very early explorations; nothing public yet."
+    },
+    {
+      "id": "A3",
+      "title": "Edoardo Lunardi's real-time three.js glass logo: two right-angle brackets turning on blue over the Bracket wordmark",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2137947773588967672",
+      "links": [],
+      "look": "Watch the bright edge as a bracket turns side-on: the highlight runs along its thickness, and the wordmark behind is slightly refracted and dimmed.",
+      "judge": {
+        "learn": "The mark is two right angles, as simple as it gets, so all the expression goes into material: thickness, refraction, edge light. The wordmark drops to a low-contrast backdrop and the symbol leads. One hero per frame.",
+        "new": "Real-time WebGL rather than an offline render means it can live on a web page and react to cursor or scroll.",
+        "cliche": "Blue-background glass 3D logos are a heavy trend in brand motion; in the replies the author jokes it should be called plastic, and the material is not quite glass yet."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Sanyam Punia's CSS lesson: overflow-x: hidden on the page makes the sticky header scroll away; clip keeps it stuck",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2137818592024645952",
+      "links": [],
+      "look": "Watch the top of the phone: with hidden, the Store title scrolls off with the list; once the code reads overflow-x: clip, the title stays put.",
+      "judge": {
+        "learn": "The mechanism: overflow: hidden turns the element into a scroll container, and sticky binds to the nearest scroll container, so it sticks to the wrong box. clip only clips and creates no scroll container. Reaching for hidden to fix horizontal overflow is the most common reason sticky breaks.",
+        "new": "Not new knowledge, but a same-screen, one-line-swap comparison is far more memorable than the docs.",
+        "cliche": "Spot-the-bug clips are a standard dev-account format."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Armond's experiment: drag and tweak a component on canvas, then hand the changes back to a coding agent in one click",
+      "handle": "armondme",
+      "url": "https://x.com/armondme/status/2137905292985938050",
+      "links": [],
+      "look": "Watch the divider dragged across the card: Original on the left, Edited on the right, live. The right panel switches colours and card presets, and Copy changes sends the diff to the agent.",
+      "judge": {
+        "learn": "Designing with a coding agent means describing pixels in words. This turns adjustment back into direct manipulation: the designer edits, the tool translates the edit into instructions the agent can apply. The before/after slider gives a basis for judging each step instead of regenerating again and again.",
+        "new": "Not the agent making the picture, but the human editing and the agent landing the code: the reverse direction, and worth following.",
+        "cliche": "The property panel and preset grid follow Figma habits; the author calls it a small experiment, with no public tool."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Fluid Functionalism writes a design system as 50 lint rules, checked automatically while an agent builds UI",
+      "handle": "micka_design",
+      "url": "https://x.com/micka_design/status/2137913113790034062",
+      "links": [
+        {
+          "text": "Docs · fluidfunctionalism.com",
+          "url": "https://fluidfunctionalism.com/docs/guardrails"
+        }
+      ],
+      "look": "Look at the category cards: Type 5 rules, Color 6, Spacing 4, Motion 6. Each opens with one plain sentence of purpose before the rule count.",
+      "judge": {
+        "learn": "A guidelines document is something AI neither reads nor obeys; a lint rule fails the build. Each rule states the why first (make clear what to read first, show belonging with the same few distances) before becoming a checkable clause. That is a spec you can hand to an agent.",
+        "new": "If a rule does not fit, ask the agent to turn it off for one line or the whole project: exceptions are designed in too.",
+        "cliche": "Tokens plus lint is an old front-end idea; what is new is the agent-facing voice and grouping."
+      }
+    },
+    {
+      "id": "B3",
+      "title": "Claire Vo uses Codex and Claude to pull her personal brand, ChatPRD, cxo.dev and How I AI into one design system in a day",
+      "handle": "clairevo",
+      "url": "https://x.com/clairevo/status/2137943335700725941",
+      "links": [],
+      "look": "Watch the cover cards cycle: pink-violet grounds, big black wordmarks, pixelated flowers and little monsters keep returning. The product names change; the character does not.",
+      "judge": {
+        "learn": "Unifying sub-brands is not making the logos match but sharing a few recognisable motifs: one pink-violet range, halftone portraits, pixel patterns, a terminal cursor. Each product keeps its own wordmark while the motifs say it is the same person.",
+        "new": "One person consolidating a brand umbrella in a day with AI; this used to be weeks of studio work.",
+        "cliche": "Pixel style plus neon pink is the current AI-scene skin and may look dated in three years."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Vishal's eval UI for a retrieval agent: each question's trace is a clickable flowchart, next to the original scan and its OCR text",
+      "handle": "vishal_learner",
+      "url": "https://x.com/vishal_learner/status/2137768443135049765",
+      "links": [],
+      "look": "Look at the step cards: search calls, thinking and results laid out in order. Click one and the original scan lines up on the right; select any text to leave a comment.",
+      "judge": {
+        "learn": "The worst way to evaluate an agent is to see only right or wrong. Here a run becomes an ordered diagram of steps, each traceable back to evidence (the scan), with comments left on the step that failed. Draw the flow and the problem becomes visible, the same logic as a statechart.",
+        "new": "Putting raw evidence, OCR and agent thinking side by side in an eval UI locates failures better than the usual log list.",
+        "cliche": "Visually it is a plain engineer tool, small type and flat hierarchy, far from beautiful; learn from the structure."
+      },
+      "note": "Corpus is the Apollo 11 transcript scans (per the original post)."
+    },
+    {
+      "id": "D1",
+      "title": "The Jewel typeface takes its shape from the CD jewel case, with the hinge visible in every corner; Bielke&Yang built a Norwegian music brand on it",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2137953424750604519",
+      "links": [],
+      "look": "Look at the corners: the rounded heavy strokes leave a small notch at each turn, like a jewel-case hinge. The whole character set is monoline, square with soft corners.",
+      "judge": {
+        "learn": "A good custom typeface has a source you can name. Here a structural detail of the product carrier, the CD case, becomes a stroke rule; one hinge notch repeated on every letter becomes the brand's fingerprint. One rule, carried all the way.",
+        "new": "Drawing letterforms from packaging hardware rather than old signage or a geometric grid is an unusual starting point.",
+        "cliche": "Monoline square-round techno display faces are not new; recognition rests entirely on the hinge notch."
+      },
+      "note": "Brand and typeface by Bielke&Yang (per the original post). The poster is the design outlet abduzeedo; its post links to an article on its own site, which per the rules is not listed. Image is the character set from the original post."
+    },
+    {
+      "id": "F1",
+      "title": "Karim Beyrouti generates a whole planet in the browser with WebGPU: terrain, erosion, rivers, climate biomes, volumetric clouds, oceans, fields and houses",
+      "handle": "KarimBeyrouti",
+      "url": "https://x.com/KarimBeyrouti/status/2137907033135558739",
+      "links": [
+        {
+          "text": "demo · This Little Planet",
+          "url": "https://karimbeyrouti.github.io/this-little-planet/"
+        }
+      ],
+      "look": "Watch the seconds where the plane crosses the coast: sand, shallow teal and deep ocean blend continuously, with no texture seams.",
+      "judge": {
+        "learn": "Procedural terrain gives itself away at transitions. Here the order follows real causes: terrain first, erosion carving rivers, then climate deciding vegetation, so coasts and fields sit where they make sense. The beauty comes from the mechanism, not the textures.",
+        "new": "Everything generated live on the GPU in a web page you can open and fly; the barrier is now one link.",
+        "cliche": "Realistic grass, blue sky and a flight camera are the classic procedural-terrain demo; the look carries no personal signature."
+      }
+    }
+  ]
+}
