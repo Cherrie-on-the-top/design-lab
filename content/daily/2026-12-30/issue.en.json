@@ -1,0 +1,175 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Details wait off-screen for a swipe"
+    },
+    {
+      "id": "A2",
+      "text": "A 404 is a string to tune"
+    },
+    {
+      "id": "B1",
+      "text": "Sketches grow into tappable UI"
+    },
+    {
+      "id": "D1",
+      "text": "Banknote engraving becomes a generator"
+    }
+  ],
+  "reel": [
+    "A2",
+    "B1",
+    "A3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Dates hide off-screen and slide in on a right swipe, staggered 22ms per row",
+      "handle": "gabriell_lab",
+      "url": "https://x.com/gabriell_lab/status/2138267891447570454",
+      "links": [],
+      "look": "Watch the left edge: swipe right and the dates arrive row by row, not as one block; swipe back and only titles remain.",
+      "judge": {
+        "learn": "This is information layering: titles by default, secondary data recalled by a gesture on demand. The 22ms stagger walks the eye down the list; the 0.4s spring gives weight without drag.",
+        "new": "Hiding secondary info behind a gesture is old (iMessage timestamps). What helps is the exact stagger and spring values you can copy.",
+        "cliche": "Dark panel with a yellow button is a standard design-engineering post wrapper."
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "Edoardo Lunardi's 404: a string stuck at 404 Hz; tune it to 440 Hz to get home",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2138276412893339779",
+      "links": [],
+      "look": "Watch the frequency readout: turn the peg, the number climbs from 404 toward 440 and the string's swing changes; once in tune, the page returns home.",
+      "judge": {
+        "learn": "The error code becomes the puzzle: 404 and 440 (concert A) are one tuning move apart, so fixing the page is the way home. An error page with an ending, not an apology.",
+        "new": "404 games are common; mapping the number exactly onto a physical phenomenon is rare.",
+        "cliche": "White field with skeuomorphic metal is the author's signature. It needs sound; muted, half the idea is lost."
+      },
+      "note": "The original has sound; the site clip is muted. The post quotes another post whose author was not verified."
+    },
+    {
+      "id": "A3",
+      "title": "Recycled list cells show the wrong icon: 2,531 times in one test, zero with a per-cell counter",
+      "handle": "vidar_0208",
+      "url": "https://x.com/vidar_0208/status/2138350267208732880",
+      "links": [
+        {
+          "text": "Handbook chapter · vidar.games",
+          "url": "https://vidar.games/handbook/ui-lifecycle/"
+        }
+      ],
+      "look": "Watch the middle lane during the fling: the name says Gold Crown but the icon flashes a potion; the right lane, with a counter, never mismatches.",
+      "judge": {
+        "learn": "It is a race between async loading and cell reuse: the icon arrives after the cell now belongs to another item. A per-cell counter drops stale results. A one-line guard that decides whether a list feels trustworthy.",
+        "new": "Three lanes on the same script turn an invisible flicker into a number. Fresh way to teach it.",
+        "cliche": "The bug itself is old; anyone who built a virtual list has hit it."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "One line of accent-color brands native checkboxes, radios, sliders and progress bars",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2138342448854442187",
+      "links": [],
+      "look": "Watch the checkbox and two sliders switch from system blue to green with one root variable.",
+      "judge": {
+        "learn": "Native controls keep accessibility and keyboard support for free; accent-color inherits, so one rule on :root is enough. Many branding problems need no custom components.",
+        "new": "Not new; CSS has supported it for years, yet teams still rebuild checkboxes to change a color.",
+        "cliche": "Tip-card format."
+      }
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Armond's research prototype: a hand-drawn sketch plus a sentence becomes a working interface",
+      "handle": "armondme",
+      "url": "https://x.com/armondme/status/2138305292698079700",
+      "links": [],
+      "look": "Watch the phone: a drawn circle and ovals, a generating transition, then the circle is an avatar and the ovals are tappable, recolorable buttons.",
+      "judge": {
+        "learn": "The key is not the model but the constraint: a small component system and design tokens, with the model only mapping sketches onto those blocks. Give AI a small, strict vocabulary if you want stable UI.",
+        "new": "Sketch-to-UI is not new; betting control on the component system with few model calls is the point.",
+        "cliche": "The rainbow gradient loader is now the generic AI interstitial. A research project with no public tool."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "zazzygfx blocks a whole barbershop pratfall with plastic figures in Blender, then lets AI make them people",
+      "handle": "zazzygfx",
+      "url": "https://x.com/zazzygfx/status/2138312345470341306",
+      "links": [],
+      "look": "Watch the Blender viewport: the shop tilts, six red and blue figures are posed for who slides, falls and grabs whom, and the camera cone hunts for angles.",
+      "judge": {
+        "learn": "Keep the directing: staging, camera and timing are locked in low-poly first; AI only adds the surface. The most reliable route today for complex multi-person action in generative video.",
+        "new": "Block first, then generate is film common sense; few say it this clearly for AI video.",
+        "cliche": "Slogan copy like AI helps, I decide. The clip is from the first video (Blender rehearsal); the final is the second video."
+      },
+      "note": "The post quotes another post whose author was not verified."
+    },
+    {
+      "id": "B3",
+      "title": "rewind02 has Opus 5.6 write the shot list and drive Blender through MCP, one scene per shot",
+      "handle": "rewind02",
+      "url": "https://x.com/rewind02/status/2138316215042851205",
+      "links": [],
+      "look": "Watch two planets collide, burst into fire and collapse into a bright star, each shot built scene by scene by an agent in Blender.",
+      "judge": {
+        "learn": "The lesson is the breakdown: the model writes a shot list, then each shot is its own Blender scene, so every step can be redone alone. Turning one-prompt video into checkable stages is what makes agent 3D work.",
+        "new": "Agents driving Blender via MCP exist; this writes out the full pipeline from shots to physics shatter.",
+        "cliche": "Colliding planets and cosmic flashes are a tired subject; the imagery is average."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Open-source design tool Sheet renders Liquid Glass on canvas; Codex designs a dating app through Sheet MCP",
+      "handle": "dipxsyy",
+      "url": "https://x.com/dipxsyy/status/2138324268866035838",
+      "links": [
+        {
+          "text": "Product · usesheet.xyz",
+          "url": "https://usesheet.xyz/"
+        }
+      ],
+      "look": "Watch the two round buttons top right: Liquid Glass renders live on canvas and changes as the glass style is switched in the side panel.",
+      "judge": {
+        "learn": "Design tools are treating agent access as first class: the same canvas a person drags, Codex draws on via MCP, exporting React Native. The material is WYSIWYG on canvas, not a surprise after export.",
+        "new": "An open-source design tool with MCP and native Liquid Glass; both fairly new.",
+        "cliche": "Dating app demos all look alike. Whether the poster is on the Sheet team was not verified."
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Mother Design rebuilds Circle's USDC identity from banknote engraving, with a guilloche generator",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2138315476300345739",
+      "links": [],
+      "look": "Watch the mesh behind the 5: layered guilloche loops build a flower, the same anti-counterfeit pattern found on paper money.",
+      "judge": {
+        "learn": "Digital money lacks the feeling of being money, so it borrows centuries of banknote language: engraved numerals and guilloche. A generator instead of fixed artwork lets the brand produce endless unique patterns with one character.",
+        "new": "Turning anti-counterfeit ornament from static decoration into a generative brand tool is the new part.",
+        "cliche": "Vintage banknote styling is not a first in fintech."
+      },
+      "note": "Work by Mother Design, generator built with Cotton Design; abduzeedo is the curator."
+    },
+    {
+      "id": "D2",
+      "title": "Studio Dumbar/DEPT give Tempo a kinetic identity: type stretched wide, plus custom layout software",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2138291274687877426",
+      "links": [],
+      "look": "Watch the white screen with The value of velocity and the folded thin lines on the right: trails of high-speed motion over a fully motion-blurred backdrop.",
+      "judge": {
+        "learn": "The brand is called Tempo, so speed becomes the form itself: stretch, trails, blur. More worth learning: the delivery includes custom software so the in-house team keeps laying out new work, which keeps the system alive.",
+        "new": "Building tools for the client instead of only a guidelines PDF is a shift in studio delivery.",
+        "cliche": "Motion blur for speed is the most literal device; this image alone is not new."
+      },
+      "note": "Work by Studio Dumbar/DEPT; abduzeedo is the curator. The site shows only the first image of the post."
+    }
+  ]
+}
