@@ -1,0 +1,196 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Overshoot, no restart"
+    },
+    {
+      "id": "A2",
+      "text": "A circuit class you can turn by hand"
+    },
+    {
+      "id": "B2",
+      "text": "Forty tries behind one AI visual"
+    },
+    {
+      "id": "D1",
+      "text": "One typeface, round to square"
+    }
+  ],
+  "reel": [
+    "A2",
+    "B2",
+    "B3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "Anchored multi-select: the first item stays pinned, Shift+Down extends, Shift+Up shrinks",
+      "handle": "agrrixm",
+      "url": "https://x.com/agrrixm/status/2138590993410629803",
+      "links": [],
+      "look": "Watch the arrow keys and the \"N selected\" counter: Down grows the range, Up trims only from the tail, and the first row never lets go.",
+      "judge": {
+        "learn": "The point is a fixed origin: range = anchor to cursor, so one extra row is undone with one opposite keypress instead of clearing everything. The cost of a mistake drops to a single key.",
+        "new": "Not new. Desktop systems and spreadsheets have done this for decades; worth keeping because homemade web lists often skip it, and this is a clean 8-second minimal demo.",
+        "cliche": "Dark panel with purple highlight is the default skin of UI accounts."
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "techartist_'s 3D course on Kirchhoff's laws: battery, resistors and meters as tangible objects",
+      "handle": "techartist_",
+      "url": "https://x.com/techartist_/status/2138470198474678729",
+      "links": [
+        {
+          "text": "Interactive course · iamtechartist.com",
+          "url": "https://iamtechartist.com/kirchhoffs-laws/"
+        }
+      ],
+      "look": "Watch the resistors in the middle: as the camera pushes in, current and voltage labels on each wire update, synced with the readout in the left column.",
+      "judge": {
+        "learn": "Abstract quantities hang on realistic objects: resistors carry bands and labels, red and blue wires mark polarity, readings sit next to each part. Text left, object center, step bar bottom; one law per screen.",
+        "new": "Educational pages rarely look like this; the restraint in materials and whitespace is closer to a product launch page.",
+        "cliche": "Off-white ground plus hyper-real 3D objects is the current look of product sites; with another topic it could read as a template."
+      },
+      "note": "The author's site runs a bot check, so the link could not be verified automatically; it is the address from the post itself."
+    },
+    {
+      "id": "A3",
+      "title": "poofy: 10 pointer effects x 11 triggers, including a ring that fills while you hold to delete",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2138616330391867784",
+      "links": [
+        {
+          "text": "Site · poofy.sanyam.sh",
+          "url": "https://poofy.sanyam.sh/"
+        }
+      ],
+      "look": "Watch the like: hearts burst at the pointer and the count goes from 127 to 128; then the Hold to delete button fills its border while pressed.",
+      "judge": {
+        "learn": "Effect and trigger are two separate axes (any of 10 on any of 11), each effect under 1kb, skipped under reduced motion. Feedback stays tiny and local to the pointer, never stealing the main content.",
+        "new": "Shipped as a shadcn registry, so the source lands in your own repo with no black box.",
+        "cliche": "Confetti on click and sparkles on hover are old tricks and turn into noise; the hold-progress ring is the part with a real job."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "Rebuilding sonner's toast stack: each layer back moves up 14px and shrinks 5%, hover spreads it into a list",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2138417352505213015",
+      "links": [],
+      "look": "Watch the toasts bottom right: three stacked with the back ones slightly smaller; hover and they fan upward into three full cards.",
+      "judge": {
+        "learn": "Scale comes from one CSS variable: layer n = 1 - 0.05n, so 0.95 then 0.9. Depth comes from offset plus scale, not stacked shadows, so the pile stays clean.",
+        "new": "Not new; it is a rebuild of the open-source sonner library. The value is the exact numbers and the two-line formula, ready to copy.",
+        "cliche": "White card with a green check is the standard toast look."
+      },
+      "note": "The author rebuilt the open-source toast library sonner; the post links no public version of this rebuild."
+    },
+    {
+      "id": "B1",
+      "title": "Arc UI's automation canvas: trigger, branches and actions readable at a glance",
+      "handle": "eliakuratli",
+      "url": "https://x.com/eliakuratli/status/2138669035143434659",
+      "links": [
+        {
+          "text": "Product · uiarc.dev",
+          "url": "https://uiarc.dev"
+        }
+      ],
+      "look": "Follow the lines left to right: one trigger splits into two paths, green and orange, each landing on an action card; the structure holds in dark mode.",
+      "judge": {
+        "learn": "Readable flow diagrams come from three rules: strict left-to-right, branches told apart by color, two lines per node (condition and result). This is the layout for explaining an agent workflow.",
+        "new": "Node editors are not new; this one ships as a React library meant to be used by AI agents, so the diagram is the deliverable.",
+        "cliche": "Light/dark toggle demos are a standard move for component libraries."
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Marcel Kargul's brand motion made with Claude: 30-40 attempts, two days, final fixes in Figma",
+      "handle": "marcelkargul",
+      "url": "https://x.com/marcelkargul/status/2138644925545881850",
+      "links": [],
+      "look": "Watch the blue lines: a tangled bundle pours in from the left, tightens to the right and converges into one point as the headline Untangle anything appears.",
+      "judge": {
+        "learn": "He states the real cost: AI supplies raw material, quality comes from dozens of rounds of selection and manual finishing. The frame has method too: the idea of untangling is drawn literally as converging lines, so copy and motion say the same thing.",
+        "new": "Plenty of posts sell one-click AI branding; few admit 30-40 tries and two days. That is a more honest workflow benchmark.",
+        "cliche": "Rainbow gradients, pixel mosaics and glitch type are the stock vocabulary of AI launch films."
+      },
+      "note": "The post quotes another post by the author, which was not read."
+    },
+    {
+      "id": "B3",
+      "title": "Lunagraph puts the browser on the design canvas so people and agents see the same references",
+      "handle": "putrikarunian",
+      "url": "https://x.com/putrikarunian/status/2138689680187224146",
+      "links": [
+        {
+          "text": "Product · lunagraph.com",
+          "url": "https://www.lunagraph.com/"
+        }
+      ],
+      "look": "Watch the center of the canvas: square flower images found on Pinterest are dragged onto the page, and the Five stems are plenty homepage picks them up.",
+      "judge": {
+        "learn": "It hits a real pain: references, briefs and live pages sit in separate windows, and the agent cannot see what the designer sees. One canvas gives the collaboration a shared field of view.",
+        "new": "Live websites entering the canvas as editable layers is a rare step for this kind of tool.",
+        "cliche": "Will change how designers operate is standard launch copy; the real effect needs hands-on testing."
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Skope: a design reference library your agent can search, every piece credited to its maker",
+      "handle": "apvarun",
+      "url": "https://x.com/apvarun/status/2138677011191148555",
+      "links": [
+        {
+          "text": "Site · skope.fyi",
+          "url": "https://skope.fyi"
+        }
+      ],
+      "look": "Watch the prompt box: Make it look good. Think bold branding. returns three real brand pages as references right away.",
+      "judge": {
+        "learn": "The diagnosis is right: AI lacks concrete references, not adjectives. It swaps good-looking for searchable real work, each piece crediting the author and linking the original.",
+        "new": "Plugs into Claude Code, Codex and Cursor over MCP, and saved favorites let the agent learn your own taste.",
+        "cliche": "Curation sites are everywhere; quality depends on the curator, currently one person's taste."
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Superior Type's Heaven family: one skeleton, corners cut from round in 01 to square in 09",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2138359666732327365",
+      "links": [
+        {
+          "text": "Foundry · superiortype.com",
+          "url": "https://superiortype.com"
+        }
+      ],
+      "look": "Read the orange number blocks left to right: 01 is a capsule, 09 a square, and even the dot on the i gets flat sides.",
+      "judge": {
+        "learn": "One idea runs through everything: a balloon squeezed into a box. Container shape and letter corners change together, and the specimen ramps the orange from light to dark so the family structure reads instantly.",
+        "new": "Corners as a selectable axis, not only weight, gives finer choice.",
+        "cliche": "Vertical display type with orange blocks is a common foundry specimen layout."
+      },
+      "note": "Typeface by Petr Kucera for Superior Type, per the post. abduzeedo is sharing it."
+    },
+    {
+      "id": "D2",
+      "title": "Mother Design's identity for Eyebeam: a wordmark that stretches to fill any space",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2138497495198261410",
+      "links": [],
+      "look": "Look around the newspaper edges: EYEBEAM runs the full border, the bars of E and B stretch into long signal lines, and letters turn at the corners.",
+      "judge": {
+        "learn": "The identity is a rule, not a fixed logo: the wordmark stretches to the format. The companion Eyebeam Sans mixes humanist and machine-built letters at random, matching an art and technology institution.",
+        "new": "Stretchable wordmark plus randomized letterforms makes every piece different yet instantly recognizable.",
+        "cliche": "Black-and-white newsprint with heavy sans is a familiar look for independent cultural institutions."
+      },
+      "note": "Client project, no public product link. abduzeedo is sharing it; the designer is Mother Design, per the post."
+    }
+  ]
+}

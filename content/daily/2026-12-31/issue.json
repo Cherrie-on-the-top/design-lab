@@ -1,0 +1,196 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "选错了，不用从头再来"
+    },
+    {
+      "id": "A2",
+      "text": "电路课做成一张能拧的桌面"
+    },
+    {
+      "id": "B2",
+      "text": "AI 出图要试四十次"
+    },
+    {
+      "id": "D1",
+      "text": "一个字体从圆角走到切角"
+    }
+  ],
+  "reel": [
+    "A2",
+    "B2",
+    "B3"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "多选列表的锚点：第一项钉住，Shift+↓ 扩选、Shift+↑ 回缩",
+      "handle": "agrrixm",
+      "url": "https://x.com/agrrixm/status/2138590993410629803",
+      "links": [],
+      "look": "看左边的方向键和右上角的「N selected」：按 ↓ 选区往下长，按 ↑ 只从尾巴往回收，第一行始终亮着不动。",
+      "judge": {
+        "learn": "本质是给选择一个不动的原点：范围 = 锚点到光标，所以多选了一行只要按一下反方向就能收回，不用清空重来。犯错的成本被压到一次按键。",
+        "new": "不新，这是桌面系统和表格软件几十年的惯例；值得收是因为 Web 上的自制列表常常漏掉它，作者把它拆成一个 8 秒的最小演示。",
+        "cliche": "深色面板加紫色高亮的展示格式是 UI 号的通用皮肤。"
+      }
+    },
+    {
+      "id": "A2",
+      "must": true,
+      "title": "techartist_ 的基尔霍夫定律 3D 互动课：电池、电阻、电表都是能拧的实物",
+      "handle": "techartist_",
+      "url": "https://x.com/techartist_/status/2138470198474678729",
+      "links": [
+        {
+          "text": "互动课 · iamtechartist.com",
+          "url": "https://iamtechartist.com/kirchhoffs-laws/"
+        }
+      ],
+      "look": "看画面中间的电阻：镜头推近时每段导线上的电流、电压标签跟着刷新，左侧「Trace the voltage」的读数和实物同步。",
+      "judge": {
+        "learn": "把抽象量（电流、电压）挂到写实的物件上：电阻有色环和标签，导线红蓝分正负，读数直接贴在元件旁边。左栏文字、中间实物、底部步骤条三层分工清楚，一页只讲一个定律。",
+        "new": "教育类网页做成写实 3D 桌面不多见，材质和留白的克制程度接近产品发布页。",
+        "cliche": "米白底加超写实 3D 物件是最近产品官网的流行组合，换个主题就容易显得像模板。"
+      },
+      "note": "作者网站对机器访问做了验证，链接未能自动核对，是原帖正文里的地址。"
+    },
+    {
+      "id": "A3",
+      "title": "poofy：10 种指针小特效 × 11 种触发，长按删除时一圈进度填满",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2138616330391867784",
+      "links": [
+        {
+          "text": "官网 · poofy.sanyam.sh",
+          "url": "https://poofy.sanyam.sh/"
+        }
+      ],
+      "look": "看点赞那一下：爱心在指针处迸出，数字从 127 跳到 128；后面的「Hold to delete」按钮按住时边框一圈圈填满。",
+      "judge": {
+        "learn": "效果和触发拆成两个维度（10 × 11 任意组合），每个特效小于 1kb，减少动态偏好时自动跳过。反馈小到只在指针周围发生，不抢主内容。",
+        "new": "以 shadcn registry 分发，源码直接落进自己的仓库，改起来没有黑盒。",
+        "cliche": "点击撒花、悬停闪星本身是老把戏，用多了就是噪音；真正值得抄的是长按进度环这类有功能的反馈。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "重做 sonner 的通知堆叠：每往后一层上移 14px、缩小 5%，悬停展开成列表",
+      "handle": "sanyampunia",
+      "url": "https://x.com/sanyampunia/status/2138417352505213015",
+      "links": [],
+      "look": "看右下角的通知：平时三条叠成一摞、后面的略小；鼠标移上去，它们向上摊开成三张完整卡片。",
+      "judge": {
+        "learn": "缩放用一个 CSS 变量算出来：第 n 层 = 1 − 0.05n，一层 0.95、两层 0.9。层级感靠位移加缩放，不靠阴影堆叠，所以摞起来仍然干净。",
+        "new": "不新，是对开源库 sonner 的复刻；价值在把数字和两行公式写明，可以直接搬进自己的组件。",
+        "cliche": "白卡片加绿色对勾是通知组件的标准长相。"
+      },
+      "note": "作者复刻的是开源 toast 库 sonner，帖子里没有放这次复刻的公开地址。"
+    },
+    {
+      "id": "B1",
+      "title": "Arc UI 的自动化流程画布：触发、分支、动作一眼看清",
+      "handle": "eliakuratli",
+      "url": "https://x.com/eliakuratli/status/2138669035143434659",
+      "links": [
+        {
+          "text": "产品 · uiarc.dev",
+          "url": "https://uiarc.dev"
+        }
+      ],
+      "look": "看从左往右的连线：一个触发节点分出两条路，绿线和橙线各自走到动作卡片，切到深色模式结构不变。",
+      "judge": {
+        "learn": "流程图的可读性来自三件事：严格的从左到右、分支用颜色区分、每个节点只写触发条件和结果两行。这正是把 agent 工作流讲清楚的版式。",
+        "new": "节点式编辑器不新；新在它是给 AI agent 调用的 React 组件库，流程图本身就是交付物。",
+        "cliche": "浅色/深色切换展示是组件库宣传的固定动作。"
+      }
+    },
+    {
+      "id": "B2",
+      "must": true,
+      "title": "Marcel Kargul 用 Claude 做品牌动态视觉：试了 30–40 次、花两天，最后在 Figma 手修",
+      "handle": "marcelkargul",
+      "url": "https://x.com/marcelkargul/status/2138644925545881850",
+      "links": [],
+      "look": "看蓝色光线：一大把散乱的线从左边涌进来，越往右越收束，最后汇成一个点，旁边的标题「Untangle anything」同时出现。",
+      "judge": {
+        "learn": "作者把成本说实话了：AI 出的是素材，品质来自几十次筛选和最后的人工修整。画面本身也有方法：「理清」这个概念被直接画成线束收束，文案和动态说的是同一件事。",
+        "new": "「AI 一键出品牌」的宣传很多，肯写出 30–40 次和 2 天的不多，这是更可信的工作流基准。",
+        "cliche": "彩虹渐变、像素马赛克加故障字效是 AI 产品发布片的通用语汇。"
+      },
+      "note": "原帖引用了作者自己的另一条帖子，那条未读取。"
+    },
+    {
+      "id": "B3",
+      "title": "Lunagraph 把浏览器搬进设计画布：人和 agent 看同一份参考",
+      "handle": "putrikarunian",
+      "url": "https://x.com/putrikarunian/status/2138689680187224146",
+      "links": [
+        {
+          "text": "产品 · lunagraph.com",
+          "url": "https://www.lunagraph.com/"
+        }
+      ],
+      "look": "看画布中间：Pinterest 上找到的方形花朵图被拖进页面，「Five stems are plenty」的首页随即换上这些花。",
+      "judge": {
+        "learn": "痛点抓得准：参考图、需求文档、线上页面原本分散在几个窗口，agent 看不到人看到的东西。把它们放进同一块画布，等于给协作定了共同的视野。",
+        "new": "网页作为可编辑图层直接进画布，是这类工具里少见的一步。",
+        "cliche": "「改变设计师工作方式」是发布文案的标准口气，实际效果要上手才知道。"
+      }
+    },
+    {
+      "id": "B4",
+      "title": "Skope：给 agent 搜的设计参考库，每张都署名原作者",
+      "handle": "apvarun",
+      "url": "https://x.com/apvarun/status/2138677011191148555",
+      "links": [
+        {
+          "text": "官网 · skope.fyi",
+          "url": "https://skope.fyi"
+        }
+      ],
+      "look": "看命令行框：输入「Make it look good. Think bold branding.」，下面立刻排出三张真实品牌页面作参考。",
+      "judge": {
+        "learn": "作者的判断对：让 AI 做得好看，缺的是具体参照，不是形容词。把「好看」换成可检索的真实案例，并且每张标注作者、链接原作。",
+        "new": "以 MCP 接进 Claude Code、Codex、Cursor，可保存自己喜欢的作品让 agent 学你的口味。",
+        "cliche": "收集站本身很多；质量全看挑选的人，目前是作者一人的口味。"
+      }
+    },
+    {
+      "id": "D1",
+      "must": true,
+      "title": "Superior Type 的 Heaven 字族：同一副骨架，从 01 的圆角一路切到 09 的直角",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2138359666732327365",
+      "links": [
+        {
+          "text": "字体厂 · superiortype.com",
+          "url": "https://superiortype.com"
+        }
+      ],
+      "look": "看橙色数字块从左到右：01 是胶囊形，到 09 变成直角方块，连 i 上的点都切出了平边。",
+      "judge": {
+        "learn": "一个想法贯穿全部：被挤进盒子的气球。外框形状和字形转角同步变化，海报用色块深浅把四个档位排成渐变，一眼看懂字族结构。",
+        "new": "把「转角」做成一条可选的轴，而不是只给粗细，选择更细。",
+        "cliche": "竖排大字加橙色块的字体样张版式在字体厂里很常见。"
+      },
+      "note": "字体由 Petr Kucera 为 Superior Type 设计（据原帖）。abduzeedo 是转介绍。"
+    },
+    {
+      "id": "D2",
+      "title": "Mother Design 为 Eyebeam 做的识别：字标拉长到填满任何空间",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2138497495198261410",
+      "links": [],
+      "look": "看报纸四边：EYEBEAM 沿边框绕一圈，E 和 B 的横笔被拉成长信号线，转角处字母顺势转向。",
+      "judge": {
+        "learn": "识别不靠固定 logo，而靠一个规则：字标按版面长度伸缩。配套的 Eyebeam Sans 把人文字形和机械字形随机混排，正好对应「艺术 + 技术」的机构性质。",
+        "new": "可伸缩字标加随机字形的组合，让每张物料都不一样又一眼认得。",
+        "cliche": "黑白报纸印刷加粗无衬线是独立文化机构的常见气质。"
+      },
+      "note": "客户项目，没有公开成品链接。abduzeedo 是转介绍，设计方为 Mother Design（据原帖）。"
+    }
+  ]
+}
