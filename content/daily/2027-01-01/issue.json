@@ -1,0 +1,195 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "表单先等你写完再说错"
+    },
+    {
+      "id": "A4",
+      "text": "免打扰是一只缩成球的刺猬"
+    },
+    {
+      "id": "B3",
+      "text": "token 用量堆成一座沙丘"
+    },
+    {
+      "id": "F1",
+      "text": "像素塔在 3D 里转身"
+    }
+  ],
+  "reel": [
+    "A4",
+    "B3",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "jh3yy：用 :user-invalid / :user-valid，让表单在用户碰过之后才报错",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2138758752061042750",
+      "links": [],
+      "look": "看左右两列对比：左边 :invalid 一敲第一个字母就变红，右边 :user-invalid 要等输入框失焦才红。",
+      "judge": {
+        "learn": "本质是把「值不合法」和「该不该现在告诉用户」拆开。:invalid 只看值，:user-invalid 还看用户有没有交互过，所以一打开页面不会满屏红框，打字途中也不被打断。一行 CSS 替掉一堆 touched 状态的 JS。",
+        "new": "选择器不算新，主流浏览器已支持一阵；新在演示方式：同一个输入框左右并排，每一帧都看得出差别。",
+        "cliche": "白底网格加等宽字标签，是 CSS 技巧号的标准皮肤。"
+      },
+      "note": "原帖是引用 @aerwixv 一条帖子时发的。"
+    },
+    {
+      "id": "A2",
+      "title": "edo_lunardi 个人站细节：点一下，整页变成背后的真实代码，悬停才显出渲染结果",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2139043598863605778",
+      "links": [],
+      "look": "看点击后的那一瞬：作品卡片碎成满屏代码字符，鼠标走到哪里，哪里才透出原来的画面。",
+      "judge": {
+        "learn": "作品集讲「我会写代码」，最直接的证据就是把代码本身翻出来。悬停透出渲染结果，把「代码 ↔ 画面」的对应关系交给观众自己去摸，比一句 About 文案有说服力。",
+        "new": "ASCII 化转场见过不少，这里的新处是它不是装饰，代码是这一页真实的源码（据作者描述，无法核实）。",
+        "cliche": "深色底加满屏字符雨，容易滑向黑客帝国式的老梗；要靠悬停那一下才立住。"
+      },
+      "note": "作者说是即将上线的个人站，尚无公开链接。"
+    },
+    {
+      "id": "A3",
+      "title": "agrrixm 的 CSS 提示：长文件名把按钮挤出行，ellipsis 也没用，因为 flex 子项默认不会比文字更窄",
+      "handle": "agrrixm",
+      "url": "https://x.com/agrrixm/status/2139052654391406631",
+      "links": [],
+      "look": "看右上角 Before / After 切换：Before 里长文件名那一行的下载按钮被推出卡片，After 里名字被截断、按钮归位。",
+      "judge": {
+        "learn": "根因是 flex 子项的 min-width 默认是 auto，等于内容宽度，所以 text-overflow 根本没有东西可截。让包住文字的那层可收缩（min-width: 0）就好。先弄懂约束，再写修复。",
+        "new": "不新，是 flexbox 的老坑；值得收是因为演示把症状、原因和一行修复放在同一个画面里。",
+        "cliche": "深色文件列表加「All buttons inside」绿色状态标，是 before/after 演示的惯用道具。"
+      }
+    },
+    {
+      "id": "A4",
+      "title": "nexvyn 的免打扰开关：打开时刺猬蜷成一个球",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2138873127706951866",
+      "links": [],
+      "look": "看开关拨到右边的那一下：刺猬滚过去缩成刺球，底色变深，副标题同时从「Notifications on」换成「Quiet until 08:00」。",
+      "judge": {
+        "learn": "隐喻选得准：刺猬蜷起来就是「别碰我」，正好等于免打扰。状态靠形体变化表达，不靠颜色一项；副标题同步写出恢复时间，把开关的后果也讲清楚了。",
+        "new": "拟物小动物开关不少见，这个的好处是动物的自然行为和功能语义一一对应，不是随便贴一只可爱的。",
+        "cliche": "写实照片抠图放进扁平 UI，风格拼接有点生硬。"
+      },
+      "note": "原帖只写「dnd switch」，没有说明是否有公开代码。"
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Emil Kowalski 的新 skill /find-me-a-prompt：按你的处境从精选清单里挑该跑哪条提示词",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2138964725945762229",
+      "links": [
+        {
+          "text": "skill · aiforui.dev/skills/find-me-a-prompt",
+          "url": "https://aiforui.dev/skills/find-me-a-prompt"
+        }
+      ],
+      "look": "看滚动出现的提示词原文：「去掉 75% 的 agent 垃圾 UI」「找出我应用里隐含的状态机」「边做边记下我没写进提示词的品味决定」。",
+      "judge": {
+        "learn": "这些提示词本身就是一份设计审查清单：节流 3G 下看布局跳动、砍掉必须靠辅助文字才看懂的界面、把隐含状态机找出来。把「该检查什么」从记忆搬进工具，是 AI 工作流里最值钱的部分。",
+        "new": "新在形态：不是再多写一个 prompt，而是一个帮你选 prompt 的 skill。同日作者还把自己的 skill 从 23 个精简到 17 个，6 个合并成 improve-animation。",
+        "cliche": "等宽字在白底上逐条滚动，视频本身只是文字幻灯。"
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Meng To 31 分钟教程：把 AI 生成的版画风插图做成会动的落地页，配套 3 个开源 skill",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2139001445425008741",
+      "links": [
+        {
+          "text": "完整教程 · YouTube",
+          "url": "https://youtu.be/h5qUvs1aYhw"
+        },
+        {
+          "text": "GitHub · animate-ink-landscapes",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/animate-ink-landscapes"
+        },
+        {
+          "text": "GitHub · reveal-ink-on-hover",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/reveal-ink-on-hover"
+        },
+        {
+          "text": "GitHub · design-neoclassical-pages",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/design-neoclassical-pages"
+        }
+      ],
+      "look": "看「The Commission」首屏：机械手和人手之间递过一袋钱币，背景的铜版画风景在缓慢地动。",
+      "judge": {
+        "learn": "值得学的是拆法：把一个视觉方向拆成「动起来的插画」「悬停显墨」「新古典版式」三个可复用 skill，而不是一句大提示词。风格被写成可以反复调用的零件。",
+        "new": "米色纸底、铜版线描配超大衬线标题，在 AI 落地页里少见，避开了常见的紫色渐变。",
+        "cliche": "机械手对人手的构图是 AI 主题的陈年套路，米开朗基罗式的隐喻用得太直白。"
+      },
+      "note": "原帖视频是 31 分钟的完整教程，网站片段截的是开头的成品演示。"
+    },
+    {
+      "id": "B3",
+      "title": "rauchg 让 Grok 5 把 Vercel AI Gateway 的 token 分布做成实时沙丘，沙粒落地声也由代码实时合成",
+      "handle": "rauchg",
+      "url": "https://x.com/rauchg/status/2138758428969615707",
+      "links": [],
+      "look": "看沙堆本身：日期往后走，沙粒从一个点往下落，每种颜色是一个模型的份额，颜色层在锥体里一圈圈堆出来。",
+      "judge": {
+        "learn": "数据隐喻对路：token 用量本来就是「一粒一粒攒起来的量」，用落沙来表达，份额变化直接变成颜色地层。声音按落下的沙粒数合成，让规模可以被听见。",
+        "new": "据帖子说是不用任何库的原生 WebGL 加实时音频合成，由模型生成；这一点我无法验证。",
+        "cliche": "黑底彩色粒子是数据可视化炫技的老套路；图例太小，读数基本靠猜。"
+      },
+      "note": "作者帖子下补充说，这类效果背后要读多篇论文和音频编程资料才能手写出来。原帖正文超长被截断，完整文字未拿到。"
+    },
+    {
+      "id": "B4",
+      "title": "PhotoSkin：一个 Claude Code skill，看几张模型截图就把表面材质写成 three.js 着色器，不用贴图文件",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2138953385852481941",
+      "links": [
+        {
+          "text": "GitHub · EddizEge/photoskin",
+          "url": "https://github.com/EddizEge/photoskin"
+        }
+      ],
+      "look": "看右边的大方块：木纹、树皮、金属一张张换，下面的小圆是同一个网格上能刷的不同表面状态。",
+      "judge": {
+        "learn": "思路是把「材质」从图片换成参数和着色器：体积小、能程序化改、还能在浏览器里实时刷不同状态。让 agent 看参考图去写着色器，而不是直接吐一张贴图，结果更可控。",
+        "new": "让 agent 写程序化材质的 skill 还少见；仓库自己标了 experimental。",
+        "cliche": "海报式白底加粗黑标题的演示页，是 dextune 每条推荐的固定模板。"
+      },
+      "note": "dextune 是转介绍，仓库作者是 GitHub 用户 EddizEge。"
+    },
+    {
+      "id": "D1",
+      "title": "Principal 改版魁北克杂志 Ligne：粗黄字标和书脊连成一条色带",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2138767536812634344",
+      "links": [],
+      "look": "看那一摞杂志的书脊：每一期都是同一道黄，叠起来就是一根连续的品牌色柱。",
+      "judge": {
+        "learn": "识别不只在封面：书脊是杂志在书架上唯一露出的面，把品牌色放在这里，读者收藏得越多，品牌越显眼。封面上粗到几乎压住图片的字标，是同一逻辑的放大。",
+        "new": "黄色书脊做系列统一不算新；这里好在黄和建筑摄影的冷灰形成干净对比，克制。",
+        "cliche": "手从一摞杂志上拿一本的摆拍，是编辑设计作品集的标准镜头。"
+      },
+      "note": "原帖只有图片，是 abduzeedo 转介绍 Principal 的项目；介绍文章在 abduzeedo.com（报道，不算成品链接）。"
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "zaebucca 的「烧焦塔」：Aseprite 像素画贴进 Crocotile 和 Blender，镜头一转就是 3D 空间",
+      "handle": "zaebucca",
+      "url": "https://x.com/zaebucca/status/2138753588956631128",
+      "links": [],
+      "look": "看镜头从塔前台阶往右上摇的那一段：像素贴图没有糊，屋檐和树丛的透视跟着变，画面却始终像一张像素画。",
+      "judge": {
+        "learn": "关键是像素密度统一：每块贴图按同一像素尺度画，再贴到简单几何上，所以转镜头时像素不会忽大忽小。2D 的手感加 3D 的纵深，取了两边的长处。",
+        "new": "Crocotile 式的「像素贴图 3D」已有一批作者在做；这件的完成度和光色（紫夜与金色屋顶）在同类里很高。",
+        "cliche": "致敬老游戏场景的像素怀旧题材本身很常见。"
+      },
+      "note": "帖子说是为 30 周年做的作品，引用的是作者自己更早的一条帖子。"
+    }
+  ]
+}

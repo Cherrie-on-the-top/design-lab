@@ -1,0 +1,195 @@
+{
+  "line": [
+    {
+      "id": "A1",
+      "text": "Forms wait until you're done to say you're wrong"
+    },
+    {
+      "id": "A4",
+      "text": "Do Not Disturb is a hedgehog curled into a ball"
+    },
+    {
+      "id": "B3",
+      "text": "Token usage piled into a dune"
+    },
+    {
+      "id": "F1",
+      "text": "A pixel tower turns around in 3D"
+    }
+  ],
+  "reel": [
+    "A4",
+    "B3",
+    "F1"
+  ],
+  "items": [
+    {
+      "id": "A1",
+      "must": true,
+      "title": "jh3yy: :user-invalid / :user-valid only flag a field after the user has touched it",
+      "handle": "jh3yy",
+      "url": "https://x.com/jh3yy/status/2138758752061042750",
+      "links": [],
+      "look": "Compare the two columns: :invalid turns red on the first keystroke; :user-invalid waits until the field loses focus.",
+      "judge": {
+        "learn": "It separates 'the value is wrong' from 'should we say so now'. :invalid only checks the value; :user-invalid also checks whether the user has interacted. No wall of red on load, no scolding mid-typing. One selector replaces a pile of 'touched' state in JS.",
+        "new": "The selector isn't new and major browsers support it. What's good is the demo: the same field side by side, the difference visible in every frame.",
+        "cliche": "White grid plus monospace labels is the standard skin of CSS-tip accounts."
+      },
+      "note": "Posted as a quote of a post by @aerwixv."
+    },
+    {
+      "id": "A2",
+      "title": "edo_lunardi's portfolio detail: click, and the page turns into the real code behind it; hover to reveal what it renders",
+      "handle": "edo_lunardi",
+      "url": "https://x.com/edo_lunardi/status/2139043598863605778",
+      "links": [],
+      "look": "Watch the moment after the click: the project cards dissolve into a screen of code characters, and only where the cursor goes does the original image show through.",
+      "judge": {
+        "learn": "A portfolio claiming 'I write code' has its best proof in the code itself. Hover-to-reveal lets the viewer feel the code-to-pixels mapping, which persuades more than any About copy.",
+        "new": "ASCII transitions are common; here the code is meant to be the page's actual source (per the author, not verifiable), not decoration.",
+        "cliche": "Dark background and character rain drift toward the Matrix cliché; the hover reveal is what saves it."
+      },
+      "note": "The author says this is an upcoming personal site; no public link yet."
+    },
+    {
+      "id": "A3",
+      "title": "agrrixm's CSS tip: a long file name pushes the button out of the row, ellipsis or not, because a flex item won't shrink below its text",
+      "handle": "agrrixm",
+      "url": "https://x.com/agrrixm/status/2139052654391406631",
+      "links": [],
+      "look": "Watch the Before / After toggle top right: in Before the long row's download button is pushed out of the card; in After the name truncates and the button returns.",
+      "judge": {
+        "learn": "Root cause: a flex item's min-width defaults to auto, the content width, so text-overflow has nothing to cut. Let the wrapper shrink (min-width: 0). Understand the constraint before writing the fix.",
+        "new": "Not new, an old flexbox trap; worth keeping because symptom, cause and one-line fix share one frame.",
+        "cliche": "Dark file list with a green 'All buttons inside' badge is the usual before/after prop."
+      }
+    },
+    {
+      "id": "A4",
+      "title": "nexvyn's Do Not Disturb switch: turn it on and the hedgehog curls into a ball",
+      "handle": "nexvyn",
+      "url": "https://x.com/nexvyn/status/2138873127706951866",
+      "links": [],
+      "look": "Watch the flip to the right: the hedgehog rolls over and becomes a spiky ball, the track darkens, and the subtitle changes from 'Notifications on' to 'Quiet until 08:00'.",
+      "judge": {
+        "learn": "The metaphor is exact: a curled hedgehog means 'don't touch me', which is what Do Not Disturb means. State is carried by shape, not color alone, and the subtitle states when it ends, so the consequence of the toggle is explicit.",
+        "new": "Cute-animal toggles exist; this one works because the animal's natural behavior maps one-to-one to the function.",
+        "cliche": "A photographic cutout dropped into flat UI makes the style mix a bit rough."
+      },
+      "note": "The post only says 'dnd switch'; no word on public code."
+    },
+    {
+      "id": "B1",
+      "must": true,
+      "title": "Emil Kowalski's new skill /find-me-a-prompt: picks which prompt to run from a curated list based on your situation",
+      "handle": "emilkowalski",
+      "url": "https://x.com/emilkowalski/status/2138964725945762229",
+      "links": [
+        {
+          "text": "skill · aiforui.dev/skills/find-me-a-prompt",
+          "url": "https://aiforui.dev/skills/find-me-a-prompt"
+        }
+      ],
+      "look": "Read the prompts as they scroll: 'remove the 75% of this UI that's agent slop', 'find all of the implicit state machines in my app', 'keep a running list of the taste decisions you make that weren't in my prompt'.",
+      "judge": {
+        "learn": "The prompts themselves are a design review checklist: watch layout shift on throttled 3G, cut UI that only makes sense with helper text, surface hidden state machines. Moving 'what to check' from memory into a tool is the most valuable part of an AI workflow.",
+        "new": "The form is new: not one more prompt but a skill that chooses prompts. The same day the author trimmed his skills from 23 to 17, merging 6 into improve-animation.",
+        "cliche": "Monospace text scrolling on white; the video is essentially a text slideshow."
+      }
+    },
+    {
+      "id": "B2",
+      "title": "Meng To's 31-minute tutorial: turning AI-generated engraving-style images into an animated landing page, with 3 open-source skills",
+      "handle": "MengTo",
+      "url": "https://x.com/MengTo/status/2139001445425008741",
+      "links": [
+        {
+          "text": "Full tutorial · YouTube",
+          "url": "https://youtu.be/h5qUvs1aYhw"
+        },
+        {
+          "text": "GitHub · animate-ink-landscapes",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/animate-ink-landscapes"
+        },
+        {
+          "text": "GitHub · reveal-ink-on-hover",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/reveal-ink-on-hover"
+        },
+        {
+          "text": "GitHub · design-neoclassical-pages",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/design-neoclassical-pages"
+        }
+      ],
+      "look": "Watch 'The Commission' hero: a robotic hand and a human hand pass a pouch of coins while the copperplate landscape behind them slowly moves.",
+      "judge": {
+        "learn": "Learn the decomposition: one visual direction split into three reusable skills (animated drawings, ink on hover, neoclassical layout) instead of one giant prompt. A style becomes parts you can call again.",
+        "new": "Cream paper, copperplate linework and oversized serif titles are rare in AI landing pages and avoid the usual purple gradient.",
+        "cliche": "Robot hand meets human hand is a tired AI trope; the Michelangelo reference is too literal."
+      },
+      "note": "The original video is the full 31-minute tutorial; the clip here is the finished demo from the opening."
+    },
+    {
+      "id": "B3",
+      "title": "rauchg had Grok 5 turn Vercel AI Gateway token distribution into a live sand dune, with the sound of falling grains synthesized in code",
+      "handle": "rauchg",
+      "url": "https://x.com/rauchg/status/2138758428969615707",
+      "links": [],
+      "look": "Watch the pile: as the date advances, grains fall from a single point, each color a model's share, building layered strata inside the cone.",
+      "judge": {
+        "learn": "The metaphor fits: token usage is an amount accumulated grain by grain, so shifting share becomes colored strata. Sound driven by the number of grains makes scale audible.",
+        "new": "Per the post, it is plain WebGL with no libraries plus real-time audio synthesis, generated by the model; I could not verify this.",
+        "cliche": "Colored particles on black is a stock data-viz flex; the legend is tiny, so the numbers are mostly guesswork."
+      },
+      "note": "In a reply the author adds that building this by hand would take several papers and audio-programming knowledge. The post text is long and came back truncated; the full text was not available."
+    },
+    {
+      "id": "B4",
+      "title": "PhotoSkin: a Claude Code skill that looks at views of a model and writes its surface as three.js shaders, no texture files",
+      "handle": "dextune",
+      "url": "https://x.com/dextune/status/2138953385852481941",
+      "links": [
+        {
+          "text": "GitHub · EddizEge/photoskin",
+          "url": "https://github.com/EddizEge/photoskin"
+        }
+      ],
+      "look": "Watch the large square on the right: wood, bark and metal swap in turn; the small circles below are different surface states painted onto the same mesh.",
+      "judge": {
+        "learn": "It moves 'material' from images to parameters and shaders: small, procedurally editable, and paintable live in the browser. Having the agent read references and write a shader instead of emitting a texture gives more control.",
+        "new": "Skills that make agents write procedural materials are still rare; the repo labels itself experimental.",
+        "cliche": "The white poster layout with a bold black title is dextune's fixed template for every pick."
+      },
+      "note": "dextune is sharing someone else's work; the repo author is GitHub user EddizEge."
+    },
+    {
+      "id": "D1",
+      "title": "Principal's refresh of Quebec magazine Ligne: a heavy yellow wordmark that lines up with the spines into one band",
+      "handle": "abduzeedo",
+      "url": "https://x.com/abduzeedo/status/2138767536812634344",
+      "links": [],
+      "look": "Look at the stack's spines: every issue carries the same yellow, so the pile reads as one continuous brand-color column.",
+      "judge": {
+        "learn": "Identity isn't only the cover. The spine is the only face a magazine shows on a shelf, so brand color there grows louder the more issues a reader keeps. The wordmark, heavy enough to press on the photo, is the same logic scaled up.",
+        "new": "Colored spines for a series aren't new; the yellow against cool-gray architectural photography is clean and restrained.",
+        "cliche": "A hand lifting one copy off a stack is the standard editorial portfolio shot."
+      },
+      "note": "Images only; abduzeedo is sharing Principal's project. The write-up is on abduzeedo.com (a report, not the product itself)."
+    },
+    {
+      "id": "F1",
+      "must": true,
+      "title": "zaebucca's Burned Tower: Aseprite pixel art mapped onto Crocotile and Blender geometry, so the camera can turn through real 3D space",
+      "handle": "zaebucca",
+      "url": "https://x.com/zaebucca/status/2138753588956631128",
+      "links": [],
+      "look": "Watch the camera pan up and right from the steps: the pixel textures stay crisp, the eaves and foliage shift in perspective, and the frame still reads as a pixel painting.",
+      "judge": {
+        "learn": "The key is consistent pixel density: every texture is drawn at one pixel scale and mapped onto simple geometry, so pixels never swell or shrink as the camera moves. The hand of 2D with the depth of 3D.",
+        "new": "A group of artists already work in this Crocotile-style 'pixel textures in 3D'; this one stands out for finish and for its light and color (violet night, gold roofs).",
+        "cliche": "Pixel nostalgia for classic game locations is a very common subject."
+      },
+      "note": "The post says it was made for a 30th anniversary; it quotes an earlier post by the same author."
+    }
+  ]
+}
